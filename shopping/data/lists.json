@@ -2489,7 +2489,7 @@
           "key": "green-beans",
           "name": "Fresh green beans",
           "section": "produce",
-          "qty": "1 1/2 lb",
+          "qty": "2 lb",
           "note": "Sun pot roast.",
           "for": [
             "2026-12-06"
@@ -2633,7 +2633,7 @@
           "key": "chuck-roast",
           "name": "Boneless beef chuck roast",
           "section": "meat",
-          "qty": "3 3/4 lb",
+          "qty": "5 lb",
           "note": "Sun pot roast.",
           "for": [
             "2026-12-06"
@@ -2851,7 +2851,7 @@
           "key": "beef-broth",
           "name": "Beef broth",
           "section": "pantry",
-          "qty": "3/8 cup",
+          "qty": "1/2 cup",
           "note": "Check the shelf. Sun pot roast.",
           "for": [
             "2026-12-06"
@@ -2861,7 +2861,7 @@
           "key": "pepperoncini",
           "name": "Pepperoncini",
           "section": "pantry",
-          "qty": "1 jar (16 oz)",
+          "qty": "10 peppers plus 1/4 cup brine",
           "note": "Sun pot roast.",
           "for": [
             "2026-12-06"

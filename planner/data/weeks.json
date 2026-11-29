@@ -1512,10 +1512,10 @@
           "weekday": "Sunday",
           "title": "Mississippi pot roast",
           "recipeId": "mississippi-pot-roast",
-          "servings": 6,
+          "servings": 8,
           "breakfast": "Scrambled eggs with sheet-pan bacon and strawberries, for about 6 (12 eggs, 1 1/2 lb bacon)",
           "lunch": "After church: chef salads with deli turkey, ham, hard-boiled eggs, cheddar, grape tomatoes, cucumber, and ranch",
-          "dinnerNote": "Start the slow cooker before church; eat around 5, before Christmas Worship Celebration 6–8 PM. Church is 10–11:30 AM. Sized for about 6 (the card is written for 8): about 3 3/4 lb chuck roast, one ranch packet, pepperoncini, and a small splash of beef broth, on low about 8 hours, until it shreds (about 195°F to 205°F). Buttered green beans, about 1 1/2 lb. Butter is on the shelf. Dinner rolls for the kids, not on this list."
+          "dinnerNote": "Start the slow cooker before church; eat around 5, before Christmas Worship Celebration 6–8 PM. Church is 10–11:30 AM. About 8 portions, so Monday has leftover: 5 lb boneless chuck roast, 2 lb green beans, 1 stick of butter (check the shelf; Kerrygold stays off this list), 1 ranch packet, 10 pepperoncini plus 1/4 cup brine, and 1/2 cup beef broth. On low about 8 hours, until it shreds (about 195°F to 205°F). Dinner rolls for the kids, not on this list."
         },
         {
           "date": "2026-12-07",
@@ -1597,7 +1597,7 @@
             },
             {
               "id": "green-beans",
-              "label": "Fresh green beans, 1 1/2 lb — Sun pot roast."
+              "label": "Fresh green beans, 2 lb — Sun pot roast."
             },
             {
               "id": "coleslaw-mix",
@@ -1659,7 +1659,7 @@
           "items": [
             {
               "id": "chuck-roast",
-              "label": "Boneless beef chuck roast, 3 3/4 lb — Sun pot roast."
+              "label": "Boneless beef chuck roast, 5 lb — Sun pot roast."
             },
             {
               "id": "chicken-breasts",
@@ -1755,11 +1755,11 @@
           "items": [
             {
               "id": "beef-broth",
-              "label": "Beef broth, 3/8 cup — Check the shelf. Sun pot roast."
+              "label": "Beef broth, 1/2 cup — Check the shelf. Sun pot roast."
             },
             {
               "id": "pepperoncini",
-              "label": "Pepperoncini, 1 jar (16 oz) — Sun pot roast."
+              "label": "Pepperoncini, 10 peppers plus 1/4 cup brine — Sun pot roast."
             },
             {
               "id": "ranch-seasoning",
