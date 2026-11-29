@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4f2ee">
+<meta name="description" content="Nicole’s food and exercise page. The log stays on this device. Numbers are estimates, not medical advice.">
+<title>Nicole · Food &amp; exercise · Family kitchen</title>
+<link rel="stylesheet" href="../../kitchen/hearth.css">
+<link rel="stylesheet" href="../tracker.css">
+<link rel="icon" href="../../icons/icon.svg" type="image/svg+xml">
+<script src="../../kitchen/state.js" defer></script>
+<script src="../log.js" defer></script>
+<script src="../app.js" defer></script>
+<link rel="apple-touch-icon" sizes="180x180" href="/kitchen/icons/apple-touch-icon.png">
+<link rel="manifest" href="/kitchen/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Kitchen">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+</head>
+<body class="page-tracker" data-person="nicole">
+<a class="skip" href="#app">Skip to the tracker</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="./"><small>Family kitchen</small><strong>Nicole</strong></a>
+    <nav class="nav" aria-label="Kitchen">
+      <ul>
+        <li><a href="../../planner/">Plan</a></li>
+        <li><a href="../../recipes/">Recipes</a></li>
+        <li><a href="../../shopping/">Shopping</a></li>
+        <li><a href="../" aria-current="page">Tracker</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap" id="people">
+    <nav class="person-switch" aria-label="People">
+      <a href="../shea/" data-person="shea">Shea</a>
+      <a href="../nicole/" data-person="nicole" aria-current="page">Nicole</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="app" tabindex="-1">
+  <p>Loading Nicole’s tracker…</p>
+</main>
+<input id="ledger-file" type="file" accept="application/json,.json" hidden aria-label="Open private ledger file">
+<input id="photo-files" type="file" accept="image/*" multiple hidden aria-label="Add private meal photos">
+<dialog id="gate" aria-labelledby="gateTitle">
+  <form method="dialog">
+    <h1 id="gateTitle">Forget this log on this device?</h1>
+    <p id="gateBody">This removes the opened file and any pictures this browser was holding. Shea’s page and Nicole’s page both read that copy, so both go empty. It does not change the private folder, and nothing is sent to the site.</p>
+    <div class="row">
+      <button class="btn-quiet" value="cancel" type="submit">Keep it</button>
+      <button class="btn-danger" value="ok" type="submit">Forget it</button>
+    </div>
+  </form>
+</dialog>
+<p class="sr" id="live" aria-live="polite"></p>
+<noscript><p class="wrap">This page needs JavaScript to read a private log. It does not include one. <a href="../shea/">Shea’s page</a> is separate. <a href="../../planner/">Plan</a>, <a href="../../recipes/">Recipes</a>, and <a href="../../shopping/">Shopping</a> stay in the kitchen.</p></noscript>
+</body>
+</html>

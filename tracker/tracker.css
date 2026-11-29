@@ -62,13 +62,27 @@
 .cal button.has { background: var(--accent-soft); color: var(--accent); }
 .cal button[aria-current="date"] { background: var(--accent); color: #fff; }
 .cal button:disabled { visibility: hidden; }
-.person-block + .person-block { margin-top: 8px; }
+.person-switch { display: flex; flex-wrap: wrap; gap: 4px; padding: 2px 0 14px; }
+.person-switch a {
+  min-height: 44px; display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 999px; background: var(--paper); padding: 0 16px;
+  font-weight: 700; color: var(--ink); text-decoration: none;
+}
+.person-switch a[aria-current="page"] { background: var(--accent); color: #fff; }
+.compare h3, .exercise-summary h3 {
+  font-family: var(--serif); font-size: 26px; line-height: 1.15; margin: 18px 0 4px;
+}
+.exercise-summary { margin-top: 8px; }
 .numbers { margin: 8px 0 0; }
 .numbers summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--muted); font-weight: 700; }
 @media (min-width: 860px) {
   .track-charts { grid-template-columns: 1fr 1fr; }
 }
+@media print {
+  #people { display: none; }
+}
 @media (forced-colors: active) {
   .seg button[aria-pressed="true"],
-  .cal button[aria-current="date"] { border: 2px solid ButtonText; }
+  .cal button[aria-current="date"],
+  .person-switch a[aria-current="page"] { border: 2px solid ButtonText; }
 }
