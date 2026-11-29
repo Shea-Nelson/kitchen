@@ -4,7 +4,7 @@ The recipe page (`/recipes/`) and the week planner (`/planner/`) read JSON. Addi
 
 Both pages treat "today" as the calendar date in `America/New_York`.
 
-Do not put nutrition numbers, names, health notes, credentials, or private messages in these files.
+Do not put nutrition numbers, names, health notes, credentials, or private messages in these files. The food and exercise screen reads a private log that is not one of these files. The rules for that log are at the bottom of this document. Do not add that log here.
 
 ## Files
 
@@ -230,3 +230,59 @@ The recipe page lists the days of the week you are viewing. The planner opens on
    - `skipDates`: optional dates whose dinner should not be shopped for.
 
 Checks and hand-added items stay in this browser under `kitchen.shopping.v1`, keyed by week. They do not sync between phones. Copy or Share sends a plain-text copy.
+
+## Food and exercise tracker
+
+`/tracker/` is a screen in the kitchen app, next to Plan, Recipes, and Shopping. It shows day, week, and month views, estimated calories and macros, a ketosis estimate, logged exercise, and meal photos for Shea and for Nicole separately. Nicole’s section stays empty until she asks to share something.
+
+GitHub Pages publishes this whole repository. A log committed here would be public, including a file that was only gitignored and then added by mistake. Do not add `ledger.json`, meal photos, calorie or macro numbers, ketosis notes, or exercise logs anywhere in this repo, a pull request, a test fixture, or a sample that could be mistaken for a real day. Tests use the word “Placeholder” only.
+
+The screen ships with no log. It reads one only after Shea opens it on his own device. The page does not upload the file, and it does not fetch a log from this site.
+
+### Where the private log lives
+
+Keep a folder that is not inside `Shea-Nelson/kitchen`. Name the file `ledger.json`. Put pictures in a `photos/` folder next to it. That folder is the only copy the kitchen screen reads.
+
+Zhaan already keeps a private Food & Exercise page outside this repo. Keep that page private. Do not copy its text or its pictures into this repo, and do not put its address in this repo. The kitchen screen cannot open that page. It reads `ledger.json` from the folder Shea connects.
+
+Bought groceries stay on the Shopping page. Do not add an item to the tracker just because it was purchased.
+
+### What Shea does
+
+There is no account and no sign-in.
+
+- On Chrome or Edge on a computer: open Tracker and choose **Connect private folder**, then the private folder (the one that contains `ledger.json`, not a folder inside this repo). The browser asks permission to read it. The page stores that permission on this browser only, and reads the folder again on later visits. After Zhaan updates the file, reload Tracker.
+- On iPhone (and any browser that cannot keep a folder connected): choose **Open ledger file** and pick `ledger.json` from the Files app. If there are pictures, choose **Add photos** and pick the image files. The page matches them by file name. Opening a file keeps a copy in this browser until **Forget this log on this device**. Open the file again after the private log changes. Nothing is sent to the site.
+
+### What Zhaan writes
+
+When Shea says what he ate or what exercise he did, update the private `ledger.json` and, if he took a picture, the private `photos/` folder. Do not commit, attach, or paste either one into this repo, a pull request, email, Discord, or any other shared channel.
+
+1. Open the private folder. Do not open a path inside `Shea-Nelson/kitchen`.
+2. Under `people.shea.days`, add or replace the object whose `date` is that day (`YYYY-MM-DD`). One object per date.
+3. Set `completeness` to `full` (breakfast, lunch, and dinner logged), `most` (two main meals), `partial` (anything less), or `none` (nothing eaten logged). Use `none` with an empty `items` list.
+4. For each food, add an item: `time`, `name`, `portion` (the portion you assumed), `kcal`, `protein`, `fat`, `carbs`, `netCarbs`, `basis` (`label` or `typical`), and `status` (`eaten` or `planned`). `planned` is shown and left out of the totals. Optional `meal` is `breakfast`, `lunch`, `dinner`, `snack`, or `other`.
+5. If there is a picture, save a jpeg, png, webp, gif, or heic in `photos/` and set `photo` to the file name only, such as `photos/placeholder-bowl.jpg`. Do not use a web address, and do not embed the image in the JSON.
+6. For exercise, add `kind`, `detail`, `durationMin` (or null), `kcal` (the burn you estimated, or null), and `basis` (how you estimated it). If you have no duration, leave `kcal` null. Do not invent a body weight in this repo. The page does not calculate burn itself. Optional `steps` and `stepsNote` are shown and are not added to the burn. Optional `exerciseNote` is one line.
+7. Optional `ketosis.status` and `ketosis.note` if you already judged the day. Status is one of `likely in`, `borderline`, `likely out`, `too incomplete`, `not logged`. If you leave `ketosis` off, the page estimates it and says so: under 30 g net carbs is “likely in”, 30 to 50 g is “borderline”, over 50 g is “likely out”, and only when completeness is `full` or `most`. A `partial` day stays “too incomplete.” A `most` day adds that a main meal is missing. This is not a ketone test and not medical advice.
+8. Leave `people.nicole.days` as `[]` unless Nicole asked to share a day. Her days never mix into Shea’s charts.
+9. Set `updated` to a short timestamp if you want the page to show when the file last changed.
+10. Save the private file. If Shea’s computer has that folder connected, reloading Tracker shows it. If he opened a file on a phone, he opens the new file once. Do not copy the file into this repository.
+
+Empty shape, with no days:
+
+```json
+{
+  "schema": "kitchen.tracker",
+  "schemaVersion": 1,
+  "updated": "",
+  "people": {
+    "shea": { "days": [] },
+    "nicole": { "days": [] }
+  }
+}
+```
+
+A day with no food uses `"completeness": "none"` and `"items": []`. Numbers on a real day are estimates. The calorie chart draws a dashed line at 1,800 kcal as a baseline to compare days with. It is not a prescription. Days with no food logged are left off the lines, not drawn as zero.
+
+The page will refuse a file that is not `schema` `kitchen.tracker` version 1, a photo that is a web address, an image embedded in the JSON, a second person besides Shea and Nicole, or two entries for the same date.

@@ -1,0 +1,74 @@
+/* Tracker-only layout. Colors, type, and controls come from hearth.css. */
+.track-lead { max-width: 68ch; }
+.track-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0; }
+.track-actions .btn { cursor: pointer; }
+.track-error { color: var(--danger); font-weight: 700; max-width: 68ch; }
+.track-source { margin: 8px 0 0; }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 16px; }
+.seg button {
+  min-height: 44px; border: 0; border-radius: 999px; background: var(--paper);
+  padding: 0 14px; font-weight: 700; color: var(--ink);
+}
+.seg button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.track-controls { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end; margin: 8px 0 16px; }
+.track-controls label { display: grid; gap: 4px; font-weight: 700; font-size: 14px; }
+.track-controls input, .track-controls select {
+  min-height: 44px; border: 0; border-radius: 12px; background: var(--paper); padding: 8px 12px;
+}
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 14px 18px; margin: 8px 0 16px; }
+.facts div { min-width: 0; }
+.facts dt { margin: 0; color: var(--accent); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; }
+.facts dd { margin: 2px 0 0; font-size: 17px; line-height: 1.35; font-weight: 650; }
+.facts .figure { display: block; font-family: var(--serif); font-size: 32px; line-height: 1.05; font-weight: 700; }
+.facts dd small { display: block; font-family: var(--sans); font-size: 14px; font-weight: 500; color: var(--muted); margin-top: 4px; }
+.facts dd .keto { font-size: 22px; line-height: 1.2; }
+.keto { font-family: var(--sans); font-weight: 700; }
+.keto.in { color: var(--accent); }
+.keto.out { color: var(--danger); }
+.keto.mid { color: var(--muted); }
+.track-scroll { overflow-x: auto; margin: 8px 0 16px; }
+.track-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.track-table th, .track-table td {
+  text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top;
+}
+.track-table th {
+  font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); font-weight: 700;
+}
+.track-table td.num, .track-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin: 8px 0 16px; }
+.photos figure { margin: 0; }
+.photos img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 16px; background: var(--paper-2); }
+.photos figcaption { color: var(--muted); font-size: 14px; line-height: 1.35; margin-top: 6px; }
+.track-charts { display: grid; gap: 22px; margin-top: 8px; }
+.track-chart-card h3 { font-family: var(--serif); font-size: 26px; line-height: 1.15; margin: 0 0 4px; }
+.track-chart { width: 100%; height: auto; display: block; }
+.track-chart .grid { stroke: var(--line); stroke-width: 1; }
+.track-chart .series { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.track-chart .series.net { stroke: var(--ink); stroke-dasharray: 5 4; }
+.track-chart .baseline { stroke: var(--muted); stroke-dasharray: 4 4; stroke-width: 1.5; }
+.track-chart .dot { fill: var(--accent); }
+.track-chart .dot.net { fill: var(--ink); }
+.track-chart text { fill: var(--muted); font-size: 12px; font-family: var(--sans); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; color: var(--muted); font-size: 14px; margin: 6px 0 0; }
+.swatch { display: inline-block; width: 18px; height: 0; border-top: 3px solid var(--accent); margin-right: 6px; vertical-align: middle; }
+.swatch.net { border-top-style: dashed; border-top-color: var(--ink); }
+.swatch.base { border-top-style: dashed; border-top-color: var(--muted); }
+.cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin: 8px 0 16px; }
+.cal .dow, .cal button {
+  min-height: 44px; border: 0; border-radius: 12px; background: transparent; color: var(--muted);
+  font-weight: 700; padding: 4px;
+}
+.cal .dow { min-height: 0; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; text-align: center; }
+.cal button.has { background: var(--accent-soft); color: var(--accent); }
+.cal button[aria-current="date"] { background: var(--accent); color: #fff; }
+.cal button:disabled { visibility: hidden; }
+.person-block + .person-block { margin-top: 8px; }
+.numbers { margin: 8px 0 0; }
+.numbers summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--muted); font-weight: 700; }
+@media (min-width: 860px) {
+  .track-charts { grid-template-columns: 1fr 1fr; }
+}
+@media (forced-colors: active) {
+  .seg button[aria-pressed="true"],
+  .cal button[aria-current="date"] { border: 2px solid ButtonText; }
+}

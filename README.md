@@ -6,6 +6,9 @@ Daily recipes, the week's dinner plan, and the Shopping list, served by GitHub P
 - Planner: https://shea-nelson.github.io/kitchen/planner/
 - Shopping: https://shea-nelson.github.io/kitchen/shopping/
 - Review (thumbs up or down on each dinner, then email the picks): https://shea-nelson.github.io/kitchen/review/
+- Food & exercise: https://shea-nelson.github.io/kitchen/tracker/
+
+The tracker is a screen in this app. It does not contain a food log, an exercise log, or meal photos. Those stay in a private folder Shea opens in the browser. How Zhaan updates that folder is in [`kitchen/README.md`](kitchen/README.md).
 
 Moved here from `Shea-Nelson/workout-app` on Nov 10, 2026. The folder layout is unchanged (`recipes/`, `planner/`, `shopping/`, shared `kitchen/`), so only the repo and the URL prefix changed.
 
