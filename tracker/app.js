@@ -29,8 +29,59 @@
     }
   };
 
+  const opening = readQuery();
+  const pageWho = pagePerson();
+  if (pageWho) {
+    state.people[pageWho].view = opening.view;
+    state.people[pageWho].chart = opening.chart;
+    if (opening.date) {
+      state.people[pageWho].date = opening.date;
+      state.people[pageWho].holdEmptyDate = true;
+    }
+  }
+
   function blankUi() {
     return { view: 'day', date: '', chart: 'all' };
+  }
+
+  function pagePerson() {
+    const id = document.body ? document.body.getAttribute('data-person') : '';
+    if (id === 'shea' || id === 'nicole') return id;
+    return '';
+  }
+
+  function realDate(iso) {
+    if (typeof iso !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return false;
+    const p = iso.split('-').map(Number);
+    const dt = new Date(Date.UTC(p[0], p[1] - 1, p[2]));
+    return dt.getUTCFullYear() === p[0] && dt.getUTCMonth() === p[1] - 1 && dt.getUTCDate() === p[2];
+  }
+
+  function readQuery() {
+    const params = new URLSearchParams(window.location.search);
+    const view = params.get('view');
+    const chart = params.get('chart');
+    const date = params.get('date');
+    return {
+      view: view === 'week' || view === 'month' ? view : 'day',
+      chart: chart === 'fuller' ? 'fuller' : 'all',
+      date: realDate(date) ? date : ''
+    };
+  }
+
+  function peopleRoot() {
+    const path = window.location.pathname || '';
+    if (/\/(shea|nicole)\/$/.test(path) || /\/(shea|nicole)\/index\.html$/.test(path)) return '../';
+    return '';
+  }
+
+  function personPageHref(id, ui) {
+    const params = new URLSearchParams();
+    if (ui && ui.view && ui.view !== 'day') params.set('view', ui.view);
+    if (ui && ui.chart === 'fuller') params.set('chart', 'fuller');
+    if (ui && realDate(ui.date)) params.set('date', ui.date);
+    const qs = params.toString();
+    return peopleRoot() + id + '/' + (qs ? '?' + qs : '');
   }
 
   function say(text) {
@@ -139,10 +190,9 @@
       const days = log.people[id].days;
       const ui = state.people[id];
       const known = days.some(function (day) { return day.date === ui.date; });
-      if (!ui.date || !known) {
-        const food = days.filter(T.foodLogged);
-        ui.date = food.length ? food[food.length - 1].date : (days.length ? days[days.length - 1].date : '');
-      }
+      if (ui.date && (known || ui.holdEmptyDate)) return;
+      const food = days.filter(T.foodLogged);
+      ui.date = food.length ? food[food.length - 1].date : (days.length ? days[days.length - 1].date : '');
     });
   }
 
@@ -455,6 +505,7 @@
     }
     const totals = T.dayTotals(day);
     const keto = T.resolvedKetosis(day);
+    const duration = T.exerciseDuration(day);
     const burn = T.exerciseBurn(day);
     const kids = [
       h('p', { class: 'kicker' }, [T.dayLabel(day.date)]),
@@ -462,7 +513,8 @@
         fact('Log', T.COMPLETENESS_LABEL[day.completeness] || day.completeness),
         foodLoggedNumbers(day, totals),
         fact('Ketosis (estimate)', h('span', { class: ketoClass(keto.status) }, [T.KETOSIS_LABEL[keto.status] || keto.status]), keto.source === 'log' ? 'From the private log' : 'From net carbs on this page'),
-        fact('Exercise burn (est.)', burn ? h('span', { class: 'figure' }, [T.fmtInt(burn) + ' kcal']) : 'No estimate')
+        fact('Duration', duration == null ? 'Not logged' : T.fmtNum(duration) + ' min'),
+        fact('Burn (est.)', burn == null ? 'Not logged' : h('span', { class: 'figure' }, [T.fmtNum(burn) + ' kcal']))
       ].filter(Boolean)),
       h('p', null, [keto.note + ' Estimate only. Not a ketone test and not medical advice.'])
     ];
@@ -515,15 +567,20 @@
           { label: 'Burn (est.)', num: true }, { label: 'How estimated' }
         ],
         day.exercise.map(function (row) {
+          const durationLogged = typeof row.durationMin === 'number';
+          const burnCounted = durationLogged && typeof row.kcal === 'number';
           return [
             row.kind,
             row.detail || '—',
-            row.durationMin != null ? row.durationMin + ' min' : 'Not logged',
-            row.kcal != null ? T.fmtInt(row.kcal) + ' kcal' : '—',
+            durationLogged ? row.durationMin + ' min' : 'Not logged',
+            burnCounted ? T.fmtNum(row.kcal) + ' kcal' : '—',
             row.basis || '—'
           ];
         })
       ));
+      kids.push(h('p', { class: 'meta' }, ['Exercise logged on this day only. A missing duration or burn is left blank, not counted as zero. Burn is counted only when that entry also has a duration.']));
+    } else {
+      kids.push(h('p', { class: 'meta' }, ['No exercise logged for this day.']));
     }
     if (day.exerciseNote) kids.push(h('p', { class: 'meta' }, [day.exerciseNote]));
     return h('div', null, kids);
@@ -598,7 +655,7 @@
         T.fmtInt(totals.fat),
         T.fmtInt(totals.carbs),
         T.fmtInt(totals.netCarbs),
-        (T.KETOSIS_LABEL[keto.status] || keto.status) + (burn ? ' · ' + T.fmtInt(burn) + ' kcal burned' : '')
+        (T.KETOSIS_LABEL[keto.status] || keto.status) + (burn == null ? '' : ' · ' + T.fmtNum(burn) + ' kcal burned')
       ];
     });
     return h('div', null, [
@@ -657,39 +714,145 @@
       h('dl', { class: 'facts' }, [
         fact('Days with food logged', String(food.length)),
         fact('Two or more meals', String(fuller.length), fuller.length ? 'Averaged ' + avg(fuller, 'kcal') + ' kcal (est.)' : ''),
-        fact('Likely in / borderline / out', counts['likely in'] + ' / ' + counts.borderline + ' / ' + counts['likely out'], 'Estimates'),
-        fact('Days with exercise', String(inMonth.filter(function (day) { return day.exercise.length; }).length))
+        fact('Likely in / borderline / out', counts['likely in'] + ' / ' + counts.borderline + ' / ' + counts['likely out'], 'Estimates')
       ])
     ]);
   }
 
-  function exerciseSection(days) {
-    const rows = [];
-    days.forEach(function (day) {
-      if (!day.exercise.length && !day.exerciseNote && day.steps == null && !day.stepsNote) return;
-      const detail = day.exercise.length
-        ? day.exercise.map(function (row) { return row.detail || row.kind; }).join('; ')
-        : (day.exerciseNote || 'None logged');
-      const burn = T.exerciseBurn(day);
-      rows.push([
-        T.dayLabel(day.date),
-        detail,
-        burn ? T.fmtInt(burn) + ' kcal' : '—',
-        day.steps != null ? day.steps.toLocaleString('en-US') : '—',
-        day.stepsNote || '—'
-      ]);
-    });
-    if (!rows.length) return null;
-    return h('div', null, [
-      h('h3', null, ['Exercise']),
-      table(
-        [
-          { label: 'Day' }, { label: 'Logged activity' }, { label: 'Burn (est.)', num: true },
-          { label: 'Steps' }, { label: 'Steps note' }
-        ],
-        rows
-      ),
-      h('p', { class: 'meta' }, ['Burn figures are the estimates written in the private log. This page does not compute them from body weight. Steps are not added to the burn.'])
+  function focusDate(days, ui) {
+    if (realDate(ui.date)) return ui.date;
+    if (days.length) return days[days.length - 1].date;
+    return K.easternISODate(new Date());
+  }
+
+  function formatExtreme(extreme, unit) {
+    if (!extreme) return '—';
+    const dates = extreme.dates.map(function (iso) { return T.dayLabel(iso); }).join(', ');
+    return T.fmtNum(extreme.value) + ' ' + unit + ' · ' + dates;
+  }
+
+  function measureBlock(title, stats, unit, empty) {
+    const kids = [h('p', { class: 'kicker' }, [title])];
+    if (!stats || !stats.days) {
+      kids.push(h('p', null, [empty]));
+      return h('div', null, kids);
+    }
+    kids.push(h('dl', { class: 'facts' }, [
+      fact('Sum', T.fmtNum(stats.sum) + ' ' + unit, 'Total of what was logged'),
+      fact('Average', T.fmtNum(stats.average) + ' ' + unit),
+      fact('Median', T.fmtNum(stats.median) + ' ' + unit),
+      fact('Highest', formatExtreme(stats.highest, unit)),
+      fact('Lowest', formatExtreme(stats.lowest, unit))
+    ]));
+    return h('div', null, kids);
+  }
+
+  function exercisePeriod(days, view, ui) {
+    const iso = focusDate(days, ui);
+    let scoped = [];
+    let title = 'Exercise';
+    if (view === 'week') {
+      const sunday = T.sundayOf(iso);
+      title = 'Exercise this week';
+      T.weekDates(sunday).forEach(function (date) {
+        const day = T.findDay(days, date);
+        if (day) scoped.push(day);
+      });
+    } else if (view === 'month') {
+      const month = iso.slice(0, 7);
+      title = 'Exercise in ' + T.monthLabel(month);
+      scoped = days.filter(function (day) { return day.date.slice(0, 7) === month; });
+    }
+    const summary = T.exerciseSummary(scoped);
+    const noun = summary.loggedDays === 1 ? 'day' : 'days';
+    return h('div', { class: 'exercise-summary' }, [
+      h('h3', null, [title]),
+      h('p', null, [summary.loggedDays + ' ' + noun + ' had exercise logged.']),
+      h('p', { class: 'meta' }, ['Days with no exercise logged are left out of the average, median, highest, and lowest. The sum is the total of the numbers that were written. A missing duration or burn is left out, not counted as zero. Burn is counted only when that entry also has a duration. Steps are not included.']),
+      measureBlock('Duration', summary.duration, 'min', 'No duration logged.'),
+      measureBlock('Burn (est.)', summary.burn, 'kcal', 'No burn logged with a duration.')
+    ]);
+  }
+
+  function periodPhrase(days, view, iso) {
+    const period = T.personPeriod(days, view, iso);
+    if (!period.loggedDays) return 'Not logged';
+    if (view === 'day') {
+      const day = T.findDay(days, iso);
+      const keto = day ? T.resolvedKetosis(day) : null;
+      const label = keto ? (T.KETOSIS_LABEL[keto.status] || keto.status) : '';
+      return T.fmtInt(period.kcal) + ' kcal (est.)' + (label ? ' · ' + label : '');
+    }
+    const avg = period.kcal / period.loggedDays;
+    const noun = period.loggedDays === 1 ? 'day' : 'days';
+    return period.loggedDays + ' ' + noun + ' with food logged · about ' + T.fmtInt(avg) + ' kcal a day (est.)';
+  }
+
+  function anchorDate(who) {
+    const ui = state.people[who];
+    if (realDate(ui.date)) return ui.date;
+    const mine = state.log && state.log.people[who].days;
+    if (mine && mine.length) return mine[mine.length - 1].date;
+    const otherId = who === 'shea' ? 'nicole' : 'shea';
+    const theirs = state.log && state.log.people[otherId].days;
+    if (theirs && theirs.length) return theirs[theirs.length - 1].date;
+    return K.easternISODate(new Date());
+  }
+
+  function compareBlock(who) {
+    if (!state.log) return null;
+    const ui = state.people[who];
+    const view = ui.view === 'week' || ui.view === 'month' ? ui.view : 'day';
+    const iso = anchorDate(who);
+    const when = view === 'week'
+      ? 'Week of ' + T.dayLabel(T.sundayOf(iso))
+      : view === 'month'
+        ? T.monthLabel(iso.slice(0, 7))
+        : T.dayLabel(iso);
+    const title = view === 'week' ? 'Same week' : view === 'month' ? 'Same month' : 'Same day';
+    return h('div', { class: 'compare' }, [
+      h('h3', null, [title]),
+      h('p', { class: 'meta' }, [when + '. Each line is that person’s own estimate.']),
+      h('dl', { class: 'facts' }, T.PEOPLE.map(function (id) {
+        const link = h('a', { href: personPageHref(id, { view: view, date: iso, chart: ui.chart }) }, [T.PERSON_LABEL[id]]);
+        return fact(link, periodPhrase(state.log.people[id].days, view, iso));
+      }))
+    ]);
+  }
+
+  function syncPersonLinks() {
+    const row = document.getElementById('people');
+    if (!row) return;
+    const who = pagePerson();
+    const ui = who ? state.people[who] : null;
+    const links = row.querySelectorAll('a[data-person]');
+    for (let i = 0; i < links.length; i++) {
+      const link = links[i];
+      const id = link.getAttribute('data-person');
+      if (ui) link.setAttribute('href', personPageHref(id, ui));
+      if (who && id === who) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  function chooser() {
+    return h('section', { class: 'card', 'aria-labelledby': 'who-h' }, [
+      h('p', { class: 'kicker' }, ['Two pages']),
+      h('h2', { id: 'who-h' }, ['Shea and Nicole']),
+      h('p', { class: 'track-lead' }, ['Each person has a separate page for day, week, and month, estimates, charts, exercise, and meal photos. Both pages read the same private log on this device. Nicole’s page stays empty until her days are in that log.']),
+      h('div', { class: 'track-actions' }, [
+        h('a', { class: 'btn', href: 'shea/' }, ['Shea']),
+        h('a', { class: 'btn', href: 'nicole/' }, ['Nicole'])
+      ])
+    ]);
+  }
+
+  function howSection() {
+    return h('section', { class: 'card' }, [
+      h('h2', null, ['How the estimates work']),
+      h('p', null, ['Each food row is either a package label or a typical portion, and the row says which. Planned food that was not confirmed eaten is listed and left out of the totals. The ketosis line uses estimated net carbs: under 30 g is called likely in, 30 to 50 g borderline, and over 50 g likely out, and only when at least two main meals were logged. A partial day stays “too incomplete.” If the private log already has a ketosis note for that day, that note is shown instead. There is no ketone reading here.']),
+      h('p', null, ['The calorie chart draws a dashed line at 1,800 kcal as a baseline to compare days with. It is not a prescription. Exercise calories are whatever the private log recorded. Groceries that were only bought stay on the Shopping page.']),
+      h('p', null, ['This page totals one person. Exercise on the day is only that day’s entries. The week and the month show the sum, average, median, highest, and lowest for this person. Days with no exercise logged are left out of the average, median, highest, and lowest, and a missing burn is left out rather than counted as zero.'])
     ]);
   }
 
@@ -708,14 +871,22 @@
       body.push(h('p', null, [id === 'nicole'
         ? 'Nothing shared yet. This space fills in only with what Nicole chooses to share.'
         : 'Shea’s private log has no days yet.']));
+      const compareEmpty = compareBlock(id);
+      if (compareEmpty) body.push(compareEmpty);
       return h('section', { class: 'card person-block', 'aria-labelledby': id + '-h' }, body);
     }
-    if (ui.view === 'week') body.push(weekView(id, days, ui));
-    else if (ui.view === 'month') body.push(monthView(id, days, ui));
-    else {
+    if (ui.view === 'week') {
+      body.push(weekView(id, days, ui));
+      body.push(exercisePeriod(days, 'week', ui));
+    } else if (ui.view === 'month') {
+      body.push(monthView(id, days, ui));
+      body.push(exercisePeriod(days, 'month', ui));
+    } else {
       body.push(dayControls(id, days, ui));
       body.push(dayArticle(id, T.findDay(days, ui.date), ui.date));
     }
+    const compare = compareBlock(id);
+    if (compare) body.push(compare);
     body.push(h('p', { class: 'kicker' }, ['Charts']));
     body.push(h('p', { class: 'meta' }, ['Every logged day in the private log, not only the week or month on screen.']));
     body.push(h('div', { class: 'seg', role: 'group', 'aria-label': 'Which days to chart' }, [
@@ -724,8 +895,6 @@
     ]));
     body.push(h('p', { class: 'meta' }, ['Logged days only. A partial day can pull a line down because missing meals are not zeros.']));
     body.push(charts(days, ui.chart));
-    const exercise = exerciseSection(days);
-    if (exercise) body.push(exercise);
     return h('section', { class: 'card person-block', 'aria-labelledby': id + '-h' }, body);
   }
 
@@ -768,12 +937,13 @@
   }
 
   function render() {
-    const how = h('section', { class: 'card' }, [
-      h('h2', null, ['How the estimates work']),
-      h('p', null, ['Each food row is either a package label or a typical portion, and the row says which. Planned food that was not confirmed eaten is listed and left out of the totals. The ketosis line uses estimated net carbs: under 30 g is called likely in, 30 to 50 g borderline, and over 50 g likely out, and only when at least two main meals were logged. A partial day stays “too incomplete.” If the private log already has a ketosis note for that day, that note is shown instead. There is no ketone reading here.']),
-      h('p', null, ['The calorie chart draws a dashed line at 1,800 kcal as a baseline to compare days with. It is not a prescription. Exercise calories are whatever the private log recorded. Groceries that were only bought stay on the Shopping page.'])
-    ]);
-    app.replaceChildren(connectPanel(), personSection('shea'), personSection('nicole'), how);
+    syncPersonLinks();
+    const who = pagePerson();
+    if (!who) {
+      app.replaceChildren(chooser(), connectPanel());
+      return;
+    }
+    app.replaceChildren(connectPanel(), personSection(who), howSection());
   }
 
   app.addEventListener('click', function (event) {

@@ -172,7 +172,82 @@ function dayWithNet(net, completeness) {
 test('exercise burn uses the written estimate and ignores steps', () => {
   const day = shea()[3];
   assert.equal(T.exerciseBurn(day), 120);
+  assert.equal(T.exerciseDuration(day), 30);
   assert.equal(day.steps, 1000);
+  assert.equal(T.exerciseBurn({ exercise: [{ durationMin: null, kcal: 50 }] }), null);
+  assert.equal(T.exerciseDuration({ exercise: [{ durationMin: null, kcal: 50 }] }), null);
+  assert.equal(T.exerciseBurn({ exercise: [{ durationMin: 20, kcal: null }] }), null);
+  assert.equal(T.exerciseBurn({ exercise: [{ durationMin: 15, kcal: 0 }] }), 0);
+});
+
+function exerciseDay(date, rows) {
+  return { date: date, exercise: rows, items: [], completeness: 'none' };
+}
+
+test('week and month exercise stats stay on one person and skip a missing burn', () => {
+  const sheaDays = [
+    exerciseDay('2026-01-04', []),
+    exerciseDay('2026-01-06', [{ kind: 'walk', detail: 'Placeholder walk', durationMin: 20, kcal: null }]),
+    exerciseDay('2026-01-07', [
+      { kind: 'walk', detail: 'Placeholder walk', durationMin: 30, kcal: 120 },
+      { kind: 'walk', detail: 'Placeholder stroll with no length', durationMin: null, kcal: null }
+    ]),
+    exerciseDay('2026-01-08', [{ kind: 'walk', detail: 'Placeholder walk', durationMin: 40, kcal: 80 }]),
+    exerciseDay('2026-01-09', [{ kind: 'walk', detail: 'Placeholder note', durationMin: null, kcal: 50 }])
+  ];
+  const nicoleDays = [
+    exerciseDay('2026-01-07', [{ kind: 'walk', detail: 'Placeholder walk', durationMin: 10, kcal: 999 }])
+  ];
+  const week = T.exerciseSummary(sheaDays);
+  assert.equal(week.loggedDays, 4);
+  assert.equal(week.duration.sum, 90);
+  assert.equal(week.duration.days, 3);
+  assert.equal(week.duration.average, 30);
+  assert.equal(week.duration.median, 30);
+  assert.equal(week.duration.highest.value, 40);
+  assert.deepEqual(week.duration.highest.dates, ['2026-01-08']);
+  assert.equal(week.duration.lowest.value, 20);
+  assert.deepEqual(week.duration.lowest.dates, ['2026-01-06']);
+  assert.equal(week.burn.days, 2);
+  assert.equal(week.burn.sum, 200);
+  assert.equal(week.burn.average, 100);
+  assert.equal(week.burn.median, 100);
+  assert.equal(week.burn.highest.value, 120);
+  assert.deepEqual(week.burn.highest.dates, ['2026-01-07']);
+  assert.equal(week.burn.lowest.value, 80);
+  assert.deepEqual(week.burn.lowest.dates, ['2026-01-08']);
+  const nicole = T.exerciseSummary(nicoleDays);
+  assert.equal(nicole.loggedDays, 1);
+  assert.equal(nicole.burn.sum, 999);
+  assert.equal(week.burn.sum, 200);
+  const tied = T.exerciseSummary([
+    exerciseDay('2026-01-04', [{ durationMin: 40, kcal: 10 }]),
+    exerciseDay('2026-01-06', [{ durationMin: 40, kcal: 30 }]),
+    exerciseDay('2026-01-05', [{ durationMin: 10, kcal: 20 }])
+  ]);
+  assert.deepEqual(tied.duration.highest.dates, ['2026-01-04', '2026-01-06']);
+  assert.equal(tied.burn.median, 20);
+  const even = T.exerciseSummary([
+    exerciseDay('2026-01-04', [{ durationMin: 20, kcal: 80 }]),
+    exerciseDay('2026-01-05', [{ durationMin: 40, kcal: 120 }])
+  ]);
+  assert.equal(even.duration.median, 30);
+  assert.equal(even.burn.median, 100);
+  const sameDay = T.exerciseSummary([
+    exerciseDay('2026-01-04', [
+      { durationMin: 10, kcal: 40 },
+      { durationMin: 20, kcal: null }
+    ])
+  ]);
+  assert.equal(sameDay.loggedDays, 1);
+  assert.equal(sameDay.duration.sum, 30);
+  assert.equal(sameDay.burn.sum, 40);
+  assert.deepEqual(sameDay.duration.highest.dates, ['2026-01-04']);
+  const empty = T.exerciseSummary([]);
+  assert.equal(empty.loggedDays, 0);
+  assert.equal(empty.duration.sum, null);
+  assert.equal(empty.burn.average, null);
+  assert.equal(empty.burn.highest, null);
 });
 
 test('the calorie frame keeps the 1,800 baseline on the chart', () => {
@@ -261,10 +336,25 @@ test('the site ships no ledger, meal photo, or tracker data file', () => {
     assert.equal(src.includes('lists.json'), false);
   });
   const app = fs.readFileSync(path.join(root, 'tracker/app.js'), 'utf8');
-  assert.match(app, /personSection\('shea'\)/);
-  assert.match(app, /personSection\('nicole'\)/);
+  assert.match(app, /personSection\(who\)/);
+  assert.doesNotMatch(app, /personSection\('shea'\)/);
+  assert.doesNotMatch(app, /personSection\('nicole'\)/);
+  assert.match(app, /state\.log\.people\[id\]\.days/);
+  assert.match(app, /exercisePeriod\(days, 'week'/);
+  assert.match(app, /exercisePeriod\(days, 'month'/);
+  assert.match(app, /exerciseSummary\(/);
+  assert.match(app, /Days with no exercise logged are left out/);
+  assert.match(app, /not counted as zero/);
+  assert.match(app, /Exercise logged on this day only/);
+  assert.doesNotMatch(app, /exerciseSection\(/);
   assert.match(app, /BASELINE_KCAL/);
   assert.match(app, /showDirectoryPicker/);
+  ['tracker/index.html', 'tracker/shea/index.html', 'tracker/nicole/index.html'].forEach(file => {
+    const html = fs.readFileSync(path.join(root, file), 'utf8');
+    assert.doesNotMatch(html, /\bfetch\s*\(/);
+    assert.equal(html.includes('weeks.json'), false);
+    assert.equal(html.includes('lists.json'), false);
+  });
 });
 
 test('tracker is in the kitchen nav and the private-log rules are written down', () => {
@@ -275,8 +365,28 @@ test('tracker is in the kitchen nav and the private-log rules are written down',
   const tracker = fs.readFileSync(path.join(root, 'tracker/index.html'), 'utf8');
   assert.match(tracker, /aria-current="page">Tracker/);
   assert.match(tracker, /hearth\.css/);
+  assert.match(tracker, /href="shea\/"/);
+  assert.match(tracker, /href="nicole\/"/);
+  const sheaPage = fs.readFileSync(path.join(root, 'tracker/shea/index.html'), 'utf8');
+  const nicolePage = fs.readFileSync(path.join(root, 'tracker/nicole/index.html'), 'utf8');
+  assert.match(sheaPage, /<body class="page-tracker" data-person="shea">/);
+  assert.match(nicolePage, /<body class="page-tracker" data-person="nicole">/);
+  assert.match(sheaPage, /href="\.\.\/nicole\/"/);
+  assert.match(nicolePage, /href="\.\.\/shea\/"/);
+  ['tracker/shea/index.html', 'tracker/nicole/index.html'].forEach(file => {
+    const html = fs.readFileSync(path.join(root, file), 'utf8');
+    assert.match(html, /hearth\.css/);
+    assert.match(html, /href="\.\.\/\.\.\/planner\/"/);
+    assert.match(html, /href="\.\.\/\.\.\/recipes\/"/);
+    assert.match(html, /href="\.\.\/\.\.\/shopping\/"/);
+    assert.match(html, /aria-current="page">Tracker/);
+    assert.match(html, /src="\.\.\/app\.js"/);
+    assert.match(html, /src="\.\.\/log\.js"/);
+  });
   const readme = fs.readFileSync(path.join(root, 'kitchen/README.md'), 'utf8');
   assert.match(readme, /ledger\.json/);
   assert.match(readme, /Do not add `ledger\.json`/);
   assert.match(readme, /not medical advice/);
+  assert.match(readme, /\/tracker\/shea\//);
+  assert.match(readme, /\/tracker\/nicole\//);
 });

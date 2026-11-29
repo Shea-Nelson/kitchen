@@ -401,10 +401,85 @@
     return estimate;
   }
 
+  function exerciseDuration(day) {
+    let total = 0;
+    let any = false;
+    const rows = day && day.exercise || [];
+    rows.forEach(function (row) {
+      if (typeof row.durationMin === 'number' && Number.isFinite(row.durationMin)) {
+        any = true;
+        total += row.durationMin;
+      }
+    });
+    return any ? total : null;
+  }
+
   function exerciseBurn(day) {
-    return (day.exercise || []).reduce(function (sum, row) {
-      return sum + (typeof row.kcal === 'number' ? row.kcal : 0);
-    }, 0);
+    let total = 0;
+    let any = false;
+    const rows = day && day.exercise || [];
+    rows.forEach(function (row) {
+      if (typeof row.durationMin !== 'number' || !Number.isFinite(row.durationMin)) return;
+      if (typeof row.kcal !== 'number' || !Number.isFinite(row.kcal)) return;
+      any = true;
+      total += row.kcal;
+    });
+    return any ? total : null;
+  }
+
+  function medianValue(values) {
+    const sorted = values.slice().sort(function (a, b) { return a - b; });
+    const mid = Math.floor(sorted.length / 2);
+    if (sorted.length % 2) return sorted[mid];
+    return (sorted[mid - 1] + sorted[mid]) / 2;
+  }
+
+  function extremePoint(points, direction) {
+    let best = points[0].value;
+    points.forEach(function (point) {
+      if (direction === 'high' ? point.value > best : point.value < best) best = point.value;
+    });
+    const dates = [];
+    points.forEach(function (point) {
+      if (point.value === best) dates.push(point.date);
+    });
+    dates.sort();
+    return { value: best, dates: dates };
+  }
+
+  function measureStats(points) {
+    if (!points.length) {
+      return { days: 0, sum: null, average: null, median: null, highest: null, lowest: null };
+    }
+    const values = points.map(function (point) { return point.value; });
+    const sum = values.reduce(function (total, value) { return total + value; }, 0);
+    return {
+      days: points.length,
+      sum: sum,
+      average: sum / values.length,
+      median: medianValue(values),
+      highest: extremePoint(points, 'high'),
+      lowest: extremePoint(points, 'low')
+    };
+  }
+
+  function exerciseSummary(days) {
+    const durationPoints = [];
+    const burnPoints = [];
+    let loggedDays = 0;
+    (days || []).forEach(function (day) {
+      if (!day) return;
+      if (day.exercise && day.exercise.length) loggedDays += 1;
+      const duration = exerciseDuration(day);
+      const burn = exerciseBurn(day);
+      if (duration != null) durationPoints.push({ date: day.date, value: duration });
+      if (burn != null) burnPoints.push({ date: day.date, value: burn });
+    });
+    return {
+      loggedDays: loggedDays,
+      duration: measureStats(durationPoints),
+      burn: measureStats(burnPoints)
+    };
   }
 
   function chartDays(days, mode) {
@@ -453,6 +528,42 @@
     return null;
   }
 
+  function emptyPeriod() {
+    return { loggedDays: 0, kcal: null, protein: null, fat: null, carbs: null, netCarbs: null };
+  }
+
+  function personPeriod(days, view, iso) {
+    const list = days || [];
+    if (!isDate(iso)) return emptyPeriod();
+    let dates;
+    if (view === 'week') dates = weekDates(sundayOf(iso));
+    else if (view === 'month') dates = monthCells(iso.slice(0, 7)).filter(function (date) { return !!date; });
+    else dates = [iso];
+    const logged = [];
+    dates.forEach(function (date) {
+      const day = findDay(list, date);
+      if (day && foodLogged(day)) logged.push(day);
+    });
+    if (!logged.length) return emptyPeriod();
+    const totals = logged.reduce(function (sum, day) {
+      const one = dayTotals(day);
+      sum.kcal += one.kcal;
+      sum.protein += one.protein;
+      sum.fat += one.fat;
+      sum.carbs += one.carbs;
+      sum.netCarbs += one.netCarbs;
+      return sum;
+    }, { kcal: 0, protein: 0, fat: 0, carbs: 0, netCarbs: 0 });
+    return {
+      loggedDays: logged.length,
+      kcal: totals.kcal,
+      protein: totals.protein,
+      fat: totals.fat,
+      carbs: totals.carbs,
+      netCarbs: totals.netCarbs
+    };
+  }
+
   const KETOSIS_LABEL = {
     'likely in': 'Likely in ketosis',
     borderline: 'Borderline',
@@ -484,7 +595,9 @@
     foodLogged: foodLogged,
     ketosisEstimate: ketosisEstimate,
     resolvedKetosis: resolvedKetosis,
+    exerciseDuration: exerciseDuration,
     exerciseBurn: exerciseBurn,
+    exerciseSummary: exerciseSummary,
     chartDays: chartDays,
     chartFrame: chartFrame,
     addDays: addDays,
@@ -498,6 +611,7 @@
     photoFileName: photoFileName,
     photoNames: photoNames,
     findDay: findDay,
+    personPeriod: personPeriod,
     fmtNum: fmtNum,
     fmtInt: fmtInt
   };
