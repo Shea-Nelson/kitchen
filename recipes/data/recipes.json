@@ -1,12 +1,12 @@
 {
   "schema": "kitchen.recipes",
   "schemaVersion": 1,
-  "authoring": "Garlic-butter salmon matches the Thu Nov 5, 2026 household card, including 145°F in the thickest part. Nov 10 afternoon swap for Nov 8–14: store-bought Vital pizza (Sun), Kevin's frozen teriyaki (Mon), pizza night (Tue, one-time swap), garlic Parmesan chicken (Wed, on hand), broccoli ham bake (Thu), garlic butter steak bites (Fri), out of town Sat. Standing rule remains Wednesday pizza night. Egg roll in a bowl and pork carnitas are dropped this week. No seafood. No nutrition figures. Weekday morning recipes stay in this cookbook and are not replaced when a dinner week is added. Week of Nov 15–21, 2026: egg roll in a bowl (version 2, sized up), bacon ranch chicken bake, slow-cooker shredded beef taco bowls, pizza night, broccoli ham bake, turkey burger lettuce wraps, and garlic butter steak bites. Safe-temperature notes were added to reused recipes. No nutrition figures. Week of Nov 22–28, 2026: Mississippi pot roast, lemon garlic chicken thighs, bacon cheeseburger casserole, pizza night, a Thanksgiving herb-butter turkey breast dinner, garlic butter pork chops, and sheet-pan chicken fajitas. No nutrition figures. Week of Nov 29–Dec 5, 2026: slow-cooker beef chili, chicken cordon bleu bake, sheet-pan Italian sausage with peppers and onions, pizza night, garlic butter steak bites with cauliflower mash, and slow-cooker crack chicken. No nutrition figures.",
+  "authoring": "Garlic-butter salmon matches the Thu Nov 5, 2026 household card, including 145\u00b0F in the thickest part. Nov 10 afternoon swap for Nov 8\u201314: store-bought Vital pizza (Sun), Kevin's frozen teriyaki (Mon), pizza night (Tue, one-time swap), garlic Parmesan chicken (Wed, on hand), broccoli ham bake (Thu), garlic butter steak bites (Fri), out of town Sat. Standing rule remains Wednesday pizza night. Egg roll in a bowl and pork carnitas are dropped this week. No seafood. No nutrition figures. Weekday morning recipes stay in this cookbook and are not replaced when a dinner week is added. Week of Nov 15\u201321, 2026: egg roll in a bowl (version 2, sized up), bacon ranch chicken bake, slow-cooker shredded beef taco bowls, pizza night, broccoli ham bake, turkey burger lettuce wraps, and garlic butter steak bites. Safe-temperature notes were added to reused recipes. No nutrition figures. Week of Nov 22\u201328, 2026: Mississippi pot roast, lemon garlic chicken thighs, bacon cheeseburger casserole, pizza night, a Thanksgiving herb-butter turkey breast dinner, garlic butter pork chops, and sheet-pan chicken fajitas. No nutrition figures. Week of Nov 29\u2013Dec 5, 2026: slow-cooker beef chili, chicken cordon bleu bake, sheet-pan Italian sausage with peppers and onions, pizza night, garlic butter steak bites with cauliflower mash, and slow-cooker crack chicken. No nutrition figures.",
   "sections": [
     {
       "id": "weekday-mornings",
       "title": "Weekday Mornings",
-      "note": "Weekday morning game plan. On Sunday, bake a batch of bacon on a sheet pan with a rack at 400°F for about 15 to 20 minutes, then reheat it on weekdays. Eggs go in the pan last so they are hot when you sit down."
+      "note": "Weekday morning game plan. On Sunday, bake a batch of bacon on a sheet pan with a rack at 400\u00b0F for about 15 to 20 minutes, then reheat it on weekdays. Eggs go in the pan last so they are hot when you sit down."
     }
   ],
   "recipes": [
@@ -14,12 +14,12 @@
       "id": "garlic-butter-salmon",
       "version": 1,
       "title": "Garlic butter salmon and asparagus",
-      "summary": "Sheet-pan salmon for Thursday, Nov 5. Six fillets, asparagus, and a garlic-butter drizzle. Pull it at 145°F.",
+      "summary": "Sheet-pan salmon for Thursday, Nov 5. Six fillets, asparagus, and a garlic-butter drizzle. Pull it at 145\u00b0F.",
       "servings": 6,
       "servingsNote": "About 6 adult portions.",
       "style": "Sheet-pan dinner. Low-carb as written.",
       "illustration": "oven",
-      "authoring": "Household seed for Thu Nov 5, 2026. Bake to 145°F in the thickest part.",
+      "authoring": "Household seed for Thu Nov 5, 2026. Bake to 145\u00b0F in the thickest part.",
       "photo": {
         "src": "assets/photos/salmon-lemon-bake.jpg",
         "alt": "A side of salmon baked with lemon slices, parsley, and butter on a white platter.",
@@ -36,7 +36,7 @@
           "name": "salmon fillets",
           "amount": 6,
           "unit": "fillets",
-          "note": "about 2.5–3 lb total at 6 portions",
+          "note": "about 2.5\u20133 lb total at 6 portions",
           "scalable": true,
           "group": "shop",
           "groceryKey": "salmon-fillets",
@@ -140,7 +140,7 @@
       "steps": [
         {
           "id": "heat",
-          "text": "Heat the oven to 450°F. Lightly oil a rimmed sheet pan.",
+          "text": "Heat the oven to 450\u00b0F. Lightly oil a rimmed sheet pan.",
           "timers": [
             {
               "id": "preheat",
@@ -164,13 +164,13 @@
         },
         {
           "id": "bake",
-          "text": "Bake 12 to 15 minutes, depending on thickness, until the thickest part of the salmon is 145°F. Serve the salmon with the asparagus.",
+          "text": "Bake 12 to 15 minutes, depending on thickness, until the thickest part of the salmon is 145\u00b0F. Serve the salmon with the asparagus.",
           "timers": [
             {
               "id": "bake-12",
               "label": "Bake",
               "seconds": 720,
-              "note": "Start with 12 minutes. Thick fillets may need the full 15. Pull the salmon at 145°F."
+              "note": "Start with 12 minutes. Thick fillets may need the full 15. Pull the salmon at 145\u00b0F."
             }
           ]
         }
@@ -351,7 +351,7 @@
         },
         {
           "id": "potatoes",
-          "text": "Optional kid starch: bake the potatoes on a separate tray at 425°F. Keep them off the low-carb plates.",
+          "text": "Optional kid starch: bake the potatoes on a separate tray at 425\u00b0F. Keep them off the low-carb plates.",
           "timers": [
             {
               "id": "potatoes",
@@ -376,7 +376,7 @@
           "label": "Start kid potatoes only if you are making them"
         }
       ],
-      "safety": "Whole-muscle beef is safe at 145°F after a 3-minute rest; cook it further to the doneness you want."
+      "safety": "Whole-muscle beef is safe at 145\u00b0F after a 3-minute rest; cook it further to the doneness you want."
     },
     {
       "id": "broccoli-ham-bake",
@@ -515,7 +515,7 @@
       "steps": [
         {
           "id": "heat",
-          "text": "Heat the oven to 375°F."
+          "text": "Heat the oven to 375\u00b0F."
         },
         {
           "id": "steam",
@@ -569,7 +569,7 @@
           "label": "Shred the cheddar if it is not already shredded"
         }
       ],
-      "safety": "The ham is already cooked. Heat the casserole until it is bubbling and about 165°F in the center."
+      "safety": "The ham is already cooked. Heat the casserole until it is bubbling and about 165\u00b0F in the center."
     },
     {
       "id": "egg-roll-bowl",
@@ -708,13 +708,13 @@
       "steps": [
         {
           "id": "brown",
-          "text": "Heat the oil in a large skillet or Dutch oven over medium-high. Brown the ground pork, breaking it up, until no pink is left and it reaches 160°F. Drain extra fat if needed.",
+          "text": "Heat the oil in a large skillet or Dutch oven over medium-high. Brown the ground pork, breaking it up, until no pink is left and it reaches 160\u00b0F. Drain extra fat if needed.",
           "timers": [
             {
               "id": "brown-pork",
               "label": "Brown pork",
               "seconds": 480,
-              "note": "About 8 minutes. 160°F and no pink decide, not the timer."
+              "note": "About 8 minutes. 160\u00b0F and no pink decide, not the timer."
             }
           ]
         },
@@ -747,7 +747,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165°F)."
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
         }
       ],
       "tasks": [
@@ -764,7 +764,7 @@
           "label": "Slice the green onions"
         }
       ],
-      "safety": "Ground pork is done at 160°F, with no pink left.",
+      "safety": "Ground pork is done at 160\u00b0F, with no pink left.",
       "kidSide": "Rice on the side for kids who want it."
     },
     {
@@ -886,7 +886,7 @@
       "steps": [
         {
           "id": "heat",
-          "text": "Heat the oven to 400°F."
+          "text": "Heat the oven to 400\u00b0F."
         },
         {
           "id": "meat",
@@ -942,7 +942,7 @@
           "label": "Set pitas aside only if kids want a crust"
         }
       ],
-      "safety": "Italian sausage or ground beef is done at 160°F, with no pink left."
+      "safety": "Italian sausage or ground beef is done at 160\u00b0F, with no pink left."
     },
     {
       "id": "pork-carnitas",
@@ -1102,7 +1102,7 @@
       "steps": [
         {
           "id": "heat",
-          "text": "Heat the oven to 325°F. Rub the pork with the salt, pepper, cumin, chili powder, and oregano."
+          "text": "Heat the oven to 325\u00b0F. Rub the pork with the salt, pepper, cumin, chili powder, and oregano."
         },
         {
           "id": "pot",
@@ -1159,7 +1159,7 @@
       "id": "tuscan-chicken",
       "version": 1,
       "title": "Tuscan chicken",
-      "summary": "Seared chicken in a creamy spinach and sun-dried tomato sauce for Saturday, Nov 14. Newly written for this app. Chicken is done at 165°F.",
+      "summary": "Seared chicken in a creamy spinach and sun-dried tomato sauce for Saturday, Nov 14. Newly written for this app. Chicken is done at 165\u00b0F.",
       "servings": 6,
       "servingsNote": "About 6 adult portions.",
       "style": "Skillet. Low-carb as written. Potatoes are an optional side for kids.",
@@ -1316,13 +1316,13 @@
         },
         {
           "id": "sear",
-          "text": "Sear the chicken in the oil, about 6 minutes per side. It is done at 165°F in the thickest part. If it is not there yet, it finishes in the sauce. Reset the timer after you flip.",
+          "text": "Sear the chicken in the oil, about 6 minutes per side. It is done at 165\u00b0F in the thickest part. If it is not there yet, it finishes in the sauce. Reset the timer after you flip.",
           "timers": [
             {
               "id": "sear-side",
               "label": "Sear one side",
               "seconds": 360,
-              "note": "Reset after you flip. Check 165°F in the thickest part."
+              "note": "Reset after you flip. Check 165\u00b0F in the thickest part."
             }
           ]
         },
@@ -1361,13 +1361,13 @@
         },
         {
           "id": "finish",
-          "text": "Return the chicken and spoon the sauce over it. Heat until the thickest part is 165°F. Potatoes, if you make them, stay on the side.",
+          "text": "Return the chicken and spoon the sauce over it. Heat until the thickest part is 165\u00b0F. Potatoes, if you make them, stay on the side.",
           "timers": [
             {
               "id": "finish-chicken",
               "label": "Heat through",
               "seconds": 300,
-              "note": "Check 165°F before serving."
+              "note": "Check 165\u00b0F before serving."
             }
           ]
         }
@@ -1398,10 +1398,10 @@
       "summary": "Wednesday, Nov 11 (moved from Tuesday this week only). Boneless chicken breasts coated with garlic butter, Parmesan, and oregano, with a side salad. The chicken is already on hand.",
       "servings": 6,
       "servingsNote": "About 6 adult portions from about 3 lb of chicken breasts.",
-      "style": "Oven, 400°F. Low-carb as written. Side salad for the table.",
+      "style": "Oven, 400\u00b0F. Low-carb as written. Side salad for the table.",
       "illustration": "oven",
       "authoring": "Household plan for Wed Nov 11, 2026, after a one-time Tuesday pizza swap. The simple garlic-Parmesan coating is the one written for this week.",
-      "safety": "Chicken is done at 165°F in the thickest part.",
+      "safety": "Chicken is done at 165\u00b0F in the thickest part.",
       "kidSide": "The side salad is for the table. This dinner has no separate kid starch.",
       "photo": {
         "src": "assets/photos/garlic-parmesan-chicken.jpg",
@@ -1510,7 +1510,7 @@
       "steps": [
         {
           "id": "heat",
-          "text": "Heat the oven to 400°F.",
+          "text": "Heat the oven to 400\u00b0F.",
           "timers": [
             {
               "id": "preheat",
@@ -1530,13 +1530,13 @@
         },
         {
           "id": "bake",
-          "text": "Bake at 400°F for 20 to 30 minutes, until the thickest part is 165°F.",
+          "text": "Bake at 400\u00b0F for 20 to 30 minutes, until the thickest part is 165\u00b0F.",
           "timers": [
             {
               "id": "bake-20",
               "label": "Bake chicken",
               "seconds": 1200,
-              "note": "Start with 20 minutes. It may need up to 30. Chicken is done at 165°F in the thickest part, not when the timer ends."
+              "note": "Start with 20 minutes. It may need up to 30. Chicken is done at 165\u00b0F in the thickest part, not when the timer ends."
             }
           ]
         },
@@ -1870,10 +1870,10 @@
       "summary": "Chicken breasts baked under a cream cheese and ranch layer, topped with cheddar and crumbled bacon. One pan, with a side salad.",
       "servings": 6,
       "servingsNote": "About 6 adult portions, with a little left over for lunch.",
-      "style": "Oven, 400°F. Low-carb as written. Side salad for the table.",
+      "style": "Oven, 400\u00b0F. Low-carb as written. Side salad for the table.",
       "illustration": "oven",
       "authoring": "Household plan for the week of Nov 15, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Chicken is done at 165°F in the thickest part.",
+      "safety": "Chicken is done at 165\u00b0F in the thickest part.",
       "kidSide": "Dinner rolls on the side for kids who want them.",
       "photo": {
         "src": "assets/photos/garlic-parmesan-chicken.jpg",
@@ -2006,13 +2006,13 @@
       "steps": [
         {
           "id": "heat",
-          "text": "Heat the oven to 400°F. Cook the bacon until crisp (skillet or sheet pan), drain it on paper towels, and crumble it.",
+          "text": "Heat the oven to 400\u00b0F. Cook the bacon until crisp (skillet or sheet pan), drain it on paper towels, and crumble it.",
           "timers": [
             {
               "id": "bacon",
               "label": "Crisp bacon",
               "seconds": 600,
-              "note": "About 10 minutes in a skillet. Sheet-pan bacon at 400°F takes 15 to 20."
+              "note": "About 10 minutes in a skillet. Sheet-pan bacon at 400\u00b0F takes 15 to 20."
             }
           ]
         },
@@ -2026,13 +2026,13 @@
         },
         {
           "id": "bake",
-          "text": "Bake at 400°F for 25 to 30 minutes, until the thickest part of the chicken is 165°F.",
+          "text": "Bake at 400\u00b0F for 25 to 30 minutes, until the thickest part of the chicken is 165\u00b0F.",
           "timers": [
             {
               "id": "bake-25",
               "label": "Bake chicken",
               "seconds": 1500,
-              "note": "Start with 25 minutes. It may need up to 30. 165°F decides, not the timer."
+              "note": "Start with 25 minutes. It may need up to 30. 165\u00b0F decides, not the timer."
             }
           ]
         },
@@ -2070,7 +2070,7 @@
       "style": "Slow cooker, 8 hours on low. Low-carb as written. Tortillas are an optional side for kids.",
       "illustration": "pot",
       "authoring": "Household plan for the week of Nov 15, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Beef chuck is safe at 145°F, but it only shreds once it is fork-tender, around 200°F, after the full cook time.",
+      "safety": "Beef chuck is safe at 145\u00b0F, but it only shreds once it is fork-tender, around 200\u00b0F, after the full cook time.",
       "kidSide": "Warm flour tortillas for kids who want tacos.",
       "photo": {
         "src": "assets/photos/shredded-beef-taco-bowls.jpg",
@@ -2273,7 +2273,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165°F)."
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
         }
       ],
       "tasks": [
@@ -2301,7 +2301,7 @@
       "style": "Skillet. Low-carb as written. Buns are an optional side for kids.",
       "illustration": "skillet",
       "authoring": "Household plan for the week of Nov 15, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Ground turkey is done at 165°F in the center of the patty.",
+      "safety": "Ground turkey is done at 165\u00b0F in the center of the patty.",
       "kidSide": "Hamburger buns for kids who want them.",
       "photo": {
         "src": "assets/photos/turkey-burger-lettuce-wraps.jpg",
@@ -2477,13 +2477,13 @@
         },
         {
           "id": "sear",
-          "text": "Heat the oil in a large skillet over medium-high. Cook the patties in batches, 5 to 6 minutes per side, until the center reaches 165°F.",
+          "text": "Heat the oil in a large skillet over medium-high. Cook the patties in batches, 5 to 6 minutes per side, until the center reaches 165\u00b0F.",
           "timers": [
             {
               "id": "turkey-side",
               "label": "Cook one side",
               "seconds": 300,
-              "note": "5 to 6 minutes a side. 165°F in the center decides, not the timer."
+              "note": "5 to 6 minutes a side. 165\u00b0F in the center decides, not the timer."
             }
           ]
         },
@@ -2528,7 +2528,7 @@
       "style": "Slow cooker, low, about 8 hours. Low-carb as written.",
       "illustration": "pot",
       "authoring": "Household plan for the week of Nov 22, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Beef is safe at 145°F, but a pot roast needs to cook far past that (about 195°F to 205°F) to turn fork-tender.",
+      "safety": "Beef is safe at 145\u00b0F, but a pot roast needs to cook far past that (about 195\u00b0F to 205\u00b0F) to turn fork-tender.",
       "kidSide": "Dinner rolls on the side for kids who want them.",
       "photo": {
         "src": "assets/photos/mississippi-pot-roast.jpg",
@@ -2658,7 +2658,7 @@
         },
         {
           "id": "cook",
-          "text": "Cover and cook on low about 8 hours, until the beef pulls apart easily with two forks (well past 145°F, about 195°F to 205°F).",
+          "text": "Cover and cook on low about 8 hours, until the beef pulls apart easily with two forks (well past 145\u00b0F, about 195\u00b0F to 205\u00b0F).",
           "timers": [
             {
               "id": "low-8h",
@@ -2690,7 +2690,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165°F)."
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
         }
       ],
       "tasks": [
@@ -2711,10 +2711,10 @@
       "summary": "Bone-in chicken thighs roasted with lemon, garlic, and oregano until the skin is crisp, with Parmesan roasted broccoli on a second pan.",
       "servings": 8,
       "servingsNote": "About 8 adult portions: the family of five plus the grandparents, with a little left for lunch.",
-      "style": "Oven, 425°F, two sheet pans. Low-carb as written.",
+      "style": "Oven, 425\u00b0F, two sheet pans. Low-carb as written.",
       "illustration": "oven",
       "authoring": "Household plan for the week of Nov 22, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Chicken is done at 165°F in the thickest part, not touching the bone. Thighs are juicier at 175°F.",
+      "safety": "Chicken is done at 165\u00b0F in the thickest part, not touching the bone. Thighs are juicier at 175\u00b0F.",
       "kidSide": "Rice on the side for kids who want it.",
       "photo": {
         "src": "assets/photos/lemon-garlic-chicken-thighs.jpg",
@@ -2853,7 +2853,7 @@
       "steps": [
         {
           "id": "heat",
-          "text": "Heat the oven to 425°F. Pat the chicken thighs dry."
+          "text": "Heat the oven to 425\u00b0F. Pat the chicken thighs dry."
         },
         {
           "id": "season",
@@ -2861,13 +2861,13 @@
         },
         {
           "id": "roast",
-          "text": "Roast 35 to 45 minutes, until the skin is browned and the thickest thigh reads at least 165°F away from the bone (175°F is even better for thighs).",
+          "text": "Roast 35 to 45 minutes, until the skin is browned and the thickest thigh reads at least 165\u00b0F away from the bone (175\u00b0F is even better for thighs).",
           "timers": [
             {
               "id": "roast-35",
               "label": "Roast chicken",
               "seconds": 2100,
-              "note": "Start with 35 minutes. It may need up to 45. 165°F decides, not the timer."
+              "note": "Start with 35 minutes. It may need up to 45. 165\u00b0F decides, not the timer."
             }
           ]
         },
@@ -2889,7 +2889,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165°F)."
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
         }
       ],
       "tasks": [
@@ -2910,10 +2910,10 @@
       "summary": "Seasoned ground beef and bacon under an egg-and-cream custard and plenty of cheddar, baked until set and topped with chopped pickles. Side salad.",
       "servings": 8,
       "servingsNote": "About 8 adult portions: the family of five plus the grandparents, with a little left for lunch.",
-      "style": "Oven, 350°F, one 9-by-13-inch dish. Low-carb as written.",
+      "style": "Oven, 350\u00b0F, one 9-by-13-inch dish. Low-carb as written.",
       "illustration": "oven",
       "authoring": "Household plan for the week of Nov 22, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Ground beef is done at 160°F, with no pink left. The egg custard is set when the center reaches 160°F.",
+      "safety": "Ground beef is done at 160\u00b0F, with no pink left. The egg custard is set when the center reaches 160\u00b0F.",
       "kidSide": "Tater tots on the side for kids who want them.",
       "photo": {
         "src": "assets/photos/bacon-cheeseburger-casserole.jpg",
@@ -3091,7 +3091,7 @@
       "steps": [
         {
           "id": "bacon",
-          "text": "Heat the oven to 350°F. Cook the bacon in a large skillet until crisp, drain it on paper towels, and crumble it. Pour off all but 1 tablespoon of the fat.",
+          "text": "Heat the oven to 350\u00b0F. Cook the bacon in a large skillet until crisp, drain it on paper towels, and crumble it. Pour off all but 1 tablespoon of the fat.",
           "timers": [
             {
               "id": "bacon-10",
@@ -3103,13 +3103,13 @@
         },
         {
           "id": "brown",
-          "text": "Brown the ground beef and onion in the same skillet, breaking up the meat, until no pink is left and it reaches 160°F. Drain the fat.",
+          "text": "Brown the ground beef and onion in the same skillet, breaking up the meat, until no pink is left and it reaches 160\u00b0F. Drain the fat.",
           "timers": [
             {
               "id": "brown-beef",
               "label": "Brown beef",
               "seconds": 600,
-              "note": "About 10 minutes. 160°F and no pink decide, not the timer."
+              "note": "About 10 minutes. 160\u00b0F and no pink decide, not the timer."
             }
           ]
         },
@@ -3130,7 +3130,7 @@
         },
         {
           "id": "bake",
-          "text": "Bake 30 to 35 minutes, until the center is set (160°F) and the cheese is bubbly. Rest 5 minutes.",
+          "text": "Bake 30 to 35 minutes, until the center is set (160\u00b0F) and the cheese is bubbly. Rest 5 minutes.",
           "timers": [
             {
               "id": "bake-30",
@@ -3151,7 +3151,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165°F)."
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
         }
       ],
       "tasks": [
@@ -3176,10 +3176,10 @@
       "summary": "Two bone-in turkey breasts roasted under herb butter, with pan gravy, garlic cauliflower mash, roasted Brussels sprouts with bacon, and sugar-free cranberry sauce. Plenty left for Friday and Saturday lunches.",
       "servings": 8,
       "servingsNote": "About 8 adult portions for Thanksgiving dinner, plus planned turkey leftovers for Friday and Saturday lunches.",
-      "style": "Oven, 350°F for the turkey, then 425°F for the sprouts. Low-carb as written.",
+      "style": "Oven, 350\u00b0F for the turkey, then 425\u00b0F for the sprouts. Low-carb as written.",
       "illustration": "oven",
       "authoring": "Household plan for the week of Nov 22, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Turkey is done at 165°F in the thickest part of the breast, not touching the bone. Refrigerate leftovers within 2 hours.",
+      "safety": "Turkey is done at 165\u00b0F in the thickest part of the breast, not touching the bone. Refrigerate leftovers within 2 hours.",
       "kidSide": "Dinner rolls for the kids, and an optional store-bought pumpkin pie for the kids and grandparents.",
       "photo": {
         "src": "assets/photos/thanksgiving-turkey-breast.jpg",
@@ -3466,7 +3466,7 @@
         },
         {
           "id": "butter",
-          "text": "Heat the oven to 350°F. Pat the turkey dry. Mash the softened butter with the garlic, herbs, salt, and pepper. Loosen the skin and rub half the butter underneath, then the rest over the skin."
+          "text": "Heat the oven to 350\u00b0F. Pat the turkey dry. Mash the softened butter with the garlic, herbs, salt, and pepper. Loosen the skin and rub half the butter underneath, then the rest over the skin."
         },
         {
           "id": "pan",
@@ -3474,19 +3474,19 @@
         },
         {
           "id": "roast",
-          "text": "Roast 1 3/4 to 2 1/2 hours, until the thickest part of each breast reads 165°F, not touching the bone. Tent loosely with foil if the skin browns too fast.",
+          "text": "Roast 1 3/4 to 2 1/2 hours, until the thickest part of each breast reads 165\u00b0F, not touching the bone. Tent loosely with foil if the skin browns too fast.",
           "timers": [
             {
               "id": "roast-turkey",
               "label": "Roast turkey",
               "seconds": 6300,
-              "note": "Start with 1 hour 45 minutes. It may need up to 2 1/2 hours. 165°F decides, not the timer."
+              "note": "Start with 1 hour 45 minutes. It may need up to 2 1/2 hours. 165\u00b0F decides, not the timer."
             }
           ]
         },
         {
           "id": "rest",
-          "text": "Move the turkey to a board, tent with foil, and rest 20 minutes. Raise the oven to 425°F.",
+          "text": "Move the turkey to a board, tent with foil, and rest 20 minutes. Raise the oven to 425\u00b0F.",
           "timers": [
             {
               "id": "rest-turkey",
@@ -3497,7 +3497,7 @@
         },
         {
           "id": "sprouts",
-          "text": "Toss the Brussels sprouts and chopped bacon with the olive oil and a pinch of salt on a sheet pan. Roast at 425°F for 20 to 25 minutes, until browned and the bacon is crisp.",
+          "text": "Toss the Brussels sprouts and chopped bacon with the olive oil and a pinch of salt on a sheet pan. Roast at 425\u00b0F for 20 to 25 minutes, until browned and the bacon is crisp.",
           "timers": [
             {
               "id": "sprouts-20",
@@ -3536,7 +3536,7 @@
         },
         {
           "id": "store",
-          "text": "Refrigerate leftovers within 2 hours, in shallow containers. Eat leftover turkey within 3 to 4 days (by Sunday or Monday) or freeze it. Reheat to 165°F."
+          "text": "Refrigerate leftovers within 2 hours, in shallow containers. Eat leftover turkey within 3 to 4 days (by Sunday or Monday) or freeze it. Reheat to 165\u00b0F."
         }
       ],
       "tasks": [
@@ -3568,7 +3568,7 @@
       "style": "Skillet, medium-high, in batches. Low-carb as written.",
       "illustration": "skillet",
       "authoring": "Household plan for the week of Nov 22, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Pork chops are safe at 145°F after a 3-minute rest.",
+      "safety": "Pork chops are safe at 145\u00b0F after a 3-minute rest.",
       "kidSide": "Leftover Thanksgiving rolls or rice for kids who want them.",
       "photo": {
         "src": "assets/photos/garlic-butter-pork-chops.jpg",
@@ -3719,13 +3719,13 @@
         },
         {
           "id": "sear",
-          "text": "Heat the oil in a large skillet over medium-high. Sear the chops in batches without crowding, 4 to 5 minutes per side, until the center reaches 145°F.",
+          "text": "Heat the oil in a large skillet over medium-high. Sear the chops in batches without crowding, 4 to 5 minutes per side, until the center reaches 145\u00b0F.",
           "timers": [
             {
               "id": "sear-side",
               "label": "Sear one side",
               "seconds": 240,
-              "note": "4 to 5 minutes a side. 145°F decides, not the timer."
+              "note": "4 to 5 minutes a side. 145\u00b0F decides, not the timer."
             }
           ]
         },
@@ -3757,7 +3757,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165°F)."
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
         }
       ],
       "tasks": [
@@ -3778,10 +3778,10 @@
       "summary": "Sliced chicken, peppers, and onions roasted with fajita spices, served in lettuce wraps or bowls with sour cream, cheese, avocado, and salsa.",
       "servings": 6,
       "servingsNote": "About 6 adult portions for the family of five.",
-      "style": "Oven, 425°F, two sheet pans. Low-carb as written.",
+      "style": "Oven, 425\u00b0F, two sheet pans. Low-carb as written.",
       "illustration": "oven",
       "authoring": "Household plan for the week of Nov 22, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Chicken is done at 165°F in the thickest piece.",
+      "safety": "Chicken is done at 165\u00b0F in the thickest piece.",
       "kidSide": "Flour tortillas for kids who want them.",
       "photo": {
         "src": "assets/photos/sheet-pan-chicken-fajitas.jpg",
@@ -3978,7 +3978,7 @@
       "steps": [
         {
           "id": "heat",
-          "text": "Heat the oven to 425°F with racks in the upper and lower thirds."
+          "text": "Heat the oven to 425\u00b0F with racks in the upper and lower thirds."
         },
         {
           "id": "toss",
@@ -3986,13 +3986,13 @@
         },
         {
           "id": "roast",
-          "text": "Roast 20 to 25 minutes, switching the pans halfway, until the chicken reaches 165°F and the vegetables are tender and browned at the edges.",
+          "text": "Roast 20 to 25 minutes, switching the pans halfway, until the chicken reaches 165\u00b0F and the vegetables are tender and browned at the edges.",
           "timers": [
             {
               "id": "roast-20",
               "label": "Roast fajitas",
               "seconds": 1200,
-              "note": "20 to 25 minutes. 165°F decides, not the timer."
+              "note": "20 to 25 minutes. 165\u00b0F decides, not the timer."
             }
           ]
         },
@@ -4006,7 +4006,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165°F)."
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
         }
       ],
       "tasks": [
@@ -4030,7 +4030,7 @@
       "style": "Slow cooker, low 6 to 8 hours, or high 3 to 4 hours. Low-carb as written. No beans.",
       "illustration": "pot",
       "authoring": "Household plan for the week of Nov 29, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Ground beef is done at 160°F. Reheat leftovers to 165°F.",
+      "safety": "Ground beef is done at 160\u00b0F. Reheat leftovers to 165\u00b0F.",
       "kidSide": "Tortilla chips for kids who want them.",
       "photo": {
         "src": "assets/photos/shredded-beef-taco-bowls.jpg",
@@ -4218,7 +4218,7 @@
       "steps": [
         {
           "id": "brown",
-          "text": "Brown the ground beef with the onion and bell pepper until the beef reaches 160°F. Drain the fat."
+          "text": "Brown the ground beef with the onion and bell pepper until the beef reaches 160\u00b0F. Drain the fat."
         },
         {
           "id": "season",
@@ -4242,7 +4242,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Reheat leftovers to 165°F."
+          "text": "Cool leftovers and refrigerate within 2 hours. Reheat leftovers to 165\u00b0F."
         }
       ],
       "tasks": [
@@ -4263,10 +4263,10 @@
       "summary": "Cubed chicken baked with ham, provolone, and a cream cheese Dijon sauce under a pork-rind crust, with garlic butter green beans.",
       "servings": 6,
       "servingsNote": "About 6 adult portions.",
-      "style": "Oven, 375°F. Low-carb as written.",
+      "style": "Oven, 375\u00b0F. Low-carb as written.",
       "illustration": "oven",
       "authoring": "Household plan for the week of Nov 29, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Chicken is done at 165°F in the thickest piece. Reheat leftovers to 165°F.",
+      "safety": "Chicken is done at 165\u00b0F in the thickest piece. Reheat leftovers to 165\u00b0F.",
       "kidSide": "Dinner rolls for kids who want them.",
       "photo": {
         "src": "assets/photos/garlic-parmesan-chicken.jpg",
@@ -4454,7 +4454,7 @@
       "steps": [
         {
           "id": "heat",
-          "text": "Heat the oven to 375°F. Season the chicken cubes with the salt, pepper, and garlic powder."
+          "text": "Heat the oven to 375\u00b0F. Season the chicken cubes with the salt, pepper, and garlic powder."
         },
         {
           "id": "sauce",
@@ -4466,13 +4466,13 @@
         },
         {
           "id": "bake",
-          "text": "Bake at 375°F for 30 to 35 minutes, until the chicken is 165°F.",
+          "text": "Bake at 375\u00b0F for 30 to 35 minutes, until the chicken is 165\u00b0F.",
           "timers": [
             {
               "id": "bake-30",
               "label": "Bake cordon bleu",
               "seconds": 1800,
-              "note": "30 to 35 minutes. 165°F decides, not the timer."
+              "note": "30 to 35 minutes. 165\u00b0F decides, not the timer."
             }
           ]
         },
@@ -4494,7 +4494,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Reheat leftovers to 165°F."
+          "text": "Cool leftovers and refrigerate within 2 hours. Reheat leftovers to 165\u00b0F."
         }
       ],
       "tasks": [
@@ -4515,10 +4515,10 @@
       "summary": "Italian sausage links roasted with peppers and onions, finished with Parmesan, plus a Caesar salad with no croutons.",
       "servings": 6,
       "servingsNote": "About 6 adult portions.",
-      "style": "Oven, 425°F, two sheet pans. Low-carb as written. No croutons.",
+      "style": "Oven, 425\u00b0F, two sheet pans. Low-carb as written. No croutons.",
       "illustration": "oven",
       "authoring": "Household plan for the week of Nov 29, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Italian sausage is done at 160°F. Reheat leftovers to 165°F.",
+      "safety": "Italian sausage is done at 160\u00b0F. Reheat leftovers to 165\u00b0F.",
       "kidSide": "Hoagie rolls or rice for kids who want them.",
       "photo": {
         "src": "assets/photos/sheet-pan-chicken-fajitas.jpg",
@@ -4672,17 +4672,17 @@
       "steps": [
         {
           "id": "heat",
-          "text": "Heat the oven to 425°F. Toss the sausage links, bell peppers, and onions with the olive oil, garlic, Italian seasoning, salt, and pepper. Spread them on two sheet pans."
+          "text": "Heat the oven to 425\u00b0F. Toss the sausage links, bell peppers, and onions with the olive oil, garlic, Italian seasoning, salt, and pepper. Spread them on two sheet pans."
         },
         {
           "id": "roast",
-          "text": "Roast at 425°F for 25 to 30 minutes, flipping once, until the sausage reaches 160°F.",
+          "text": "Roast at 425\u00b0F for 25 to 30 minutes, flipping once, until the sausage reaches 160\u00b0F.",
           "timers": [
             {
               "id": "roast-25",
               "label": "Roast sausage and peppers",
               "seconds": 1500,
-              "note": "25 to 30 minutes. Flip once. 160°F decides, not the timer."
+              "note": "25 to 30 minutes. Flip once. 160\u00b0F decides, not the timer."
             }
           ]
         },
@@ -4700,7 +4700,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Reheat leftovers to 165°F."
+          "text": "Cool leftovers and refrigerate within 2 hours. Reheat leftovers to 165\u00b0F."
         }
       ],
       "tasks": [
@@ -4724,7 +4724,7 @@
       "style": "Skillet. Low-carb as written.",
       "illustration": "skillet",
       "authoring": "Household plan for the week of Nov 29, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Steak is done at 145°F, then rest 3 minutes. Reheat leftovers to 165°F.",
+      "safety": "Steak is done at 145\u00b0F, then rest 3 minutes. Reheat leftovers to 165\u00b0F.",
       "kidSide": "Rice for kids who want it.",
       "photo": {
         "src": "assets/photos/steak-bites.jpg",
@@ -4892,7 +4892,7 @@
         },
         {
           "id": "sear",
-          "text": "Sear the steak in batches in a hot skillet until the center of a cube reaches 145°F."
+          "text": "Sear the steak in batches in a hot skillet until the center of a cube reaches 145\u00b0F."
         },
         {
           "id": "rest",
@@ -4928,7 +4928,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers and refrigerate within 2 hours. Reheat leftovers to 165°F."
+          "text": "Cool leftovers and refrigerate within 2 hours. Reheat leftovers to 165\u00b0F."
         }
       ],
       "tasks": [
@@ -4956,7 +4956,7 @@
       "style": "Slow cooker, low 4 to 6 hours. Low-carb as written.",
       "illustration": "pot",
       "authoring": "Household plan for the week of Nov 29, 2026. The recipe and its amounts are newly written for this plan.",
-      "safety": "Chicken is done at 165°F. Cool leftovers within 2 hours. Reheat leftovers to 165°F.",
+      "safety": "Chicken is done at 165\u00b0F. Cool leftovers within 2 hours. Reheat leftovers to 165\u00b0F.",
       "kidSide": "Slider buns for kids who want them.",
       "photo": {
         "src": "assets/photos/turkey-burger-lettuce-wraps.jpg",
@@ -5068,13 +5068,13 @@
         },
         {
           "id": "cook",
-          "text": "Cover and cook on low for 4 to 6 hours, until the chicken reaches 165°F. Start it by noon when dinner has to be early.",
+          "text": "Cover and cook on low for 4 to 6 hours, until the chicken reaches 165\u00b0F. Start it by noon when dinner has to be early.",
           "timers": [
             {
               "id": "low-4h",
               "label": "Slow cook on low",
               "seconds": 14400,
-              "note": "4 to 6 hours on low. 165°F decides, not the timer."
+              "note": "4 to 6 hours on low. 165\u00b0F decides, not the timer."
             }
           ]
         },
@@ -5092,7 +5092,7 @@
         },
         {
           "id": "store",
-          "text": "Cool leftovers within 2 hours and refrigerate them. Reheat leftovers to 165°F."
+          "text": "Cool leftovers within 2 hours and refrigerate them. Reheat leftovers to 165\u00b0F."
         }
       ],
       "tasks": [
@@ -5107,6 +5107,727 @@
         {
           "id": "scc-lettuce",
           "label": "Separate the butter lettuce leaves"
+        }
+      ]
+    },
+    {
+      "id": "smash-burgers",
+      "version": 1,
+      "title": "Smash burgers",
+      "summary": "Thin skillet smash burgers with mild cheddar, lettuce, tomato, and red onion, plus a side salad. Adults eat them in lettuce; buns are for kids who want them.",
+      "servings": 6,
+      "servingsNote": "About 6 adult portions (about 12 smashed patties from 3 lb of beef).",
+      "style": "Skillet, very hot. Low-carb as written when served in lettuce.",
+      "illustration": "skillet",
+      "authoring": "Household plan for Sunday Dec 20, 2026. A keeper dinner, written for a late night after gingerbread houses in Palm Beach Shores.",
+      "safety": "Ground beef is done at 160\u00b0F. Rest is short; serve hot. Reheat leftovers to 165\u00b0F.",
+      "kidSide": "Hamburger buns for kids who want them.",
+      "photo": {
+        "src": "assets/photos/smash-burgers.jpg",
+        "alt": "A restaurant smash burger on a sesame bun with melted cheddar, red onion, and a can of Coca-Cola.",
+        "caption": "Photograph by JIP, CC BY-SA 4.0. It shows a restaurant smash burger on a sesame bun with a Coke. It is not this exact plate. This dinner is skillet smash burgers; adults eat them in lettuce, and buns are only for the kids. There is no soda on this plan.",
+        "author": "JIP",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cali_Smash_Burger.jpg",
+        "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied."
+      },
+      "ingredients": [
+        {
+          "id": "beef",
+          "name": "ground beef 80/20 (grass-fed if available)",
+          "amount": 3,
+          "unit": "lb",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "ground-beef",
+          "groceryName": "ground beef 80/20 (grass-fed if available)"
+        },
+        {
+          "id": "salt",
+          "name": "salt",
+          "note": "The plan says salt. It does not set a teaspoon amount.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "salt",
+          "groceryName": "salt"
+        },
+        {
+          "id": "pepper",
+          "name": "black pepper",
+          "note": "A light sprinkle. The plan does not set a teaspoon amount.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "black-pepper",
+          "groceryName": "black pepper"
+        },
+        {
+          "id": "worcestershire",
+          "name": "Worcestershire sauce",
+          "amount": 1,
+          "unit": "tsp",
+          "note": "Use much less than a usual burger mix. Check the shelf.",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "worcestershire",
+          "groceryName": "Worcestershire sauce"
+        },
+        {
+          "id": "cheddar",
+          "name": "mild cheddar slices",
+          "amount": 12,
+          "unit": "slices",
+          "note": "Mild, not sharp.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "cheddar-slices",
+          "groceryName": "mild cheddar slices"
+        },
+        {
+          "id": "lettuce",
+          "name": "butter lettuce",
+          "amount": 2,
+          "unit": "heads",
+          "note": "wraps for the adults",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "butter-lettuce",
+          "groceryName": "butter lettuce"
+        },
+        {
+          "id": "tomatoes",
+          "name": "tomatoes, sliced",
+          "amount": 2,
+          "unit": "tomatoes",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "tomatoes",
+          "groceryName": "tomatoes"
+        },
+        {
+          "id": "red-onion",
+          "name": "red onion, thinly sliced",
+          "amount": 1,
+          "unit": "onion",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "red-onion",
+          "groceryName": "red onion"
+        },
+        {
+          "id": "mayo",
+          "name": "mayonnaise",
+          "note": "Check the shelf. To serve.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "mayo",
+          "groceryName": "mayonnaise"
+        },
+        {
+          "id": "mustard",
+          "name": "mustard",
+          "note": "Check the shelf. To serve.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "mustard",
+          "groceryName": "mustard"
+        },
+        {
+          "id": "pickles",
+          "name": "dill pickles",
+          "note": "Check the shelf. To serve.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "pickles",
+          "groceryName": "dill pickles"
+        },
+        {
+          "id": "greens",
+          "name": "salad greens",
+          "amount": 1,
+          "unit": "bag",
+          "note": "side salad",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "salad-greens",
+          "groceryName": "salad greens"
+        },
+        {
+          "id": "ranch",
+          "name": "ranch dressing",
+          "note": "Check the shelf. To serve with the salad.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "ranch",
+          "groceryName": "ranch dressing"
+        },
+        {
+          "id": "buns",
+          "name": "hamburger buns, only if kids want them",
+          "amount": 8,
+          "unit": "buns",
+          "note": "Optional. Not part of the low-carb plate. Not on the written list.",
+          "scalable": false,
+          "group": "kids-starch",
+          "groceryKey": "hamburger-buns",
+          "groceryName": "hamburger buns"
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat",
+          "text": "Heat a large cast-iron skillet or griddle until it is very hot."
+        },
+        {
+          "id": "balls",
+          "text": "Divide the 3 lb of beef into 12 loose balls. Sprinkle with salt, pepper, and the teaspoon of Worcestershire. Do not overmix."
+        },
+        {
+          "id": "smash",
+          "text": "Working in batches, put a ball in the hot pan and smash it thin with a spatula. Cook 2 to 3 minutes, until the edges are brown and crisp.",
+          "timers": [
+            {
+              "id": "smash-side",
+              "label": "First side",
+              "seconds": 120,
+              "note": "2 to 3 minutes. Flip when the edges are brown."
+            }
+          ]
+        },
+        {
+          "id": "flip",
+          "text": "Flip, add a slice of mild cheddar, and cook 1 to 2 minutes more, until the center is 160\u00b0F.",
+          "timers": [
+            {
+              "id": "smash-second",
+              "label": "Second side with cheese",
+              "seconds": 60,
+              "note": "1 to 2 minutes. 160\u00b0F decides, not the timer."
+            }
+          ]
+        },
+        {
+          "id": "serve",
+          "text": "Serve the adults' burgers in butter lettuce with tomato, red onion, mayo, mustard, and pickles. Toss the salad greens with ranch. Hamburger buns only for kids who want them."
+        },
+        {
+          "id": "store",
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "sb-balls",
+          "label": "Divide the beef into 12 loose balls"
+        },
+        {
+          "id": "sb-veg",
+          "label": "Slice the tomato, red onion, and lettuce"
+        }
+      ]
+    },
+    {
+      "id": "herb-crusted-pork-loin",
+      "version": 1,
+      "title": "Herb-crusted pork loin",
+      "summary": "Christmas Eve pork loin with a Dijon herb crust, Dijon cream, roasted Brussels sprouts, and buttered green beans.",
+      "servings": 6,
+      "servingsNote": "About 6 adult portions.",
+      "style": "Oven, 375\u00b0F. Low-carb as written.",
+      "illustration": "oven",
+      "authoring": "Household plan for Christmas Eve, Thursday Dec 24, 2026. Festive dinner, written for this week.",
+      "safety": "Pork loin is done at 145\u00b0F in the center, then rest 10 minutes. Reheat leftovers to 165\u00b0F.",
+      "kidSide": "Dinner rolls from the shelf for kids who want them.",
+      "photo": {
+        "src": "assets/photos/herb-crusted-pork-loin.jpg",
+        "alt": "Sliced roast pork loin with onion gravy and a scoop of mashed potatoes.",
+        "caption": "Photograph by Father.Jack, CC BY 2.0. It shows roast pork loin with onion gravy and mashed potatoes. It is not this exact plate. This plan is an herb-crusted pork loin with Dijon cream, roasted Brussels sprouts, and buttered green beans.",
+        "author": "Father.Jack",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roast_pork_loin_(5647644620).jpg",
+        "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied."
+      },
+      "ingredients": [
+        {
+          "id": "pork",
+          "name": "boneless pork loin",
+          "amount": 4,
+          "unit": "lb",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "pork-loin",
+          "groceryName": "boneless pork loin"
+        },
+        {
+          "id": "dijon-crust",
+          "name": "Dijon mustard",
+          "amount": 3,
+          "unit": "tbsp",
+          "note": "for the crust",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "dijon",
+          "groceryName": "Dijon mustard"
+        },
+        {
+          "id": "olive-oil",
+          "name": "olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "olive-oil",
+          "groceryName": "olive oil"
+        },
+        {
+          "id": "garlic",
+          "name": "garlic, minced",
+          "amount": 4,
+          "unit": "cloves",
+          "note": "Use the garlic you have.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "garlic",
+          "groceryName": "garlic"
+        },
+        {
+          "id": "rosemary",
+          "name": "fresh rosemary, chopped",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "Or 1 tsp dried from the shelf.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "rosemary",
+          "groceryName": "fresh rosemary"
+        },
+        {
+          "id": "thyme",
+          "name": "fresh thyme, chopped",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "Or 1 tsp dried from the shelf.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "thyme",
+          "groceryName": "fresh thyme"
+        },
+        {
+          "id": "salt",
+          "name": "salt",
+          "note": "The plan says salt. It does not set a teaspoon amount.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "salt",
+          "groceryName": "salt"
+        },
+        {
+          "id": "pepper",
+          "name": "black pepper",
+          "note": "A light sprinkle.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "black-pepper",
+          "groceryName": "black pepper"
+        },
+        {
+          "id": "sour-cream",
+          "name": "sour cream",
+          "amount": 0.5,
+          "unit": "cup",
+          "note": "for the Dijon cream",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "sour-cream",
+          "groceryName": "sour cream"
+        },
+        {
+          "id": "dijon-cream",
+          "name": "Dijon mustard",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "for the cream sauce",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "dijon",
+          "groceryName": "Dijon mustard"
+        },
+        {
+          "id": "brussels",
+          "name": "Brussels sprouts, halved",
+          "amount": 2,
+          "unit": "lb",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "brussels-sprouts",
+          "groceryName": "Brussels sprouts"
+        },
+        {
+          "id": "green-beans",
+          "name": "fresh green beans",
+          "amount": 2,
+          "unit": "lb",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "green-beans",
+          "groceryName": "fresh green beans"
+        },
+        {
+          "id": "butter",
+          "name": "butter",
+          "amount": 3,
+          "unit": "tbsp",
+          "note": "for the green beans. Check the shelf. Kerrygold stays off a new purchase if you already have it.",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "butter",
+          "groceryName": "butter"
+        },
+        {
+          "id": "rolls",
+          "name": "dinner rolls, only if kids want them",
+          "note": "Optional. From the shelf. Not on the written list.",
+          "scalable": false,
+          "group": "kids-starch",
+          "groceryKey": "dinner-rolls",
+          "groceryName": "dinner rolls"
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat",
+          "text": "Heat the oven to 375\u00b0F. Pat the pork loin dry."
+        },
+        {
+          "id": "crust",
+          "text": "Mix 3 tbsp Dijon, the olive oil, garlic, rosemary, thyme, salt, and pepper. Rub that all over the pork. Put the pork on a rack in a roasting pan."
+        },
+        {
+          "id": "sprouts",
+          "text": "Toss the Brussels sprouts with a little olive oil, salt, and a light sprinkle of pepper. Spread them on a sheet pan."
+        },
+        {
+          "id": "roast",
+          "text": "Roast the pork 50 to 70 minutes, until the center is 145\u00b0F. Add the Brussels sprouts for the last 25 to 30 minutes, until they are browned and tender.",
+          "timers": [
+            {
+              "id": "roast-50",
+              "label": "Roast pork loin",
+              "seconds": 3000,
+              "note": "Start with 50 minutes. It may need up to 70. 145\u00b0F in the center decides, not the timer."
+            },
+            {
+              "id": "sprouts-25",
+              "label": "Roast Brussels sprouts",
+              "seconds": 1500,
+              "note": "Start with 25 minutes. They may need up to 30."
+            }
+          ]
+        },
+        {
+          "id": "rest",
+          "text": "Rest the pork 10 minutes. Stir 1 tbsp Dijon into the sour cream for the cream sauce.",
+          "timers": [
+            {
+              "id": "rest-10",
+              "label": "Rest the pork",
+              "seconds": 600,
+              "note": "10 minutes before slicing."
+            }
+          ]
+        },
+        {
+          "id": "beans",
+          "text": "Steam or saut\u00e9 the green beans 6 to 8 minutes, until bright green and tender, then toss with the butter.",
+          "timers": [
+            {
+              "id": "beans-6",
+              "label": "Cook green beans",
+              "seconds": 360,
+              "note": "6 to 8 minutes, until bright green and tender."
+            }
+          ]
+        },
+        {
+          "id": "serve",
+          "text": "Slice the pork and serve with the Dijon cream, Brussels sprouts, and green beans. Dinner rolls only for kids who want them."
+        },
+        {
+          "id": "store",
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "hl-crust",
+          "label": "Rub the Dijon herb crust on the pork"
+        },
+        {
+          "id": "hl-sprouts",
+          "label": "Halve the Brussels sprouts"
+        }
+      ]
+    },
+    {
+      "id": "prime-rib",
+      "version": 1,
+      "title": "Prime rib",
+      "summary": "Christmas Day standing rib roast with horseradish cream, cauliflower mash, and garlic green beans.",
+      "servings": 6,
+      "servingsNote": "About 6 adult portions, with some left for the next day's lunch.",
+      "style": "Oven, 450\u00b0F then 325\u00b0F. Low-carb as written.",
+      "illustration": "oven",
+      "authoring": "Household plan for Christmas Day, Friday Dec 25, 2026. Festive dinner, written for this week.",
+      "safety": "For medium-rare, take the roast out at 130 to 135\u00b0F in the center and rest 20 minutes (it will keep rising). For medium, 145\u00b0F in the center, then rest. Reheat leftovers to 165\u00b0F.",
+      "kidSide": "Dinner rolls from the shelf for kids who want them.",
+      "photo": {
+        "src": "assets/photos/prime-rib.jpg",
+        "alt": "A thick slice of rare prime rib on a restaurant plate with horseradish and au jus.",
+        "caption": "Photograph by GRALISTAIR, CC BY-SA 4.0. It shows prime rib cooked rare at a restaurant, with horseradish and au jus. It is not this exact plate. This plan is a home roast with horseradish cream, cauliflower mash, and garlic green beans.",
+        "author": "GRALISTAIR",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Rib_cooked_rare.jpg",
+        "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied."
+      },
+      "ingredients": [
+        {
+          "id": "roast",
+          "name": "bone-in standing rib roast (grass-fed if available)",
+          "amount": 6,
+          "unit": "lb",
+          "note": "about 3 ribs",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "prime-rib",
+          "groceryName": "bone-in standing rib roast (grass-fed if available)"
+        },
+        {
+          "id": "salt",
+          "name": "salt",
+          "note": "Season the roast well. The plan does not set a teaspoon amount.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "salt",
+          "groceryName": "salt"
+        },
+        {
+          "id": "pepper",
+          "name": "black pepper",
+          "note": "A light sprinkle.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "black-pepper",
+          "groceryName": "black pepper"
+        },
+        {
+          "id": "garlic",
+          "name": "garlic, minced",
+          "amount": 4,
+          "unit": "cloves",
+          "note": "Use the garlic you have.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "garlic",
+          "groceryName": "garlic"
+        },
+        {
+          "id": "rosemary",
+          "name": "fresh rosemary, chopped",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "Or 1 tsp dried from the shelf.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "rosemary",
+          "groceryName": "fresh rosemary"
+        },
+        {
+          "id": "thyme",
+          "name": "fresh thyme, chopped",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "Or 1 tsp dried from the shelf.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "thyme",
+          "groceryName": "fresh thyme"
+        },
+        {
+          "id": "butter-rub",
+          "name": "butter",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": "softened, for the roast. Check the shelf.",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "butter",
+          "groceryName": "butter"
+        },
+        {
+          "id": "sour-cream",
+          "name": "sour cream",
+          "amount": 1,
+          "unit": "cup",
+          "note": "for the horseradish cream",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "sour-cream",
+          "groceryName": "sour cream"
+        },
+        {
+          "id": "horseradish",
+          "name": "prepared horseradish",
+          "amount": 3,
+          "unit": "tbsp",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "horseradish",
+          "groceryName": "prepared horseradish"
+        },
+        {
+          "id": "dijon",
+          "name": "Dijon mustard",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "for the horseradish cream",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "dijon",
+          "groceryName": "Dijon mustard"
+        },
+        {
+          "id": "cauliflower",
+          "name": "cauliflower",
+          "amount": 2,
+          "unit": "heads",
+          "note": "for the mash",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "cauliflower",
+          "groceryName": "cauliflower"
+        },
+        {
+          "id": "cream",
+          "name": "heavy cream",
+          "amount": 0.5,
+          "unit": "cup",
+          "note": "for the cauliflower mash",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "heavy-cream",
+          "groceryName": "heavy cream"
+        },
+        {
+          "id": "butter-mash",
+          "name": "butter",
+          "amount": 3,
+          "unit": "tbsp",
+          "note": "for the mash and the green beans. Check the shelf. Kerrygold stays off a new purchase if you already have it.",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "butter",
+          "groceryName": "butter"
+        },
+        {
+          "id": "green-beans",
+          "name": "fresh green beans",
+          "amount": 2,
+          "unit": "lb",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "green-beans",
+          "groceryName": "fresh green beans"
+        },
+        {
+          "id": "rolls",
+          "name": "dinner rolls, only if kids want them",
+          "note": "Optional. From the shelf. Not on the written list.",
+          "scalable": false,
+          "group": "kids-starch",
+          "groceryKey": "dinner-rolls",
+          "groceryName": "dinner rolls"
+        }
+      ],
+      "steps": [
+        {
+          "id": "temp",
+          "text": "Take the roast out of the fridge 1 hour before cooking. Heat the oven to 450\u00b0F. Pat the roast dry and rub it with the softened butter, garlic, rosemary, thyme, salt, and pepper. Place it bone-side down in a roasting pan."
+        },
+        {
+          "id": "sear",
+          "text": "Roast at 450\u00b0F for 20 minutes.",
+          "timers": [
+            {
+              "id": "sear-20",
+              "label": "High-heat roast",
+              "seconds": 1200,
+              "note": "20 minutes at 450\u00b0F, then lower the oven."
+            }
+          ]
+        },
+        {
+          "id": "roast",
+          "text": "Turn the oven down to 325\u00b0F. Keep roasting until the center is 130 to 135\u00b0F for medium-rare, or 145\u00b0F for medium. Start checking around 90 minutes; a 6 lb roast may need more or less time.",
+          "timers": [
+            {
+              "id": "roast-90",
+              "label": "Roast at 325\u00b0F",
+              "seconds": 5400,
+              "note": "Start checking around 90 minutes. The thermometer decides, not the timer."
+            }
+          ]
+        },
+        {
+          "id": "rest",
+          "text": "Rest the roast 20 minutes, loosely tented with foil. It will keep rising a little. Stir the horseradish and Dijon into the sour cream.",
+          "timers": [
+            {
+              "id": "rest-20",
+              "label": "Rest the roast",
+              "seconds": 1200,
+              "note": "20 minutes before carving."
+            }
+          ]
+        },
+        {
+          "id": "mash",
+          "text": "While the roast rests, steam or boil the cauliflower until very soft, then mash it with 2 tbsp butter, the heavy cream, and salt."
+        },
+        {
+          "id": "beans",
+          "text": "Saut\u00e9 the green beans with the remaining butter and a little of the garlic, 6 to 8 minutes, until bright green and tender.",
+          "timers": [
+            {
+              "id": "beans-6",
+              "label": "Cook green beans",
+              "seconds": 360,
+              "note": "6 to 8 minutes, until bright green and tender."
+            }
+          ]
+        },
+        {
+          "id": "serve",
+          "text": "Carve the roast and serve with the horseradish cream, cauliflower mash, and green beans. Dinner rolls only for kids who want them."
+        },
+        {
+          "id": "store",
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "pr-temp",
+          "label": "Take the roast out 1 hour before cooking"
+        },
+        {
+          "id": "pr-rub",
+          "label": "Rub the roast with butter, garlic, and herbs"
+        },
+        {
+          "id": "pr-cauli",
+          "label": "Cut the cauliflower for the mash"
         }
       ]
     }

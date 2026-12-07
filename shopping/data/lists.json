@@ -162,7 +162,13 @@
     "tortilla-chips": "kids",
     "salmon-fillets": "meat",
     "asparagus": "produce",
-    "sun-dried-tomatoes": "pantry"
+    "sun-dried-tomatoes": "pantry",
+    "pork-loin": "meat",
+    "prime-rib": "meat",
+    "horseradish": "pantry",
+    "dijon": "pantry",
+    "rosemary": "produce",
+    "thyme": "produce"
   },
   "regulars": [
     {
@@ -287,7 +293,7 @@
         {
           "key": "ham",
           "name": "Cooked ham",
-          "qty": "about 2 1/2–3 lb"
+          "qty": "about 2 1/2\u20133 lb"
         },
         {
           "key": "italian-sausage",
@@ -504,7 +510,7 @@
       ]
     },
     "2026-11-15": {
-      "note": "Week of Sun Nov 15 – Sat Nov 21, 2026, posted Fri Nov 13 for review. Seven home dinners plus breakfasts, lunches, snacks, and kid sides. Nothing is confirmed on hand; check the shelf first. Nothing here orders food.",
+      "note": "Week of Sun Nov 15 \u2013 Sat Nov 21, 2026, posted Fri Nov 13 for review. Seven home dinners plus breakfasts, lunches, snacks, and kid sides. Nothing is confirmed on hand; check the shelf first. Nothing here orders food.",
       "dinnerShort": {
         "2026-11-15": "egg roll bowl",
         "2026-11-16": "ranch chicken",
@@ -715,7 +721,7 @@
         {
           "key": "ham",
           "name": "Cooked ham",
-          "qty": "about 2 1/2–3 lb",
+          "qty": "about 2 1/2\u20133 lb",
           "section": "meat"
         },
         {
@@ -3725,6 +3731,561 @@
         },
         {
           "key": "coffee",
+          "hide": true
+        }
+      ]
+    },
+    "2026-12-20": {
+      "note": "Proposed plan for review, not locked. Christmas week: Thursday is Christmas Eve and Friday is Christmas Day; both dinners are festive and easy to swap if plans change. Sunday dinner is late and quick after gingerbread houses in Palm Beach Shores. Eat pizza early Wednesday for Route 56. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "dinnerShort": {
+        "2026-12-20": "smash burgers",
+        "2026-12-21": "garlic Parmesan chicken",
+        "2026-12-22": "sausage and peppers",
+        "2026-12-23": "pizza night",
+        "2026-12-24": "pork loin",
+        "2026-12-25": "prime rib",
+        "2026-12-26": "crack chicken"
+      },
+      "items": [
+        {
+          "key": "butter-lettuce",
+          "name": "Butter lettuce",
+          "section": "produce",
+          "qty": "4 heads",
+          "note": "2 Sun smash burgers, 2 Sat crack chicken.",
+          "for": [
+            "2026-12-20",
+            "2026-12-26"
+          ]
+        },
+        {
+          "key": "tomatoes",
+          "name": "Tomatoes",
+          "section": "produce",
+          "qty": "2",
+          "note": "Sun smash burgers.",
+          "for": [
+            "2026-12-20"
+          ]
+        },
+        {
+          "key": "red-onion",
+          "name": "Red onion",
+          "section": "produce",
+          "qty": "1",
+          "note": "Sun smash burgers.",
+          "for": [
+            "2026-12-20"
+          ]
+        },
+        {
+          "key": "salad-greens",
+          "name": "Salad greens",
+          "section": "produce",
+          "qty": "2 bags",
+          "note": "Sun and Mon side salads.",
+          "for": [
+            "2026-12-20",
+            "2026-12-21"
+          ]
+        },
+        {
+          "key": "romaine",
+          "name": "Romaine hearts",
+          "section": "produce",
+          "qty": "2 three-packs",
+          "note": "1 Tue Caesar salad, 1 chef-salad lunches.",
+          "for": [
+            "2026-12-22",
+            "lunches"
+          ]
+        },
+        {
+          "key": "cucumbers",
+          "name": "Cucumbers",
+          "section": "produce",
+          "qty": "2",
+          "note": "Sat crack chicken, plus lunches.",
+          "for": [
+            "2026-12-26",
+            "lunches"
+          ]
+        },
+        {
+          "key": "bell-peppers",
+          "name": "Bell peppers",
+          "section": "produce",
+          "qty": "4",
+          "note": "Tue sausage.",
+          "for": [
+            "2026-12-22"
+          ]
+        },
+        {
+          "key": "yellow-onions",
+          "name": "Yellow onions",
+          "section": "produce",
+          "qty": "2",
+          "note": "Tue sausage.",
+          "for": [
+            "2026-12-22"
+          ]
+        },
+        {
+          "key": "brussels-sprouts",
+          "name": "Brussels sprouts",
+          "section": "produce",
+          "qty": "2 lb",
+          "note": "Thu pork loin.",
+          "for": [
+            "2026-12-24"
+          ]
+        },
+        {
+          "key": "green-beans",
+          "name": "Fresh green beans",
+          "section": "produce",
+          "qty": "4 lb",
+          "note": "2 lb Thu, 2 lb Fri.",
+          "for": [
+            "2026-12-24",
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "cauliflower",
+          "name": "Cauliflower",
+          "section": "produce",
+          "qty": "2 large heads",
+          "note": "Fri mash.",
+          "for": [
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "green-onions",
+          "name": "Green onions",
+          "section": "produce",
+          "qty": "1 bunch",
+          "note": "Sat crack chicken.",
+          "for": [
+            "2026-12-26"
+          ]
+        },
+        {
+          "key": "garlic",
+          "name": "Garlic",
+          "section": "produce",
+          "qty": "2 heads",
+          "note": "Check first. Mon, Tue, Thu, and Fri use cloves; no minced jar.",
+          "for": [
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-24",
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "rosemary",
+          "name": "Fresh rosemary",
+          "section": "produce",
+          "qty": "1 small bunch",
+          "note": "Check first (or use dried). Thu and Fri.",
+          "for": [
+            "2026-12-24",
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "thyme",
+          "name": "Fresh thyme",
+          "section": "produce",
+          "qty": "1 small bunch",
+          "note": "Check first (or use dried). Thu and Fri.",
+          "for": [
+            "2026-12-24",
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "berries",
+          "name": "Strawberries",
+          "section": "produce",
+          "qty": "2 lb",
+          "note": "Sun, Mon, and Sat breakfasts.",
+          "for": [
+            "2026-12-20 breakfast",
+            "2026-12-21 breakfast",
+            "2026-12-26 breakfast"
+          ]
+        },
+        {
+          "key": "ground-beef",
+          "name": "Ground beef 80/20 (grass-fed if available)",
+          "section": "meat",
+          "qty": "4 1/2 lb",
+          "note": "3 lb Sun smash burgers, 1 1/2 lb Wed pizza bowls.",
+          "for": [
+            "2026-12-20",
+            "2026-12-23"
+          ]
+        },
+        {
+          "key": "chicken-breasts",
+          "name": "Boneless skinless chicken breasts",
+          "section": "meat",
+          "qty": "7 lb",
+          "note": "3 lb Mon garlic Parmesan chicken, 4 lb Sat crack chicken.",
+          "for": [
+            "2026-12-21",
+            "2026-12-26"
+          ]
+        },
+        {
+          "key": "italian-sausage-links",
+          "name": "Italian sausage links, no added sugar",
+          "section": "meat",
+          "qty": "3 1/2 lb",
+          "note": "Tue.",
+          "for": [
+            "2026-12-22"
+          ]
+        },
+        {
+          "key": "pork-loin",
+          "name": "Boneless pork loin",
+          "section": "meat",
+          "qty": "4 lb",
+          "note": "Thu Christmas Eve.",
+          "for": [
+            "2026-12-24"
+          ]
+        },
+        {
+          "key": "prime-rib",
+          "name": "Bone-in standing rib roast (grass-fed if available)",
+          "section": "meat",
+          "qty": "about 6 lb (about 3 ribs)",
+          "note": "Fri Christmas Day.",
+          "for": [
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "bacon",
+          "name": "Bacon",
+          "section": "meat",
+          "qty": "3 3/4 lb",
+          "note": "1 1/2 lb Sun breakfast, 12 oz Sat crack chicken, 1 1/2 lb Sat breakfast.",
+          "for": [
+            "2026-12-20 breakfast",
+            "2026-12-26",
+            "2026-12-26 breakfast"
+          ]
+        },
+        {
+          "key": "breakfast-sausage",
+          "name": "Breakfast sausage",
+          "section": "meat",
+          "qty": "1 roll (16 oz)",
+          "note": "Wed egg bake.",
+          "for": [
+            "2026-12-23 breakfast"
+          ]
+        },
+        {
+          "key": "pepperoni",
+          "name": "Pepperoni",
+          "section": "meat",
+          "qty": "1 pack (3.5 oz)",
+          "note": "Wed.",
+          "for": [
+            "2026-12-23"
+          ]
+        },
+        {
+          "key": "deli-ham",
+          "name": "Sliced ham (Wright uncured, as before)",
+          "section": "meat",
+          "qty": "1 1/4 lb",
+          "note": "Lunches; skip if you still have enough.",
+          "for": [
+            "lunches"
+          ]
+        },
+        {
+          "key": "eggs",
+          "name": "Eggs",
+          "section": "dairy",
+          "qty": "5 dozen",
+          "note": "12 Sun breakfast, 18 Wed egg bake, 12 Sat breakfast, plus weekday eggs. Count what's left first.",
+          "for": [
+            "2026-12-20 breakfast",
+            "2026-12-23 breakfast",
+            "2026-12-26 breakfast"
+          ]
+        },
+        {
+          "key": "mild-cheddar",
+          "name": "Shredded mild cheddar cheese",
+          "section": "dairy",
+          "qty": "5 cups",
+          "note": "2 cups Wed egg bake, 2 cups Sat crack chicken, plus lunches. Mild, not sharp.",
+          "for": [
+            "2026-12-23 breakfast",
+            "2026-12-26",
+            "lunches"
+          ]
+        },
+        {
+          "key": "cheddar-slices",
+          "name": "Mild cheddar slices",
+          "section": "dairy",
+          "qty": "12",
+          "note": "Sun smash burgers. Mild, not sharp.",
+          "for": [
+            "2026-12-20"
+          ]
+        },
+        {
+          "key": "mozzarella",
+          "name": "Shredded mozzarella",
+          "section": "dairy",
+          "qty": "16 oz bag",
+          "note": "Wed pizza bowls (3 cups).",
+          "for": [
+            "2026-12-23"
+          ]
+        },
+        {
+          "key": "heavy-cream",
+          "name": "Heavy cream",
+          "section": "dairy",
+          "qty": "1 pint",
+          "note": "1/2 cup Wed egg bake, 1/2 cup Fri cauliflower mash.",
+          "for": [
+            "2026-12-23 breakfast",
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "cream-cheese",
+          "name": "Cream cheese",
+          "section": "dairy",
+          "qty": "16 oz (2 blocks)",
+          "note": "Sat crack chicken.",
+          "for": [
+            "2026-12-26"
+          ]
+        },
+        {
+          "key": "sour-cream",
+          "name": "Sour cream",
+          "section": "dairy",
+          "qty": "16 oz",
+          "note": "1/2 cup Thu Dijon cream, 1 cup Fri horseradish cream.",
+          "for": [
+            "2026-12-24",
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "parmesan",
+          "name": "Grated Parmesan",
+          "section": "dairy",
+          "note": "Check the shelf. Mon chicken and Tue sausage.",
+          "for": [
+            "2026-12-21",
+            "2026-12-22"
+          ]
+        },
+        {
+          "key": "greek-yogurt",
+          "name": "Cabot 10% milkfat plain Greek yogurt",
+          "section": "dairy",
+          "qty": "1 tub (2 lb)",
+          "note": "Same as the usual order; confirm.",
+          "for": [
+            "2026-12-21 breakfast",
+            "2026-12-24 breakfast",
+            "2026-12-25 breakfast"
+          ]
+        },
+        {
+          "key": "ratio-yogurt",
+          "name": "Ratio protein yogurt cups, vanilla (kids)",
+          "section": "dairy",
+          "qty": "1 pack (4 cups)",
+          "note": "Standing total is 8 cups with the strawberry pack.",
+          "for": [
+            "2026-12-21 breakfast",
+            "2026-12-25 breakfast"
+          ]
+        },
+        {
+          "key": "ratio-yogurt-strawberry",
+          "name": "Ratio yogurt strawberry",
+          "section": "dairy",
+          "qty": "4 cups",
+          "for": [
+            "kids' breakfasts"
+          ]
+        },
+        {
+          "key": "starbucks-brewed-coffee",
+          "name": "Starbucks unsweetened brewed coffee",
+          "section": "dairy",
+          "note": "Refrigerated. Every week.",
+          "for": [
+            "2026-12-22 breakfast"
+          ]
+        },
+        {
+          "key": "starbucks-caramel-creamer",
+          "name": "Starbucks zero sugar caramel creamer",
+          "section": "dairy",
+          "qty": "1"
+        },
+        {
+          "key": "worcestershire",
+          "name": "Worcestershire sauce",
+          "section": "pantry",
+          "qty": "1 tsp",
+          "note": "Check first. Sun smash burgers; use much less than a usual burger mix.",
+          "for": [
+            "2026-12-20"
+          ]
+        },
+        {
+          "key": "mustard",
+          "name": "Mustard",
+          "section": "pantry",
+          "note": "Check first. Sun burgers.",
+          "for": [
+            "2026-12-20"
+          ]
+        },
+        {
+          "key": "mayo",
+          "name": "Mayonnaise",
+          "section": "pantry",
+          "note": "Check first. Sun burgers.",
+          "for": [
+            "2026-12-20"
+          ]
+        },
+        {
+          "key": "pickles",
+          "name": "Dill pickles",
+          "section": "pantry",
+          "note": "Check first. Sun burgers and backup lunches.",
+          "for": [
+            "2026-12-20",
+            "lunches"
+          ]
+        },
+        {
+          "key": "ranch",
+          "name": "Ranch dressing",
+          "section": "pantry",
+          "note": "Check first. Sun and Mon salads, plus lunches.",
+          "for": [
+            "2026-12-20",
+            "2026-12-21",
+            "lunches"
+          ]
+        },
+        {
+          "key": "caesar-dressing",
+          "name": "Caesar dressing",
+          "section": "pantry",
+          "note": "Check first. Tue salad (no croutons). Check the label for sugar.",
+          "for": [
+            "2026-12-22"
+          ]
+        },
+        {
+          "key": "marinara",
+          "name": "Rao's marinara",
+          "section": "pantry",
+          "qty": "1 jar (24 oz)",
+          "note": "Wed uses 1 1/2 cups.",
+          "for": [
+            "2026-12-23"
+          ]
+        },
+        {
+          "key": "dijon",
+          "name": "Dijon mustard",
+          "section": "pantry",
+          "note": "Check first. Thu crust and cream, Fri horseradish cream.",
+          "for": [
+            "2026-12-24",
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "horseradish",
+          "name": "Prepared horseradish",
+          "section": "pantry",
+          "qty": "1 jar",
+          "note": "Check first. Fri cream (3 tbsp).",
+          "for": [
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "ranch-seasoning",
+          "name": "Dry ranch seasoning",
+          "section": "pantry",
+          "qty": "2 packets (1 oz each)",
+          "note": "Sat crack chicken.",
+          "for": [
+            "2026-12-26"
+          ]
+        },
+        {
+          "key": "butter",
+          "name": "Salted butter",
+          "section": "dairy",
+          "qty": "about 2 sticks",
+          "note": "Check the shelf. Thu, Fri, and the chicken coating. Kerrygold stays off a new purchase if you already have it.",
+          "for": [
+            "2026-12-21",
+            "2026-12-24",
+            "2026-12-25"
+          ]
+        },
+        {
+          "key": "walnuts",
+          "name": "Chopped walnuts",
+          "section": "pantry",
+          "note": "Check first. Mon yogurt.",
+          "for": [
+            "2026-12-21 breakfast"
+          ]
+        },
+        {
+          "key": "quest",
+          "name": "Quest donuts or bars",
+          "section": "snacks",
+          "qty": "confirm",
+          "for": [
+            "2026-12-22 breakfast"
+          ]
+        },
+        {
+          "key": "quest-crackers",
+          "name": "Quest protein crackers, Cheddar Blast",
+          "section": "snacks",
+          "qty": "1 box (4 ct)"
+        },
+        {
+          "key": "cheddar",
+          "hide": true
+        },
+        {
+          "key": "string-cheese",
           "hide": true
         }
       ]
