@@ -415,20 +415,85 @@
     ((entry && entry.options) || []).forEach(function (o) { if (o.store && !have.includes(o.store)) have.push(o.store); });
     return Object.keys(doc.stores || {}).filter(function (s) { return have.includes(s); });
   }
-  function describe(doc, picks, today, key, sectionId, priceAsOf) {
+  function sizesMatch(a, b) {
+    if (!a || !b) return false;
+    function compact(size) { return String(size || '').toLowerCase().replace(/\s+/g, ''); }
+    if (a.size && b.size && compact(a.size) === compact(b.size)) return true;
+    const left = measureOf(a.size);
+    const right = measureOf(b.size);
+    if (!left || !right || left.basis !== right.basis) return false;
+    const scale = Math.max(left.qty, right.qty, 1);
+    return Math.abs(left.qty - right.qty) / scale < 0.02;
+  }
+  function hasFlag(option, flag) {
+    return !!option && (option.flags || []).indexOf(flag) !== -1;
+  }
+  // Higher is a closer stand-in: same brand, then same size, then clean / grass-fed / family brand.
+  function matchScore(option, original) {
+    const want = (original && original.flags) || [];
+    let score = 0;
+    if (original && sameBrand(option, original)) score += 1000;
+    if (original && sizesMatch(option, original)) score += 400;
+    if (hasFlag(option, 'grass-fed')) score += want.indexOf('grass-fed') !== -1 ? 80 : 15;
+    if (hasFlag(option, 'clean')) score += want.indexOf('clean') !== -1 ? 50 : 10;
+    if (hasFlag(option, 'wild') && want.indexOf('wild') !== -1) score += 50;
+    if (hasFlag(option, 'brand')) score += 30;
+    if (option.warn) score -= 40;
+    if (original) {
+      const mine = measureOf(option.size);
+      const theirs = measureOf(original.size);
+      if (mine && theirs && mine.basis === theirs.basis && mine.qty > 0 && theirs.qty > 0) {
+        const ratio = Math.max(mine.qty, theirs.qty) / Math.min(mine.qty, theirs.qty);
+        score += Math.max(0, 40 - (ratio - 1) * 20);
+      }
+    }
+    return score;
+  }
+  function betterMatch(a, b, original) {
+    const as = matchScore(a.option, original);
+    const bs = matchScore(b.option, original);
+    if (as !== bs) return as > bs ? a : b;
+    return a.index <= b.index ? a : b;
+  }
+  // Put the week's choice at one store. Same brand and size stays that product. Anything else is the closest match there.
+  function placeAtStore(entry, storeId, original) {
+    const there = [];
+    ((entry && entry.options) || []).forEach(function (option, index) {
+      if (option.store === storeId) there.push({ option: option, index: index });
+    });
+    if (!there.length) return { option: null, swapped: !!original, missing: true };
+    if (original && original.store === storeId) return { option: original, swapped: false, missing: false };
+    const exact = there.filter(function (row) {
+      return original && sameBrand(row.option, original) && sizesMatch(row.option, original);
+    });
+    let best = exact.length ? exact[0] : there[0];
+    const pool = exact.length ? exact : there;
+    for (let i = 1; i < pool.length; i++) best = betterMatch(best, pool[i], original);
+    const swapped = !exact.length && !(original && original.id === best.option.id);
+    return { option: best.option, swapped: swapped, missing: false };
+  }
+  function describe(doc, picks, today, key, sectionId, priceAsOf, allAt) {
     const entry = entryOf(doc, key);
     const when = priceAsOf || today;
     const choice = priceChoice(entry, when, doc);
-    const option = chosenOption(entry, picks, key, when, doc);
-    const loc = locate(doc, option, sectionId);
+    let option = chosenOption(entry, picks, key, when, doc);
+    let swapFrom = null;
+    let forcedStore = null;
+    if (allAt === 'publix' || allAt === 'walmart' || allAt === 'target') {
+      const placed = placeAtStore(entry, allAt, option);
+      forcedStore = allAt;
+      if (placed.swapped) swapFrom = option;
+      option = placed.option;
+    }
+    const loc = locate(doc, option || (forcedStore ? { store: forcedStore } : null), sectionId);
     const optionDeal = option ? liveDeal(option.deal, today, storeAsOf(doc, option.store), option.store, doc) : null;
     const alerts = dealsFor(doc, key, today);
     const pickedId = picks && picks.picks ? picks.picks[key] : null;
     return {
-      key: key, entry: entry, option: option,
-      isDefault: !!option && !!choice.option && option.id === choice.option.id && pickedId !== option.id,
-      overridden: !!(pickedId && option && pickedId === option.id),
-      byPrice: !!choice.byPrice, basis: choice.basis,
+      key: key, entry: entry, option: option, swapFrom: swapFrom, forcedStore: forcedStore,
+      isDefault: !!option && !!choice.option && option.id === choice.option.id && pickedId !== option.id && !forcedStore,
+      overridden: !!(pickedId && option && pickedId === option.id) && !forcedStore,
+      byPrice: !!choice.byPrice && !forcedStore, basis: choice.basis,
       loc: loc, where: whereText(loc), deal: optionDeal, alerts: alerts,
       onSale: !!optionDeal || alerts.some(function (a) { return !a.alertOnly; }),
       carrying: storesCarrying(doc, entry), optionCount: entry && entry.options ? entry.options.length : 0
@@ -437,6 +502,7 @@
 
   // The store on the row is the week's choice: a manual pick when there is one, otherwise the cheapest same-brand default.
   function assignedStore(row) {
+    if (row && row.info && row.info.forcedStore) return row.info.forcedStore;
     const option = row && row.info && row.info.option;
     return option && option.store || null;
   }
@@ -651,6 +717,7 @@
     storeAsOf: storeAsOf, nextRefreshDate: nextRefreshDate, offersOf: offersOf, liveOffers: liveOffers,
     locate: locate, whereText: whereText, describe: describe, groupByLocation: groupByLocation, storesCarrying: storesCarrying,
     assignedStore: assignedStore, storeTallies: storeTallies, chosenStoreFilter: chosenStoreFilter, rowsForStore: rowsForStore, lineEstimate: lineEstimate, rowsCost: rowsCost,
+    placeAtStore: placeAtStore,
     occasionallyEntries: occasionallyEntries, interestingFor: interestingFor, plainText: plainText
   };
 });
