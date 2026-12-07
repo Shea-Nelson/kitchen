@@ -9,10 +9,10 @@
   let listDoc = { weeks: {} };
   let store = S.emptyStore();
   let weekId = '';
+  let planWeek = null;
   let list = null;
   let recovery = '';
   let storesDoc = null;
-  let picks = ST.emptyPicks();
   const openSwaps = new Set();
   let today = '';
   let mealFilter = 'all';
@@ -44,10 +44,17 @@
   }
 
   function bucket() {
-    if (!store.weeks[weekId]) store.weeks[weekId] = { checked: {}, added: [], occ: [] };
+    if (!store.weeks[weekId]) store.weeks[weekId] = { checked: {}, added: [], occ: [], picks: {} };
     if (!store.weeks[weekId].occ) store.weeks[weekId].occ = [];
+    if (!store.weeks[weekId].picks) store.weeks[weekId].picks = {};
     return store.weeks[weekId];
   }
+
+  function weekPicks() {
+    return { schema: ST.PICKS_SCHEMA, schemaVersion: 1, picks: bucket().picks };
+  }
+
+  function priceDay() { return ST.shoppingDate(planWeek, today); }
 
   function load() {
     const raw = localStorage.getItem(S.STORAGE_KEY);
@@ -59,11 +66,23 @@
     }
     if (!store.prefs) store.prefs = { hideChecked: false };
     if (store.prefs.sortBy !== 'department') store.prefs.sortBy = 'location';
-    picks = ST.readPicks(localStorage.getItem(ST.PICKS_KEY));
   }
 
   function save() { localStorage.setItem(S.STORAGE_KEY, JSON.stringify(store)); }
-  function savePicks() { localStorage.setItem(ST.PICKS_KEY, JSON.stringify(picks)); }
+
+  // Picks used to live in one list for every week. Keep them for the week that is open now, then drop that list.
+  function takeOverOldPicks() {
+    let raw = null;
+    try { raw = localStorage.getItem(ST.PICKS_KEY); } catch (e) { return; }
+    if (raw == null) return;
+    const b = bucket();
+    const adopted = ST.adoptLegacyPicks(b.picks, ST.readPicks(raw));
+    if (JSON.stringify(adopted) !== JSON.stringify(b.picks)) {
+      b.picks = adopted;
+      save();
+    }
+    try { localStorage.removeItem(ST.PICKS_KEY); } catch (e) { /* this browser can keep the old key */ }
+  }
 
   function manualItem(a) {
     return { checkKey: 'm|' + a.id, key: 'm|' + a.id, name: a.label, qty: '', for: ['Added by hand'], note: '', manual: true, manualId: a.id, sectionId: a.section, kind: 'manual' };
@@ -96,7 +115,7 @@
         if (!o || !entry || planned.has(key)) return;
         rows.push({ key: key, name: o.name, qty: '', note: entry.note || '', for: ['Occasionally' + (o.who ? ' · ' + o.who : '')], checkKey: 'occ|' + key, sectionId: entry.dept || 'pantry', kind: 'occ' });
       });
-      rows.forEach(function (r) { r.info = ST.describe(storesDoc, picks, today, r.key, r.sectionId); });
+      rows.forEach(function (r) { r.info = ST.describe(storesDoc, weekPicks(), today, r.key, r.sectionId, priceDay()); });
     }
     b.added.forEach(function (a) { rows.push(manualItem(a)); });
     return rows;
@@ -183,12 +202,21 @@
       (o.url ? '<a class="o-link" href="' + K.esc(o.url) + '" target="_blank" rel="noopener noreferrer" aria-label="Open ' + K.esc(o.name) + ' in a new tab">Open</a>' : '') + '</label>';
   }
 
+  function swapFoot(key, info) {
+    const stayed = 'A store you pick stays for this week on this device. Next week the list goes back to the cheapest store for this brand.';
+    if (info.overridden) {
+      return stayed + ' <button type="button" class="btn-quiet" data-act="pick-reset" data-key="' + K.esc(key) + '">Clear this week\'s pick</button>';
+    }
+    if (info.byPrice) return 'Showing the cheapest store for this brand. ' + stayed;
+    return 'A store you pick stays for this week on this device. The family default comes from the kitchen repo.';
+  }
+
   function swapHtml(key, label, info) {
     if (!info || !info.entry || info.optionCount < 2) return '';
     const names = info.carrying.map(function (s) { return storeName(s).split(' ')[0]; }).join(' · ');
     return '<details class="swap" data-key="' + K.esc(key) + '"' + (openSwaps.has(key) ? ' open' : '') + '><summary><span class="swap-label">Swap</span><span class="swap-count">' + info.optionCount + (info.optionCount === 1 ? ' option' : ' options') + '</span>' + (names ? '<span class="swap-stores">' + K.esc(names) + '</span>' : '') + '</summary>' +
       '<div class="opts" role="radiogroup" aria-label="Options for ' + K.esc(label) + '">' + info.entry.options.map(function (o) { return optionHtml(key, o, info); }).join('') +
-      '<p class="swap-foot">Your pick is remembered on this device. ' + (info.overridden ? '<button type="button" class="btn-quiet" data-act="pick-reset" data-key="' + K.esc(key) + '">Back to the family default</button>' : 'The family default comes from the kitchen repo.') + '</p></div></details>';
+      '<p class="swap-foot">' + swapFoot(key, info) + '</p></div></details>';
   }
 
   function itemHtml(item, b) {
@@ -246,7 +274,7 @@
 
   function cardHtml(o, b, onList) {
     const entry = ST.entryOf(storesDoc, o.key);
-    const info = ST.describe(storesDoc, picks, today, o.key, entry.dept || 'pantry');
+    const info = ST.describe(storesDoc, weekPicks(), today, o.key, entry.dept || 'pantry', priceDay());
     const mine = b.occ.indexOf(o.key) !== -1;
     const state = mine ? '<span class="c-state">On this week\'s list</span>' : onList.has(o.key) ? '<span class="c-state">Already on this week\'s list</span>'
       : '<button type="button" class="btn-ghost add-btn" data-act="occ-add" data-key="' + K.esc(o.key) + '" aria-label="Add ' + K.esc(o.name) + ' to this week">Add</button>';
@@ -380,7 +408,7 @@
       extras +
       '<form class="add no-print" id="addForm"><label for="newItem" class="add-label">Add an item</label><div class="add-row"><input id="newItem" type="text" maxlength="120" autocomplete="off" placeholder="Paper towels, coffee…" enterkeyhint="done"><label class="sr" for="newSection">Store section</label><select id="newSection">' + sectionOptions() + '</select><button type="submit" class="btn">Add</button></div></form>' +
       '<div class="reset-row no-print"><button type="button" class="btn-danger" data-act="clear"' + (c.done ? '' : ' disabled') + '>Clear checked</button><span class="meta">Unchecks everything for this week. Added items stay.</span></div>' +
-      '<details class="banner device-note no-print"><summary>Checks and picks stay on this device</summary><p>Your checks, added items and swap picks are saved in this browser. They do not sync to another phone. Use Copy list or Share to send the list to someone else. The family default for each item is set in the kitchen repo.</p></details>';
+      '<details class="banner device-note no-print"><summary>Checks and picks stay on this device</summary><p>Your checks, added items, and store picks are saved in this browser for the week you have open. A store pick does not carry into the next week. They do not sync to another phone. Use Copy or Share to send the list to someone else.</p></details>';
     restoreFocus(focus);
   }
 
@@ -475,9 +503,9 @@
       }
     }
     if (act === 'pick-reset') {
-      delete picks.picks[btn.dataset.key];
-      savePicks(); render();
-      announce('Back to the family default.');
+      delete bucket().picks[btn.dataset.key];
+      save(); render();
+      announce('Cleared this week\'s store pick.');
     }
     if (act === 'hide') {
       store.prefs.hideChecked = !store.prefs.hideChecked;
@@ -513,12 +541,10 @@
     }
     if (input.type === 'radio' && input.dataset.key && storesDoc) {
       const entry = ST.entryOf(storesDoc, input.dataset.key);
-      const def = ST.defaultOption(entry);
-      if (def && def.id === input.value) delete picks.picks[input.dataset.key];
-      else picks.picks[input.dataset.key] = input.value;
-      savePicks(); render();
-      const chosen = ST.chosenOption(entry, picks, input.dataset.key);
-      announce(chosen ? 'Swapped to ' + chosen.name + '.' : 'Swapped.');
+      bucket().picks[input.dataset.key] = input.value;
+      save(); render();
+      const chosen = ST.chosenOption(entry, weekPicks(), input.dataset.key, priceDay(), storesDoc);
+      announce(chosen ? 'Swapped to ' + chosen.name + ' for this week.' : 'Swapped.');
       return;
     }
     if (input.type !== 'checkbox' || !input.dataset.key) return;
@@ -573,6 +599,8 @@
     load();
     weekId = pickWeek();
     const week = (weeksDoc.weeks || []).find(function (w) { return w.id === weekId; });
+    planWeek = week || null;
+    takeOverOldPicks();
     if (!week) {
       $('app').innerHTML = '<section class="shop-head"><h1>Shopping list</h1><p class="lede">No week is published yet, so there is nothing to shop for. The list fills in from the meal plan.</p></section>';
       return;

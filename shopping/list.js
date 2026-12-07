@@ -289,7 +289,12 @@
         return a && typeof a.id === 'string' && typeof a.label === 'string' && a.label.trim();
       }).map(function (a) { return { id: a.id.slice(0, 40), label: a.label.slice(0, 120), section: String(a.section || 'pantry') }; });
       const occ = (Array.isArray(w.occ) ? w.occ : []).filter(function (k, i, all) { return typeof k === 'string' && k.length < 80 && all.indexOf(k) === i; });
-      data.weeks[id] = { checked: checked, added: added, occ: occ };
+      const picks = {};
+      Object.keys(w.picks || {}).forEach(function (k) {
+        const v = w.picks[k];
+        if (typeof v === 'string' && k.length < 80 && v.length < 120) picks[k] = v;
+      });
+      data.weeks[id] = { checked: checked, added: added, occ: occ, picks: picks };
     });
     return data;
   }
