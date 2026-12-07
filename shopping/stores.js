@@ -435,6 +435,153 @@
     };
   }
 
+  // The store on the row is the week's choice: a manual pick when there is one, otherwise the cheapest same-brand default.
+  function assignedStore(row) {
+    const option = row && row.info && row.info.option;
+    return option && option.store || null;
+  }
+  function mixedValue(token) {
+    const s = String(token || '').trim();
+    let m = /^(\d+)\s+(\d+)\s*\/\s*(\d+)$/.exec(s);
+    if (m && Number(m[3])) return Number(m[1]) + Number(m[2]) / Number(m[3]);
+    m = /^(\d+)\s*\/\s*(\d+)$/.exec(s);
+    if (m && Number(m[2])) return Number(m[1]) / Number(m[2]);
+    const n = Number(s);
+    return n > 0 ? n : null;
+  }
+  function unitCode(word) {
+    const u = String(word || '').toLowerCase().replace(/\./g, '');
+    if (u === 'fl oz' || u === 'floz') return 'floz';
+    if (u === 'oz' || u === 'ounce' || u === 'ounces') return 'oz';
+    if (u === 'lb' || u === 'lbs' || u === 'pound' || u === 'pounds') return 'lb';
+    if (u === 'pt' || u === 'pint' || u === 'pints') return 'pt';
+    if (u === 'g' || u === 'gram' || u === 'grams') return 'g';
+    if (u === 'ml') return 'ml';
+    if (u === 'ct' || u === 'count' || u === 'counts') return 'ct';
+    if (u === 'roll' || u === 'rolls') return 'roll';
+    if (u === 'dozen' || u === 'dozens') return 'dozen';
+    if (/^(bags?|boxes?|packs?|packets?|jars?|tubs?|bottles?|cartons?|bunches?|three-packs?)$/.test(u)) return 'pack';
+    return '';
+  }
+  // Pull amounts out of a list quantity such as "1 1/2 lb" or "2 bags (about 14 oz each)".
+  // A range keeps the low number. Cups, cloves, and "qty: confirm" do not invent a package count.
+  function parsePurchase(text) {
+    const pieces = [];
+    let packs = 0;
+    let raw = String(text || '').toLowerCase().replace(/about/g, ' ').replace(/(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)/g, '$1');
+    raw = raw.replace(/\s+/g, ' ').trim();
+    if (!raw || raw === 'qty: confirm') return { pieces: pieces, packs: 0 };
+    const re = /(\d+\s+\d+\s*\/\s*\d+|\d+\s*\/\s*\d+|\d+(?:\.\d+)?)\s*(fl\.?\s*oz|ounces?|oz|lbs?|pounds?|pints?|pt|ct|counts?|dozens?|grams?|g|ml|rolls?|bags?|boxes?|packs?|packets?|jars?|tubs?|bottles?|cartons?|bunches?|three-packs?)/g;
+    let match;
+    const hits = [];
+    while ((match = re.exec(raw))) hits.push({ value: mixedValue(match[1]), unit: unitCode(match[2].replace(/\s+/g, ' ')), index: match.index, length: match[0].length });
+    let eachPiece = null;
+    hits.forEach(function (hit) {
+      if (!(hit.value > 0)) return;
+      const after = raw.slice(hit.index + hit.length, hit.index + hit.length + 8);
+      const each = /^\s*each\b/.test(after);
+      if (hit.unit === 'pack') { packs += hit.value; return; }
+      if (hit.unit === 'dozen') { pieces.push({ basis: 'count', qty: hit.value * 12, each: each }); return; }
+      if (!hit.unit) return;
+      const measured = toBasis(hit.unit, hit.value, false);
+      if (measured) pieces.push({ basis: measured.basis, qty: measured.qty, each: each });
+    });
+    if (packs > 0) {
+      pieces.forEach(function (piece) {
+        if (piece.each) piece.qty *= packs;
+      });
+      if (pieces.some(function (piece) { return piece.each; })) packs = 0;
+    }
+    if (!pieces.length && !packs) {
+      const lead = /^(\d+\s+\d+\s*\/\s*\d+|\d+\s*\/\s*\d+|\d+(?:\.\d+)?)\s*$/.exec(raw);
+      if (lead) packs = mixedValue(lead[1]) || 0;
+    }
+    return { pieces: pieces, packs: packs };
+  }
+  function packagePay(option, asOf, doc) {
+    if (!option) return null;
+    if (asOf && doc) return currentPay(option, asOf, doc);
+    return typeof option.price === 'number' && option.price > 0 ? option.price : null;
+  }
+  // One line's guesstimate: the deal price of the chosen package, times the list quantity when the units match.
+  function lineEstimate(row, asOf, doc) {
+    const option = row && row.info && row.info.option;
+    const pay = packagePay(option, asOf, doc);
+    if (pay == null) return null;
+    const pack = measureOf(option.size);
+    const parsed = parsePurchase(row && row.qty);
+    if (pack && pack.qty > 0 && parsed.pieces.length) {
+      let qty = 0;
+      parsed.pieces.forEach(function (piece) { if (piece.basis === pack.basis) qty += piece.qty; });
+      if (qty > 0) return pay / pack.qty * qty;
+    }
+    if (parsed.packs > 0) return pay * parsed.packs;
+    return pay;
+  }
+  function emptyTally(id) {
+    return { id: id, count: 0, open: 0, amount: 0, left: 0, priced: 0, missing: 0, missingOpen: 0 };
+  }
+  function roundMoney(n) { return Math.round(n * 100) / 100; }
+  function addLine(tally, row, asOf, doc, checked) {
+    const done = !!(checked && row && row.checkKey && checked[row.checkKey]);
+    tally.count += 1;
+    if (!done) tally.open += 1;
+    const cost = lineEstimate(row, asOf, doc);
+    if (cost == null) {
+      tally.missing += 1;
+      if (!done) tally.missingOpen += 1;
+    } else {
+      tally.amount += cost;
+      tally.priced += 1;
+      if (!done) tally.left += cost;
+    }
+  }
+  function finishTally(tally) {
+    tally.amount = roundMoney(tally.amount);
+    tally.left = roundMoney(tally.left);
+    return tally;
+  }
+  function rowsCost(rows, asOf, doc, checked) {
+    if (asOf && typeof asOf === 'object') {
+      const opt = asOf;
+      asOf = opt.asOf;
+      doc = opt.doc;
+      checked = opt.checked;
+    }
+    const tally = emptyTally('all');
+    (rows || []).forEach(function (row) { addLine(tally, row, asOf, doc, checked); });
+    return finishTally(tally);
+  }
+  function storeTallies(rows, storeOrder, asOf, doc, checked) {
+    if (asOf && typeof asOf === 'object') {
+      const opt = asOf;
+      asOf = opt.asOf;
+      doc = opt.doc;
+      checked = opt.checked;
+    }
+    const by = {};
+    (rows || []).forEach(function (row) {
+      const id = assignedStore(row);
+      if (!id) return;
+      if (!by[id]) by[id] = emptyTally(id);
+      addLine(by[id], row, asOf, doc, checked);
+    });
+    const order = Array.isArray(storeOrder) ? storeOrder.slice() : [];
+    Object.keys(by).forEach(function (id) { if (order.indexOf(id) === -1) order.push(id); });
+    return order.filter(function (id) { return by[id] && by[id].count; }).map(function (id) {
+      const tally = by[id];
+      return finishTally(tally);
+    });
+  }
+  function chosenStoreFilter(saved, tallies) {
+    if (saved && saved !== 'all' && (tallies || []).some(function (t) { return t.id === saved; })) return saved;
+    return 'all';
+  }
+  function rowsForStore(rows, storeId) {
+    if (!storeId || storeId === 'all') return rows || [];
+    return (rows || []).filter(function (row) { return assignedStore(row) === storeId; });
+  }
+
   // Groups rows by where they are in the trip. Rows keep their incoming order inside a group, sorted by category then name.
   function groupByLocation(doc, rows) {
     const groups = new Map();
@@ -503,6 +650,7 @@
     dealState: dealState, dealLabel: dealLabel, liveDeal: liveDeal, dealsFor: dealsFor, shortDate: shortDate, money: money,
     storeAsOf: storeAsOf, nextRefreshDate: nextRefreshDate, offersOf: offersOf, liveOffers: liveOffers,
     locate: locate, whereText: whereText, describe: describe, groupByLocation: groupByLocation, storesCarrying: storesCarrying,
+    assignedStore: assignedStore, storeTallies: storeTallies, chosenStoreFilter: chosenStoreFilter, rowsForStore: rowsForStore, lineEstimate: lineEstimate, rowsCost: rowsCost,
     occasionallyEntries: occasionallyEntries, interestingFor: interestingFor, plainText: plainText
   };
 });
