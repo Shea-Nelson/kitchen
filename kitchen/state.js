@@ -5,6 +5,11 @@
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
   root.KitchenState = api;
+  const doc = root.document;
+  if (doc) {
+    const current = doc.querySelector('.nav a[aria-current="page"]');
+    if (current && current.scrollIntoView) current.scrollIntoView({ inline: 'nearest', block: 'nearest' });
+  }
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   'use strict';
 

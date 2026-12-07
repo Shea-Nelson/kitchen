@@ -255,6 +255,26 @@ A store someone picks in the dropdown is saved on this device for that meal-plan
 
 Refreshing: each weekly routine updates only its store. Set that store's `asOf` to the refresh day, update its option `deal`s and `interesting` offers from the store site, and drop deals that are gone. Leave the other stores alone. Then run `node --test tests/*.test.js`. Dated deals stop showing after `to`. Undated deals stop showing at that store's next refresh after the last `asOf`, even if the routine did not run.
 
+## Price Watcher
+
+`/prices/` is the Price Watcher tab. It reads `shopping/data/prices.json` (schema `kitchen.prices`, version 1) and the cookbook. It does not change the shopping list.
+
+The file is one snapshot per pricing date. Each point is `{ date, price, pay?, was?, deal?, estimated?, estimatedFrom? }`. `price` is the shelf price on that store that day. `pay` is what one package costs when a BOGO or "N for $X" is live that day; a rollback or sale is already in `price`. A `was` amount is the tag's old price, not an earlier snapshot, and it is never given its own date. `estimated: true` with `estimatedFrom` means this store had no price and the number was copied from another store. Those points stay in the file and stay flagged. Trends, movers, and dinner totals skip them.
+
+Git history of `stores.json` is all December 7, 2026, and no shelf price changed between those commits, so the seed is a single snapshot for `stores.json`'s `asOf`. Do not invent a second date.
+
+An item's chart uses the shelf price of the family's default option at that store, or the first option there. A category index is the average of each item's price divided by its first logged price at that store, times 100. With one date every index is 100. The dollar average next to it mixes package sizes and is labeled that way. Movers compare shelf prices on the last two snapshot dates.
+
+Dinner cost uses shop and pantry ingredients. On-hand ingredients and kids' starch are left out. For each snapshot date, each ingredient takes the cheapest store that has a real (not estimated) price that day. The recipe amount is scaled to the package when both sides share a unit (weight, volume, or count). A tablespoon or cup scales only against a fluid-ounce package. When they do not share a unit, the line uses one package and says so. The low end of a range is used. Servings come from the recipe. A shop or pantry ingredient with no price is listed as missing and the dinner is partial. The missing amount is never filled in. Each store's own total is shown beside the cheapest total and is partial when that store is missing an ingredient. What moved the cost is the ingredient-by-ingredient change between the last two snapshots.
+
+### Add a weekly snapshot
+
+1. Update `shopping/data/stores.json` for the store you checked. Set that store's `asOf`, and set the file's `asOf` to the snapshot date when this run is the day's snapshot. Prices, deals, and new options go in the same file as usual.
+2. If a price was copied from another store because this store had none, set `estimated: true` and `estimatedFrom` to that store's id (`publix`, `walmart`, or `target`). Leave both off a real shelf price. Do not invent a number, and do not turn a `was` amount into an older snapshot.
+3. From the repo root run `node shopping/append-prices.js`. It reads `stores.json` and `shopping/data/prices.json`. For the date in `stores.json`'s `asOf` it replaces that date's point on each option that has a price above zero. The same date is one snapshot: running it again the same day overwrites that day. A new date appends a point. An option with no price is skipped. An estimated option is stored with the flag.
+4. Commit `shopping/data/stores.json` and `shopping/data/prices.json` together.
+5. Run `node --test tests/*.test.js`.
+
 ## Food and exercise tracker
 
 `/tracker/` is the door in the kitchen app, next to Plan, Recipes, and Shopping. Shea’s page is `/tracker/shea/`. Nicole’s page is `/tracker/nicole/`. Each page shows that person’s day, week, and month, estimated calories and macros, a ketosis estimate, exercise, and meal photos. The same period is listed on two separate lines so the pages can be compared. Those lines are not added together, and the charts stay on each person’s own page.
