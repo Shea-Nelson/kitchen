@@ -2442,7 +2442,7 @@
       ]
     },
     "2026-12-06": {
-      "note": "Locked Mon Dec 7 with the review picks: Monday is garlic butter pork chops instead of chicken fajitas, Thursday is a leftovers night, and the broccoli ham bake moves to Friday. Garlic Parmesan chicken is dropped. Minced garlic is off the list at the reviewer's request; use the garlic you have. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "note": "Locked Mon Dec 7 with the review picks: Monday is garlic butter pork chops instead of chicken fajitas, Thursday is a leftovers night, and the broccoli ham bake moves to Friday. Garlic Parmesan chicken is dropped. Minced garlic is off the list at the reviewer's request; use the garlic you have. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart. Second review send (Mon Dec 7, 8:49 AM): the reviewer also left off diced ham, breakfast sausage, pepperoni, shredded mozzarella, pepperoncini, onion powder, dry mustard, ranch, Caesar dressing, dill pickles and chopped walnuts; use what you have.",
       "dinnerShort": {
         "2026-12-06": "pot roast",
         "2026-12-07": "pork chops",
@@ -2627,16 +2627,6 @@
           ]
         },
         {
-          "key": "ham",
-          "name": "Diced cooked ham",
-          "section": "meat",
-          "qty": "12 oz",
-          "note": "Fri ham bake.",
-          "for": [
-            "2026-12-11"
-          ]
-        },
-        {
           "key": "deli-ham",
           "name": "Sliced ham (Wright uncured, as before)",
           "section": "meat",
@@ -2656,26 +2646,6 @@
           "for": [
             "2026-12-06 breakfast",
             "2026-12-12 breakfast"
-          ]
-        },
-        {
-          "key": "breakfast-sausage",
-          "name": "Breakfast sausage",
-          "section": "meat",
-          "qty": "1 roll (16 oz)",
-          "note": "Wed egg bake.",
-          "for": [
-            "2026-12-09 breakfast"
-          ]
-        },
-        {
-          "key": "pepperoni",
-          "name": "Pepperoni",
-          "section": "meat",
-          "qty": "1 pack (3.5 oz)",
-          "note": "Wed.",
-          "for": [
-            "2026-12-09"
           ]
         },
         {
@@ -2702,16 +2672,6 @@
             "2026-12-09 breakfast",
             "2026-12-11",
             "lunches"
-          ]
-        },
-        {
-          "key": "mozzarella",
-          "name": "Shredded mozzarella",
-          "section": "dairy",
-          "qty": "16 oz bag",
-          "note": "Wed pizza bowls (3 cups).",
-          "for": [
-            "2026-12-09"
           ]
         },
         {
@@ -2793,16 +2753,6 @@
           ]
         },
         {
-          "key": "pepperoncini",
-          "name": "Pepperoncini",
-          "section": "pantry",
-          "qty": "10 peppers plus 1/4 cup brine",
-          "note": "Sun pot roast.",
-          "for": [
-            "2026-12-06"
-          ]
-        },
-        {
           "key": "ranch-seasoning",
           "name": "Dry ranch seasoning",
           "section": "pantry",
@@ -2860,63 +2810,6 @@
           "note": "Wed uses 1 1/2 cups.",
           "for": [
             "2026-12-09"
-          ]
-        },
-        {
-          "key": "caesar-dressing",
-          "name": "Caesar dressing",
-          "section": "pantry",
-          "qty": "about 1/2 cup",
-          "note": "Check first and check the label for sugar. Mon Caesar salad.",
-          "for": [
-            "2026-12-07"
-          ]
-        },
-        {
-          "key": "onion-powder",
-          "name": "Onion powder",
-          "section": "pantry",
-          "qty": "1 tsp",
-          "note": "Check first. Fri ham bake.",
-          "for": [
-            "2026-12-11"
-          ]
-        },
-        {
-          "key": "dry-mustard",
-          "name": "Dry mustard",
-          "section": "pantry",
-          "qty": "1/2 tsp",
-          "note": "Check first. Fri ham bake.",
-          "for": [
-            "2026-12-11"
-          ]
-        },
-        {
-          "key": "ranch",
-          "name": "Ranch dressing",
-          "section": "pantry",
-          "note": "Check first. Sun lunch.",
-          "for": [
-            "2026-12-06 lunch"
-          ]
-        },
-        {
-          "key": "pickles",
-          "name": "Dill pickles",
-          "section": "pantry",
-          "note": "Check first. Backup lunches.",
-          "for": [
-            "backup lunches"
-          ]
-        },
-        {
-          "key": "walnuts",
-          "name": "Chopped walnuts",
-          "section": "pantry",
-          "note": "Check first. Mon yogurt.",
-          "for": [
-            "2026-12-07 breakfast"
           ]
         },
         {
@@ -3097,6 +2990,50 @@
         },
         {
           "key": "salsa",
+          "hide": true
+        },
+        {
+          "key": "ham",
+          "hide": true
+        },
+        {
+          "key": "breakfast-sausage",
+          "hide": true
+        },
+        {
+          "key": "pepperoni",
+          "hide": true
+        },
+        {
+          "key": "mozzarella",
+          "hide": true
+        },
+        {
+          "key": "pepperoncini",
+          "hide": true
+        },
+        {
+          "key": "onion-powder",
+          "hide": true
+        },
+        {
+          "key": "dry-mustard",
+          "hide": true
+        },
+        {
+          "key": "ranch",
+          "hide": true
+        },
+        {
+          "key": "caesar-dressing",
+          "hide": true
+        },
+        {
+          "key": "pickles",
+          "hide": true
+        },
+        {
+          "key": "walnuts",
           "hide": true
         }
       ]
