@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4f2ee">
+<meta name="description" content="Price Watcher for the family kitchen. Store prices over time, category trends, and what each dinner costs.">
+<title>Price Watcher · Family kitchen</title>
+<link rel="stylesheet" href="../kitchen/hearth.css">
+<link rel="stylesheet" href="watch.css">
+<link rel="icon" href="../shopping/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="/kitchen/icons/apple-touch-icon.png">
+<link rel="manifest" href="/kitchen/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Kitchen">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<script src="prices.js" defer></script>
+<script src="watch.js" defer></script>
+</head>
+<body class="page-prices">
+<a class="skip" href="#app">Skip to prices</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="./"><small>Family kitchen</small><strong>Prices</strong></a>
+    <nav class="nav" aria-label="Kitchen">
+      <ul>
+        <li><a href="../planner/">Plan</a></li>
+        <li><a href="../recipes/">Recipes</a></li>
+        <li><a href="../shopping/">Shopping</a></li>
+        <li><a href="./" aria-current="page">Price Watcher</a></li>
+        <li><a href="../tracker/">Tracker</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="app" tabindex="-1">
+  <p>Loading prices…</p>
+</main>
+</body>
+</html>
