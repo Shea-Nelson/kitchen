@@ -159,7 +159,10 @@
     "italian-sausage-links": "meat",
     "hoagie-rolls": "kids",
     "slider-buns": "kids",
-    "tortilla-chips": "kids"
+    "tortilla-chips": "kids",
+    "salmon-fillets": "meat",
+    "asparagus": "produce",
+    "sun-dried-tomatoes": "pantry"
   },
   "regulars": [
     {
@@ -3094,6 +3097,697 @@
         },
         {
           "key": "salsa",
+          "hide": true
+        }
+      ]
+    },
+    "2026-12-13": {
+      "note": "Proposed plan for review, not locked. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "dinnerShort": {
+        "2026-12-13": "taco bowls",
+        "2026-12-14": "lemon garlic chicken",
+        "2026-12-15": "turkey burgers",
+        "2026-12-16": "pizza night",
+        "2026-12-17": "salmon",
+        "2026-12-18": "bacon ranch chicken",
+        "2026-12-19": "Tuscan chicken"
+      },
+      "items": [
+        {
+          "key": "romaine",
+          "name": "Romaine hearts",
+          "section": "produce",
+          "qty": "2 three-packs",
+          "note": "1 Sun after-church chef salads, 1 (about 2 heads) Sun taco bowls.",
+          "for": [
+            "2026-12-13 lunch",
+            "2026-12-13"
+          ]
+        },
+        {
+          "key": "cucumbers",
+          "name": "Cucumbers",
+          "section": "produce",
+          "qty": "2",
+          "note": "Sun lunch.",
+          "for": [
+            "2026-12-13 lunch"
+          ]
+        },
+        {
+          "key": "avocados",
+          "name": "Avocados",
+          "section": "produce",
+          "qty": "2",
+          "note": "Sun taco bowls.",
+          "for": [
+            "2026-12-13"
+          ]
+        },
+        {
+          "key": "cilantro",
+          "name": "Cilantro",
+          "section": "produce",
+          "qty": "1 bunch",
+          "note": "Sun taco bowls (1/4 cup).",
+          "for": [
+            "2026-12-13"
+          ]
+        },
+        {
+          "key": "limes",
+          "name": "Limes",
+          "section": "produce",
+          "qty": "2",
+          "note": "Sun taco bowls, plus wedges.",
+          "for": [
+            "2026-12-13"
+          ]
+        },
+        {
+          "key": "lemons",
+          "name": "Lemons",
+          "section": "produce",
+          "qty": "3",
+          "note": "2 Mon chicken, 1 Thu salmon.",
+          "for": [
+            "2026-12-14",
+            "2026-12-17"
+          ]
+        },
+        {
+          "key": "broccoli",
+          "name": "Broccoli",
+          "section": "produce",
+          "qty": "about 2 1/4 lb",
+          "note": "Mon chicken, sized for about 6.",
+          "for": [
+            "2026-12-14"
+          ]
+        },
+        {
+          "key": "lettuce-heads",
+          "name": "Butter or iceberg lettuce",
+          "section": "produce",
+          "qty": "2 heads",
+          "note": "Tue turkey burgers.",
+          "for": [
+            "2026-12-15"
+          ]
+        },
+        {
+          "key": "tomatoes",
+          "name": "Tomatoes",
+          "section": "produce",
+          "qty": "2",
+          "note": "Tue turkey burgers.",
+          "for": [
+            "2026-12-15"
+          ]
+        },
+        {
+          "key": "red-onion",
+          "name": "Red onion",
+          "section": "produce",
+          "qty": "1",
+          "note": "Tue turkey burgers.",
+          "for": [
+            "2026-12-15"
+          ]
+        },
+        {
+          "key": "asparagus",
+          "name": "Asparagus",
+          "section": "produce",
+          "qty": "1 1/2 lb",
+          "note": "Thu salmon.",
+          "for": [
+            "2026-12-17"
+          ]
+        },
+        {
+          "key": "parsley",
+          "name": "Fresh parsley",
+          "section": "produce",
+          "qty": "1 small bunch",
+          "note": "Check first. Thu salmon (1 1/2 tbsp, or use dried).",
+          "for": [
+            "2026-12-17"
+          ]
+        },
+        {
+          "key": "green-onions",
+          "name": "Green onions",
+          "section": "produce",
+          "qty": "1 bunch",
+          "note": "Fri chicken bake (2).",
+          "for": [
+            "2026-12-18"
+          ]
+        },
+        {
+          "key": "salad-greens",
+          "name": "Salad greens",
+          "section": "produce",
+          "qty": "1 bag",
+          "note": "Fri side salad.",
+          "for": [
+            "2026-12-18"
+          ]
+        },
+        {
+          "key": "baby-spinach",
+          "name": "Baby spinach",
+          "section": "produce",
+          "qty": "5 oz",
+          "note": "Sat Tuscan chicken.",
+          "for": [
+            "2026-12-19"
+          ]
+        },
+        {
+          "key": "berries",
+          "name": "Strawberries",
+          "section": "produce",
+          "qty": "2 lb",
+          "note": "Sun, Mon, and Sat breakfasts.",
+          "for": [
+            "2026-12-13 breakfast",
+            "2026-12-14 breakfast",
+            "2026-12-19 breakfast"
+          ]
+        },
+        {
+          "key": "chuck-roast",
+          "name": "Boneless beef chuck roast (grass-fed if available)",
+          "section": "meat",
+          "qty": "3 1/2 lb",
+          "note": "Sun taco bowls.",
+          "for": [
+            "2026-12-13"
+          ]
+        },
+        {
+          "key": "chicken-thighs",
+          "name": "Bone-in, skin-on chicken thighs",
+          "section": "meat",
+          "qty": "about 3 3/4 lb (9 to 11 thighs)",
+          "note": "Mon, sized for about 6.",
+          "for": [
+            "2026-12-14"
+          ]
+        },
+        {
+          "key": "ground-turkey",
+          "name": "Ground turkey (93% lean)",
+          "section": "meat",
+          "qty": "3 lb",
+          "note": "Tue lettuce wraps.",
+          "for": [
+            "2026-12-15"
+          ]
+        },
+        {
+          "key": "ground-beef",
+          "name": "Ground beef 80/20 (grass-fed if available)",
+          "section": "meat",
+          "qty": "1 1/2 lb",
+          "note": "Wed pizza bowls.",
+          "for": [
+            "2026-12-16"
+          ]
+        },
+        {
+          "key": "salmon-fillets",
+          "name": "Salmon fillets",
+          "section": "meat",
+          "qty": "6 (about 2 1/2 to 3 lb, wild-caught if available)",
+          "note": "Thu.",
+          "for": [
+            "2026-12-17"
+          ]
+        },
+        {
+          "key": "chicken-breasts",
+          "name": "Boneless skinless chicken breasts",
+          "section": "meat",
+          "qty": "6 1/2 lb",
+          "note": "3 1/2 lb Fri bake, 3 lb Sat Tuscan chicken.",
+          "for": [
+            "2026-12-18",
+            "2026-12-19"
+          ]
+        },
+        {
+          "key": "bacon",
+          "name": "Bacon",
+          "section": "meat",
+          "qty": "3 1/2 lb",
+          "note": "1 1/2 lb Sun breakfast, 8 oz Fri bake, 1 1/2 lb Sat breakfast.",
+          "for": [
+            "2026-12-13 breakfast",
+            "2026-12-18",
+            "2026-12-19 breakfast"
+          ]
+        },
+        {
+          "key": "breakfast-sausage",
+          "name": "Breakfast sausage",
+          "section": "meat",
+          "qty": "1 roll (16 oz)",
+          "note": "Wed egg bake.",
+          "for": [
+            "2026-12-16 breakfast"
+          ]
+        },
+        {
+          "key": "pepperoni",
+          "name": "Pepperoni",
+          "section": "meat",
+          "qty": "1 pack (3.5 oz)",
+          "note": "Wed.",
+          "for": [
+            "2026-12-16"
+          ]
+        },
+        {
+          "key": "deli-ham",
+          "name": "Sliced ham (Wright uncured, as before)",
+          "section": "meat",
+          "qty": "1 1/4 lb",
+          "note": "Sun chef salads and backup lunches.",
+          "for": [
+            "2026-12-13 lunch",
+            "backup lunches"
+          ]
+        },
+        {
+          "key": "eggs",
+          "name": "Eggs",
+          "section": "dairy",
+          "qty": "5 dozen",
+          "note": "12 Sun breakfast, 6 hard-boiled Sun lunch, 18 Wed egg bake, 12 Sat breakfast, plus weekday eggs. Count what's left first.",
+          "for": [
+            "2026-12-13 breakfast",
+            "2026-12-13 lunch",
+            "2026-12-16 breakfast",
+            "2026-12-19 breakfast",
+            "weekday eggs"
+          ]
+        },
+        {
+          "key": "mild-cheddar",
+          "name": "Shredded mild cheddar cheese",
+          "section": "dairy",
+          "qty": "5 cups",
+          "note": "1 1/2 cups Sun taco bowls, 2 cups Wed egg bake, 1 1/2 cups Fri bake, plus lunches. Mild, not sharp.",
+          "for": [
+            "2026-12-13",
+            "2026-12-16 breakfast",
+            "2026-12-18",
+            "lunches"
+          ]
+        },
+        {
+          "key": "cheddar-slices",
+          "name": "Mild cheddar slices",
+          "section": "dairy",
+          "qty": "12",
+          "note": "Tue turkey burgers. Mild, not sharp.",
+          "for": [
+            "2026-12-15"
+          ]
+        },
+        {
+          "key": "mozzarella",
+          "name": "Shredded mozzarella",
+          "section": "dairy",
+          "qty": "16 oz bag",
+          "note": "Wed pizza bowls (3 cups).",
+          "for": [
+            "2026-12-16"
+          ]
+        },
+        {
+          "key": "heavy-cream",
+          "name": "Heavy cream",
+          "section": "dairy",
+          "qty": "1 pint",
+          "note": "1/2 cup Wed egg bake, 3/4 cup Sat Tuscan chicken.",
+          "for": [
+            "2026-12-16 breakfast",
+            "2026-12-19"
+          ]
+        },
+        {
+          "key": "cream-cheese",
+          "name": "Cream cheese",
+          "section": "dairy",
+          "qty": "4 oz",
+          "note": "Fri chicken bake.",
+          "for": [
+            "2026-12-18"
+          ]
+        },
+        {
+          "key": "sour-cream",
+          "name": "Sour cream",
+          "section": "dairy",
+          "qty": "16 oz",
+          "note": "1 cup Sun taco bowls, 1/2 cup Fri bake.",
+          "for": [
+            "2026-12-13",
+            "2026-12-18"
+          ]
+        },
+        {
+          "key": "greek-yogurt",
+          "name": "Cabot 10% milkfat plain Greek yogurt",
+          "section": "dairy",
+          "qty": "1 tub (2 lb)",
+          "note": "Same as the Nov 16 order; confirm.",
+          "for": [
+            "2026-12-14 breakfast",
+            "2026-12-17 breakfast",
+            "2026-12-18 breakfast"
+          ]
+        },
+        {
+          "key": "ratio-yogurt",
+          "name": "Ratio protein yogurt cups, vanilla (kids)",
+          "section": "dairy",
+          "qty": "1 pack (4 cups)",
+          "note": "Same as the Nov 16 order; confirm.",
+          "for": [
+            "2026-12-14 breakfast",
+            "2026-12-18 breakfast"
+          ]
+        },
+        {
+          "key": "ratio-yogurt-strawberry",
+          "name": "Ratio yogurt strawberry",
+          "section": "dairy",
+          "qty": "4 cups",
+          "for": [
+            "kids' breakfasts"
+          ]
+        },
+        {
+          "key": "starbucks-brewed-coffee",
+          "name": "Starbucks unsweetened brewed coffee",
+          "section": "dairy",
+          "note": "Refrigerated",
+          "for": [
+            "2026-12-15 breakfast"
+          ]
+        },
+        {
+          "key": "starbucks-caramel-creamer",
+          "name": "Starbucks zero sugar caramel creamer",
+          "section": "dairy",
+          "qty": "1"
+        },
+        {
+          "key": "salsa",
+          "name": "Salsa, no sugar added",
+          "section": "pantry",
+          "qty": "1 cup",
+          "note": "Check first. Sun taco bowls.",
+          "for": [
+            "2026-12-13"
+          ]
+        },
+        {
+          "key": "beef-broth",
+          "name": "Beef broth",
+          "section": "pantry",
+          "qty": "1/2 cup",
+          "note": "Check the shelf. Sun taco bowls.",
+          "for": [
+            "2026-12-13"
+          ]
+        },
+        {
+          "key": "marinara",
+          "name": "Rao's marinara",
+          "section": "pantry",
+          "qty": "1 jar (24 oz)",
+          "note": "Wed uses 1 1/2 cups.",
+          "for": [
+            "2026-12-16"
+          ]
+        },
+        {
+          "key": "worcestershire",
+          "name": "Worcestershire sauce",
+          "section": "pantry",
+          "qty": "1 tbsp",
+          "note": "Check first. Tue turkey burgers.",
+          "for": [
+            "2026-12-15"
+          ]
+        },
+        {
+          "key": "mustard",
+          "name": "Mustard",
+          "section": "pantry",
+          "note": "Check first. Tue turkey burgers.",
+          "for": [
+            "2026-12-15"
+          ]
+        },
+        {
+          "key": "mayo",
+          "name": "Mayonnaise",
+          "section": "pantry",
+          "note": "Check first. Tue turkey burgers.",
+          "for": [
+            "2026-12-15"
+          ]
+        },
+        {
+          "key": "pickles",
+          "name": "Dill pickles",
+          "section": "pantry",
+          "note": "Check first. Tue burgers and backup lunches.",
+          "for": [
+            "2026-12-15",
+            "backup lunches"
+          ]
+        },
+        {
+          "key": "ranch-seasoning",
+          "name": "Dry ranch seasoning",
+          "section": "pantry",
+          "qty": "1 packet (1 oz)",
+          "note": "Fri chicken bake (2 tbsp).",
+          "for": [
+            "2026-12-18"
+          ]
+        },
+        {
+          "key": "ranch",
+          "name": "Ranch dressing",
+          "section": "pantry",
+          "note": "Check first. Sun lunch and Fri salad.",
+          "for": [
+            "2026-12-13 lunch",
+            "2026-12-18"
+          ]
+        },
+        {
+          "key": "sun-dried-tomatoes",
+          "name": "Oil-packed sun-dried tomatoes",
+          "section": "pantry",
+          "qty": "1/2 cup drained",
+          "note": "Sat Tuscan chicken.",
+          "for": [
+            "2026-12-19"
+          ]
+        },
+        {
+          "key": "chicken-broth",
+          "name": "Chicken broth",
+          "section": "pantry",
+          "qty": "1/2 cup",
+          "note": "Check the shelf. Sat Tuscan chicken.",
+          "for": [
+            "2026-12-19"
+          ]
+        },
+        {
+          "key": "garlic",
+          "name": "Garlic",
+          "section": "produce",
+          "qty": "2 heads",
+          "note": "Check first. Mon, Thu, and Sat use cloves; no minced jar.",
+          "for": [
+            "2026-12-14",
+            "2026-12-17",
+            "2026-12-19"
+          ]
+        },
+        {
+          "key": "butter",
+          "name": "Salted butter",
+          "section": "dairy",
+          "qty": "1 1/2 sticks",
+          "note": "Check the shelf. Thu salmon. Kerrygold stays off a new purchase if you already have it.",
+          "for": [
+            "2026-12-17"
+          ]
+        },
+        {
+          "key": "walnuts",
+          "name": "Chopped walnuts",
+          "section": "pantry",
+          "note": "Check first. Mon yogurt.",
+          "for": [
+            "2026-12-14 breakfast"
+          ]
+        },
+        {
+          "key": "quest",
+          "name": "Quest donuts or bars",
+          "section": "snacks",
+          "qty": "qty: confirm",
+          "for": [
+            "2026-12-15 breakfast",
+            "2026-12-17 breakfast",
+            "2026-12-18 breakfast"
+          ]
+        },
+        {
+          "key": "quest-crackers",
+          "name": "Quest protein crackers, Cheddar Blast",
+          "section": "snacks",
+          "qty": "1 box (4 ct)",
+          "for": [
+            "snacks"
+          ]
+        },
+        {
+          "key": "crystal-light-different",
+          "name": "Crystal Light (a different flavor)",
+          "section": "snacks",
+          "for": [
+            "drinks"
+          ]
+        },
+        {
+          "key": "cheddar",
+          "hide": true
+        },
+        {
+          "key": "parmesan",
+          "hide": true
+        },
+        {
+          "key": "olive-oil",
+          "hide": true
+        },
+        {
+          "key": "salt",
+          "hide": true
+        },
+        {
+          "key": "black-pepper",
+          "hide": true
+        },
+        {
+          "key": "chili-powder",
+          "hide": true
+        },
+        {
+          "key": "cumin",
+          "hide": true
+        },
+        {
+          "key": "oregano",
+          "hide": true
+        },
+        {
+          "key": "smoked-paprika",
+          "hide": true
+        },
+        {
+          "key": "garlic-powder",
+          "hide": true
+        },
+        {
+          "key": "onion-powder",
+          "hide": true
+        },
+        {
+          "key": "italian-seasoning",
+          "hide": true
+        },
+        {
+          "key": "italian-sausage",
+          "hide": true
+        },
+        {
+          "key": "onion",
+          "hide": true
+        },
+        {
+          "key": "dinner-rolls",
+          "hide": true
+        },
+        {
+          "key": "rice",
+          "hide": true
+        },
+        {
+          "key": "flour-tortillas",
+          "hide": true
+        },
+        {
+          "key": "corn-tortillas",
+          "hide": true
+        },
+        {
+          "key": "pita",
+          "hide": true
+        },
+        {
+          "key": "mozzarella-kids",
+          "hide": true
+        },
+        {
+          "key": "kids-pizza",
+          "hide": true
+        },
+        {
+          "key": "hoagie-rolls",
+          "hide": true
+        },
+        {
+          "key": "slider-buns",
+          "hide": true
+        },
+        {
+          "key": "hot-dog-buns",
+          "hide": true
+        },
+        {
+          "key": "hamburger-buns",
+          "hide": true
+        },
+        {
+          "key": "potatoes-mash",
+          "hide": true
+        },
+        {
+          "key": "deli-turkey",
+          "hide": true
+        },
+        {
+          "key": "string-cheese",
+          "hide": true
+        },
+        {
+          "key": "coffee",
           "hide": true
         }
       ]

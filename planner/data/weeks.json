@@ -1,7 +1,7 @@
 {
   "schema": "kitchen.weeks",
   "schemaVersion": 1,
-  "authoring": "Nov 10 afternoon swap for Sun Nov 8 through Sat Nov 14, 2026. Sunday Vital frozen pizza (store-bought, already eaten). Monday Kevin's frozen teriyaki (store-bought). Tuesday pizza night (one-time swap: Finn has friends over; no church Wednesday, Veterans Day). Wednesday garlic Parmesan chicken with side salad (chicken already on hand; moved from Tuesday this week only). Thursday broccoli ham bake. Friday garlic butter steak bites. Saturday out of town (also away Sunday Nov 15). Standing rule remains Wednesday is pizza night. Egg roll in a bowl and pork carnitas dropped. No seafood. No nutrition figures. Week of Nov 15–21, 2026 added Fri Nov 13 as the plan for review; swaps can still change it. Week of Nov 22–28, 2026 added Fri Nov 20 as the plan for review (Thanksgiving week; grandparents visiting); swaps can still change it. Updated later Fri Nov 20: Thursday dinner is at Dawn's in Cocoa Beach, not at home; leftover-turkey lunches were replaced. Updated Mon Nov 23: Monday dinner is grilled burgers with Pop Pop (no written recipe). Lemon garlic chicken thighs is unassigned, not rescheduled. The week may change because plans are chaotic. Week of Nov 29–Dec 5, 2026 added as a fresh plan for review. Saturday dinner is Jacob's wedding reception. Week of Dec 6–12, 2026 added as a proposed plan for review, not locked. Locked Mon Dec 7, 2026 with the review picks for Dec 6–12: Sunday pot roast as planned; Monday garlic butter pork chops (swapped from sheet-pan chicken fajitas); Tuesday egg roll in a bowl, Wednesday pizza night, Saturday pork carnitas approved; Thursday leftovers night (no new cooking); Friday broccoli ham bake (moved from Thursday); garlic Parmesan chicken dropped. Minced garlic removed from the list at the reviewer's request.",
+  "authoring": "Nov 10 afternoon swap for Sun Nov 8 through Sat Nov 14, 2026. Sunday Vital frozen pizza (store-bought, already eaten). Monday Kevin's frozen teriyaki (store-bought). Tuesday pizza night (one-time swap: Finn has friends over; no church Wednesday, Veterans Day). Wednesday garlic Parmesan chicken with side salad (chicken already on hand; moved from Tuesday this week only). Thursday broccoli ham bake. Friday garlic butter steak bites. Saturday out of town (also away Sunday Nov 15). Standing rule remains Wednesday is pizza night. Egg roll in a bowl and pork carnitas dropped. No seafood. No nutrition figures. Week of Nov 15–21, 2026 added Fri Nov 13 as the plan for review; swaps can still change it. Week of Nov 22–28, 2026 added Fri Nov 20 as the plan for review (Thanksgiving week; grandparents visiting); swaps can still change it. Updated later Fri Nov 20: Thursday dinner is at Dawn's in Cocoa Beach, not at home; leftover-turkey lunches were replaced. Updated Mon Nov 23: Monday dinner is grilled burgers with Pop Pop (no written recipe). Lemon garlic chicken thighs is unassigned, not rescheduled. The week may change because plans are chaotic. Week of Nov 29–Dec 5, 2026 added as a fresh plan for review. Saturday dinner is Jacob's wedding reception. Week of Dec 6–12, 2026 added as a proposed plan for review, not locked. Locked Mon Dec 7, 2026 with the review picks for Dec 6–12: Sunday pot roast as planned; Monday garlic butter pork chops (swapped from sheet-pan chicken fajitas); Tuesday egg roll in a bowl, Wednesday pizza night, Saturday pork carnitas approved; Thursday leftovers night (no new cooking); Friday broccoli ham bake (moved from Thursday); garlic Parmesan chicken dropped. Minced garlic removed from the list at the reviewer's request. Week of Dec 13–19, 2026 added as a proposed plan for review, not locked.",
   "household": "Family of five. Home-cooked dinners are written for about 6 adult portions. Adults eat keto or low-carb. Kid starches are optional and listed on their own. Store-bought nights and away nights have no invented recipes. Wednesday is always pizza night.",
   "weeks": [
     {
@@ -1787,6 +1787,338 @@
             }
           ],
           "pantry": true
+        },
+        {
+          "id": "snacks",
+          "title": "Snacks and drinks",
+          "items": [
+            {
+              "id": "quest",
+              "label": "Quest donuts or bars, qty: confirm"
+            },
+            {
+              "id": "quest-crackers",
+              "label": "Quest protein crackers, Cheddar Blast, 1 box (4 ct)"
+            },
+            {
+              "id": "crystal-light-different",
+              "label": "Crystal Light (a different flavor)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13",
+      "startsOn": "2026-12-13",
+      "endsOn": "2026-12-19",
+      "title": "Sun Dec 13 – Sat Dec 19, 2026",
+      "groceryNote": "Proposed plan for review, not locked. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "days": [
+        {
+          "date": "2026-12-13",
+          "weekday": "Sunday",
+          "title": "Slow-cooker shredded beef taco bowls",
+          "recipeId": "slow-cooker-beef-taco-bowls",
+          "servings": 6,
+          "breakfast": "Scrambled eggs with sheet-pan bacon and strawberries, for about 6 (12 eggs, 1 1/2 lb bacon)",
+          "lunch": "After church: leftover pork carnitas (if any) or chef salads with ham, hard-boiled eggs, cheddar, cucumber, and ranch",
+          "dinnerNote": "Start the slow cooker before church; eat around 5:30, before rehearsal at 6:30. Church is 10–11:30 AM. Slow-cooker shredded beef taco bowls, about 6: 3 1/2 lb chuck (grass-fed if available) with taco spices, 1 cup salsa (no sugar added), and 1/2 cup beef broth, on low about 8 hours until it shreds (around 200°F). Serve over romaine with mild cheddar, sour cream, avocado, cilantro, and lime. Flour tortillas for the kids, not on this list."
+        },
+        {
+          "date": "2026-12-14",
+          "weekday": "Monday",
+          "title": "Lemon garlic chicken thighs",
+          "recipeId": "lemon-garlic-chicken-thighs",
+          "servings": 6,
+          "breakfast": "Cabot plain Greek yogurt with strawberries and walnuts; Ratio yogurt cups for the kids; eggs for anyone who wants them",
+          "lunch": "Leftover taco bowls (if any); backup: ham and cheese roll-ups with pickles and string cheese",
+          "dinnerNote": "Eat early, before youth group 6:30–7:30 PM. Lemon garlic chicken thighs with Parmesan roasted broccoli, sized for about 6 (not the 8-portion card): about 3 3/4 lb bone-in, skin-on thighs (9 to 11 thighs) and about 2 1/4 lb broccoli. Oven at 425°F until the thickest thigh is at least 165°F away from the bone (175°F is even better). Use the garlic you have; Parmesan and spices are on the shelf. Rice for the kids, not on this list."
+        },
+        {
+          "date": "2026-12-15",
+          "weekday": "Tuesday",
+          "title": "Turkey burger lettuce wraps",
+          "recipeId": "turkey-burger-lettuce-wraps",
+          "servings": 6,
+          "breakfast": "Two Quest donuts or a Quest bar with coffee; scrambled eggs for everyone else",
+          "lunch": "Leftover lemon garlic chicken (if any); backup: chef salads with ham",
+          "dinnerNote": "Eat by about 5:30. PACA MS boys basketball is away at 6:30–7:30 PM. Turkey burger lettuce wraps, about 25 to 30 minutes: 3 lb ground turkey cooked to 165°F, mild cheddar slices, lettuce, tomato, red onion, and pickles. Worcestershire, mustard, and mayo are on the shelf. Hamburger buns for the kids, not on this list."
+        },
+        {
+          "date": "2026-12-16",
+          "weekday": "Wednesday",
+          "title": "Pizza night",
+          "recipeId": "keto-pizza-bowls",
+          "servings": 6,
+          "breakfast": "Sausage and cheddar egg bake (makes two mornings): 18 eggs, 1 lb breakfast sausage browned to 160°F, 2 cups mild cheddar, 1/2 cup heavy cream, 350°F for 35 to 40 minutes until set (160°F).",
+          "lunch": "Leftover turkey burger lettuce wraps (if any); backup: ham and cheese roll-ups with pickles and string cheese",
+          "dinnerNote": "Eat early, before Route 56 at 6 PM (6–8:15 PM). Kids' pizza (takeout or frozen), not on this list. Adults: crustless keto pizza bowls, 1 1/2 lb ground beef (grass-fed if available) browned to 160°F, 1 1/2 cups Rao's, 3 cups mozzarella, about 3 oz pepperoni, 400°F."
+        },
+        {
+          "date": "2026-12-17",
+          "weekday": "Thursday",
+          "title": "Garlic butter salmon and asparagus",
+          "recipeId": "garlic-butter-salmon",
+          "servings": 6,
+          "breakfast": "Leftover sausage and cheddar egg bake (if any); backup: Cabot yogurt or a Quest bar",
+          "lunch": "Leftover pizza bowls (if any); backup: chef salads with ham",
+          "dinnerNote": "No evening event. Garlic butter salmon and asparagus, about 6: 6 fillets (about 2 1/2 to 3 lb, wild-caught if available) and 1 1/2 lb asparagus, 450°F for 12 to 15 minutes until the thickest part of the salmon is 145°F. Use 1 1/2 sticks of butter from the shelf, plus the garlic you have, and lemon. Go light on the pepper for the asparagus."
+        },
+        {
+          "date": "2026-12-18",
+          "weekday": "Friday",
+          "title": "Bacon ranch chicken bake",
+          "recipeId": "bacon-ranch-chicken-bake",
+          "servings": 6,
+          "breakfast": "Cabot plain Greek yogurt or a Quest bar; Ratio cups for the kids; eggs for anyone",
+          "lunch": "Leftover salmon (if any); backup: ham and cheese roll-ups with pickles and string cheese",
+          "dinnerNote": "Morning exams let out at 11:30; no evening event. Bacon ranch chicken bake, about 6: 3 1/2 lb chicken breasts at 400°F for 25 to 30 minutes until 165°F, under cream cheese, sour cream, and ranch seasoning, topped with mild cheddar, bacon, and green onions. Side salad. Dinner rolls for the kids, not on this list. Can be assembled ahead and baked before dinner."
+        },
+        {
+          "date": "2026-12-19",
+          "weekday": "Saturday",
+          "title": "Tuscan chicken",
+          "recipeId": "tuscan-chicken",
+          "servings": 6,
+          "breakfast": "Fried eggs and sheet-pan bacon with strawberries, for about 6 (12 eggs, 1 1/2 lb bacon)",
+          "lunch": "Leftover bacon ranch chicken bake (if any); backup: ham and cheese roll-ups with pickles and string cheese",
+          "dinnerNote": "Tuscan chicken, about 6: 3 lb chicken breasts seared and finished at 165°F in a creamy spinach and sun-dried tomato sauce with 5 garlic cloves, 3/4 cup heavy cream, 1/2 cup chicken broth, 5 oz baby spinach, and 1/2 cup oil-packed sun-dried tomatoes. Parmesan is on the shelf. Potatoes for the kids, not on this list."
+        }
+      ],
+      "grocery": [
+        {
+          "id": "produce",
+          "title": "Produce",
+          "items": [
+            {
+              "id": "romaine",
+              "label": "Romaine hearts, 2 three-packs — 1 Sun after-church chef salads, 1 (about 2 heads) Sun taco bowls."
+            },
+            {
+              "id": "cucumbers",
+              "label": "Cucumbers, 2 — Sun lunch."
+            },
+            {
+              "id": "avocados",
+              "label": "Avocados, 2 — Sun taco bowls."
+            },
+            {
+              "id": "cilantro",
+              "label": "Cilantro, 1 bunch — Sun taco bowls (1/4 cup)."
+            },
+            {
+              "id": "limes",
+              "label": "Limes, 2 — Sun taco bowls, plus wedges."
+            },
+            {
+              "id": "lemons",
+              "label": "Lemons, 3 — 2 Mon chicken, 1 Thu salmon."
+            },
+            {
+              "id": "broccoli",
+              "label": "Broccoli, about 2 1/4 lb — Mon chicken, sized for about 6."
+            },
+            {
+              "id": "lettuce-heads",
+              "label": "Butter or iceberg lettuce, 2 heads — Tue turkey burgers."
+            },
+            {
+              "id": "tomatoes",
+              "label": "Tomatoes, 2 — Tue turkey burgers."
+            },
+            {
+              "id": "red-onion",
+              "label": "Red onion, 1 — Tue turkey burgers."
+            },
+            {
+              "id": "asparagus",
+              "label": "Asparagus, 1 1/2 lb — Thu salmon."
+            },
+            {
+              "id": "parsley",
+              "label": "Fresh parsley, 1 small bunch — Check first. Thu salmon (1 1/2 tbsp, or use dried)."
+            },
+            {
+              "id": "green-onions",
+              "label": "Green onions, 1 bunch — Fri chicken bake (2)."
+            },
+            {
+              "id": "salad-greens",
+              "label": "Salad greens, 1 bag — Fri side salad."
+            },
+            {
+              "id": "baby-spinach",
+              "label": "Baby spinach, 5 oz — Sat Tuscan chicken."
+            },
+            {
+              "id": "berries",
+              "label": "Strawberries, 2 lb — Sun, Mon, and Sat breakfasts."
+            }
+          ]
+        },
+        {
+          "id": "meat",
+          "title": "Meat and deli",
+          "items": [
+            {
+              "id": "chuck-roast",
+              "label": "Boneless beef chuck roast (grass-fed if available), 3 1/2 lb — Sun taco bowls."
+            },
+            {
+              "id": "chicken-thighs",
+              "label": "Bone-in, skin-on chicken thighs, about 3 3/4 lb (9 to 11 thighs) — Mon, sized for about 6."
+            },
+            {
+              "id": "ground-turkey",
+              "label": "Ground turkey (93% lean), 3 lb — Tue lettuce wraps."
+            },
+            {
+              "id": "ground-beef",
+              "label": "Ground beef 80/20 (grass-fed if available), 1 1/2 lb — Wed pizza bowls."
+            },
+            {
+              "id": "salmon-fillets",
+              "label": "Salmon fillets, 6 (about 2 1/2 to 3 lb, wild-caught if available) — Thu."
+            },
+            {
+              "id": "chicken-breasts",
+              "label": "Boneless skinless chicken breasts, 6 1/2 lb — 3 1/2 lb Fri bake, 3 lb Sat Tuscan chicken."
+            },
+            {
+              "id": "bacon",
+              "label": "Bacon, 3 1/2 lb — 1 1/2 lb Sun breakfast, 8 oz Fri bake, 1 1/2 lb Sat breakfast."
+            },
+            {
+              "id": "breakfast-sausage",
+              "label": "Breakfast sausage, 1 roll (16 oz) — Wed egg bake."
+            },
+            {
+              "id": "pepperoni",
+              "label": "Pepperoni, 1 pack (3.5 oz) — Wed."
+            },
+            {
+              "id": "deli-ham",
+              "label": "Sliced ham (Wright uncured, as before), 1 1/4 lb — Sun chef salads and backup lunches."
+            }
+          ]
+        },
+        {
+          "id": "dairy",
+          "title": "Dairy and eggs",
+          "items": [
+            {
+              "id": "eggs",
+              "label": "Eggs, 5 dozen — 12 Sun breakfast, 6 hard-boiled Sun lunch, 18 Wed egg bake, 12 Sat breakfast, plus weekday eggs. Count what's left first."
+            },
+            {
+              "id": "mild-cheddar",
+              "label": "Shredded mild cheddar cheese, 5 cups — 1 1/2 cups Sun taco bowls, 2 cups Wed egg bake, 1 1/2 cups Fri bake, plus lunches. Mild, not sharp."
+            },
+            {
+              "id": "cheddar-slices",
+              "label": "Mild cheddar slices, 12 — Tue turkey burgers. Mild, not sharp."
+            },
+            {
+              "id": "mozzarella",
+              "label": "Shredded mozzarella, 16 oz bag — Wed pizza bowls (3 cups)."
+            },
+            {
+              "id": "heavy-cream",
+              "label": "Heavy cream, 1 pint — 1/2 cup Wed egg bake, 3/4 cup Sat Tuscan chicken."
+            },
+            {
+              "id": "cream-cheese",
+              "label": "Cream cheese, 4 oz — Fri chicken bake."
+            },
+            {
+              "id": "sour-cream",
+              "label": "Sour cream, 16 oz — 1 cup Sun taco bowls, 1/2 cup Fri bake."
+            },
+            {
+              "id": "greek-yogurt",
+              "label": "Cabot 10% milkfat plain Greek yogurt, 1 tub (2 lb) — Same as the Nov 16 order; confirm."
+            },
+            {
+              "id": "ratio-yogurt",
+              "label": "Ratio protein yogurt cups, vanilla (kids), 1 pack (4 cups) — Same as the Nov 16 order; confirm."
+            },
+            {
+              "id": "ratio-yogurt-strawberry",
+              "label": "Ratio yogurt strawberry, 4 cups"
+            },
+            {
+              "id": "starbucks-brewed-coffee",
+              "label": "Starbucks unsweetened brewed coffee — Refrigerated"
+            },
+            {
+              "id": "starbucks-caramel-creamer",
+              "label": "Starbucks zero sugar caramel creamer, 1"
+            }
+          ]
+        },
+        {
+          "id": "pantry",
+          "title": "Pantry (check the shelf first)",
+          "pantry": true,
+          "items": [
+            {
+              "id": "salsa",
+              "label": "Salsa, no sugar added, 1 cup — Check first. Sun taco bowls."
+            },
+            {
+              "id": "beef-broth",
+              "label": "Beef broth, 1/2 cup — Check the shelf. Sun taco bowls."
+            },
+            {
+              "id": "marinara",
+              "label": "Rao's marinara, 1 jar (24 oz) — Wed uses 1 1/2 cups."
+            },
+            {
+              "id": "worcestershire",
+              "label": "Worcestershire sauce, 1 tbsp — Check first. Tue turkey burgers."
+            },
+            {
+              "id": "mustard",
+              "label": "Mustard — Check first. Tue turkey burgers."
+            },
+            {
+              "id": "mayo",
+              "label": "Mayonnaise — Check first. Tue turkey burgers."
+            },
+            {
+              "id": "pickles",
+              "label": "Dill pickles — Check first. Tue burgers and backup lunches."
+            },
+            {
+              "id": "ranch-seasoning",
+              "label": "Dry ranch seasoning, 1 packet (1 oz) — Fri chicken bake (2 tbsp)."
+            },
+            {
+              "id": "ranch",
+              "label": "Ranch dressing — Check first. Sun lunch and Fri salad."
+            },
+            {
+              "id": "sun-dried-tomatoes",
+              "label": "Oil-packed sun-dried tomatoes, 1/2 cup drained — Sat Tuscan chicken."
+            },
+            {
+              "id": "chicken-broth",
+              "label": "Chicken broth, 1/2 cup — Check the shelf. Sat Tuscan chicken."
+            },
+            {
+              "id": "garlic",
+              "label": "Garlic, 2 heads — Check first. Mon, Thu, and Sat use cloves; no minced jar."
+            },
+            {
+              "id": "butter",
+              "label": "Salted butter, 1 1/2 sticks — Check the shelf. Thu salmon. Kerrygold stays off a new purchase if you already have it."
+            },
+            {
+              "id": "walnuts",
+              "label": "Chopped walnuts — Check first. Mon yogurt."
+            }
+          ]
         },
         {
           "id": "snacks",
