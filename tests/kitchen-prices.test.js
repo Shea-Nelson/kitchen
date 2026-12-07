@@ -31,8 +31,8 @@ test('the seeded history is the Dec 7 store file and nothing else', () => {
       });
     });
   });
-  assert.equal(points, 167);
-  assert.equal(Object.keys(prices.items).length, 50);
+  assert.equal(points, 200);
+  assert.equal(Object.keys(prices.items).length, 70);
   assert.equal(estimated, 0);
   assert.deepEqual(P.movers(prices), []);
   const coffee = prices.items['starbucks-brewed-coffee'].quotes.find(q => q.id === 't-starbucks-unsweetened-iced-coffee-medium-roast-48oz');
@@ -206,8 +206,6 @@ test('weekday mornings are not dinners, and Dec 7 dinner costs are partial', () 
     assert.equal(meal.partial, meal.missing.length > 0);
   });
   assert.equal(full, 0);
-  assert.equal(partial, 24);
-  assert.equal(none, 1);
-  const empty = dinners.find(d => P.mealOn(prices, recipe(d.id), '2026-12-07', null).cost == null);
-  assert.equal(empty.title, 'Sheet-pan Italian sausage with peppers and onions');
+  assert.equal(partial, 25);
+  assert.equal(none, 0);
 });

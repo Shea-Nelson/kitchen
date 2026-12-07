@@ -869,6 +869,15 @@
      ],
      "warn": "Whole milk. Nicole wants 10% milkfat, so the 10% is not confirmed.",
      "id": "p-cabot-creamery-whole-milk-plain-greek-yogurt-2lb"
+    },
+    {
+     "name": "bettergoods Plain Whole Milk Greek Yogurt",
+     "store": "walmart",
+     "size": "32oz",
+     "price": 3.93,
+     "url": "https://www.walmart.com/ip/5298196208",
+     "note": "Cabot not found at Walmart; bettergoods (milk + cultures) is the closest clean plain whole-milk Greek. Chobani whole milk 32oz is $5.97 (ip/25205752). Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-bettergoods-plain-whole-milk-greek-yogurt-32oz"
     }
    ],
    "default": "p-cabot-creamery-whole-milk-plain-greek-yogurt-2lb",
@@ -1096,6 +1105,15 @@
      "url": "https://www.publix.com/pd/swanson-beef-broth/RIO-PCI-160608",
      "aisle": "Aisle 3 - Soup & Broth",
      "id": "p-swanson-beef-broth-32oz"
+    },
+    {
+     "name": "Swanson 100% Natural Gluten-Free Beef Broth",
+     "store": "target",
+     "size": "32oz",
+     "price": 2.19,
+     "url": "https://www.target.com/p/swanson-100-natural-gluten-free-beef-broth-32oz/-/A-14836495",
+     "note": "Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-swanson-100-natural-gluten-free-beef-broth-32oz"
     }
    ],
    "default": "p-swanson-beef-broth-32oz",
@@ -1172,6 +1190,15 @@
      "url": "https://www.publix.com/pd/hidden-valley-original-ranch-original-ranch-seasoning-dressing-and-recipe-mix/RIO-PCI-101821",
      "aisle": "Aisle 4 - Salad Dressing",
      "id": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz"
+    },
+    {
+     "name": "Hidden Valley Original Ranch Seasoning & Salad Dressing Mix",
+     "store": "walmart",
+     "size": "1oz",
+     "price": 2.12,
+     "url": "https://www.walmart.com/ip/10413832",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-hidden-valley-original-ranch-seasoning-salad-dressing-mix-1oz"
     }
    ],
    "default": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz",
@@ -1245,6 +1272,15 @@
      "url": "https://www.publix.com/pd/marukan-rice-vinegar/RIO-PCI-158892",
      "aisle": "Aisle 3 - International Foods - Asian",
      "id": "p-marukan-rice-vinegar-12oz"
+    },
+    {
+     "name": "Good & Gather Rice Vinegar",
+     "store": "target",
+     "size": "12.7floz",
+     "price": 2.69,
+     "url": "https://www.target.com/p/rice-vinegar-12-7-fl-oz-good-38-gather-8482/-/A-54633622",
+     "note": "Marukan not found at Target; Good & Gather is the closest plain rice vinegar. Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-good-gather-rice-vinegar-12-7floz"
     }
    ],
    "default": "p-marukan-rice-vinegar-12oz",
@@ -1259,6 +1295,15 @@
      "url": "https://www.publix.com/pd/ty-ling-pure-sesame-oil/RIO-PCI-159134",
      "aisle": "Aisle 3 - International Foods - Asian",
      "id": "p-ty-ling-pure-sesame-oil-6-2oz"
+    },
+    {
+     "name": "Imperial Dragon 100% Pure Sesame Seed Oil",
+     "store": "walmart",
+     "size": "5floz",
+     "price": 3.48,
+     "url": "https://www.walmart.com/ip/10451695",
+     "note": "Ty Ling not found; closest pure sesame oil. Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-imperial-dragon-100-pure-sesame-seed-oil-5floz"
     }
    ],
    "default": "p-ty-ling-pure-sesame-oil-6-2oz",
@@ -1761,6 +1806,15 @@
      ],
      "note": "Used in place of Cheddar Blast.",
      "id": "p-quest-protein-crackers-zesty-ranch"
+    },
+    {
+     "name": "Quest Zesty Ranch Cheese Crackers (4 pk)",
+     "store": "target",
+     "size": "4.23oz",
+     "price": 7.49,
+     "url": "https://www.target.com/p/quest-nutrition-zesty-ranch-cheese-crackers-snack-bars-10g-protein-4-23oz-4pk/-/A-94919517",
+     "note": "Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-quest-zesty-ranch-cheese-crackers-4-pk-4-23oz"
     }
    ],
    "default": "p-quest-protein-crackers-zesty-ranch",
@@ -3723,12 +3777,340 @@
      "price": 7.48,
      "note": "Aisle I22 at the Titusville Walmart, per Giles on Dec 7.",
      "id": "w-hothands-hand-warmers-10-pair"
+    },
+    {
+     "name": "HotHands 10pk Hand Warmers Value Pack",
+     "store": "target",
+     "size": "10 pair",
+     "price": 7.49,
+     "url": "https://www.target.com/p/hothands-10pk-hand-warmers-value-pack/-/A-82808920",
+     "note": "Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-hothands-10pk-hand-warmers-value-pack-10-pair"
     }
    ],
    "name": "HotHands hand warmers",
    "who": "Household",
    "dept": "paper",
    "default": "w-hothands-hand-warmers-10-pair"
+  },
+  "yellow-onion": {
+   "options": [
+    {
+     "name": "Yellow onions (Publix), 3lb bag",
+     "store": "publix",
+     "size": "3lb",
+     "price": 3.99,
+     "url": "https://www.weeklyad.io/publix",
+     "aisle": "Produce",
+     "note": "Publix weekly ad (via weeklyad.io mirror of the Dec 2-8 ad); ad price, not a store-shelf check. Priced from Publix weekly ad recap, Dec 7 2026.",
+     "id": "p-yellow-onions-publix-3lb-bag"
+    },
+    {
+     "name": "Yellow onions (Fresh Produce), 3lb bag",
+     "store": "walmart",
+     "size": "3lb",
+     "price": 2.39,
+     "url": "https://www.walmart.com/ip/10447842",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-yellow-onions-fresh-produce-3lb-bag"
+    },
+    {
+     "name": "Yellow onions (organic), 2lb bag",
+     "store": "target",
+     "size": "2lb",
+     "price": 3.19,
+     "url": "https://www.target.com/p/organic-yellow-onions-2lb/-/A-85811155",
+     "note": "organic 2 lb is the closest Target listing. Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-yellow-onions-organic-2lb-bag"
+    }
+   ],
+   "dept": "produce",
+   "default": "p-yellow-onions-publix-3lb-bag"
+  },
+  "green-beans": {
+   "options": [
+    {
+     "name": "Green beans (Publix), 1lb bag",
+     "store": "publix",
+     "size": "1lb",
+     "price": 2.5,
+     "url": "https://www.southernsavers.com/publix-weekly-ad-12-9-12-15-or-12-10-12-16/",
+     "aisle": "Produce",
+     "note": "Publix weekly ad Dec 9-15 (Southern Savers recap); ad price. Priced from Publix weekly ad recap, Dec 7 2026.",
+     "id": "p-green-beans-publix-1lb-bag"
+    },
+    {
+     "name": "Green beans (Fresh Produce), bagged by weight",
+     "store": "walmart",
+     "size": "1.66lb",
+     "price": 3.17,
+     "url": "https://www.walmart.com/ip/44391023",
+     "note": "sold by weight; listing shows average bag 1.66 lb. Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-green-beans-fresh-produce-bagged-by-weight-1-66lb"
+    }
+   ],
+   "dept": "produce",
+   "default": "p-green-beans-publix-1lb-bag"
+  },
+  "coleslaw-mix": {
+   "options": [
+    {
+     "name": "Marketside Tri-Color Cole Slaw",
+     "store": "walmart",
+     "size": "16oz",
+     "price": 2.14,
+     "url": "https://www.walmart.com/ip/16785076",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-marketside-tri-color-cole-slaw-16oz"
+    },
+    {
+     "name": "Good & Gather Tri-Color Coleslaw",
+     "store": "target",
+     "size": "8oz",
+     "price": 1.19,
+     "url": "https://www.target.com/p/tri-color-coleslaw-8oz-good-38-gather-8482/-/A-54558003",
+     "note": "Taylor Farms 14oz is out of stock at Target online. Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-good-gather-tri-color-coleslaw-8oz"
+    }
+   ],
+   "dept": "produce",
+   "default": "w-marketside-tri-color-cole-slaw-16oz"
+  },
+  "green-onions": {
+   "options": [
+    {
+     "name": "Green onions (Fresh Produce), bunch",
+     "store": "walmart",
+     "size": "1 bunch",
+     "price": 1.1,
+     "url": "https://www.walmart.com/ip/51259361",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-green-onions-fresh-produce-bunch-1-bunch"
+    },
+    {
+     "name": "Green onions (organic), bunch",
+     "store": "target",
+     "size": "4.5oz",
+     "price": 1.99,
+     "url": "https://www.target.com/p/organic-green-onion-bunch-5-5oz/-/A-85852159",
+     "note": "organic is the only bunch Target listing found. Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-green-onions-organic-bunch-4-5oz"
+    }
+   ],
+   "dept": "produce",
+   "default": "w-green-onions-fresh-produce-bunch-1-bunch"
+  },
+  "ginger": {
+   "options": [
+    {
+     "name": "Ginger root (Fresh Produce)",
+     "store": "walmart",
+     "price": 1.39,
+     "url": "https://www.walmart.com/ip/44391005",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-ginger-root-fresh-produce"
+    }
+   ],
+   "dept": "produce",
+   "default": "w-ginger-root-fresh-produce"
+  },
+  "limes": {
+   "options": [
+    {
+     "name": "Limes (Fresh Produce), each",
+     "store": "walmart",
+     "price": 0.2,
+     "url": "https://www.walmart.com/ip/44391008",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-limes-fresh-produce-each"
+    },
+    {
+     "name": "Limes (Fresh Produce), each",
+     "store": "target",
+     "price": 0.39,
+     "url": "https://www.target.com/p/lime-each/-/A-15026731",
+     "note": "Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-limes-fresh-produce-each"
+    }
+   ],
+   "dept": "produce",
+   "default": "w-limes-fresh-produce-each"
+  },
+  "cilantro": {
+   "options": [
+    {
+     "name": "Cilantro (Fresh Produce), bunch",
+     "store": "walmart",
+     "size": "1 bunch",
+     "price": 0.93,
+     "url": "https://www.walmart.com/ip/160597260",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-cilantro-fresh-produce-bunch-1-bunch"
+    },
+    {
+     "name": "Cilantro (organic), bunch",
+     "store": "target",
+     "size": "1ct",
+     "price": 1.79,
+     "url": "https://www.target.com/p/organic-fresh-cilantro-1ct/-/A-95161820",
+     "note": "organic. Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-cilantro-organic-bunch-1ct"
+    }
+   ],
+   "dept": "produce",
+   "default": "w-cilantro-fresh-produce-bunch-1-bunch"
+  },
+  "romaine": {
+   "options": [
+    {
+     "name": "Romaine hearts (Fresh Produce), 3 count",
+     "store": "walmart",
+     "size": "3ct",
+     "price": 3.67,
+     "url": "https://www.walmart.com/ip/10532755",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-romaine-hearts-fresh-produce-3-count-3ct"
+    },
+    {
+     "name": "Romaine hearts (Good & Gather), 3 count",
+     "store": "target",
+     "size": "3ct",
+     "price": 4.79,
+     "url": "https://www.target.com/p/romaine-hearts-3ct-22oz-good-38-gather-8482/-/A-54571053",
+     "note": "Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-romaine-hearts-good-gather-3-count-3ct"
+    }
+   ],
+   "dept": "produce",
+   "default": "w-romaine-hearts-fresh-produce-3-count-3ct"
+  },
+  "cucumbers": {
+   "options": [
+    {
+     "name": "Cucumbers (Fresh Produce), each",
+     "store": "walmart",
+     "price": 0.4,
+     "url": "https://www.walmart.com/ip/44390954",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-cucumbers-fresh-produce-each"
+    },
+    {
+     "name": "Cucumbers (English), each",
+     "store": "target",
+     "price": 0.99,
+     "url": "https://www.target.com/p/english-cucumber-each/-/A-13219631",
+     "note": "English cucumber; Target has no plain slicing cucumber listing found. Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-cucumbers-english-each"
+    }
+   ],
+   "dept": "produce",
+   "default": "w-cucumbers-fresh-produce-each"
+  },
+  "broccoli": {
+   "options": [
+    {
+     "name": "Broccoli crowns (Fresh Produce), about 0.75lb each",
+     "store": "walmart",
+     "size": "0.75lb",
+     "price": 1.72,
+     "url": "https://www.walmart.com/ip/51259378",
+     "note": "crown ~0.75 lb each; app qty ~1.5 lb. Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-broccoli-crowns-fresh-produce-about-0-75lb-each"
+    },
+    {
+     "name": "Broccoli bunch, each",
+     "store": "target",
+     "price": 3.39,
+     "url": "https://www.target.com/p/broccoli-bunch-each/-/A-14919689",
+     "note": "Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-broccoli-bunch-each"
+    }
+   ],
+   "dept": "produce",
+   "default": "w-broccoli-crowns-fresh-produce-about-0-75lb-each"
+  },
+  "berries": {
+   "options": [
+    {
+     "name": "Strawberries (Fresh Produce), 2lb container",
+     "store": "walmart",
+     "size": "2lb",
+     "price": 11.12,
+     "url": "https://www.walmart.com/ip/22660282",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-strawberries-fresh-produce-2lb-container"
+    }
+   ],
+   "dept": "produce",
+   "default": "w-strawberries-fresh-produce-2lb-container"
+  },
+  "cabbage": {
+   "options": [
+    {
+     "name": "Green cabbage (Fresh Produce), whole head",
+     "store": "walmart",
+     "price": 2.41,
+     "url": "https://www.walmart.com/ip/44391042",
+     "note": "whole head; list asks for 2 cups shredded. Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-green-cabbage-fresh-produce-whole-head"
+    }
+   ],
+   "dept": "produce",
+   "default": "w-green-cabbage-fresh-produce-whole-head"
+  },
+  "chuck-roast": {
+   "options": [
+    {
+     "name": "Chuck roast (Choice Angus), tray about 2.3lb",
+     "store": "walmart",
+     "size": "2.3lb",
+     "price": 22.43,
+     "url": "https://www.walmart.com/ip/39944474",
+     "note": "tray price at ~2.3 lb average; not labeled grass-fed (no grass-fed chuck roast found online). Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-chuck-roast-choice-angus-tray-about-2-3lb"
+    }
+   ],
+   "dept": "meat",
+   "default": "w-chuck-roast-choice-angus-tray-about-2-3lb"
+  },
+  "pork-shoulder": {
+   "options": [
+    {
+     "name": "Smithfield Heritage Duroc Boneless Pork Shoulder Butt Roast",
+     "store": "walmart",
+     "size": "3.8lb",
+     "price": 14.16,
+     "url": "https://www.walmart.com/ip/50637814",
+     "note": "weight-average tray price. Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-smithfield-heritage-duroc-boneless-pork-shoulder-butt-roast-3-8lb"
+    }
+   ],
+   "dept": "meat",
+   "default": "w-smithfield-heritage-duroc-boneless-pork-shoulder-butt-roast-3-8lb"
+  },
+  "chocolate-chips": {
+   "options": [
+    {
+     "name": "Nestle Toll House Semi-Sweet Chocolate Baking Chips",
+     "store": "walmart",
+     "size": "12oz",
+     "price": 3.97,
+     "url": "https://www.walmart.com/ip/10291379",
+     "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
+     "id": "w-nestle-toll-house-semi-sweet-chocolate-baking-chips-12oz"
+    },
+    {
+     "name": "Good & Gather Semi-Sweet Chocolate Morsels",
+     "store": "target",
+     "size": "12oz",
+     "price": 2.99,
+     "url": "https://www.target.com/p/semi-sweet-chocolate-morsels-12oz-good-38-gather-8482/-/A-79472488",
+     "note": "Priced from target.com listing via product search, Dec 7 2026.",
+     "id": "t-good-gather-semi-sweet-chocolate-morsels-12oz"
+    }
+   ],
+   "dept": "pantry",
+   "default": "w-nestle-toll-house-semi-sweet-chocolate-baking-chips-12oz"
   }
  },
  "occasionally": [
