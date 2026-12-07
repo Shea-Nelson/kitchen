@@ -26,7 +26,8 @@
     return {
       id: el.id || '',
       act: el.getAttribute('data-act') || '',
-      dataId: el.getAttribute('data-id') || ''
+      dataId: el.getAttribute('data-id') || '',
+      dataStore: el.getAttribute('data-store') || ''
     };
   }
 
@@ -34,6 +35,7 @@
     if (!token) return;
     const esc = window.CSS && CSS.escape ? CSS.escape : function (value) { return String(value); };
     let el = token.id ? document.getElementById(token.id) : null;
+    if (!el && token.act && token.dataStore) el = document.querySelector('#app [data-act="' + esc(token.act) + '"][data-store="' + esc(token.dataStore) + '"]');
     if (!el && token.act && token.dataId) el = document.querySelector('#app [data-act="' + esc(token.act) + '"][data-id="' + esc(token.dataId) + '"]');
     if (!el && token.act) el = document.querySelector('#app [data-act="' + esc(token.act) + '"]');
     if (!el && token.act === 'remove') el = document.getElementById('newItem');
@@ -121,10 +123,23 @@
     return rows;
   }
 
-  function visibleRows() {
+  function mealRows() {
     const rows = allItemRows();
     if (!mealFilter || mealFilter === 'all') return rows;
     return rows.filter(function (r) { return (r.mealIds || []).indexOf(mealFilter) !== -1; });
+  }
+
+  function storeIdsInOrder() {
+    return storesDoc && storesDoc.stores ? Object.keys(storesDoc.stores) : [];
+  }
+
+  function activeStore() {
+    if (!storesDoc) return 'all';
+    return ST.chosenStoreFilter(store.prefs && store.prefs.storeFilter, ST.storeTallies(mealRows(), storeIdsInOrder()));
+  }
+
+  function visibleRows() {
+    return ST.rowsForStore(mealRows(), activeStore());
   }
 
   function selectedMeal() {
@@ -238,7 +253,12 @@
     if (!items.length) return '';
     const left = items.filter(function (i) { return !b.checked[i.checkKey]; }).length;
     const hid = store.prefs.hideChecked && left === 0;
-    return '<section class="aisle' + (hid ? ' all-done' : '') + '" aria-labelledby="h-' + K.esc(group.id) + '"><div class="aisle-head"><h2 id="h-' + K.esc(group.id) + '">' + K.esc(group.title) + '</h2><span class="left">' + (left ? left + ' left' : 'Done') + '</span></div>' +
+    let est = '';
+    if (storesDoc) {
+      const groupTally = ST.rowsCost(items, tallyOptions());
+      if (groupTally.priced) est = ' · ' + estText(groupTally);
+    }
+    return '<section class="aisle' + (hid ? ' all-done' : '') + '" aria-labelledby="h-' + K.esc(group.id) + '"><div class="aisle-head"><h2 id="h-' + K.esc(group.id) + '">' + K.esc(group.title) + '</h2><span class="left">' + (left ? left + ' left' : 'Done') + K.esc(est) + '</span></div>' +
       (group.hint ? '<p class="hint">' + K.esc(group.hint) + '</p>' : '') +
       '<ul class="items">' + items.map(function (i) { return itemHtml(i, b); }).join('') + '</ul></section>';
   }
@@ -260,7 +280,10 @@
   }
 
   function groupsForRender(rows) {
-    if (storesDoc && store.prefs.sortBy === 'location') {
+    const one = activeStore();
+    // Publix has an aisle order. Another store's list is grouped by grocery section, since those items share one location name.
+    const byAisle = storesDoc && store.prefs.sortBy === 'location' && (one === 'all' || one === 'publix');
+    if (byAisle) {
       return ST.groupByLocation(storesDoc, rows).map(function (g) {
         const id = 'loc-' + g.id.toLowerCase().replace(/[^a-z0-9]+/g, '-');
         const partial = g.items.some(function (r) { return r.info && r.info.loc && !r.info.loc.sure; });
@@ -349,6 +372,87 @@
       '<p class="asof' + (old ? ' stale' : '') + '">Aisles, prices and deals checked ' + K.esc(ST.shortDate(storesDoc.asOf)) + '.' + (old ? ' Deals may have ended, so only ones still running are highlighted.' : '') + '</p>';
   }
 
+  function shortStore(id) { return storeName(id).split(' ')[0]; }
+
+  function tallyOptions() {
+    const checked = bucket().checked || {};
+    return { asOf: priceDay(), doc: storesDoc, checked: checked };
+  }
+
+  function estText(tally) {
+    if (!tally || !tally.priced) return '';
+    const partial = Math.round(tally.left * 100) !== Math.round(tally.amount * 100);
+    return partial ? 'est. ' + ST.money(tally.left) + ' left' : 'est. ' + ST.money(tally.amount);
+  }
+
+  function missingNote(tally) {
+    const n = tally.missingOpen != null && tally.open < tally.count ? tally.missingOpen : tally.missing;
+    if (!n) return '';
+    return n + (n === 1 ? ' item without a price' : ' items without a price');
+  }
+
+  function sumTallies(tallies) {
+    const all = { id: 'all', count: 0, open: 0, amount: 0, left: 0, priced: 0, missing: 0, missingOpen: 0 };
+    tallies.forEach(function (t) {
+      all.count += t.count;
+      all.open += t.open;
+      all.amount += t.amount;
+      all.left += t.left;
+      all.priced += t.priced;
+      all.missing += t.missing;
+      all.missingOpen += t.missingOpen;
+    });
+    all.amount = Math.round(all.amount * 100) / 100;
+    all.left = Math.round(all.left * 100) / 100;
+    return all;
+  }
+
+  function costSentence(tally) {
+    if (!tally || !tally.priced) return '';
+    const partial = Math.round(tally.left * 100) !== Math.round(tally.amount * 100);
+    return partial ? 'About ' + ST.money(tally.left) + ' left of ' + ST.money(tally.amount) : 'About ' + ST.money(tally.amount);
+  }
+
+  function summaryText(base, tallies, all, active) {
+    const focus = active === 'all' ? all : tallies.filter(function (t) { return t.id === active; })[0];
+    const bits = [];
+    const cost = costSentence(focus);
+    if (cost) bits.push(cost);
+    const missing = focus ? missingNote(focus) : '';
+    if (missing) bits.push(missing);
+    if (active === 'all') {
+      const assigned = tallies.reduce(function (n, t) { return n + t.count; }, 0);
+      const loose = base.length - assigned;
+      if (loose) bits.push(loose + (loose === 1 ? ' item is not assigned to a store' : ' items are not assigned to a store'));
+      const breakdown = tallies.filter(function (t) { return t.priced; }).map(function (t) {
+        return shortStore(t.id) + ' ' + estText(t);
+      }).join(' · ');
+      if (breakdown) bits.push(breakdown);
+    }
+    return bits.length ? bits.join('. ') + '.' : '';
+  }
+
+  function storeFilterHtml() {
+    if (!storesDoc) return '';
+    const base = mealRows();
+    const tallies = ST.storeTallies(base, storeIdsInOrder(), tallyOptions());
+    if (!tallies.length) return '';
+    const active = activeStore();
+    const all = sumTallies(tallies);
+    all.count = base.length;
+    function chip(id, label, tally, pressed) {
+      const est = estText(tally);
+      return '<button type="button" class="store-chip' + (id === 'all' ? '' : ' ' + storeClass(id)) + '" data-act="store-filter" data-store="' + K.esc(id) + '" aria-pressed="' + pressed + '">' +
+        '<span class="who">' + K.esc(label) + ' <span class="n">' + tally.count + '</span></span>' +
+        (est ? '<span class="est">' + K.esc(est) + '</span>' : '') + '</button>';
+    }
+    const chips = [chip('all', 'All', all, active === 'all')];
+    tallies.forEach(function (t) { chips.push(chip(t.id, shortStore(t.id), t, active === t.id)); });
+    const noteText = summaryText(base, tallies, all, active);
+    const note = noteText ? '<p class="store-total" id="storeStatus">' + K.esc(noteText) + '</p>' : '';
+    return '<div class="store-filter no-print"><div class="store-chips" role="group" aria-label="Shopping list for one store">' + chips.join('') + '</div>' + note + '</div>';
+  }
+
   function mealFilterHtml() {
     const meals = list.meals || [];
     if (!meals.length) return '';
@@ -379,23 +483,32 @@
     const c = counts();
     const pct = c.total ? Math.round(100 * c.done / c.total) : 0;
     const rows = visibleRows();
+    const viewing = activeStore();
     const groups = groupsForRender(rows);
     const shownOnHand = (list.onHand || []).filter(function (o) {
       return mealFilter === 'all' || (o.mealIds || []).indexOf(mealFilter) !== -1;
     });
     const onHand = shownOnHand.length
       ? '<p class="on-hand"><strong>Already on hand, not listed:</strong> ' + shownOnHand.map(function (o) { return K.esc(o.name) + ' (' + K.esc(o.for) + ')'; }).join('; ') + '.</p>' : '';
-    const emptyMeal = mealFilter !== 'all' && !rows.length
-      ? '<p class="empty-meal">Nothing on this week\'s list is tagged for ' + K.esc((selectedMeal() && selectedMeal().label) || 'that meal') + '. Those items still show under All meals.</p>'
-      : '';
-    const extras = mealFilter === 'all' ? interestedHtml(b) + occasionallyHtml(b) : '';
+    const meal = selectedMeal();
+    let emptyMeal = '';
+    if (!rows.length && meal && viewing !== 'all') {
+      emptyMeal = '<p class="empty-meal">Nothing for ' + K.esc(meal.label) + ' is at ' + K.esc(shortStore(viewing)) + '. Those items still show under All stores or All meals.</p>';
+    } else if (!rows.length && meal) {
+      emptyMeal = '<p class="empty-meal">Nothing on this week\'s list is tagged for ' + K.esc(meal.label) + '. Those items still show under All meals.</p>';
+    } else if (!rows.length && viewing !== 'all') {
+      emptyMeal = '<p class="empty-meal">Nothing on this week\'s list is at ' + K.esc(shortStore(viewing)) + '. Those items still show under All stores.</p>';
+    }
+    const extras = mealFilter === 'all' && viewing === 'all' ? interestedHtml(b) + occasionallyHtml(b) : '';
+    const scope = viewing === 'all' ? 'in the cart' : 'at ' + shortStore(viewing);
     $('app').innerHTML =
       (recovery ? '<div class="banner" role="alert">' + K.esc(recovery) + '</div>' : '') +
       '<section class="shop-head"><p class="kicker">' + K.esc(list.title) + '</p><h1>Shopping list</h1>' +
       '<p class="lede">' + K.esc(list.note) + '</p>' + storeLineHtml() +
       mealFilterHtml() +
+      storeFilterHtml() +
       onHand +
-      '<div class="progress" role="group" aria-label="Progress"><div class="count-row"><div class="count"><strong id="done">' + c.done + '</strong> of <span id="total">' + c.total + '</span> in the cart</div>' +
+      '<div class="progress" role="group" aria-label="Progress"><div class="count-row"><div class="count"><strong id="done">' + c.done + '</strong> of <span id="total">' + c.total + '</span> ' + K.esc(scope) + '</div>' +
         '<button type="button" class="btn-ghost toggle no-print" data-act="hide" aria-pressed="' + !!store.prefs.hideChecked + '"><span class="dot" aria-hidden="true"></span>Hide checked</button></div>' +
         '<div class="bar" aria-hidden="true"><span style="width:' + pct + '%"></span></div></div>' +
       '<div class="tools no-print">' +
@@ -419,9 +532,37 @@
     if (bar) bar.style.width = (c.total ? Math.round(100 * c.done / c.total) : 0) + '%';
     const clear = document.querySelector('[data-act="clear"]');
     if (clear) clear.disabled = !c.done;
+    refreshEstimates();
+  }
+
+  function refreshEstimates() {
+    if (!storesDoc) return;
+    const opts = tallyOptions();
+    const base = mealRows();
+    const tallies = ST.storeTallies(base, storeIdsInOrder(), opts);
+    const all = sumTallies(tallies);
+    all.count = base.length;
+    const active = activeStore();
+    const byKey = {};
+    base.forEach(function (row) { if (row.checkKey) byKey[row.checkKey] = row; });
+    document.querySelectorAll('.store-chip').forEach(function (btn) {
+      const id = btn.dataset.store;
+      const tally = id === 'all' ? all : tallies.filter(function (t) { return t.id === id; })[0];
+      const est = btn.querySelector('.est');
+      if (est && tally) est.textContent = estText(tally);
+    });
+    const status = document.getElementById('storeStatus');
+    if (status) status.textContent = summaryText(base, tallies, all, active);
     document.querySelectorAll('.aisle').forEach(function (sec) {
       const left = sec.querySelectorAll('.item:not(.on)').length;
-      sec.querySelector('.left').textContent = left ? left + ' left' : 'Done';
+      const rows = [];
+      sec.querySelectorAll('.item input[type="checkbox"]').forEach(function (box) {
+        if (byKey[box.dataset.key]) rows.push(byKey[box.dataset.key]);
+      });
+      const tally = ST.rowsCost(rows, opts);
+      const est = tally.priced ? ' · ' + estText(tally) : '';
+      const label = sec.querySelector('.left');
+      if (label) label.textContent = (left ? left + ' left' : 'Done') + est;
       sec.classList.toggle('all-done', !!store.prefs.hideChecked && left === 0);
     });
   }
@@ -473,6 +614,13 @@
       try { await navigator.share({ title: 'Shopping list', text: textCopy() }); } catch (e) { /* cancelled */ }
     }
     if (act === 'print') window.print();
+    if (act === 'store-filter') {
+      const id = btn.dataset.store || 'all';
+      store.prefs.storeFilter = id;
+      save();
+      render();
+      announce(id === 'all' ? 'Showing every store.' : 'Showing the ' + storeName(id) + ' list.');
+    }
     if (act === 'sort') {
       store.prefs.sortBy = btn.dataset.mode === 'department' ? 'department' : 'location';
       save(); render();
@@ -544,7 +692,9 @@
       bucket().picks[input.dataset.key] = input.value;
       save(); render();
       const chosen = ST.chosenOption(entry, weekPicks(), input.dataset.key, priceDay(), storesDoc);
-      announce(chosen ? 'Swapped to ' + chosen.name + ' for this week.' : 'Swapped.');
+      let swapped = chosen ? 'Swapped to ' + chosen.name + ' for this week.' : 'Swapped.';
+      if (chosen && activeStore() !== 'all' && chosen.store !== activeStore()) swapped += ' It is on the ' + shortStore(chosen.store) + ' list now.';
+      announce(swapped);
       return;
     }
     if (input.type !== 'checkbox' || !input.dataset.key) return;

@@ -473,3 +473,116 @@ test('a store pick stays on its meal-plan week and the next week uses the cheape
   assert.deepEqual(ST.adoptLegacyPicks({}, legacy), { item: 't' });
   assert.deepEqual(ST.adoptLegacyPicks({ item: 'w' }, legacy), { item: 'w' });
 });
+
+test('a store list uses the week\'s effective store, and a saved filter falls back when that store is empty', () => {
+  const mini = {
+    asOf: '2026-12-07',
+    defaultStore: 'publix',
+    stores: {
+      publix: { name: 'Publix', asOf: '2026-12-07' },
+      walmart: { name: 'Walmart pickup', asOf: '2026-12-07' },
+      target: { name: 'Target', asOf: '2026-12-07' }
+    },
+    refresh: doc.refresh,
+    items: {
+      bacon: {
+        default: 'p',
+        options: [
+          { id: 'p', store: 'publix', name: 'Applegate Bacon', size: '8oz', price: 6 },
+          { id: 'w', store: 'walmart', name: 'Applegate Bacon', size: '8oz', price: 4 }
+        ]
+      },
+      eggs: {
+        default: 'e',
+        options: [{ id: 'e', store: 'publix', name: 'Publix Eggs', size: '12ct' }]
+      },
+      cream: {
+        default: 'c',
+        options: [
+          { id: 'c', store: 'publix', name: 'Daisy Sour Cream', size: '8oz', price: 1.1 },
+          { id: 'cw', store: 'walmart', name: 'Daisy Sour Cream', size: '16oz', price: 4 }
+        ]
+      }
+    }
+  };
+  function row(key, section, picks) {
+    return { key: key, name: key, checkKey: 'item|' + key, info: ST.describe(mini, picks, '2026-12-07', key, section) };
+  }
+  const open = ST.emptyPicks();
+  const bacon = row('bacon', 'meat', open);
+  const eggs = row('eggs', 'dairy', open);
+  const cream = row('cream', 'dairy', open);
+  const hand = { key: 'm|1', name: 'Tape', kind: 'manual', checkKey: 'm|1', checked: true };
+  assert.equal(ST.assignedStore(bacon), 'walmart');
+  assert.equal(ST.assignedStore(eggs), 'publix');
+  assert.equal(ST.assignedStore(hand), null);
+  const rows = [bacon, eggs, cream, hand];
+  const tallies = ST.storeTallies(rows, ['publix', 'walmart', 'target']);
+  assert.deepEqual(tallies.map(t => t.id), ['publix', 'walmart']);
+  assert.equal(tallies.find(t => t.id === 'publix').count, 2);
+  assert.equal(tallies.find(t => t.id === 'publix').missing, 1);
+  assert.equal(tallies.find(t => t.id === 'walmart').count, 1);
+  assert.equal(tallies.find(t => t.id === 'walmart').amount, 4);
+  assert.deepEqual(ST.rowsForStore(rows, 'walmart').map(r => r.key), ['bacon']);
+  assert.equal(ST.rowsForStore(rows, 'all').length, 4);
+  const pinned = { picks: { bacon: 'p' } };
+  const moved = row('bacon', 'meat', pinned);
+  assert.equal(ST.assignedStore(moved), 'publix');
+  const after = ST.storeTallies([moved, eggs, cream, hand], ['publix', 'walmart', 'target']);
+  assert.equal(after.some(t => t.id === 'walmart'), false);
+  assert.equal(ST.chosenStoreFilter('walmart', after), 'all');
+  assert.equal(ST.chosenStoreFilter('publix', after), 'publix');
+  assert.equal(ST.chosenStoreFilter('nope', after), 'all');
+  const mealOnly = [bacon];
+  assert.deepEqual(ST.storeTallies(mealOnly, ['publix', 'walmart']).map(t => t.id), ['walmart']);
+});
+
+test('store estimates use the deal price times the list quantity, and checked items leave the remaining total', () => {
+  const priced = {
+    asOf: '2026-12-07',
+    defaultStore: 'publix',
+    stores: {
+      publix: { name: 'Publix', asOf: '2026-12-07' },
+      walmart: { name: 'Walmart pickup', asOf: '2026-12-07' }
+    },
+    items: {}
+  };
+  function row(store, price, size, qty, deal, key) {
+    return {
+      key: key, checkKey: key, qty: qty,
+      info: { option: { store: store, price: price, size: size, deal: deal } }
+    };
+  }
+  const bogo = { kind: 'bogo', text: 'BOGO', from: '2026-12-03', to: '2026-12-09' };
+  const multi = { kind: 'multi', text: '2 for $9.00', from: '2026-12-03', to: '2026-12-09' };
+  const bacon = row('publix', 6, '8oz', '1 lb', bogo, 'bacon');
+  assert.equal(ST.lineEstimate(bacon, '2026-12-07', priced), 6);
+  const cheddar = row('publix', 8, '8oz', '8oz', multi, 'cheddar');
+  assert.equal(ST.lineEstimate(cheddar, '2026-12-07', priced), 4.5);
+  const beef = row('walmart', 6.57, '1lb', '1 1/2 lb', null, 'beef');
+  assert.equal(ST.lineEstimate(beef, '2026-12-07', priced), 9.855);
+  const eggs = row('publix', 3, '12ct', '5 dozen', null, 'eggs');
+  assert.equal(ST.lineEstimate(eggs, '2026-12-07', priced), 15);
+  const bags = row('walmart', 2, '14oz', '2 bags (about 14 oz each)', null, 'bags');
+  assert.equal(ST.lineEstimate(bags, '2026-12-07', priced), 4);
+  const plain = row('target', 4, '8oz', '', null, 'plain');
+  assert.equal(ST.lineEstimate(plain, '2026-12-07', priced), 4);
+  const none = row('publix', null, '8oz', '2 lb', null, 'none');
+  assert.equal(ST.lineEstimate(none, '2026-12-07', priced), null);
+  const ended = row('publix', 6, '8oz', '8oz', { kind: 'bogo', text: 'BOGO', from: '2026-12-03', to: '2026-12-09' }, 'ended');
+  assert.equal(ST.lineEstimate(ended, '2026-12-13', priced), 6);
+
+  const rows = [bacon, cheddar, beef, none];
+  const open = ST.storeTallies(rows, ['publix', 'walmart', 'target'], '2026-12-07', priced, {});
+  const publix = open.find(t => t.id === 'publix');
+  assert.equal(publix.count, 3);
+  assert.equal(publix.missing, 1);
+  assert.equal(publix.amount, 10.5);
+  assert.equal(publix.left, 10.5);
+  const checked = ST.storeTallies(rows, ['publix', 'walmart'], '2026-12-07', priced, { bacon: true });
+  const after = checked.find(t => t.id === 'publix');
+  assert.equal(after.amount, 10.5);
+  assert.equal(after.left, 4.5);
+  assert.equal(after.missingOpen, 1);
+  assert.equal(checked.find(t => t.id === 'walmart').left, 9.86);
+});
