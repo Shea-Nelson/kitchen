@@ -640,7 +640,9 @@ test('get it all at one store uses the same product, otherwise the closest match
   const coffeePublix = ST.describe(mini, picks, '2026-12-07', 'coffee', 'beverages', '2026-12-07', 'publix');
   assert.equal(coffeePublix.option.id, 'p-star');
   assert.equal(coffeePublix.option.price, undefined);
-  assert.equal(ST.lineEstimate({ info: coffeePublix, qty: '48oz' }, '2026-12-07', mini), null);
+  assert.equal(coffeePublix.priceFrom.store, 'walmart');
+  assert.equal(coffeePublix.priceFrom.pay, 5.98);
+  assert.equal(ST.lineEstimate({ info: coffeePublix, qty: '48oz' }, '2026-12-07', mini), 5.98);
   const eggsWalmart = ST.describe(mini, picks, '2026-12-07', 'eggs', 'dairy', '2026-12-07', 'walmart');
   assert.equal(eggsWalmart.option, null);
   assert.equal(eggsWalmart.forcedStore, 'walmart');
@@ -651,12 +653,86 @@ test('get it all at one store uses the same product, otherwise the closest match
   const tallies = ST.storeTallies(rows, ['publix', 'walmart', 'target'], '2026-12-07', mini, {});
   assert.deepEqual(tallies.map(t => t.id), ['publix']);
   assert.equal(tallies[0].count, 3);
-  assert.equal(tallies[0].missing, 2);
-  assert.equal(tallies[0].amount, 6);
+  assert.equal(tallies[0].missing, 1);
+  assert.equal(tallies[0].borrowed, 1);
+  assert.equal(tallies[0].amount, 11.98);
   const saved = S.readStore(JSON.stringify({
     schema: S.SCHEMA, schemaVersion: 1,
     weeks: { '2026-12-06': { checked: {}, added: [], occ: [], picks: {}, allAt: 'target' }, '2026-12-13': { checked: {}, added: [], occ: [], allAt: 'kroger' } }
   }));
   assert.equal(saved.weeks['2026-12-06'].allAt, 'target');
   assert.equal(saved.weeks['2026-12-13'].allAt, '');
+});
+
+test('a store with no price still counts the original store price in the estimate', () => {
+  const mini = {
+    asOf: '2026-12-07',
+    defaultStore: 'publix',
+    stores: {
+      publix: { name: 'Publix', asOf: '2026-12-07' },
+      walmart: { name: 'Walmart pickup', asOf: '2026-12-07' },
+      target: { name: 'Target', asOf: '2026-12-07' }
+    },
+    refresh: doc.refresh,
+    items: {
+      marinara: {
+        default: 'w',
+        options: [
+          { id: 'p', store: 'publix', name: "Rao's Homemade Marinara Sauce", size: '24oz' },
+          { id: 'w', store: 'walmart', name: "Rao's Homemade Marinara Sauce", size: '24oz', price: 7.52 }
+        ]
+      },
+      coffee: {
+        default: 't',
+        options: [
+          { id: 'p', store: 'publix', name: 'Starbucks Iced Coffee', size: '48oz' },
+          { id: 't', store: 'target', name: 'Starbucks Unsweetened Coffee', size: '48oz', price: 5.99, deal: { kind: 'multi', text: 'Buy 2 for $11' } }
+        ]
+      },
+      beef: {
+        default: 'w',
+        options: [
+          { id: 'w', store: 'walmart', name: 'Marketside Grass-Fed Ground Beef', size: '1lb', price: 6.57, flags: ['grass-fed'] }
+        ]
+      },
+      cream: {
+        default: 't',
+        options: [
+          { id: 'w', store: 'walmart', name: 'Great Value Heavy Cream', size: '16oz' },
+          { id: 't', store: 'target', name: 'Good & Gather Heavy Cream', size: '16oz', price: 2.99 }
+        ]
+      }
+    }
+  };
+  const picks = ST.emptyPicks();
+  const rao = ST.describe(mini, picks, '2026-12-07', 'marinara', 'pantry', '2026-12-07', 'publix');
+  assert.equal(rao.option.store, 'publix');
+  assert.equal(rao.option.price, undefined);
+  assert.equal(rao.priceFrom.pay, 7.52);
+  assert.equal(rao.priceFrom.store, 'walmart');
+  assert.equal(ST.lineEstimate({ info: rao, qty: '1 jar (24 oz)' }, '2026-12-07', mini), 7.52);
+  const coffee = ST.describe(mini, picks, '2026-12-07', 'coffee', 'beverages', '2026-12-07', 'publix');
+  assert.equal(coffee.priceFrom.pay, 5.5);
+  assert.equal(coffee.priceFrom.store, 'target');
+  const beef = ST.describe(mini, picks, '2026-12-07', 'beef', 'meat', '2026-12-07', 'publix');
+  assert.equal(beef.option, null);
+  assert.equal(beef.forcedStore, 'publix');
+  assert.equal(beef.priceFrom.pay, 6.57);
+  assert.equal(ST.lineEstimate({ info: beef, qty: '1 1/2 lb' }, '2026-12-07', mini), 9.855);
+  const cream = ST.describe(mini, picks, '2026-12-07', 'cream', 'dairy', '2026-12-07', 'walmart');
+  assert.equal(cream.option.store, 'walmart');
+  assert.equal(cream.priceFrom.store, 'target');
+  assert.equal(cream.priceFrom.pay, 2.99);
+  const rows = ['marinara', 'coffee', 'beef'].map(function (key) {
+    return { key: key, checkKey: key, qty: key === 'beef' ? '1 1/2 lb' : '1', info: ST.describe(mini, picks, '2026-12-07', key, 'pantry', '2026-12-07', 'publix') };
+  });
+  const publix = ST.storeTallies(rows, ['publix', 'walmart', 'target'], '2026-12-07', mini, {})[0];
+  assert.equal(publix.id, 'publix');
+  assert.equal(publix.count, 3);
+  assert.equal(publix.missing, 0);
+  assert.equal(publix.borrowed, 3);
+  assert.equal(publix.amount, 22.88);
+  const off = ST.describe(mini, picks, '2026-12-07', 'marinara', 'pantry');
+  assert.equal(off.option.store, 'walmart');
+  assert.equal(off.priceFrom, null);
 });

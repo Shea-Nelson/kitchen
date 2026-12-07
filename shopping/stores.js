@@ -476,21 +476,26 @@
     const entry = entryOf(doc, key);
     const when = priceAsOf || today;
     const choice = priceChoice(entry, when, doc);
-    let option = chosenOption(entry, picks, key, when, doc);
+    const natural = chosenOption(entry, picks, key, when, doc);
+    let option = natural;
     let swapFrom = null;
     let forcedStore = null;
+    let priceFrom = null;
     if (allAt === 'publix' || allAt === 'walmart' || allAt === 'target') {
       const placed = placeAtStore(entry, allAt, option);
       forcedStore = allAt;
       if (placed.swapped) swapFrom = option;
       option = placed.option;
+      const herePay = option ? packagePay(option, when, doc) : null;
+      const therePay = natural && natural.store !== allAt ? packagePay(natural, when, doc) : null;
+      if (herePay == null && therePay != null) priceFrom = { store: natural.store, pay: therePay, option: natural };
     }
     const loc = locate(doc, option || (forcedStore ? { store: forcedStore } : null), sectionId);
     const optionDeal = option ? liveDeal(option.deal, today, storeAsOf(doc, option.store), option.store, doc) : null;
     const alerts = dealsFor(doc, key, today);
     const pickedId = picks && picks.picks ? picks.picks[key] : null;
     return {
-      key: key, entry: entry, option: option, swapFrom: swapFrom, forcedStore: forcedStore,
+      key: key, entry: entry, option: option, swapFrom: swapFrom, forcedStore: forcedStore, priceFrom: priceFrom,
       isDefault: !!option && !!choice.option && option.id === choice.option.id && pickedId !== option.id && !forcedStore,
       overridden: !!(pickedId && option && pickedId === option.id) && !forcedStore,
       byPrice: !!choice.byPrice && !forcedStore, basis: choice.basis,
@@ -570,11 +575,18 @@
     return typeof option.price === 'number' && option.price > 0 ? option.price : null;
   }
   // One line's guesstimate: the deal price of the chosen package, times the list quantity when the units match.
-  function lineEstimate(row, asOf, doc) {
+  function estimateOption(row, asOf, doc) {
     const option = row && row.info && row.info.option;
+    if (packagePay(option, asOf, doc) != null) return option;
+    const from = row && row.info && row.info.priceFrom;
+    if (from && packagePay(from.option, asOf, doc) != null) return from.option;
+    return option;
+  }
+  function lineEstimate(row, asOf, doc) {
+    const option = estimateOption(row, asOf, doc);
     const pay = packagePay(option, asOf, doc);
     if (pay == null) return null;
-    const pack = measureOf(option.size);
+    const pack = measureOf(option && option.size);
     const parsed = parsePurchase(row && row.qty);
     if (pack && pack.qty > 0 && parsed.pieces.length) {
       let qty = 0;
@@ -585,7 +597,7 @@
     return pay;
   }
   function emptyTally(id) {
-    return { id: id, count: 0, open: 0, amount: 0, left: 0, priced: 0, missing: 0, missingOpen: 0 };
+    return { id: id, count: 0, open: 0, amount: 0, left: 0, priced: 0, missing: 0, missingOpen: 0, borrowed: 0 };
   }
   function roundMoney(n) { return Math.round(n * 100) / 100; }
   function addLine(tally, row, asOf, doc, checked) {
@@ -593,12 +605,14 @@
     tally.count += 1;
     if (!done) tally.open += 1;
     const cost = lineEstimate(row, asOf, doc);
+    const borrowed = !!(row && row.info && row.info.priceFrom) && packagePay(row.info.option, asOf, doc) == null && cost != null;
     if (cost == null) {
       tally.missing += 1;
       if (!done) tally.missingOpen += 1;
     } else {
       tally.amount += cost;
       tally.priced += 1;
+      if (borrowed) tally.borrowed += 1;
       if (!done) tally.left += cost;
     }
   }
