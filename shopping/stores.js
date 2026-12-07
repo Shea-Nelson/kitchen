@@ -70,11 +70,219 @@
     }
     return entry.options[0];
   }
-  function chosenOption(entry, picks, key) {
+  function chosenOption(entry, picks, key, asOf, doc) {
     if (!entry || !entry.options || !entry.options.length) return null;
     const id = picks && picks.picks ? picks.picks[key] : null;
     const picked = id ? entry.options.find(function (o) { return o.id === id; }) : null;
-    return picked || defaultOption(entry);
+    if (picked) return picked;
+    if (asOf && doc) return priceChoice(entry, asOf, doc).option;
+    return defaultOption(entry);
+  }
+
+  // A manual store pick is kept on the meal-plan week that was open when it was made.
+  // Older builds saved one pick list for every week. Fold that list into the open week
+  // once, and only when that week does not already have picks of its own.
+  function adoptLegacyPicks(weekPicks, legacy) {
+    const next = {};
+    const current = weekPicks || {};
+    Object.keys(current).forEach(function (k) {
+      if (typeof current[k] === 'string' && k.length < 80 && current[k].length < 120) next[k] = current[k];
+    });
+    if (Object.keys(next).length) return next;
+    const old = legacy && legacy.picks ? legacy.picks : {};
+    Object.keys(old).forEach(function (k) {
+      if (typeof old[k] === 'string' && k.length < 80 && old[k].length < 120) next[k] = old[k];
+    });
+    return next;
+  }
+
+  // Which calendar day decides "this week's" price. The page's week is a meal-plan week
+  // (startsOn through endsOn). Today, when it falls in that week; otherwise the near edge,
+  // so a deal that ends before next week does not make a store look cheapest next week.
+  function shoppingDate(week, today) {
+    if (!today) return today || '';
+    if (!week || typeof week.startsOn !== 'string') return today;
+    const end = typeof week.endsOn === 'string' ? week.endsOn : week.startsOn;
+    if (today < week.startsOn) return week.startsOn;
+    if (today > end) return end;
+    return today;
+  }
+
+  // ---- comparable price --------------------------------------------------------------------
+  // Shelf price is the current price. A live rollback, sale, or price cut is already in that
+  // number. A live BOGO or "N for $X" changes what one item costs. Missing numbers stay missing.
+  function bogoFactor(text) {
+    const t = String(text || '').trim();
+    const pct = /^bogo\s+(\d+(?:\.\d+)?)\s*%\s*off\b/i.exec(t);
+    if (pct) {
+      const off = Number(pct[1]) / 100;
+      if (!(off > 0 && off <= 1)) return null;
+      return (2 - off) / 2;
+    }
+    if (/^bogo$/i.test(t) || /^bogo free$/i.test(t) || /^buy one get one(?: free)?$/i.test(t)) return 0.5;
+    return null;
+  }
+  function multiEach(text) {
+    const m = /(\d+)\s+for\s+\$(\d+(?:\.\d+)?)/i.exec(String(text || ''));
+    if (!m) return null;
+    const count = Number(m[1]);
+    const total = Number(m[2]);
+    if (!(count > 0) || !(total > 0)) return null;
+    return total / count;
+  }
+  function currentPay(option, asOf, doc) {
+    if (!option) return null;
+    const shelf = typeof option.price === 'number' && option.price > 0 ? option.price : null;
+    const deal = liveDeal(option.deal, asOf, storeAsOf(doc, option.store), option.store, doc);
+    if (!deal) return shelf;
+    if (deal.kind === 'bogo') {
+      const factor = bogoFactor(deal.text);
+      if (factor != null && shelf != null) return shelf * factor;
+      return shelf;
+    }
+    if (deal.kind === 'multi') {
+      const each = multiEach(deal.text);
+      if (each == null) return shelf;
+      return shelf == null ? each : Math.min(shelf, each);
+    }
+    if (shelf != null) return shelf;
+    if (typeof deal.price === 'number' && deal.price > 0) return deal.price;
+    return null;
+  }
+
+  // Weight compares per ounce, volume per fluid ounce, and packs per piece.
+  // A range such as "0.7-2.3lb" is a variable-weight package, not a unit price.
+  function measureOf(size) {
+    if (!size) return null;
+    const s = String(size).trim().toLowerCase().replace(/\s+/g, ' ');
+    if (/\d\s*-\s*\d/.test(s)) return null;
+    let m = /^per\s+(lb|oz|fl oz|floz)$/.exec(s);
+    if (m) return toBasis(m[1] === 'fl oz' || m[1] === 'floz' ? 'floz' : m[1], 1, true);
+    m = /^(\d+(?:\.\d+)?)\s*x\s*(\d+(?:\.\d+)?)\s*(fl oz|floz|oz|lb|lbs|g|ml|ct|pk|mega rolls?|rolls?)$/.exec(s);
+    if (m) return toBasis(unitName(m[3]), Number(m[1]) * Number(m[2]), false);
+    m = /^(\d+(?:\.\d+)?)\s*(fl oz|floz|oz|lb|lbs|pt|pint|pints|ml|g|ct|count|pk|mega rolls?|rolls?)$/.exec(s);
+    if (m) return toBasis(unitName(m[2]), Number(m[1]), false);
+    return null;
+  }
+  function unitName(unit) {
+    if (unit === 'lbs') return 'lb';
+    if (unit === 'fl oz' || unit === 'floz') return 'floz';
+    if (unit === 'pint' || unit === 'pints') return 'pt';
+    if (unit === 'count') return 'ct';
+    if (unit === 'roll' || unit === 'rolls') return 'roll';
+    if (unit === 'mega roll' || unit === 'mega rolls') return 'mega';
+    return unit;
+  }
+  function toBasis(unit, qty, perEach) {
+    if (!(qty > 0)) return null;
+    if (unit === 'lb') return { basis: 'oz', qty: (perEach ? 1 : qty) * 16 };
+    if (unit === 'oz') return { basis: 'oz', qty: qty };
+    if (unit === 'g') return { basis: 'oz', qty: qty / 28.349523125 };
+    if (unit === 'pt') return { basis: 'floz', qty: qty * 16 };
+    if (unit === 'ml') return { basis: 'floz', qty: qty / 29.5735295625 };
+    if (unit === 'floz') return { basis: 'floz', qty: qty };
+    if (unit === 'ct' || unit === 'pk' || unit === 'roll') return { basis: 'count', qty: qty };
+    if (unit === 'mega') return { basis: 'mega', qty: qty };
+    return null;
+  }
+  function storeCount(list) {
+    const seen = [];
+    list.forEach(function (c) { if (seen.indexOf(c.option.store) === -1) seen.push(c.option.store); });
+    return seen.length;
+  }
+  function sizeBasis(option) {
+    if (!option) return null;
+    const measured = measureOf(option.size);
+    if (measured) return measured.basis;
+    return option.size ? null : 'each';
+  }
+  function chooseBasis(groups, authored) {
+    const usable = Object.keys(groups).filter(function (b) { return storeCount(groups[b]) >= 2; });
+    if (!usable.length) return null;
+    // A priced family default sets the basis. If it has no price, still compare the package
+    // size the family already buys (an 8-count with an 8-count, not with a 1 oz stick).
+    if (authored) {
+      for (let i = 0; i < usable.length; i++) {
+        const hit = groups[usable[i]].some(function (c) { return c.option.id === authored.id; });
+        if (hit) return usable[i];
+      }
+      const prefer = sizeBasis(authored);
+      if (prefer && usable.indexOf(prefer) !== -1) return prefer;
+    }
+    const order = { oz: 0, floz: 1, count: 2, mega: 3, each: 4 };
+    usable.sort(function (a, b) {
+      const as = storeCount(groups[a]);
+      const bs = storeCount(groups[b]);
+      if (as !== bs) return bs - as;
+      if (groups[a].length !== groups[b].length) return groups[b].length - groups[a].length;
+      return (order[a] == null ? 9 : order[a]) - (order[b] == null ? 9 : order[b]);
+    });
+    return usable[0];
+  }
+  function storeRank(doc, id) {
+    if (doc && id && id === doc.defaultStore) return -1;
+    const keys = Object.keys((doc && doc.stores) || {});
+    const at = keys.indexOf(id);
+    return at === -1 ? 999 : at;
+  }
+  // Equal unit prices keep the family's current option, then that option's store, then the
+  // household's default store, then the order stores are listed in the file.
+  function cheaper(a, b, preferredId, preferredStore, doc) {
+    const au = Math.round(a.unit * 10000);
+    const bu = Math.round(b.unit * 10000);
+    if (au !== bu) return au < bu ? a : b;
+    if (preferredId && a.option.id === preferredId) return a;
+    if (preferredId && b.option.id === preferredId) return b;
+    if (preferredStore && a.option.store === preferredStore && b.option.store !== preferredStore) return a;
+    if (preferredStore && b.option.store === preferredStore && a.option.store !== preferredStore) return b;
+    const ar = storeRank(doc, a.option.store);
+    const br = storeRank(doc, b.option.store);
+    if (ar !== br) return ar < br ? a : b;
+    return a.index <= b.index ? a : b;
+  }
+  function priceChoice(entry, asOf, doc) {
+    const authored = defaultOption(entry);
+    const keep = { option: authored, byPrice: false, basis: null };
+    if (!entry || !entry.options || !asOf || !doc) return keep;
+    const groups = {};
+    entry.options.forEach(function (option, index) {
+      const pay = currentPay(option, asOf, doc);
+      if (pay == null) return;
+      const measured = measureOf(option.size);
+      const basis = measured ? measured.basis : 'each';
+      const qty = measured ? measured.qty : 1;
+      if (!(qty > 0)) return;
+      if (!groups[basis]) groups[basis] = [];
+      groups[basis].push({ option: option, unit: pay / qty, index: index });
+    });
+    const basis = chooseBasis(groups, authored);
+    if (!basis) return keep;
+    const list = groups[basis];
+    const preferredId = authored && authored.id;
+    const preferredStore = authored && authored.store;
+    const byStore = {};
+    list.forEach(function (c) {
+      const id = c.option.store;
+      if (!byStore[id] || cheaper(c, byStore[id], preferredId, preferredStore, doc) === c) byStore[id] = c;
+    });
+    const storeIds = Object.keys(byStore);
+    if (storeIds.length < 2) return keep;
+    let best = byStore[storeIds[0]];
+    for (let i = 1; i < storeIds.length; i++) best = cheaper(best, byStore[storeIds[i]], preferredId, preferredStore, doc);
+    // Keep the family's own option when it is already at the winning store and it
+    // beats the other stores on its own. A larger pack then does not replace it.
+    let shown = best;
+    if (preferredId && preferredStore === best.option.store) {
+      const authoredRow = list.filter(function (c) { return c.option.id === preferredId; })[0];
+      if (authoredRow) {
+        const authoredUnit = Math.round(authoredRow.unit * 10000);
+        const beatsOthers = storeIds.every(function (id) {
+          return id === preferredStore || Math.round(byStore[id].unit * 10000) >= authoredUnit;
+        });
+        if (beatsOthers) shown = authoredRow;
+      }
+    }
+    return { option: shown.option, byPrice: true, basis: basis };
   }
 
   // ---- deals -------------------------------------------------------------------------------
@@ -180,16 +388,20 @@
     ((entry && entry.options) || []).forEach(function (o) { if (o.store && !have.includes(o.store)) have.push(o.store); });
     return Object.keys(doc.stores || {}).filter(function (s) { return have.includes(s); });
   }
-  function describe(doc, picks, today, key, sectionId) {
+  function describe(doc, picks, today, key, sectionId, priceAsOf) {
     const entry = entryOf(doc, key);
-    const option = chosenOption(entry, picks, key);
-    const def = defaultOption(entry);
+    const when = priceAsOf || today;
+    const choice = priceChoice(entry, when, doc);
+    const option = chosenOption(entry, picks, key, when, doc);
     const loc = locate(doc, option, sectionId);
     const optionDeal = option ? liveDeal(option.deal, today, storeAsOf(doc, option.store), option.store, doc) : null;
     const alerts = dealsFor(doc, key, today);
+    const pickedId = picks && picks.picks ? picks.picks[key] : null;
     return {
-      key: key, entry: entry, option: option, isDefault: !!option && !!def && option.id === def.id,
-      overridden: !!(picks && picks.picks && picks.picks[key] && option && picks.picks[key] === option.id && (!def || def.id !== option.id)),
+      key: key, entry: entry, option: option,
+      isDefault: !!option && !!choice.option && option.id === choice.option.id && pickedId !== option.id,
+      overridden: !!(pickedId && option && pickedId === option.id),
+      byPrice: !!choice.byPrice, basis: choice.basis,
       loc: loc, where: whereText(loc), deal: optionDeal, alerts: alerts,
       onSale: !!optionDeal || alerts.some(function (a) { return !a.alertOnly; }),
       carrying: storesCarrying(doc, entry), optionCount: entry && entry.options ? entry.options.length : 0
@@ -259,7 +471,8 @@
 
   return {
     PICKS_KEY: PICKS_KEY, PICKS_SCHEMA: PICKS_SCHEMA, NOT_LOOKED_UP: NOT_LOOKED_UP, FLAG_LABEL: FLAG_LABEL,
-    emptyPicks: emptyPicks, readPicks: readPicks, entryOf: entryOf, defaultOption: defaultOption, chosenOption: chosenOption,
+    emptyPicks: emptyPicks, readPicks: readPicks, adoptLegacyPicks: adoptLegacyPicks, shoppingDate: shoppingDate,
+    entryOf: entryOf, defaultOption: defaultOption, chosenOption: chosenOption, priceChoice: priceChoice,
     dealState: dealState, dealLabel: dealLabel, liveDeal: liveDeal, dealsFor: dealsFor, shortDate: shortDate, money: money,
     storeAsOf: storeAsOf, nextRefreshDate: nextRefreshDate, offersOf: offersOf, liveOffers: liveOffers,
     locate: locate, whereText: whereText, describe: describe, groupByLocation: groupByLocation, storesCarrying: storesCarrying,

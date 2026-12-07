@@ -199,3 +199,230 @@ test('interesting cards list live offers from every store and expire undated dea
   assert.ok(ST.interestingFor(mini, new Set(), '2026-12-12').some(c => c.name === 'Beef rollback'));
   assert.equal(ST.interestingFor(mini, new Set(), '2026-12-13').some(c => c.name === 'Beef rollback'), false);
 });
+
+function priceDoc(entry) {
+  return {
+    asOf: '2026-12-07',
+    defaultStore: 'publix',
+    stores: {
+      publix: { name: 'Publix', asOf: '2026-12-07' },
+      walmart: { name: 'Walmart pickup', asOf: '2026-12-07' },
+      target: { name: 'Target', asOf: '2026-12-07' }
+    },
+    refresh: doc.refresh,
+    items: { item: entry }
+  };
+}
+
+test('the cheapest comparable store becomes the default, and a week pick wins', () => {
+  const entry = {
+    default: 'p',
+    options: [
+      { id: 'p', store: 'publix', name: 'Publix 8oz', size: '8oz', price: 5, aisle: 'Aisle 1 - Drinks' },
+      { id: 'w', store: 'walmart', name: 'Walmart 8oz', size: '8oz', price: 3 },
+      { id: 't', store: 'target', name: 'Target 8oz', size: '8oz', price: 4 }
+    ]
+  };
+  const priced = priceDoc(entry);
+  const choice = ST.priceChoice(entry, '2026-12-07', priced);
+  assert.equal(choice.byPrice, true);
+  assert.equal(choice.basis, 'oz');
+  assert.equal(choice.option.id, 'w');
+  assert.equal(ST.chosenOption(entry, ST.emptyPicks(), 'item', '2026-12-07', priced).id, 'w');
+  const shown = ST.describe(priced, ST.emptyPicks(), '2026-12-07', 'item', 'pantry');
+  assert.equal(shown.option.store, 'walmart');
+  assert.equal(shown.byPrice, true);
+  assert.equal(shown.overridden, false);
+
+  const picks = ST.readPicks(JSON.stringify({ schema: ST.PICKS_SCHEMA, schemaVersion: 1, picks: { item: 'p' } }));
+  const held = ST.describe(priced, picks, '2026-12-07', 'item', 'pantry');
+  assert.equal(held.option.id, 'p');
+  assert.equal(held.option.aisle, 'Aisle 1 - Drinks');
+  assert.equal(held.overridden, true);
+  assert.equal(ST.chosenOption(entry, { picks: { item: 'gone' } }, 'item', '2026-12-07', priced).id, 'w');
+});
+
+test('one store, no prices, or a single priced store stay on the family default', () => {
+  const sameStore = {
+    default: 'family',
+    options: [
+      { id: 'family', store: 'publix', size: '8oz', price: 5 },
+      { id: 'cheap', store: 'publix', size: '8oz', price: 2 }
+    ]
+  };
+  assert.equal(ST.priceChoice(sameStore, '2026-12-07', priceDoc(sameStore)).option.id, 'family');
+
+  const bare = {
+    default: 'p',
+    options: [
+      { id: 'p', store: 'publix', size: '8oz' },
+      { id: 'w', store: 'walmart', size: '8oz' }
+    ]
+  };
+  const bareChoice = ST.priceChoice(bare, '2026-12-07', priceDoc(bare));
+  assert.equal(bareChoice.byPrice, false);
+  assert.equal(bareChoice.option.id, 'p');
+
+  const onePrice = {
+    default: 'p',
+    options: [
+      { id: 'p', store: 'publix', size: '8oz' },
+      { id: 'w', store: 'walmart', size: '8oz', price: 1 }
+    ]
+  };
+  assert.equal(ST.priceChoice(onePrice, '2026-12-07', priceDoc(onePrice)).option.id, 'p');
+});
+
+test('different package sizes compare per unit, and a tie keeps the family option', () => {
+  const sized = {
+    default: 'small',
+    options: [
+      { id: 'small', store: 'publix', size: '8oz', price: 5 },
+      { id: 'big', store: 'walmart', size: '16oz', price: 9 }
+    ]
+  };
+  assert.equal(ST.priceChoice(sized, '2026-12-07', priceDoc(sized)).option.id, 'big');
+
+  const tie = {
+    default: 't',
+    options: [
+      { id: 'p', store: 'publix', size: '8oz', price: 4 },
+      { id: 'w', store: 'walmart', size: '8oz', price: 4 },
+      { id: 't', store: 'target', size: '8oz', price: 4 }
+    ]
+  };
+  assert.equal(ST.priceChoice(tie, '2026-12-07', priceDoc(tie)).option.id, 't');
+
+  const tieStore = {
+    default: null,
+    options: [
+      { id: 'w', store: 'walmart', size: '8oz', price: 4 },
+      { id: 'p', store: 'publix', size: '8oz', price: 4 }
+    ]
+  };
+  assert.equal(ST.priceChoice(tieStore, '2026-12-07', priceDoc(tieStore)).option.id, 'p');
+
+  const ranges = {
+    default: null,
+    options: [
+      { id: 'w', store: 'walmart', size: '0.7-2.3lb', price: 8.78 },
+      { id: 't', store: 'target', size: 'per lb', price: 3.99 }
+    ]
+  };
+  const rangeChoice = ST.priceChoice(ranges, '2026-12-07', priceDoc(ranges));
+  assert.equal(rangeChoice.byPrice, false);
+  assert.equal(rangeChoice.option, null);
+
+  const counted = {
+    default: 'p',
+    options: [
+      { id: 'p', store: 'publix', size: '8ct' },
+      { id: 'w8', store: 'walmart', size: '8ct', price: 18 },
+      { id: 't8', store: 'target', size: '8ct', price: 19 },
+      { id: 't1', store: 'target', size: '1oz', price: 1.5 }
+    ]
+  };
+  const countedChoice = ST.priceChoice(counted, '2026-12-07', priceDoc(counted));
+  assert.equal(countedChoice.basis, 'count');
+  assert.equal(countedChoice.option.id, 'w8');
+
+  const samePack = {
+    default: 'one',
+    options: [
+      { id: 'one', store: 'walmart', size: '1lb', price: 6.57 },
+      { id: 'three', store: 'walmart', size: '3lb', price: 17.84 },
+      { id: 't', store: 'target', size: '1lb', price: 7.69 }
+    ]
+  };
+  assert.equal(ST.priceChoice(samePack, '2026-12-07', priceDoc(samePack)).option.id, 'one');
+  const biggerWins = {
+    default: 'one',
+    options: [
+      { id: 'one', store: 'walmart', size: '1lb', price: 8 },
+      { id: 'three', store: 'walmart', size: '3lb', price: 17.84 },
+      { id: 't', store: 'target', size: '1lb', price: 7.69 }
+    ]
+  };
+  assert.equal(ST.priceChoice(biggerWins, '2026-12-07', priceDoc(biggerWins)).option.id, 'three');
+});
+
+test('a live BOGO, percent-off BOGO, multi-buy, or rollback changes the price that is compared', () => {
+  const bogo = {
+    default: 'p',
+    options: [
+      { id: 'p', store: 'publix', size: '10oz', price: 6, deal: { kind: 'bogo', text: 'BOGO', from: '2026-12-03', to: '2026-12-09' } },
+      { id: 't', store: 'target', size: '10oz', price: 4 }
+    ]
+  };
+  assert.equal(ST.priceChoice(bogo, '2026-12-07', priceDoc(bogo)).option.id, 'p');
+  assert.equal(ST.priceChoice(bogo, '2026-12-10', priceDoc(bogo)).option.id, 't');
+
+  const percent = {
+    default: 't',
+    options: [
+      { id: 't', store: 'target', size: '1oz', price: 4, deal: { kind: 'bogo', text: 'BOGO 25% off meat sticks' } },
+      { id: 'w', store: 'walmart', size: '1oz', price: 3.6 }
+    ]
+  };
+  assert.equal(ST.priceChoice(percent, '2026-12-07', priceDoc(percent)).option.id, 't');
+  percent.options[1].price = 3.4;
+  assert.equal(ST.priceChoice(percent, '2026-12-07', priceDoc(percent)).option.id, 'w');
+
+  const multi = {
+    default: 'p',
+    options: [
+      { id: 'p', store: 'publix', size: '8oz', price: 8, deal: { kind: 'multi', text: '2 for $9.00 (save $5.58)', from: '2026-12-03', to: '2026-12-09' } },
+      { id: 't', store: 'target', size: '8oz', price: 6.99 }
+    ]
+  };
+  assert.equal(ST.priceChoice(multi, '2026-12-07', priceDoc(multi)).option.id, 'p');
+  assert.equal(ST.priceChoice(multi, '2026-12-10', priceDoc(multi)).option.id, 't');
+
+  const rollback = {
+    default: 'p',
+    options: [
+      { id: 'p', store: 'publix', size: '1lb', price: 7 },
+      { id: 'w', store: 'walmart', size: '1lb', price: 6.57, deal: { kind: 'rollback', text: 'Rollback, was $7.47', was: 7.47 } }
+    ]
+  };
+  assert.equal(ST.priceChoice(rollback, '2026-12-07', priceDoc(rollback)).option.id, 'w');
+});
+
+test('a store pick stays on its meal-plan week and the next week uses the cheapest store', () => {
+  const entry = {
+    default: 'p',
+    options: [
+      { id: 'p', store: 'publix', size: '28oz', price: 6.49, deal: { kind: 'bogo', text: 'BOGO', from: '2026-12-03', to: '2026-12-09' } },
+      { id: 't', store: 'target', size: '28oz', price: 4.99 },
+      { id: 'w', store: 'walmart', size: '32oz', price: 3.94 }
+    ]
+  };
+  const priced = priceDoc(entry);
+  const thisWeek = { id: '2026-12-06', startsOn: '2026-12-06', endsOn: '2026-12-12' };
+  const nextWeek = { id: '2026-12-13', startsOn: '2026-12-13', endsOn: '2026-12-19' };
+  assert.equal(ST.shoppingDate(thisWeek, '2026-12-07'), '2026-12-07');
+  assert.equal(ST.shoppingDate(thisWeek, '2026-12-05'), '2026-12-06');
+  assert.equal(ST.shoppingDate(thisWeek, '2026-12-13'), '2026-12-12');
+  assert.equal(ST.shoppingDate(nextWeek, '2026-12-07'), '2026-12-13');
+  assert.equal(ST.shoppingDate(null, '2026-12-07'), '2026-12-07');
+
+  assert.equal(ST.chosenOption(entry, { picks: {} }, 'item', ST.shoppingDate(thisWeek, '2026-12-07'), priced).id, 'p');
+  const saved = S.readStore(JSON.stringify({
+    schema: S.SCHEMA,
+    schemaVersion: 1,
+    weeks: {
+      '2026-12-06': { checked: {}, added: [], occ: [], picks: { item: 't', junk: 4, bad: 'x'.repeat(200) } },
+      '2026-12-13': { checked: {}, added: [], occ: [] }
+    }
+  }));
+  assert.deepEqual(saved.weeks['2026-12-06'].picks, { item: 't' });
+  assert.deepEqual(saved.weeks['2026-12-13'].picks, {});
+  const picksFor = id => ({ picks: saved.weeks[id].picks });
+  assert.equal(ST.chosenOption(entry, picksFor('2026-12-06'), 'item', ST.shoppingDate(thisWeek, '2026-12-14'), priced).id, 't');
+  assert.equal(ST.chosenOption(entry, picksFor('2026-12-13'), 'item', ST.shoppingDate(nextWeek, '2026-12-07'), priced).id, 'w');
+  assert.equal(ST.chosenOption(entry, picksFor('2026-12-13'), 'item', ST.shoppingDate(nextWeek, '2026-12-14'), priced).id, 'w');
+
+  const legacy = ST.readPicks(JSON.stringify({ schema: ST.PICKS_SCHEMA, schemaVersion: 1, picks: { item: 't', nope: 1 } }));
+  assert.deepEqual(ST.adoptLegacyPicks({}, legacy), { item: 't' });
+  assert.deepEqual(ST.adoptLegacyPicks({ item: 'w' }, legacy), { item: 'w' });
+});
