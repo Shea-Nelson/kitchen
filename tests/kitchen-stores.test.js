@@ -586,3 +586,77 @@ test('store estimates use the deal price times the list quantity, and checked it
   assert.equal(after.missingOpen, 1);
   assert.equal(checked.find(t => t.id === 'walmart').left, 9.86);
 });
+
+test('get it all at one store uses the same product, otherwise the closest match, and off restores the cheapest', () => {
+  const mini = {
+    asOf: '2026-12-07',
+    defaultStore: 'publix',
+    stores: {
+      publix: { name: 'Publix', asOf: '2026-12-07' },
+      walmart: { name: 'Walmart pickup', asOf: '2026-12-07' },
+      target: { name: 'Target', asOf: '2026-12-07' }
+    },
+    refresh: doc.refresh,
+    items: {
+      bacon: {
+        default: 'w-market',
+        options: [
+          { id: 'w-market', store: 'walmart', name: 'Marketside Uncured Bacon', size: '12oz', price: 4.44 },
+          { id: 'p-apple', store: 'publix', name: 'Applegate Naturals Bacon', size: '8oz', price: 6, flags: ['clean', 'brand'] },
+          { id: 'p-oscar', store: 'publix', name: 'Oscar Mayer Bacon', size: '16oz', price: 5 },
+          { id: 't-apple', store: 'target', name: 'Applegate Natural Bacon', size: '12oz', price: 6.99, flags: ['clean', 'brand'] }
+        ]
+      },
+      coffee: {
+        default: 't-star',
+        options: [
+          { id: 't-star', store: 'target', name: 'Starbucks Unsweetened Coffee', size: '48oz', price: 5.99 },
+          { id: 'p-star', store: 'publix', name: 'Starbucks Iced Coffee', size: '48oz' },
+          { id: 'w-star', store: 'walmart', name: 'Starbucks Unsweetened Coffee', size: '48oz', price: 5.98 }
+        ]
+      },
+      eggs: {
+        default: 'p-eggs',
+        options: [{ id: 'p-eggs', store: 'publix', name: 'Publix Large Eggs', size: '12ct' }]
+      }
+    }
+  };
+  const picks = ST.emptyPicks();
+  const baconOff = ST.describe(mini, picks, '2026-12-07', 'bacon', 'meat');
+  assert.equal(baconOff.option.id, 'w-market');
+  assert.equal(baconOff.swapFrom, null);
+  const baconPublix = ST.describe(mini, picks, '2026-12-07', 'bacon', 'meat', '2026-12-07', 'publix');
+  assert.equal(baconPublix.option.id, 'p-apple');
+  assert.equal(baconPublix.option.price, 6);
+  assert.equal(baconPublix.swapFrom.id, 'w-market');
+  assert.equal(ST.assignedStore({ info: baconPublix }), 'publix');
+  const baconTarget = ST.describe(mini, picks, '2026-12-07', 'bacon', 'meat', '2026-12-07', 'target');
+  assert.equal(baconTarget.option.id, 't-apple');
+  assert.equal(baconTarget.swapFrom.id, 'w-market');
+  const coffeeWalmart = ST.describe(mini, picks, '2026-12-07', 'coffee', 'beverages', '2026-12-07', 'walmart');
+  assert.equal(coffeeWalmart.option.id, 'w-star');
+  assert.equal(coffeeWalmart.option.price, 5.98);
+  assert.equal(coffeeWalmart.swapFrom, null);
+  const coffeePublix = ST.describe(mini, picks, '2026-12-07', 'coffee', 'beverages', '2026-12-07', 'publix');
+  assert.equal(coffeePublix.option.id, 'p-star');
+  assert.equal(coffeePublix.option.price, undefined);
+  assert.equal(ST.lineEstimate({ info: coffeePublix, qty: '48oz' }, '2026-12-07', mini), null);
+  const eggsWalmart = ST.describe(mini, picks, '2026-12-07', 'eggs', 'dairy', '2026-12-07', 'walmart');
+  assert.equal(eggsWalmart.option, null);
+  assert.equal(eggsWalmart.forcedStore, 'walmart');
+  assert.equal(ST.assignedStore({ info: eggsWalmart }), 'walmart');
+  const rows = ['bacon', 'coffee', 'eggs'].map(function (key) {
+    return { key: key, checkKey: key, qty: '', info: ST.describe(mini, picks, '2026-12-07', key, 'pantry', '2026-12-07', 'publix') };
+  });
+  const tallies = ST.storeTallies(rows, ['publix', 'walmart', 'target'], '2026-12-07', mini, {});
+  assert.deepEqual(tallies.map(t => t.id), ['publix']);
+  assert.equal(tallies[0].count, 3);
+  assert.equal(tallies[0].missing, 2);
+  assert.equal(tallies[0].amount, 6);
+  const saved = S.readStore(JSON.stringify({
+    schema: S.SCHEMA, schemaVersion: 1,
+    weeks: { '2026-12-06': { checked: {}, added: [], occ: [], picks: {}, allAt: 'target' }, '2026-12-13': { checked: {}, added: [], occ: [], allAt: 'kroger' } }
+  }));
+  assert.equal(saved.weeks['2026-12-06'].allAt, 'target');
+  assert.equal(saved.weeks['2026-12-13'].allAt, '');
+});

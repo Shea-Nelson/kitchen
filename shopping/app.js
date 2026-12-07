@@ -49,8 +49,11 @@
     if (!store.weeks[weekId]) store.weeks[weekId] = { checked: {}, added: [], occ: [], picks: {} };
     if (!store.weeks[weekId].occ) store.weeks[weekId].occ = [];
     if (!store.weeks[weekId].picks) store.weeks[weekId].picks = {};
+    if (store.weeks[weekId].allAt !== 'publix' && store.weeks[weekId].allAt !== 'walmart' && store.weeks[weekId].allAt !== 'target') store.weeks[weekId].allAt = '';
     return store.weeks[weekId];
   }
+
+  function weekAllAt() { return bucket().allAt || ''; }
 
   function weekPicks() {
     return { schema: ST.PICKS_SCHEMA, schemaVersion: 1, picks: bucket().picks };
@@ -117,7 +120,7 @@
         if (!o || !entry || planned.has(key)) return;
         rows.push({ key: key, name: o.name, qty: '', note: entry.note || '', for: ['Occasionally' + (o.who ? ' · ' + o.who : '')], checkKey: 'occ|' + key, sectionId: entry.dept || 'pantry', kind: 'occ' });
       });
-      rows.forEach(function (r) { r.info = ST.describe(storesDoc, weekPicks(), today, r.key, r.sectionId, priceDay()); });
+      rows.forEach(function (r) { r.info = ST.describe(storesDoc, weekPicks(), today, r.key, r.sectionId, priceDay(), weekAllAt()); });
     }
     b.added.forEach(function (a) { rows.push(manualItem(a)); });
     return rows;
@@ -179,10 +182,15 @@
   function buyHtml(info) {
     if (!info || !info.entry) return '';
     const o = info.option;
+    if (!o && info.forcedStore) {
+      const from = info.swapFrom ? '<span class="from">' + K.esc(info.swapFrom.name) + '</span> — ' : '';
+      return '<span class="buy none">' + from + 'No ' + K.esc(shortStore(info.forcedStore)) + ' match in the lookup. Price not checked.</span>';
+    }
     if (!o) return '<span class="buy none">No default pick yet. Open Swap to choose.</span>';
     const warn = o.warn ? '<span class="warn">' + K.esc(o.warn) + '</span>' : '';
     const deal = info.deal ? dealPill(ST.dealLabel(info.deal), info.deal.kind) : '';
-    return '<span class="buy"><span class="store ' + storeClass(o.store) + '">' + K.esc(storeName(o.store)) + '</span><strong>' + K.esc(o.name) + '</strong>' +
+    const swapped = info.swapFrom ? '<span class="swapped"><span class="from">' + K.esc(info.swapFrom.name) + '</span> swapped for</span>' : '';
+    return swapped + '<span class="buy"><span class="store ' + storeClass(o.store) + '">' + K.esc(storeName(o.store)) + '</span><strong>' + K.esc(o.name) + '</strong>' +
       (o.size ? '<span class="size">' + K.esc(o.size) + '</span>' : '') + '<span class="price">' + K.esc(priceText(o)) + '</span></span>' +
       (deal || flagChips(o) ? '<span class="tags">' + deal + flagChips(o) + '</span>' : '') + warn;
   }
@@ -297,7 +305,7 @@
 
   function cardHtml(o, b, onList) {
     const entry = ST.entryOf(storesDoc, o.key);
-    const info = ST.describe(storesDoc, weekPicks(), today, o.key, entry.dept || 'pantry', priceDay());
+    const info = ST.describe(storesDoc, weekPicks(), today, o.key, entry.dept || 'pantry', priceDay(), weekAllAt());
     const mine = b.occ.indexOf(o.key) !== -1;
     const state = mine ? '<span class="c-state">On this week\'s list</span>' : onList.has(o.key) ? '<span class="c-state">Already on this week\'s list</span>'
       : '<button type="button" class="btn-ghost add-btn" data-act="occ-add" data-key="' + K.esc(o.key) + '" aria-label="Add ' + K.esc(o.name) + ' to this week">Add</button>';
@@ -432,6 +440,23 @@
     return bits.length ? bits.join('. ') + '.' : '';
   }
 
+  function allAtHtml() {
+    if (!storesDoc) return '';
+    const current = weekAllAt();
+    const choices = [
+      { id: 'off', label: 'Cheapest' },
+      { id: 'publix', label: 'Publix' },
+      { id: 'walmart', label: 'Walmart' },
+      { id: 'target', label: 'Target' }
+    ];
+    const buttons = choices.map(function (choice) {
+      const on = choice.id === 'off' ? current === '' : current === choice.id;
+      const cls = choice.id ? ' ' + storeClass(choice.id) : '';
+      return '<button type="button" class="store-chip all-at-chip' + cls + '" data-act="all-at" data-store="' + K.esc(choice.id) + '" aria-pressed="' + on + '">' + K.esc(choice.label) + '</button>';
+    }).join('');
+    return '<div class="all-at no-print"><span class="all-at-label" id="allAtLabel">Get it all at</span><div class="store-chips" role="group" aria-labelledby="allAtLabel">' + buttons + '</div></div>';
+  }
+
   function storeFilterHtml() {
     if (!storesDoc) return '';
     const base = mealRows();
@@ -506,6 +531,7 @@
       '<section class="shop-head"><p class="kicker">' + K.esc(list.title) + '</p><h1>Shopping list</h1>' +
       '<p class="lede">' + K.esc(list.note) + '</p>' + storeLineHtml() +
       mealFilterHtml() +
+      allAtHtml() +
       storeFilterHtml() +
       onHand +
       '<div class="progress" role="group" aria-label="Progress"><div class="count-row"><div class="count"><strong id="done">' + c.done + '</strong> of <span id="total">' + c.total + '</span> ' + K.esc(scope) + '</div>' +
@@ -614,6 +640,13 @@
       try { await navigator.share({ title: 'Shopping list', text: textCopy() }); } catch (e) { /* cancelled */ }
     }
     if (act === 'print') window.print();
+    if (act === 'all-at') {
+      const id = btn.dataset.store || '';
+      bucket().allAt = id === 'publix' || id === 'walmart' || id === 'target' ? id : '';
+      save();
+      render();
+      announce(bucket().allAt ? 'Getting everything at ' + storeName(bucket().allAt) + ' this week.' : 'Back to the cheapest store for each item.');
+    }
     if (act === 'store-filter') {
       const id = btn.dataset.store || 'all';
       store.prefs.storeFilter = id;

@@ -23,6 +23,11 @@
   text-overflow: ellipsis; cursor: pointer;
 }
 .meal-filter .meal-status { margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.4; }
+.all-at { margin: 14px 0 0; }
+.all-at-label { display: block; font-weight: 700; margin-bottom: 6px; }
+.all-at .store-chip { min-height: 48px; flex-direction: row; align-items: center; padding: 0 16px; }
+.swapped { display: block; margin-top: 4px; color: var(--muted); font-size: 14px; line-height: 1.35; }
+.swapped .from, .buy.none .from { text-decoration: line-through; text-decoration-thickness: 1px; }
 .store-filter { margin: 14px 0 0; }
 .store-chips {
   display: flex; gap: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch;
@@ -281,7 +286,7 @@
 }
 
 @media print {
-  .shop-head .progress, .on-hand, .dinners, .item .rm, .aisle .left, .swap, .extras, .seg, .asof, .meal-filter select, .meal-filter label, .store-filter { display: none !important; }
+  .shop-head .progress, .on-hand, .dinners, .item .rm, .aisle .left, .swap, .extras, .seg, .asof, .meal-filter select, .meal-filter label, .store-filter, .all-at { display: none !important; }
   .item.has-deal { background: none; box-shadow: none; padding-left: 0; }
   .item .where { font-size: 10px; }
   .deal { background: none !important; color: #000 !important; box-shadow: inset 0 0 0 1px #000; }

@@ -294,7 +294,8 @@
         const v = w.picks[k];
         if (typeof v === 'string' && k.length < 80 && v.length < 120) picks[k] = v;
       });
-      data.weeks[id] = { checked: checked, added: added, occ: occ, picks: picks };
+      const allAt = w.allAt === 'publix' || w.allAt === 'walmart' || w.allAt === 'target' ? w.allAt : '';
+      data.weeks[id] = { checked: checked, added: added, occ: occ, picks: picks, allAt: allAt };
     });
     return data;
   }
