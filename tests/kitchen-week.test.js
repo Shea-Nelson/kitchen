@@ -535,11 +535,18 @@ test('the week of Dec 6 is locked with the review picks', () => {
   assert.match(dec6.days[2].lunch, /pork chops/);
   assert.match(dec6.days[6].lunch, /broccoli ham bake/);
   const ids = dec6.grocery.flatMap(s => s.items.map(i => i.id));
-  for (const gone of ['minced-garlic', 'bell-peppers', 'avocados', 'butter-lettuce', 'chicken-breasts', 'salad-greens', 'sour-cream', 'salsa']) {
+  for (const gone of ['minced-garlic', 'bell-peppers', 'avocados', 'butter-lettuce', 'chicken-breasts', 'salad-greens', 'sour-cream', 'salsa',
+    'ham', 'breakfast-sausage', 'pepperoni', 'mozzarella', 'pepperoncini', 'onion-powder', 'dry-mustard',
+    'ranch', 'caesar-dressing', 'pickles', 'walnuts']) {
     assert.ok(!ids.includes(gone), gone + ' should be off the list');
   }
   assert.ok(ids.includes('pork-chops'));
-  assert.ok(ids.includes('caesar-dressing'));
+  const dec6List = JSON.parse(require('node:fs').readFileSync(require('node:path').join(root, 'shopping/data/lists.json'), 'utf8')).weeks['2026-12-06'];
+  for (const gone of ['ham', 'pepperoni', 'mozzarella', 'caesar-dressing', 'walnuts']) {
+    assert.ok(!dec6List.items.some(i => i.key === gone && !i.hide), gone + ' should be off the shopping list');
+    assert.ok(dec6List.items.some(i => i.key === gone && i.hide), gone + ' should be hidden');
+  }
+  assert.equal(dec6List.note, dec6.groceryNote);
   assert.doesNotMatch(JSON.stringify(dec6), /swiss/i);
 });
 
