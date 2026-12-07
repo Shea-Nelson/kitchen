@@ -736,3 +736,63 @@ test('a store with no price still counts the original store price in the estimat
   assert.equal(off.option.store, 'walmart');
   assert.equal(off.priceFrom, null);
 });
+
+test('an unpriced exact option borrows the cheapest priced option at another store', () => {
+  const mini = {
+    asOf: '2026-12-07',
+    defaultStore: 'publix',
+    stores: {
+      publix: { name: 'Publix', asOf: '2026-12-07' },
+      walmart: { name: 'Walmart pickup', asOf: '2026-12-07' },
+      target: { name: 'Target', asOf: '2026-12-07' }
+    },
+    refresh: doc.refresh,
+    items: {
+      eggs: {
+        default: 'p',
+        options: [
+          { id: 'p', store: 'publix', name: 'Publix Large Eggs', size: '12ct' },
+          { id: 'w', store: 'walmart', name: 'Vital Farms Large Eggs', size: '12ct', price: 6.57 },
+          { id: 't', store: 'target', name: 'Vital Farms Large Eggs', size: '12ct', price: 6.79 },
+          { id: 'w18', store: 'walmart', name: 'Nellies Large Eggs', size: '18ct', price: 7.12 }
+        ]
+      },
+      salt: {
+        default: 'p',
+        options: [{ id: 'p', store: 'publix', name: 'Morton Salt', size: '26oz', price: 1.5 }]
+      },
+      rice: {
+        default: 'p',
+        options: [
+          { id: 'p', store: 'publix', name: 'Lundberg Rice', size: '32oz', price: 4 },
+          { id: 'w', store: 'walmart', name: 'Lundberg Rice', size: '32oz' },
+          { id: 't', store: 'target', name: 'Lundberg Rice', size: '32oz', price: 3.5 }
+        ]
+      }
+    }
+  };
+  const picks = ST.emptyPicks();
+  const eggsOff = ST.describe(mini, picks, '2026-12-07', 'eggs', 'dairy');
+  assert.equal(eggsOff.option.id, 'p');
+  assert.equal(eggsOff.priceFrom.store, 'walmart');
+  assert.equal(eggsOff.priceFrom.option.id, 'w18');
+  assert.equal(eggsOff.priceFrom.pay, 7.12);
+  const eggsPublix = ST.describe(mini, picks, '2026-12-07', 'eggs', 'dairy', '2026-12-07', 'publix');
+  assert.equal(eggsPublix.priceFrom.store, 'walmart');
+  assert.equal(ST.lineEstimate({ info: eggsPublix, qty: '18 ct' }, '2026-12-07', mini), 7.12);
+  const rows = [{ key: 'eggs', checkKey: 'eggs', qty: '18 ct', info: eggsPublix }];
+  const t = ST.storeTallies(rows, ['publix'], '2026-12-07', mini, {})[0];
+  assert.equal(t.missing, 0);
+  assert.equal(t.borrowed, 1);
+  const saltTarget = ST.describe(mini, picks, '2026-12-07', 'salt', 'pantry', '2026-12-07', 'target');
+  assert.equal(saltTarget.option, null);
+  assert.equal(saltTarget.priceFrom.store, 'publix');
+  const saltPublix = ST.describe(mini, picks, '2026-12-07', 'salt', 'pantry', '2026-12-07', 'publix');
+  assert.equal(saltPublix.priceFrom, null);
+  const riceWalmart = ST.describe(mini, picks, '2026-12-07', 'rice', 'pantry', '2026-12-07', 'walmart');
+  assert.equal(riceWalmart.option.id, 'w');
+  assert.equal(riceWalmart.priceFrom.store, 'target');
+  assert.equal(riceWalmart.priceFrom.pay, 3.5);
+  const ricePublix = ST.describe(mini, picks, '2026-12-07', 'rice', 'pantry', '2026-12-07', 'publix');
+  assert.equal(ricePublix.priceFrom, null);
+});

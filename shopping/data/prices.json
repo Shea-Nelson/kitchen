@@ -503,21 +503,6 @@
    "defaultId": "p-publix-mild-cheddar-shredded-cheese-8oz",
    "quotes": [
     {
-     "id": "p-publix-mild-cheddar-shredded-cheese-8oz",
-     "store": "publix",
-     "name": "Publix Mild Cheddar Shredded Cheese",
-     "size": "8oz",
-     "points": [
-      {
-       "date": "2026-12-07",
-       "price": 1.97,
-       "deal": "multi",
-       "estimated": true,
-       "estimatedFrom": "walmart"
-      }
-     ]
-    },
-    {
      "id": "t-tillamook-medium-cheddar-cheese-block-8oz",
      "store": "target",
      "name": "Tillamook Medium Cheddar Cheese Block",
@@ -1259,20 +1244,6 @@
    "defaultId": "p-coconut-secret-coconut-aminos-8oz",
    "quotes": [
     {
-     "id": "p-coconut-secret-coconut-aminos-8oz",
-     "store": "publix",
-     "name": "Coconut Secret Coconut Aminos",
-     "size": "8oz",
-     "points": [
-      {
-       "date": "2026-12-07",
-       "price": 6.89,
-       "estimated": true,
-       "estimatedFrom": "target"
-      }
-     ]
-    },
-    {
      "id": "w-bragg-organic-coconut-aminos-10oz",
      "store": "walmart",
      "name": "Bragg Organic Coconut Aminos",
@@ -1395,20 +1366,6 @@
    "category": "pantry",
    "defaultId": "p-ty-ling-pure-sesame-oil-6-2oz",
    "quotes": [
-    {
-     "id": "p-ty-ling-pure-sesame-oil-6-2oz",
-     "store": "publix",
-     "name": "Ty Ling Pure Sesame Oil",
-     "size": "6.2oz",
-     "points": [
-      {
-       "date": "2026-12-07",
-       "price": 3.48,
-       "estimated": true,
-       "estimatedFrom": "walmart"
-      }
-     ]
-    },
     {
      "id": "w-imperial-dragon-100-pure-sesame-seed-oil-5floz",
      "store": "walmart",

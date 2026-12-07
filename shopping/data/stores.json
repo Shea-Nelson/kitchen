@@ -555,10 +555,7 @@
      },
      "url": "https://www.publix.com/pd/publix-mild-cheddar-shredded-cheese/RIO-PCI-130363",
      "aisle": "Aisle 16 - Cheese",
-     "note": "ESTIMATE copied from the Walmart Great Value mild shredded 8 oz price. Instacart showed no Publix mild shredded price (Tillamook sharp block 8 oz was $3.87 on sale). Sale price; the lookup did not capture dates.",
-     "price": 1.97,
-     "estimated": true,
-     "estimatedFrom": "walmart",
+     "note": "Sale price; the lookup did not capture dates.",
      "id": "p-publix-mild-cheddar-shredded-cheese-8oz"
     },
     {
@@ -1347,10 +1344,6 @@
      "size": "8oz",
      "url": "https://www.publix.com/pd/coconut-secret-coconut-aminos/RIO-PCI-189550",
      "aisle": "Aisle 4 - Condiments & Sauces",
-     "price": 6.89,
-     "note": "ESTIMATE copied from the Target Coconut Secret 8 oz price. Instacart had GreenWise coconut aminos 10 oz at $6.87 (see that option).",
-     "estimated": true,
-     "estimatedFrom": "target",
      "id": "p-coconut-secret-coconut-aminos-8oz"
     },
     {
@@ -1452,10 +1445,6 @@
      "size": "6.2oz",
      "url": "https://www.publix.com/pd/ty-ling-pure-sesame-oil/RIO-PCI-159134",
      "aisle": "Aisle 3 - International Foods - Asian",
-     "price": 3.48,
-     "note": "ESTIMATE copied from the Walmart Imperial Dragon pure sesame oil 5 fl oz price. Instacart had Kikkoman 5 oz at $4.75 and International Collection toasted 8.45 oz at $9.97.",
-     "estimated": true,
-     "estimatedFrom": "walmart",
      "id": "p-ty-ling-pure-sesame-oil-6-2oz"
     },
     {

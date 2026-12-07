@@ -31,9 +31,9 @@ test('the seeded history is the Dec 7 store file and nothing else', () => {
       });
     });
   });
-  assert.equal(points, 247);
+  assert.equal(points, 244);
   assert.equal(Object.keys(prices.items).length, 72);
-  assert.equal(estimated, 3);
+  assert.equal(estimated, 0);
   assert.deepEqual(P.movers(prices), []);
   const coffee = prices.items['starbucks-brewed-coffee'].quotes.find(q => q.id === 't-starbucks-unsweetened-iced-coffee-medium-roast-48oz');
   assert.equal(coffee.points[0].price, 5.99);
