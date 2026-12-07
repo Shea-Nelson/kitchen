@@ -168,7 +168,8 @@
     "horseradish": "pantry",
     "dijon": "pantry",
     "rosemary": "produce",
-    "thyme": "produce"
+    "thyme": "produce",
+    "spinach": "produce"
   },
   "regulars": [
     {
@@ -3199,7 +3200,7 @@
           ]
         },
         {
-          "key": "baby-spinach",
+          "key": "spinach",
           "name": "Baby spinach",
           "section": "produce",
           "qty": "5 oz",

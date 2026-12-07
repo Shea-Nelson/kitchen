@@ -2,6 +2,7 @@
   'use strict';
   const K = window.KitchenState;
   const S = window.KitchenShopping;
+  const ST = window.KitchenStores;
   const $ = id => document.getElementById(id);
   let catalog = {};
   let weeksDoc = { weeks: [] };
@@ -10,6 +11,10 @@
   let weekId = '';
   let list = null;
   let recovery = '';
+  let storesDoc = null;
+  let picks = ST.emptyPicks();
+  const openSwaps = new Set();
+  let today = '';
 
   function announce(text) { $('live').textContent = ''; setTimeout(function () { $('live').textContent = text; }, 30); }
 
@@ -38,7 +43,8 @@
   }
 
   function bucket() {
-    if (!store.weeks[weekId]) store.weeks[weekId] = { checked: {}, added: [] };
+    if (!store.weeks[weekId]) store.weeks[weekId] = { checked: {}, added: [], occ: [] };
+    if (!store.weeks[weekId].occ) store.weeks[weekId].occ = [];
     return store.weeks[weekId];
   }
 
@@ -51,49 +57,141 @@
       store = S.emptyStore();
     }
     if (!store.prefs) store.prefs = { hideChecked: false };
+    if (store.prefs.sortBy !== 'department') store.prefs.sortBy = 'location';
+    picks = ST.readPicks(localStorage.getItem(ST.PICKS_KEY));
   }
 
   function save() { localStorage.setItem(S.STORAGE_KEY, JSON.stringify(store)); }
+  function savePicks() { localStorage.setItem(ST.PICKS_KEY, JSON.stringify(picks)); }
 
-  function allRows() {
+  function manualItem(a) {
+    return { checkKey: 'm|' + a.id, key: 'm|' + a.id, name: a.label, qty: '', for: ['Added by hand'], note: '', manual: true, manualId: a.id, sectionId: a.section, kind: 'manual' };
+  }
+
+  function onListKeys() {
+    const keys = new Set();
+    list.sections.forEach(function (s) { s.items.forEach(function (i) { keys.add(i.key); }); });
+    bucket().occ.forEach(function (k) { keys.add(k); });
+    return keys;
+  }
+
+  function occEntry(key) { return ((storesDoc && storesDoc.occasionally) || []).find(function (o) { return o.key === key; }) || null; }
+
+  // Every line on this week's list: the planned items, anything tapped in from Occasionally, and items added by hand.
+  function allItemRows() {
     const b = bucket();
     const rows = [];
-    list.sections.forEach(function (s) { s.items.forEach(function (i) { rows.push(i.checkKey); }); });
-    b.added.forEach(function (a) { rows.push('m|' + a.id); });
+    const planned = new Set();
+    list.sections.forEach(function (s) {
+      s.items.forEach(function (i) {
+        planned.add(i.key);
+        rows.push(Object.assign({}, i, { sectionId: s.id, kind: 'list' }));
+      });
+    });
+    if (storesDoc) {
+      b.occ.forEach(function (key) {
+        const o = occEntry(key);
+        const entry = ST.entryOf(storesDoc, key);
+        if (!o || !entry || planned.has(key)) return;
+        rows.push({ key: key, name: o.name, qty: '', note: entry.note || '', for: ['Occasionally' + (o.who ? ' · ' + o.who : '')], checkKey: 'occ|' + key, sectionId: entry.dept || 'other', kind: 'occ' });
+      });
+      rows.forEach(function (r) { r.info = ST.describe(storesDoc, picks, today, r.key, r.sectionId); });
+    }
+    b.added.forEach(function (a) { rows.push(manualItem(a)); });
     return rows;
   }
 
   function counts() {
     const b = bucket();
-    const rows = allRows();
-    const done = rows.filter(function (k) { return b.checked[k]; }).length;
+    const rows = allItemRows();
+    const done = rows.filter(function (r) { return b.checked[r.checkKey]; }).length;
     return { done: done, total: rows.length };
+  }
+
+  function storeClass(id) { return 's-' + String(id || 'none').replace(/[^a-z0-9]/gi, ''); }
+  function storeName(id) { return id && storesDoc.stores[id] ? storesDoc.stores[id].name : 'No store yet'; }
+  function dealPill(label, kind) { return '<span class="deal ' + (kind === 'bogo' ? 'bogo' : 'sale') + '">' + K.esc(label) + '</span>'; }
+  function flagChips(option) {
+    return (option.flags || []).filter(function (f) { return ST.FLAG_LABEL[f]; }).map(function (f) { return '<span class="flag f-' + K.esc(f) + '">' + K.esc(ST.FLAG_LABEL[f]) + '</span>'; }).join('');
+  }
+  function priceText(option) { return typeof option.price === 'number' ? ST.money(option.price) : 'price not checked'; }
+
+  function whereHtml(info, spell) {
+    if (!info) return '';
+    const loc = info.loc;
+    if (loc.group === ST.NOT_LOOKED_UP) return '<span class="where unknown"><b>' + K.esc(ST.NOT_LOOKED_UP) + '</b></span>';
+    return '<span class="where ' + storeClass(loc.store) + (loc.sure ? '' : ' unknown') + '"><b>' + K.esc(loc.group) + '</b>' +
+      (loc.cat ? '<i>' + K.esc(loc.cat) + '</i>' : '') + (loc.sure || !spell ? '' : '<i>not looked up yet</i>') + '</span>';
+  }
+
+  function buyHtml(info) {
+    if (!info || !info.entry) return '';
+    const o = info.option;
+    if (!o) return '<span class="buy none">No default pick yet. Open Swap to choose.</span>';
+    const warn = o.warn ? '<span class="warn">' + K.esc(o.warn) + '</span>' : '';
+    const deal = info.deal ? dealPill(ST.dealLabel(info.deal), info.deal.kind) : '';
+    return '<span class="buy"><span class="store ' + storeClass(o.store) + '">' + K.esc(storeName(o.store)) + '</span><strong>' + K.esc(o.name) + '</strong>' +
+      (o.size ? '<span class="size">' + K.esc(o.size) + '</span>' : '') + '<span class="price">' + K.esc(priceText(o)) + '</span></span>' +
+      (deal || flagChips(o) ? '<span class="tags">' + deal + flagChips(o) + '</span>' : '') + warn;
+  }
+
+  function alertsHtml(info) {
+    if (!info || !info.alerts.length) return '';
+    return '<span class="tags">' + alertPills(info) + '</span>';
+  }
+
+  // A deal on a different brand than the pick (alertOnly) reads as "Also on sale", and does not light up the row.
+  function alertPills(info) {
+    return info.alerts.map(function (a) {
+      return dealPill((a.alertOnly ? 'Also at Publix: ' : 'Publix ') + a.text + ' · thru ' + ST.shortDate(a.to), a.alertOnly ? 'sale' : a.kind);
+    }).join('');
+  }
+
+  function optionHtml(key, o, info) {
+    const sel = !!info.option && info.option.id === o.id;
+    const live = ST.liveDeal(o.deal, today, storesDoc.asOf);
+    const def = ST.defaultOption(info.entry);
+    const rid = 'sw-' + key.replace(/[^a-z0-9-]/gi, '-') + '-' + o.id;
+    return '<label class="opt' + (sel ? ' sel' : '') + '"><input type="radio" id="' + K.esc(rid) + '" name="sw-' + K.esc(key) + '" value="' + K.esc(o.id) + '" data-key="' + K.esc(key) + '"' + (sel ? ' checked' : '') + '>' +
+      '<span class="o-body"><span class="o-top"><span class="store ' + storeClass(o.store) + '">' + K.esc(storeName(o.store)) + '</span><span class="o-name">' + K.esc(o.name) + (o.size ? ' <small>' + K.esc(o.size) + '</small>' : '') + '</span></span>' +
+      '<span class="o-meta"><span class="price">' + K.esc(priceText(o)) + '</span>' + (def && def.id === o.id ? '<span class="flag f-default">Family default</span>' : '') +
+        (live ? dealPill(ST.dealLabel(live), live.kind) : '') + flagChips(o) + '</span>' +
+      (o.aisle ? '<span class="o-aisle">' + K.esc(o.aisle) + '</span>' : '') +
+      (o.warn ? '<span class="warn">' + K.esc(o.warn) + '</span>' : '') +
+      (o.note ? '<span class="o-note">' + K.esc(o.note) + '</span>' : '') + '</span>' +
+      (o.url ? '<a class="o-link" href="' + K.esc(o.url) + '" target="_blank" rel="noopener noreferrer" aria-label="Open ' + K.esc(o.name) + ' in a new tab">Open</a>' : '') + '</label>';
+  }
+
+  function swapHtml(key, label, info) {
+    if (!info || !info.entry || info.optionCount < 2) return '';
+    const names = info.carrying.map(function (s) { return storeName(s).split(' ')[0]; }).join(' · ');
+    return '<details class="swap" data-key="' + K.esc(key) + '"' + (openSwaps.has(key) ? ' open' : '') + '><summary><span class="swap-label">Swap</span><span class="swap-count">' + info.optionCount + (info.optionCount === 1 ? ' option' : ' options') + '</span>' + (names ? '<span class="swap-stores">' + K.esc(names) + '</span>' : '') + '</summary>' +
+      '<div class="opts" role="radiogroup" aria-label="Options for ' + K.esc(label) + '">' + info.entry.options.map(function (o) { return optionHtml(key, o, info); }).join('') +
+      '<p class="swap-foot">Your pick is remembered on this device. ' + (info.overridden ? '<button type="button" class="btn-quiet" data-act="pick-reset" data-key="' + K.esc(key) + '">Back to the family default</button>' : 'The family default comes from the kitchen repo.') + '</p></div></details>';
   }
 
   function itemHtml(item, b) {
     const on = !!b.checked[item.checkKey];
     const id = 'c-' + item.checkKey.replace(/[^a-z0-9-]/gi, '-');
+    const info = item.info;
     const forLine = item.for && item.for.length ? '<span class="for">' + item.for.map(function (f) { return '<span>' + K.esc(f) + '</span>'; }).join('') + '</span>' : '';
     const note = item.note ? '<span class="note">' + K.esc(item.note) + '</span>' : '';
-    const remove = item.manual ? '<button type="button" class="btn-quiet rm" data-act="remove" data-id="' + K.esc(item.manualId) + '" aria-label="Remove ' + K.esc(item.name) + '">Remove</button>' : '';
-    return '<li class="item' + (on ? ' on' : '') + '"><input type="checkbox" id="' + id + '" data-key="' + K.esc(item.checkKey) + '"' + (on ? ' checked' : '') + '>' +
-      '<label for="' + id + '"><span class="box" aria-hidden="true"></span><span class="what"><span class="name">' + K.esc(item.name) + '</span>' +
-      (item.qty ? '<span class="amt">' + K.esc(item.qty) + '</span>' : '') + forLine + note + '</span></label>' + remove + '</li>';
+    const remove = item.manual ? '<button type="button" class="btn-quiet rm" data-act="remove" data-id="' + K.esc(item.manualId) + '" aria-label="Remove ' + K.esc(item.name) + '">Remove</button>'
+      : item.kind === 'occ' ? '<button type="button" class="btn-quiet rm" data-act="occ-remove" data-key="' + K.esc(item.key) + '" aria-label="Take ' + K.esc(item.name) + ' off this week">Remove</button>' : '';
+    return '<li class="item' + (on ? ' on' : '') + (info && info.onSale ? ' has-deal' : '') + '"><input type="checkbox" id="' + id + '" data-key="' + K.esc(item.checkKey) + '"' + (on ? ' checked' : '') + '>' +
+      '<label for="' + id + '"><span class="box" aria-hidden="true"></span><span class="what">' + whereHtml(info) + '<span class="name">' + K.esc(item.name) + '</span>' +
+      (item.qty ? '<span class="amt">' + K.esc(item.qty) + '</span>' : '') + buyHtml(info) + alertsHtml(info) + forLine + note + '</span></label>' + remove +
+      swapHtml(item.key, item.name, info) + '</li>';
   }
 
-  function sectionHtml(section, b) {
-    const manual = b.added.filter(function (a) { return a.section === section.id; }).map(manualItem);
-    const items = section.items.concat(manual);
+  function sectionHtml(group, b) {
+    const items = group.items;
     if (!items.length) return '';
     const left = items.filter(function (i) { return !b.checked[i.checkKey]; }).length;
     const hid = store.prefs.hideChecked && left === 0;
-    return '<section class="aisle' + (hid ? ' all-done' : '') + '" aria-labelledby="h-' + section.id + '"><div class="aisle-head"><h2 id="h-' + section.id + '">' + K.esc(section.title) + '</h2><span class="left">' + (left ? left + ' left' : 'Done') + '</span></div>' +
-      (section.hint ? '<p class="hint">' + K.esc(section.hint) + '</p>' : '') +
+    return '<section class="aisle' + (hid ? ' all-done' : '') + '" aria-labelledby="h-' + K.esc(group.id) + '"><div class="aisle-head"><h2 id="h-' + K.esc(group.id) + '">' + K.esc(group.title) + '</h2><span class="left">' + (left ? left + ' left' : 'Done') + '</span></div>' +
+      (group.hint ? '<p class="hint">' + K.esc(group.hint) + '</p>' : '') +
       '<ul class="items">' + items.map(function (i) { return itemHtml(i, b); }).join('') + '</ul></section>';
-  }
-
-  function manualItem(a) {
-    return { checkKey: 'm|' + a.id, name: a.label, qty: '', for: ['Added by hand'], note: '', manual: true, manualId: a.id };
   }
 
   function sectionOptions() {
@@ -101,26 +199,102 @@
     return ids.map(function (s) { return '<option value="' + K.esc(s.id) + '"' + (s.id === 'other' ? ' selected' : '') + '>' + K.esc(s.title) + '</option>'; }).join('');
   }
 
+  // The store-section view the page always had: Produce, Meat and deli, Dairy, and so on.
+  function groupsByDepartment(rows) {
+    const known = new Set((listDoc.sections || []).map(function (s) { return s.id; }));
+    const groups = (listDoc.sections || []).map(function (s) {
+      return { id: s.id, title: s.title, hint: s.hint || '', items: rows.filter(function (r) { return r.sectionId === s.id; }) };
+    });
+    const loose = rows.filter(function (r) { return !known.has(r.sectionId); });
+    if (loose.length) groups.push({ id: 'added', title: 'Added by hand', hint: '', items: loose });
+    return groups;
+  }
+
+  function groupsForRender(rows) {
+    if (storesDoc && store.prefs.sortBy === 'location') {
+      return ST.groupByLocation(storesDoc, rows).map(function (g) {
+        const id = 'loc-' + g.id.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+        const partial = g.items.some(function (r) { return r.info && r.info.loc && !r.info.loc.sure; });
+        const hint = g.title === ST.NOT_LOOKED_UP ? 'No aisle in the lookup yet. Check the shelf or ask an associate.'
+          : partial ? (g.place ? g.place + '. ' : '') + 'Department only for some items; exact spots not looked up yet.' : g.place;
+        return { id: id, title: g.title, hint: hint || '', items: g.items };
+      });
+    }
+    return groupsByDepartment(rows);
+  }
+
+  function cardHtml(o, b, onList) {
+    const entry = ST.entryOf(storesDoc, o.key);
+    const info = ST.describe(storesDoc, picks, today, o.key, entry.dept || 'other');
+    const mine = b.occ.indexOf(o.key) !== -1;
+    const state = mine ? '<span class="c-state">On this week\'s list</span>' : onList.has(o.key) ? '<span class="c-state">Already on this week\'s list</span>'
+      : '<button type="button" class="btn-ghost add-btn" data-act="occ-add" data-key="' + K.esc(o.key) + '" aria-label="Add ' + K.esc(o.name) + ' to this week">Add</button>';
+    return '<li class="pick' + (info.onSale ? ' has-deal' : '') + '"><div class="c-row"><div class="c-main">' + whereHtml(info, true) +
+      '<span class="c-name">' + K.esc(o.name) + (o.who ? '<span class="c-who">' + K.esc(o.who) + '</span>' : '') + '</span>' +
+      (info.option && info.option.name !== o.name ? '<span class="buy"><span class="store ' + storeClass(info.option.store) + '">' + K.esc(storeName(info.option.store)) + '</span><strong>' + K.esc(info.option.name) + '</strong>' + (info.option.size ? '<span class="size">' + K.esc(info.option.size) + '</span>' : '') + '<span class="price">' + K.esc(priceText(info.option)) + '</span></span>' : '') +
+      ((info.deal || info.alerts.length) ? '<span class="tags">' + (info.deal ? dealPill(ST.dealLabel(info.deal), info.deal.kind) : '') + alertPills(info) + '</span>' : '') +
+      (info.option && info.option.warn ? '<span class="warn">' + K.esc(info.option.warn) + '</span>' : '') +
+      '</div>' + state + '</div>' + swapHtml(o.key, o.name, info) + '</li>';
+  }
+
+  function occasionallyHtml(b) {
+    if (!storesDoc) return '';
+    const entries = ST.occasionallyEntries(storesDoc);
+    const onList = onListKeys();
+    const fav = entries.filter(function (o) { return o.group === 'favorites'; });
+    const more = entries.filter(function (o) { return o.group === 'staples'; });
+    if (!fav.length && !more.length) return '';
+    return '<section class="extras occasionally no-print" aria-labelledby="h-occ"><div class="aisle-head"><h2 id="h-occ">Occasionally</h2><span class="left">' + fav.length + ' favorites</span></div>' +
+      '<p class="hint">Not on the weekly list. Tap Add to put one on this week.</p>' +
+      '<ul class="picks">' + fav.map(function (o) { return cardHtml(o, b, onList); }).join('') + '</ul>' +
+      (more.length ? '<details class="more"><summary>More we sometimes buy <span>' + more.length + '</span></summary><ul class="picks">' + more.map(function (o) { return cardHtml(o, b, onList); }).join('') + '</ul></details>' : '') + '</section>';
+  }
+
+  function interestedHtml(b) {
+    if (!storesDoc) return '';
+    const items = ST.interestingFor(storesDoc, onListKeys(), today);
+    if (!items.length) return '';
+    const ends = items.map(function (d) { return d.to; }).sort()[0];
+    return '<section class="extras interested no-print" aria-labelledby="h-int"><div class="aisle-head"><h2 id="h-int">You might be interested in</h2><span class="left">Publix BOGO · through ' + K.esc(ST.shortDate(ends)) + '</span></div>' +
+      '<p class="hint">Buy one, get one free at Publix, picked for keto and short ingredient lists. Read the label first.</p>' +
+      '<ul class="picks">' + items.map(function (d) {
+        const idx = storesDoc.interesting.indexOf(d);
+        const added = b.added.some(function (a) { return a.label === d.name; });
+        return '<li class="pick has-deal"><div class="c-row"><div class="c-main"><span class="c-name">' + K.esc(d.name) + '</span>' +
+          '<span class="tags">' + dealPill('BOGO · thru ' + ST.shortDate(d.to) + (d.save ? ' · save up to $' + d.save.toFixed(2) : ''), 'bogo') + '</span>' +
+          '<span class="c-why">' + K.esc(d.why) + '</span></div>' +
+          (added ? '<span class="c-state">On the list</span>' : '<button type="button" class="btn-ghost add-btn" data-act="int-add" data-i="' + idx + '" aria-label="Add ' + K.esc(d.name) + ' to this week">Add</button>') + '</div></li>';
+      }).join('') + '</ul></section>';
+  }
+
+  function storeLineHtml() {
+    if (!storesDoc) return '';
+    const home = storesDoc.stores[storesDoc.defaultStore];
+    const old = Math.floor((Date.parse(today + 'T12:00:00Z') - Date.parse(storesDoc.asOf + 'T12:00:00Z')) / 86400000) > 7;
+    return '<p class="storeline"><span class="pin" aria-hidden="true"></span><span><strong>' + K.esc(home.name) + '</strong> · ' + K.esc(home.place) + '</span></p>' +
+      '<p class="asof' + (old ? ' stale' : '') + '">Aisles, prices and deals checked ' + K.esc(ST.shortDate(storesDoc.asOf)) + '.' + (old ? ' Deals may have ended, so only ones still running are highlighted.' : '') + '</p>';
+  }
+
+  function sortToggleHtml() {
+    if (!storesDoc) return '';
+    const loc = store.prefs.sortBy === 'location';
+    return '<div class="seg no-print" role="group" aria-label="Sort the list"><button type="button" class="btn-ghost" data-act="sort" data-mode="location" aria-pressed="' + loc + '">By store location</button>' +
+      '<button type="button" class="btn-ghost" data-act="sort" data-mode="department" aria-pressed="' + !loc + '">By section</button></div>';
+  }
+
   function render() {
+    today = K.easternISODate(new Date());
     const focus = captureFocus();
     const b = bucket();
     const c = counts();
     const pct = c.total ? Math.round(100 * c.done / c.total) : 0;
-    const known = new Set(list.sections.map(function (s) { return s.id; }));
-    const orphanSections = (listDoc.sections || []).filter(function (s) {
-      return !known.has(s.id) && b.added.some(function (a) { return a.section === s.id; });
-    }).map(function (s) { return { id: s.id, title: s.title, hint: '', items: [] }; });
-    const looseSections = b.added.filter(function (a) { return !(listDoc.sections || []).some(function (s) { return s.id === a.section; }); }).length
-      ? [{ id: 'added', title: 'Added by hand', hint: '', items: [] }] : [];
-    const ordered = (listDoc.sections || []).map(function (s) {
-      return list.sections.find(function (x) { return x.id === s.id; }) || orphanSections.find(function (x) { return x.id === s.id; });
-    }).filter(Boolean).concat(looseSections);
+    const groups = groupsForRender(allItemRows());
     const onHand = list.onHand.length
       ? '<p class="on-hand"><strong>Already on hand, not listed:</strong> ' + list.onHand.map(function (o) { return K.esc(o.name) + ' (' + K.esc(o.for) + ')'; }).join('; ') + '.</p>' : '';
     $('app').innerHTML =
       (recovery ? '<div class="banner" role="alert">' + K.esc(recovery) + '</div>' : '') +
       '<section class="shop-head"><p class="kicker">' + K.esc(list.title) + '</p><h1>Shopping list</h1>' +
-      '<p class="lede">' + K.esc(list.note) + '</p>' +
+      '<p class="lede">' + K.esc(list.note) + '</p>' + storeLineHtml() +
       (list.dinners.length ? '<p class="dinners"><span class="sr">Dinners on this list: </span>' + list.dinners.map(function (d) { return '<span>' + K.esc(d) + '</span>'; }).join('') + '</p>' : '') +
       onHand +
       '<div class="progress" role="group" aria-label="Progress"><div class="count-row"><div class="count"><strong id="done">' + c.done + '</strong> of <span id="total">' + c.total + '</span> in the cart</div>' +
@@ -130,11 +304,13 @@
         '<button type="button" class="btn-ghost" data-act="copy" aria-label="Copy the list as plain text">Copy</button>' +
         (navigator.share ? '<button type="button" class="btn-ghost" data-act="share" aria-label="Share the list as plain text">Share</button>' : '') +
         '<button type="button" class="btn-ghost" data-act="print">Print</button>' +
+        sortToggleHtml() +
       '</div></section>' +
-      '<div class="aisles' + (store.prefs.hideChecked ? ' hide-checked' : '') + '">' + ordered.map(function (s) { return sectionHtml(s, b); }).join('') + '</div>' +
+      '<div class="aisles' + (store.prefs.hideChecked ? ' hide-checked' : '') + '">' + groups.map(function (g) { return sectionHtml(g, b); }).join('') + '</div>' +
+      interestedHtml(b) + occasionallyHtml(b) +
       '<form class="add no-print" id="addForm"><label for="newItem" class="add-label">Add an item</label><div class="add-row"><input id="newItem" type="text" maxlength="120" autocomplete="off" placeholder="Paper towels, coffee…" enterkeyhint="done"><label class="sr" for="newSection">Store section</label><select id="newSection">' + sectionOptions() + '</select><button type="submit" class="btn">Add</button></div></form>' +
       '<div class="reset-row no-print"><button type="button" class="btn-danger" data-act="clear"' + (c.done ? '' : ' disabled') + '>Clear checked</button><span class="meta">Unchecks everything for this week. Added items stay.</span></div>' +
-      '<details class="banner device-note no-print"><summary>Checks stay on this device</summary><p>Your checks and added items are saved in this browser for this week only. They do not sync to another phone. Use Copy list or Share to send the list to someone else.</p></details>';
+      '<details class="banner device-note no-print"><summary>Checks and picks stay on this device</summary><p>Your checks, added items and swap picks are saved in this browser. They do not sync to another phone. Use Copy list or Share to send the list to someone else. The family default for each item is set in the kitchen repo.</p></details>';
     restoreFocus(focus);
   }
 
@@ -152,7 +328,12 @@
     });
   }
 
-  function textCopy() { return S.plainText(list, bucket().checked, bucket().added); }
+  function textCopy() {
+    if (!storesDoc) return S.plainText(list, bucket().checked, bucket().added);
+    const names = {};
+    Object.keys(storesDoc.stores).forEach(function (id) { names[id] = storesDoc.stores[id].name; });
+    return ST.plainText(list.title, groupsForRender(allItemRows()), bucket().checked, names);
+  }
 
   function ask(title, body, okLabel) {
     $('gateTitle').textContent = title;
@@ -192,6 +373,40 @@
       try { await navigator.share({ title: 'Shopping list', text: textCopy() }); } catch (e) { /* cancelled */ }
     }
     if (act === 'print') window.print();
+    if (act === 'sort') {
+      store.prefs.sortBy = btn.dataset.mode === 'department' ? 'department' : 'location';
+      save(); render();
+      announce(store.prefs.sortBy === 'location' ? 'Sorted by store location.' : 'Sorted by store section.');
+    }
+    if (act === 'occ-add') {
+      const o = occEntry(btn.dataset.key);
+      const b = bucket();
+      if (o && b.occ.indexOf(o.key) === -1) b.occ.push(o.key);
+      save(); render();
+      announce((o ? o.name : 'Item') + ' added to this week.');
+    }
+    if (act === 'occ-remove') {
+      const b = bucket();
+      const o = occEntry(btn.dataset.key);
+      b.occ = b.occ.filter(function (k) { return k !== btn.dataset.key; });
+      delete b.checked['occ|' + btn.dataset.key];
+      save(); render();
+      announce((o ? o.name : 'Item') + ' taken off this week.');
+    }
+    if (act === 'int-add') {
+      const d = storesDoc.interesting[Number(btn.dataset.i)];
+      if (d) {
+        const b = bucket();
+        if (!b.added.some(function (a) { return a.label === d.name; })) b.added.push({ id: 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), label: d.name, section: 'other' });
+        save(); render();
+        announce(d.name + ' added.');
+      }
+    }
+    if (act === 'pick-reset') {
+      delete picks.picks[btn.dataset.key];
+      savePicks(); render();
+      announce('Back to the family default.');
+    }
     if (act === 'hide') {
       store.prefs.hideChecked = !store.prefs.hideChecked;
       save(); render();
@@ -217,6 +432,16 @@
 
   function onChange(event) {
     const input = event.target;
+    if (input.type === 'radio' && input.dataset.key && storesDoc) {
+      const entry = ST.entryOf(storesDoc, input.dataset.key);
+      const def = ST.defaultOption(entry);
+      if (def && def.id === input.value) delete picks.picks[input.dataset.key];
+      else picks.picks[input.dataset.key] = input.value;
+      savePicks(); render();
+      const chosen = ST.chosenOption(entry, picks, input.dataset.key);
+      announce(chosen ? 'Swapped to ' + chosen.name + '.' : 'Swapped.');
+      return;
+    }
     if (input.type !== 'checkbox' || !input.dataset.key) return;
     const b = bucket();
     if (input.checked) b.checked[input.dataset.key] = true;
@@ -255,12 +480,16 @@
     const responses = await Promise.all([
       fetch('../recipes/data/recipes.json', { cache: 'no-cache' }),
       fetch('../planner/data/weeks.json', { cache: 'no-cache' }),
-      fetch('data/lists.json', { cache: 'no-cache' })
+      fetch('data/lists.json', { cache: 'no-cache' }),
+      fetch('data/stores.json', { cache: 'no-cache' }).catch(function () { return null; })
     ]);
-    if (responses.some(function (r) { return !r.ok; })) throw new Error('load');
+    if (responses.slice(0, 3).some(function (r) { return !r.ok; })) throw new Error('load');
     const recipesDoc = await responses[0].json();
     weeksDoc = await responses[1].json();
     listDoc = await responses[2].json();
+    // Store data is a bonus: if it is missing or unreadable the list still works by section.
+    try { storesDoc = responses[3] && responses[3].ok ? await responses[3].json() : null; } catch (e) { storesDoc = null; }
+    if (storesDoc && storesDoc.schema !== 'kitchen.stores') storesDoc = null;
     recipesDoc.recipes.forEach(function (r) { catalog[r.id] = r; });
     load();
     weekId = pickWeek();
@@ -274,8 +503,13 @@
     document.body.addEventListener('click', onClick);
     document.body.addEventListener('change', onChange);
     document.body.addEventListener('submit', onSubmit);
+    document.body.addEventListener('toggle', function (e) {
+      const d = e.target;
+      if (!d || !d.classList || !d.classList.contains('swap')) return;
+      if (d.open) openSwaps.add(d.dataset.key); else openSwaps.delete(d.dataset.key);
+    }, true);
     window.addEventListener('storage', function (e) {
-      if (e.key !== S.STORAGE_KEY) return;
+      if (e.key !== S.STORAGE_KEY && e.key !== ST.PICKS_KEY) return;
       load(); render();
     });
   }

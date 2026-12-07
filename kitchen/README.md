@@ -231,6 +231,24 @@ The recipe page lists the days of the week you are viewing. The planner opens on
 
 Checks and hand-added items stay in this browser under `kitchen.shopping.v1`, keyed by week. They do not sync between phones. Copy or Share sends a plain-text copy.
 
+### Store data: aisles, deals, and swaps
+
+`shopping/data/stores.json` (schema `kitchen.stores`, version 1) is looked-up store data. The page reads it on load; if it is missing the list falls back to the plain sections above. It never changes a week's list or `weeks.json`.
+
+- `asOf`: the day the lookups were checked. The page shows "checked Dec 7" and warns when that is over seven days old. A deal with no end date is hidden once the data is more than 14 days old.
+- `stores`: store id to `{ name, place }`. `defaultStore` is the one the aisle order follows; `walkOrder.publix` lists Publix aisle and department names in walking order (assumed from the aisle numbers, not a map). Items with no aisle fall to "Not looked up yet" and are never given a guessed aisle.
+- `items`: one entry per list key (`groceryKey` or an extra item `key` in `lists.json`): `{ name, dept, who, note, default, options[] }`.
+  - `options` has at most ten: `{ id, store, name, size, price, deal, url, aisle, flags, warn, note }`. `aisle` is only for Publix, as `Aisle N - Category`, `Produce`, `Meat`, `Deli`, `Bakery`, or `Rear Left - Milk`. Leave `price`, `aisle`, or `deal` out when not looked up; the page then says so.
+  - `deal`: `{ kind: bogo | sale | multi, text, from, to, price }`. Only deals live today are highlighted.
+  - `flags`: `clean`, `brand` (family brand), `grass-fed`, `wild`, `allulose`.
+  - `default`: the option `id` the family buys by default. `null` means no default is chosen yet. If `default` is left out, the first option is the default.
+- `occasionally`: `[{ key, group: favorites | staples, name, who }]`. These are the "Occasionally" cards. They are not on the weekly list until someone taps Add for that week.
+- `interesting`: `[{ name, why, kind, from, to, store, save, keys, alertOnly }]`. BOGO ideas for "You might be interested in". `keys` ties a deal to list items; `alertOnly` shows it as "Also at Publix" on those items without lighting up the row.
+
+Swaps: each item's dropdown shows its options with the stores that carry them, price, and deal. Changing the pick is remembered per device in `kitchen.shopping.picks.v1` (it carries over from week to week; "Back to the family default" clears it). To change the family default for everyone, edit `default` in `stores.json`. Occasionally adds are stored per week in `kitchen.shopping.v1` as `occ`.
+
+Refreshing: update `asOf`, the deal `from` and `to` dates, and prices from the store sites, then run `node --test tests/*.test.js`. Expired deals stop showing on their own.
+
 ## Food and exercise tracker
 
 `/tracker/` is the door in the kitchen app, next to Plan, Recipes, and Shopping. Shea’s page is `/tracker/shea/`. Nicole’s page is `/tracker/nicole/`. Each page shows that person’s day, week, and month, estimated calories and macros, a ketosis estimate, exercise, and meal photos. The same period is listed on two separate lines so the pages can be compared. Those lines are not added together, and the charts stay on each person’s own page.

@@ -175,7 +175,8 @@
       const added = (Array.isArray(w.added) ? w.added : []).filter(function (a) {
         return a && typeof a.id === 'string' && typeof a.label === 'string' && a.label.trim();
       }).map(function (a) { return { id: a.id.slice(0, 40), label: a.label.slice(0, 120), section: String(a.section || 'added') }; });
-      data.weeks[id] = { checked: checked, added: added };
+      const occ = (Array.isArray(w.occ) ? w.occ : []).filter(function (k, i, all) { return typeof k === 'string' && k.length < 80 && all.indexOf(k) === i; });
+      data.weeks[id] = { checked: checked, added: added, occ: occ };
     });
     return data;
   }
