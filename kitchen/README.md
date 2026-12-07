@@ -228,6 +228,9 @@ The recipe page lists the days of the week you are viewing. The planner opens on
    - `for` tags: `"2026-11-13"` is that day's dinner, `"2026-11-13 breakfast"` is a meal, and any other text is shown as written.
    - `dinnerShort`: optional short dinner names for the tags.
    - `skipDates`: optional dates whose dinner should not be shopped for.
+   - Sections (the "By section" grouping) are Produce, Meat and deli, Dairy and eggs, Beverages, Frozen, Pantry, Spices and oils, Snacks, For the kids, Paper & household, and Pets. Every item, including Occasionally cards and "You might be interested in" suggestions, has one of these. There is no Other bucket.
+
+The Shopping page has a "Show items for" menu with All meals plus each breakfast, lunch, and dinner on that week's plan. Picking a meal keeps only the items that meal needs, still in Publix walking order, with aisles, deals, and swaps. An item used by more than one meal appears whenever any of those meals is selected. All meals restores the full list. Occasionals and "You might be interested in" are hidden while a single meal is selected, so they stay out of the way. Meal mapping is derived from recipe dinners and each item's `for` tags; items that cannot be mapped (for example drinks, snack-only tags when the plan has no snack slot, or an unassigned dinner) stay on the full list only.
 
 Checks and hand-added items stay in this browser under `kitchen.shopping.v1`, keyed by week. They do not sync between phones. Copy or Share sends a plain-text copy.
 
@@ -235,19 +238,20 @@ Checks and hand-added items stay in this browser under `kitchen.shopping.v1`, ke
 
 `shopping/data/stores.json` (schema `kitchen.stores`, version 1) is looked-up store data. The page reads it on load; if it is missing the list falls back to the plain sections above. It never changes a week's list or `weeks.json`.
 
-- `asOf`: the day the lookups were checked. The page shows "checked Dec 7" and warns when that is over seven days old. A deal with no end date is hidden once the data is more than 14 days old.
-- `stores`: store id to `{ name, place }`. `defaultStore` is the one the aisle order follows; `walkOrder.publix` lists Publix aisle and department names in walking order (assumed from the aisle numbers, not a map). Items with no aisle fall to "Not looked up yet" and are never given a guessed aisle.
+- `asOf`: the day the file was last checked overall. The page shows "checked Dec 7" and warns when that is over seven days old. Each store also has its own `asOf`, so a Thursday Publix refresh does not reset Target or Walmart windows.
+- `refresh`: per store, `{ weekday, hour }` in Eastern time (Sunday is 0). Publix refreshes Thursday at 8, Target Sunday at 7, Walmart Sunday at 8. A weekly refresh routine should update only that store's `asOf`, option `deal`s, and `interesting` offers, and drop deals that are no longer on the store's page.
+- `stores`: store id to `{ name, place, asOf }`. `defaultStore` is the one the aisle order follows; `walkOrder.publix` lists Publix aisle and department names in walking order (assumed from the aisle numbers, not a map). Items with no aisle fall to "Not looked up yet" and are never given a guessed aisle.
 - `items`: one entry per list key (`groceryKey` or an extra item `key` in `lists.json`): `{ name, dept, who, note, default, options[] }`.
   - `options` has at most ten: `{ id, store, name, size, price, deal, url, aisle, flags, warn, note }`. `aisle` is only for Publix, as `Aisle N - Category`, `Produce`, `Meat`, `Deli`, `Bakery`, or `Rear Left - Milk`. Leave `price`, `aisle`, or `deal` out when not looked up; the page then says so.
-  - `deal`: `{ kind: bogo | sale | multi, text, from, to, price }`. Only deals live today are highlighted.
+  - `deal`: `{ kind: bogo | sale | multi | rollback | pricecut | deal, text, from, to, price, was }`. Only deals live today are highlighted. Walmart badges use `rollback`, `pricecut` ("Price cut"), or `deal` ("Deal"), and show the was-price when we have one. Dated deals hide after `to`. Undated deals hide at that store's next scheduled refresh after its `asOf`. If a deal has no store refresh schedule, it falls back to a 14-day window from `asOf`.
   - `flags`: `clean`, `brand` (family brand), `grass-fed`, `wild`, `allulose`.
   - `default`: the option `id` the family buys by default. `null` means no default is chosen yet. If `default` is left out, the first option is the default.
 - `occasionally`: `[{ key, group: favorites | staples, name, who }]`. These are the "Occasionally" cards. They are not on the weekly list until someone taps Add for that week.
-- `interesting`: `[{ name, why, kind, from, to, store, save, keys, alertOnly }]`. BOGO ideas for "You might be interested in". `keys` ties a deal to list items; `alertOnly` shows it as "Also at Publix" on those items without lighting up the row.
+- `interesting`: deal cards for "You might be interested in", from the local Publix, Target, and Walmart. Shape: `{ name, why, keys, dept, alertOnly, offers: [{ store, kind, text, from, to, price, was, save, size, url }] }`. Legacy single-store fields (`store`, `kind`, `from`, `to`, `save`) still work and are treated as one offer. If the same product is on deal at more than one store, use one card with an offer per store (each with that store's price and deal). `keys` ties a deal to list items; a card hides when any of those keys is already on this week's list. `alertOnly` shows the deal on those items (as "Also at {store}") without lighting up the row or appearing in the suggestions. Only keto, clean, or short-ingredient deals belong here; never invent a deal or a date. Walmart has no weekly ad, so its deals are Rollbacks from the Keylime Dr store. When a Walmart refresh runs, add or drop Rollbacks from the Savings page that still meet that bar.
 
 Swaps: each item's dropdown shows its options with the stores that carry them, price, and deal. Changing the pick is remembered per device in `kitchen.shopping.picks.v1` (it carries over from week to week; "Back to the family default" clears it). To change the family default for everyone, edit `default` in `stores.json`. Occasionally adds are stored per week in `kitchen.shopping.v1` as `occ`.
 
-Refreshing: update `asOf`, the deal `from` and `to` dates, and prices from the store sites, then run `node --test tests/*.test.js`. Expired deals stop showing on their own.
+Refreshing: each weekly routine updates only its store. Set that store's `asOf` to the refresh day, update its option `deal`s and `interesting` offers from the store site, and drop deals that are gone. Leave the other stores alone. Then run `node --test tests/*.test.js`. Dated deals stop showing after `to`. Undated deals stop showing at that store's next refresh after the last `asOf`, even if the routine did not run.
 
 ## Food and exercise tracker
 

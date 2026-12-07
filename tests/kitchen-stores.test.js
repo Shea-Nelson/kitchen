@@ -34,7 +34,7 @@ test('every item has at most ten options with unique ids, a real default, and no
       if (o.price !== undefined && o.price !== null) assert.ok(typeof o.price === 'number' && o.price > 0, key + ' price');
       if (o.aisle) assert.equal(o.store, 'publix', key + ' only Publix options carry an aisle');
       if (o.deal) {
-        assert.ok(['bogo', 'sale', 'multi'].includes(o.deal.kind), key + ' deal kind');
+        assert.ok(['bogo', 'sale', 'multi', 'rollback', 'pricecut', 'deal'].includes(o.deal.kind), key + ' deal kind');
         ['from', 'to'].forEach(f => { if (o.deal[f]) assert.ok(iso.test(o.deal[f]), key + ' deal ' + f); });
         if (o.deal.from && o.deal.to) assert.ok(o.deal.from <= o.deal.to, key + ' deal window');
       }
@@ -117,4 +117,85 @@ test('the shopping store keeps the Occasionally picks and drops junk', () => {
   assert.deepEqual(out.weeks['2026-12-06'].occ, ['quest']);
   assert.equal(out.prefs.sortBy, 'department');
   assert.deepEqual(S.readStore(null).weeks, {});
+});
+
+
+test('every catalog item, Occasionally card, and suggestion has a real category', () => {
+  const sectionIds = new Set(listDoc.sections.map(s => s.id));
+  assert.equal(sectionIds.has('other'), false);
+  Object.entries(doc.items).forEach(([key, entry]) => {
+    assert.ok(sectionIds.has(entry.dept), key + ' dept ' + entry.dept);
+  });
+  doc.occasionally.forEach(o => {
+    assert.ok(sectionIds.has(doc.items[o.key].dept), o.key + ' Occasionally has no category');
+  });
+  doc.interesting.forEach(d => {
+    assert.ok(sectionIds.has(d.dept), d.name + ' suggestion dept ' + d.dept);
+    const offers = ST.offersOf(d);
+    assert.ok(offers.length, d.name + ' has at least one offer');
+    offers.forEach((o, i) => {
+      assert.ok(doc.stores[o.store], d.name + ' offer ' + i + ' unknown store ' + o.store);
+      assert.ok(['bogo', 'sale', 'multi', 'rollback', 'pricecut', 'deal'].includes(o.kind), d.name + ' offer kind');
+      ['from', 'to'].forEach(f => { if (o[f]) assert.ok(iso.test(o[f]), d.name + ' offer ' + f); });
+      if (typeof o.price === 'number') assert.ok(o.price > 0, d.name + ' offer price');
+      if (typeof o.was === 'number') assert.ok(o.was > 0, d.name + ' offer was');
+    });
+  });
+});
+
+test('dealLabel names a Rollback, Price cut, or Deal and the was-price', () => {
+  assert.equal(ST.dealLabel({ kind: 'rollback', was: 7.47 }), 'Rollback, was $7.47');
+  assert.equal(ST.dealLabel({ kind: 'rollback', text: 'Rollback, was $7.47' }), 'Rollback, was $7.47');
+  assert.equal(ST.dealLabel({ kind: 'rollback', text: 'Rollback' }), 'Rollback');
+  assert.equal(ST.dealLabel({ kind: 'pricecut', was: 8.94 }), 'Price cut, was $8.94');
+  assert.equal(ST.dealLabel({ kind: 'pricecut', text: 'Price cut, was $8.94' }), 'Price cut, was $8.94');
+  assert.equal(ST.dealLabel({ kind: 'deal', was: 20.99 }), 'Deal, was $20.99');
+});
+
+test('next refresh after a Monday lookup is Thursday for Publix and Sunday for Target and Walmart', () => {
+  assert.equal(ST.nextRefreshDate(doc, 'publix', '2026-12-07'), '2026-12-10');
+  assert.equal(ST.nextRefreshDate(doc, 'target', '2026-12-07'), '2026-12-13');
+  assert.equal(ST.nextRefreshDate(doc, 'walmart', '2026-12-07'), '2026-12-13');
+  assert.equal(ST.nextRefreshDate(doc, 'publix', '2026-12-10'), '2026-12-17');
+});
+
+test('interesting cards list live offers from every store and expire undated deals at the next refresh', () => {
+  const mini = {
+    asOf: '2026-12-07',
+    stores: {
+      publix: { name: 'Publix', asOf: '2026-12-07' },
+      target: { name: 'Target', asOf: '2026-12-07' },
+      walmart: { name: 'Walmart pickup', asOf: '2026-12-07' }
+    },
+    refresh: doc.refresh,
+    interesting: [
+      {
+        name: 'Same snack', why: 'x', dept: 'snacks', keys: ['snack'],
+        offers: [
+          { store: 'publix', kind: 'bogo', text: 'BOGO', from: '2026-12-03', to: '2026-12-09' },
+          { store: 'target', kind: 'sale', text: 'Sale, was $5', price: 4.79, was: 5 }
+        ]
+      },
+      {
+        name: 'Beef rollback', why: 'x', dept: 'meat', keys: ['ground-beef'],
+        offers: [{ store: 'walmart', kind: 'rollback', text: 'Rollback, was $7.47', price: 6.57, was: 7.47 }]
+      },
+      { name: 'Old Publix', why: 'x', kind: 'bogo', store: 'publix', from: '2026-11-01', to: '2026-11-07', dept: 'pantry' },
+      { name: 'Alert only', why: 'x', kind: 'bogo', store: 'publix', from: '2026-12-03', to: '2026-12-09', dept: 'pantry', alertOnly: true, keys: ['pickles'] }
+    ]
+  };
+  const cards = ST.interestingFor(mini, new Set(), '2026-12-07');
+  assert.equal(cards.length, 2);
+  const snack = cards.find(c => c.name === 'Same snack');
+  assert.deepEqual(snack.stores, ['publix', 'target']);
+  assert.equal(snack.offers.length, 2);
+  const beef = cards.find(c => c.name === 'Beef rollback');
+  assert.equal(ST.dealLabel(beef.offers[0]), 'Rollback, was $7.47');
+  assert.equal(ST.interestingFor(mini, new Set(['ground-beef']), '2026-12-07').length, 1);
+  const later = ST.interestingFor(mini, new Set(), '2026-12-10');
+  assert.deepEqual(later.find(c => c.name === 'Same snack').stores, ['target']);
+  assert.ok(ST.interestingFor(mini, new Set(), '2026-12-12').some(c => c.name === 'Same snack'));
+  assert.equal(ST.interestingFor(mini, new Set(), '2026-12-13').some(c => c.name === 'Same snack'), false);
+  assert.ok(ST.interestingFor(mini, new Set(), '2026-12-12').some(c => c.name === 'Beef rollback'));
+  assert.equal(ST.interestingFor(mini, new Set(), '2026-12-13').some(c => c.name === 'Beef rollback'), false);
 });

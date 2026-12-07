@@ -14,6 +14,20 @@
 .on-hand { margin: 14px 0 0; padding: 10px 0 10px 14px; border-left: 3px solid var(--line); color: var(--muted); font-size: 15px; line-height: 1.45; max-width: 68ch; }
 .on-hand strong { color: var(--ink); }
 
+.meal-filter { margin: 16px 0 0; }
+.meal-filter label { display: block; font-weight: 700; margin-bottom: 6px; }
+.meal-filter select {
+  display: block; width: 100%; max-width: 100%; min-height: 52px; box-sizing: border-box;
+  border: 0; border-radius: 14px; background: var(--card); padding: 12px 40px 12px 14px;
+  box-shadow: inset 0 0 0 1px var(--line); font: inherit; font-weight: 650;
+  text-overflow: ellipsis; cursor: pointer;
+}
+.meal-filter .meal-status { margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.4; }
+.empty-meal { margin: 18px 0 0; color: var(--muted); font-size: 16px; line-height: 1.45; max-width: 68ch; }
+@media (min-width: 700px) {
+  .meal-filter select { max-width: 32rem; }
+}
+
 .progress { margin: 22px 0 12px; }
 .progress .count-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .btn-ghost.toggle { min-height: 44px; padding: 0 14px 0 10px; gap: 8px; font-size: 15px; background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
@@ -154,6 +168,8 @@
 .deal { display: inline-block; border-radius: 8px; padding: 2px 9px; font-size: 13px; font-weight: 800; line-height: 1.5; }
 .deal.bogo { background: var(--deal-solid); color: #fff; }
 .deal.sale { background: var(--deal-bg); color: var(--deal-ink); box-shadow: inset 0 0 0 1px var(--deal-line); }
+.deal.rollback { background: #f6c445; color: #1a1408; }
+.deal.pricecut { background: #f3a14e; color: #1a1408; }
 .flag { display: inline-block; border-radius: 999px; padding: 1px 9px; font-size: 12.5px; font-weight: 700; line-height: 1.6; background: var(--accent-soft); color: var(--accent-deep); }
 .flag.f-default { background: var(--paper-2); color: var(--ink); box-shadow: inset 0 0 0 1px #b9b1a5; }
 .flag.f-allulose { background: #e9e4f6; color: #3d2a73; }
@@ -205,6 +221,11 @@
 .c-main .where.unknown, .c-main .where.unknown b { color: var(--muted); }
 .c-name { font-size: 17.5px; font-weight: 650; line-height: 1.35; }
 .c-who { display: inline-block; margin-left: 8px; border-radius: 999px; padding: 0 9px; font-size: 12.5px; font-weight: 700; background: var(--paper-2); color: var(--muted); vertical-align: 2px; }
+.c-stores { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 2px 0; }
+.c-offers { display: grid; gap: 4px; margin: 2px 0; }
+.c-offer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 14px; }
+.c-offer .price { font-weight: 700; font-variant-numeric: tabular-nums; }
+.c-offer .size { color: var(--muted); font-size: 13.5px; }
 .c-why { color: var(--muted); font-size: 14.5px; line-height: 1.4; }
 .c-state { flex: 0 0 auto; align-self: center; font-size: 13.5px; font-weight: 700; color: var(--accent); text-align: right; max-width: 9em; }
 .pick .buy { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; font-size: 14.5px; }
@@ -229,7 +250,7 @@
 }
 
 @media print {
-  .shop-head .progress, .on-hand, .dinners, .item .rm, .aisle .left, .swap, .extras, .seg, .asof { display: none !important; }
+  .shop-head .progress, .on-hand, .dinners, .item .rm, .aisle .left, .swap, .extras, .seg, .asof, .meal-filter select, .meal-filter label { display: none !important; }
   .item.has-deal { background: none; box-shadow: none; padding-left: 0; }
   .item .where { font-size: 10px; }
   .deal { background: none !important; color: #000 !important; box-shadow: inset 0 0 0 1px #000; }

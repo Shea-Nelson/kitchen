@@ -14,10 +14,36 @@
   const FLAG_LABEL = { clean: 'Clean pick', brand: 'Family brand', 'grass-fed': 'Grass-fed', wild: 'Wild-caught', allulose: 'Allulose' };
   const DEPT_FALLBACK = { produce: 'Produce', meat: 'Meat' };
   const STALE_UNDATED_DAYS = 14;
+  // Sunday=0 … Saturday=6, same as Date#getUTCDay. Hours are Eastern.
+  const DEFAULT_REFRESH = {
+    publix: { weekday: 4, hour: 8 },
+    target: { weekday: 0, hour: 7 },
+    walmart: { weekday: 0, hour: 8 }
+  };
 
   function dayNumber(iso) { return Math.floor(Date.parse(iso + 'T12:00:00Z') / 86400000); }
   function shortDate(iso) { const m = /^\d{4}-(\d{2})-(\d{2})$/.exec(iso || ''); return m ? MONTHS[+m[1] - 1] + ' ' + (+m[2]) : ''; }
   function money(n) { return typeof n === 'number' ? '$' + n.toFixed(2) : ''; }
+  function isoFromDayNumber(n) { return new Date(n * 86400000 + Date.parse('1970-01-01T12:00:00Z')).toISOString().slice(0, 10); }
+
+  function storeAsOf(doc, storeId) {
+    const store = doc && doc.stores && doc.stores[storeId];
+    return (store && store.asOf) || (doc && doc.asOf) || null;
+  }
+  function refreshSpec(doc, storeId) {
+    if (doc && doc.refresh && doc.refresh[storeId]) return doc.refresh[storeId];
+    return DEFAULT_REFRESH[storeId] || null;
+  }
+  // The next scheduled refresh strictly after asOf, so a Monday lookup lives until that store's next Sunday or Thursday.
+  function nextRefreshDate(doc, storeId, asOf) {
+    const spec = refreshSpec(doc, storeId);
+    if (!spec || !asOf) return null;
+    const start = dayNumber(asOf) + 1;
+    for (let n = start; n < start + 8; n++) {
+      if (new Date(n * 86400000 + Date.parse('1970-01-01T12:00:00Z')).getUTCDay() === spec.weekday) return isoFromDayNumber(n);
+    }
+    return null;
+  }
 
   // ---- remembered picks (this device only) -------------------------------------------------
   function emptyPicks() { return { schema: PICKS_SCHEMA, schemaVersion: 1, picks: {} }; }
@@ -52,32 +78,68 @@
   }
 
   // ---- deals -------------------------------------------------------------------------------
-  // live: running today. ended: window is over (never highlighted). undated: no end date, shown only while the data is fresh.
-  function dealState(deal, today, asOf) {
+  // live: running today. ended: window is over (never highlighted).
+  // undated: no end date. With a store refresh schedule, shown only until that store's next refresh;
+  // otherwise shown while the data is less than STALE_UNDATED_DAYS old.
+  function dealState(deal, today, asOf, storeId, doc) {
     if (!deal) return null;
     if (deal.to && today > deal.to) return 'ended';
     if (deal.from && today < deal.from) return 'upcoming';
-    if (!deal.to && asOf && dayNumber(today) - dayNumber(asOf) > STALE_UNDATED_DAYS) return 'ended';
-    return deal.to ? 'live' : 'undated';
+    if (!deal.to) {
+      const checked = (doc && storeId) ? storeAsOf(doc, storeId) : asOf;
+      const next = (doc && storeId) ? nextRefreshDate(doc, storeId, checked) : null;
+      if (next) {
+        if (today >= next) return 'ended';
+      } else if (checked && dayNumber(today) - dayNumber(checked) > STALE_UNDATED_DAYS) return 'ended';
+      return 'undated';
+    }
+    return 'live';
   }
   function dealLabel(deal) {
     if (!deal) return '';
-    const kind = deal.kind === 'bogo' ? 'BOGO' : deal.kind === 'multi' ? 'Deal' : 'Sale';
-    let text = deal.text || kind;
-    if (deal.kind === 'bogo' && /^bogo$/i.test(text)) text = 'BOGO';
+    const named = { rollback: 'Rollback', pricecut: 'Price cut', deal: 'Deal' };
+    let text;
+    if (named[deal.kind]) {
+      const label = named[deal.kind];
+      const re = new RegExp(label.replace(/ /g, '\\s+'), 'i');
+      text = deal.text && re.test(deal.text) ? deal.text : label;
+      if (!/was\s*\$/.test(text) && typeof deal.was === 'number') text += ', was ' + money(deal.was);
+    } else {
+      const kind = deal.kind === 'bogo' ? 'BOGO' : deal.kind === 'multi' ? 'Deal' : 'Sale';
+      text = deal.text || kind;
+      if (deal.kind === 'bogo' && /^bogo$/i.test(text)) text = 'BOGO';
+    }
     if (deal.to) text += ' · thru ' + shortDate(deal.to);
     return text;
   }
-  function liveDeal(deal, today, asOf) {
-    const s = dealState(deal, today, asOf);
+  function liveDeal(deal, today, asOf, storeId, doc) {
+    const s = dealState(deal, today, asOf, storeId, doc);
     return s === 'live' || s === 'undated' ? deal : null;
+  }
+  function offersOf(entry) {
+    if (!entry) return [];
+    if (entry.offers && entry.offers.length) return entry.offers;
+    if (entry.store || entry.kind) {
+      return [{
+        store: entry.store, kind: entry.kind, text: entry.text, from: entry.from, to: entry.to,
+        price: entry.price, was: entry.was, save: entry.save, size: entry.size, url: entry.url
+      }];
+    }
+    return [];
+  }
+  function liveOffers(entry, today, doc) {
+    return offersOf(entry).filter(function (o) {
+      return !!liveDeal(o, today, storeAsOf(doc, o.store), o.store, doc);
+    });
   }
   function dealsFor(doc, key, today) {
     const out = [];
     (doc.interesting || []).forEach(function (d) {
       if (!(d.keys || []).includes(key)) return;
-      if (!liveDeal(d, today, doc.asOf)) return;
-      out.push({ kind: d.kind, text: d.name + (d.kind === 'bogo' ? ' BOGO' : ''), to: d.to, from: d.from, alertOnly: !!d.alertOnly });
+      liveOffers(d, today, doc).forEach(function (o) {
+        const extra = o.kind === 'bogo' ? ' BOGO' : o.kind === 'rollback' ? ' Rollback' : '';
+        out.push({ kind: o.kind, text: d.name + extra, to: o.to, from: o.from, alertOnly: !!d.alertOnly, store: o.store, price: o.price, was: o.was });
+      });
     });
     return out;
   }
@@ -123,7 +185,7 @@
     const option = chosenOption(entry, picks, key);
     const def = defaultOption(entry);
     const loc = locate(doc, option, sectionId);
-    const optionDeal = option ? liveDeal(option.deal, today, doc.asOf) : null;
+    const optionDeal = option ? liveDeal(option.deal, today, storeAsOf(doc, option.store), option.store, doc) : null;
     const alerts = dealsFor(doc, key, today);
     return {
       key: key, entry: entry, option: option, isDefault: !!option && !!def && option.id === def.id,
@@ -160,11 +222,20 @@
   // ---- Occasionally and "You might be interested in" ----------------------------------------
   function occasionallyEntries(doc) { return (doc.occasionally || []).filter(function (o) { return entryOf(doc, o.key); }); }
   function interestingFor(doc, onList, today) {
-    return (doc.interesting || []).filter(function (d) {
-      if (d.alertOnly) return false;
-      if (!liveDeal(d, today, doc.asOf)) return false;
-      return !(d.keys || []).some(function (k) { return onList.has(k); });
+    const cards = [];
+    (doc.interesting || []).forEach(function (d, index) {
+      if (d.alertOnly) return;
+      const offers = liveOffers(d, today, doc);
+      if (!offers.length) return;
+      if ((d.keys || []).some(function (k) { return onList.has(k); })) return;
+      const stores = [];
+      offers.forEach(function (o) { if (o.store && stores.indexOf(o.store) === -1) stores.push(o.store); });
+      cards.push({
+        name: d.name, why: d.why, keys: d.keys || [], dept: d.dept, alertOnly: false,
+        offers: offers, stores: stores, index: index, id: d.id || null
+      });
     });
+    return cards;
   }
 
   // ---- plain text ---------------------------------------------------------------------------
@@ -190,6 +261,7 @@
     PICKS_KEY: PICKS_KEY, PICKS_SCHEMA: PICKS_SCHEMA, NOT_LOOKED_UP: NOT_LOOKED_UP, FLAG_LABEL: FLAG_LABEL,
     emptyPicks: emptyPicks, readPicks: readPicks, entryOf: entryOf, defaultOption: defaultOption, chosenOption: chosenOption,
     dealState: dealState, dealLabel: dealLabel, liveDeal: liveDeal, dealsFor: dealsFor, shortDate: shortDate, money: money,
+    storeAsOf: storeAsOf, nextRefreshDate: nextRefreshDate, offersOf: offersOf, liveOffers: liveOffers,
     locate: locate, whereText: whereText, describe: describe, groupByLocation: groupByLocation, storesCarrying: storesCarrying,
     occasionallyEntries: occasionallyEntries, interestingFor: interestingFor, plainText: plainText
   };

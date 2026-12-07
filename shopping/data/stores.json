@@ -4,19 +4,36 @@
  "asOf": "2026-12-07",
  "about": "Per-item store options for the Shopping list: the Publix aisle (or department), deals, and Walmart and Target alternatives. Looked up by hand on Dec 7, 2026. Nothing here is a live price. A null price or aisle means it has not been looked up yet.",
  "defaultStore": "publix",
+ "refresh": {
+  "publix": {
+   "weekday": 4,
+   "hour": 8
+  },
+  "target": {
+   "weekday": 0,
+   "hour": 7
+  },
+  "walmart": {
+   "weekday": 0,
+   "hour": 8
+  }
+ },
  "stores": {
   "publix": {
    "name": "Publix",
    "place": "St. John's Plaza, 3275 Garden St, Titusville, FL 32796",
-   "storeNumber": "1358"
+   "storeNumber": "1358",
+   "asOf": "2026-12-07"
   },
   "walmart": {
    "name": "Walmart pickup",
-   "place": "2170 Keylime Dr, Titusville, FL"
+   "place": "2170 Keylime Dr, Titusville, FL",
+   "asOf": "2026-12-07"
   },
   "target": {
    "name": "Target",
-   "place": "3055 Columbia Blvd, Titusville, FL"
+   "place": "3055 Columbia Blvd, Titusville, FL",
+   "asOf": "2026-12-07"
   }
  },
  "walkOrder": {
@@ -60,7 +77,8 @@
     }
    ],
    "note": "Boar's Head is the family deli brand, so no Wright.",
-   "default": "p-boar-s-head-sweet-slice-smoked-uncured-ham"
+   "default": "p-boar-s-head-sweet-slice-smoked-uncured-ham",
+   "dept": "meat"
   },
   "ham": {
    "options": [
@@ -74,7 +92,8 @@
     }
    ],
    "name": "Diced cooked ham",
-   "default": "p-smithfield-anytime-favorites-diced-ham-8oz"
+   "default": "p-smithfield-anytime-favorites-diced-ham-8oz",
+   "dept": "meat"
   },
   "bacon": {
    "options": [
@@ -175,8 +194,9 @@
      "size": "12oz",
      "price": 5.97,
      "deal": {
-      "kind": "sale",
-      "text": "Rollback, was $6.97"
+      "kind": "rollback",
+      "text": "Rollback, was $6.97",
+      "was": 6.97
      },
      "url": "https://www.walmart.com/ip/HORMEL-NATURAL-CHOICE-Original-Uncured-Bacon-Gluten-Free-Refrigerated-12-oz-Plastic-Package/22259064",
      "id": "w-hormel-natural-choice-uncured-bacon-12oz"
@@ -190,7 +210,8 @@
      "id": "w-marketside-uncured-thick-cut-bacon-12oz"
     }
    ],
-   "default": "p-applegate-naturals-hickory-smoked-no-sugar-uncured-bac-8oz"
+   "default": "p-applegate-naturals-hickory-smoked-no-sugar-uncured-bac-8oz",
+   "dept": "meat"
   },
   "breakfast-sausage": {
    "options": [
@@ -203,7 +224,8 @@
      "id": "p-jimmy-dean-premium-pork-regular-sausage-roll-16oz"
     }
    ],
-   "default": "p-jimmy-dean-premium-pork-regular-sausage-roll-16oz"
+   "default": "p-jimmy-dean-premium-pork-regular-sausage-roll-16oz",
+   "dept": "meat"
   },
   "pepperoni": {
    "options": [
@@ -216,7 +238,8 @@
      "id": "p-hormel-original-pepperoni-6oz"
     }
    ],
-   "default": "p-hormel-original-pepperoni-6oz"
+   "default": "p-hormel-original-pepperoni-6oz",
+   "dept": "meat"
   },
   "ground-beef": {
    "options": [
@@ -226,8 +249,9 @@
      "size": "1lb",
      "price": 6.57,
      "deal": {
-      "kind": "sale",
-      "text": "Rollback, was $7.47"
+      "kind": "rollback",
+      "text": "Rollback, was $7.47",
+      "was": 7.47
      },
      "url": "https://www.walmart.com/ip/Marketside-Organic-Grass-Fed-Ground-Beef-85-Lean-15-Fat-1-lb/49769689",
      "flags": [
@@ -242,8 +266,9 @@
      "size": "3lb",
      "price": 17.84,
      "deal": {
-      "kind": "sale",
-      "text": "Rollback, was $20.97"
+      "kind": "rollback",
+      "text": "Rollback, was $20.97",
+      "was": 20.97
      },
      "url": "https://www.walmart.com/ip/Marketside-Organic-Grass-Fed-Ground-Beef-85-Lean-15-Fat-1-lb-3-Count/665894623",
      "flags": [
@@ -258,8 +283,9 @@
      "size": "1lb",
      "price": 7.44,
      "deal": {
-      "kind": "sale",
-      "text": "Rollback, was $8.27"
+      "kind": "rollback",
+      "text": "Rollback, was $8.27",
+      "was": 8.27
      },
      "url": "https://www.walmart.com/ip/Marketside-Organic-Grass-Fed-Ground-Beef-93-Lean-7-Fat-1-lb/133893542",
      "flags": [
@@ -306,7 +332,8 @@
     }
    ],
    "note": "Grass-fed is the family default. Publix ground beef has not been looked up yet.",
-   "default": "w-marketside-organic-grass-fed-ground-beef-85-15-1lb"
+   "default": "w-marketside-organic-grass-fed-ground-beef-85-15-1lb",
+   "dept": "meat"
   },
   "chicken-thighs": {
    "options": [
@@ -355,7 +382,8 @@
     }
    ],
    "note": "No bone-in, skin-on thighs found yet. These are the closest matches, so no default is set.",
-   "default": null
+   "default": null,
+   "dept": "meat"
   },
   "salmon-fillets": {
    "options": [
@@ -406,7 +434,8 @@
     }
    ],
    "note": "Wild-caught is the family default.",
-   "default": "w-great-value-wild-caught-pink-salmon-skin-on-fillets-fr-2lb"
+   "default": "w-great-value-wild-caught-pink-salmon-skin-on-fillets-fr-2lb",
+   "dept": "meat"
   },
   "eggs": {
    "options": [
@@ -458,7 +487,8 @@
      "id": "t-vital-farms-organic-pasture-raised-large-eggs-12ct"
     }
    ],
-   "default": "p-publix-large-eggs-12ct"
+   "default": "p-publix-large-eggs-12ct",
+   "dept": "dairy"
   },
   "mild-cheddar": {
    "options": [
@@ -546,7 +576,8 @@
     }
    ],
    "note": "Cheddar stays mild. The default is the sale mild cheddar.",
-   "default": "p-publix-mild-cheddar-shredded-cheese-8oz"
+   "default": "p-publix-mild-cheddar-shredded-cheese-8oz",
+   "dept": "dairy"
   },
   "cheddar-slices": {
    "options": [
@@ -566,7 +597,8 @@
      "id": "p-publix-mild-cheddar-cheese-slices-8oz"
     }
    ],
-   "default": "p-publix-mild-cheddar-cheese-slices-8oz"
+   "default": "p-publix-mild-cheddar-cheese-slices-8oz",
+   "dept": "dairy"
   },
   "mozzarella": {
    "options": [
@@ -604,7 +636,8 @@
     }
    ],
    "note": "Tillamook is the family favorite. Default is the plain Publix shred.",
-   "default": "p-publix-mozzarella-low-moisture-part-skim-shredded-chee-8oz"
+   "default": "p-publix-mozzarella-low-moisture-part-skim-shredded-chee-8oz",
+   "dept": "dairy"
   },
   "heavy-cream": {
    "options": [
@@ -656,7 +689,8 @@
      "id": "t-good-gather-organic-heavy-whipping-cream-16oz"
     }
    ],
-   "default": "p-publix-heavy-whipping-cream-1pt"
+   "default": "p-publix-heavy-whipping-cream-1pt",
+   "dept": "dairy"
   },
   "cream-cheese": {
    "options": [
@@ -682,8 +716,9 @@
      "size": "16oz",
      "price": 4.46,
      "deal": {
-      "kind": "sale",
-      "text": "Rollback, was $4.96"
+      "kind": "rollback",
+      "text": "Rollback, was $4.96",
+      "was": 4.96
      },
      "id": "w-philadelphia-original-cream-cheese-2-blocks-16oz"
     },
@@ -693,8 +728,9 @@
      "size": "16oz",
      "price": 4.46,
      "deal": {
-      "kind": "sale",
-      "text": "Rollback, was $4.96"
+      "kind": "rollback",
+      "text": "Rollback, was $4.96",
+      "was": 4.96
      },
      "id": "w-philadelphia-neufchatel-2-blocks-16oz"
     },
@@ -714,7 +750,8 @@
      "id": "t-philadelphia-cream-cheese"
     }
    ],
-   "default": "p-philadelphia-original-cream-cheese-8oz"
+   "default": "p-philadelphia-original-cream-cheese-8oz",
+   "dept": "dairy"
   },
   "sour-cream": {
    "options": [
@@ -816,7 +853,8 @@
      "id": "w-breakstone-s-all-natural-sour-cream-16oz"
     }
    ],
-   "default": "p-daisy-sour-cream-pure-and-natural-14oz"
+   "default": "p-daisy-sour-cream-pure-and-natural-14oz",
+   "dept": "dairy"
   },
   "greek-yogurt": {
    "options": [
@@ -833,7 +871,8 @@
      "id": "p-cabot-creamery-whole-milk-plain-greek-yogurt-2lb"
     }
    ],
-   "default": "p-cabot-creamery-whole-milk-plain-greek-yogurt-2lb"
+   "default": "p-cabot-creamery-whole-milk-plain-greek-yogurt-2lb",
+   "dept": "dairy"
   },
   "ratio-yogurt": {
    "options": [
@@ -892,7 +931,8 @@
     }
    ],
    "note": "Standing order is 8 Ratio cups in total.",
-   "default": "p-ratio-protein-vanilla-dairy-snack-5-3oz"
+   "default": "p-ratio-protein-vanilla-dairy-snack-5-3oz",
+   "dept": "dairy"
   },
   "ratio-yogurt-strawberry": {
    "options": [
@@ -920,7 +960,8 @@
      "id": "w-ratio-protein-strawberry-4-cups-21-2oz"
     }
    ],
-   "default": "p-ratio-protein-strawberry-dairy-snack-5-3oz"
+   "default": "p-ratio-protein-strawberry-dairy-snack-5-3oz",
+   "dept": "dairy"
   },
   "starbucks-brewed-coffee": {
    "options": [
@@ -981,7 +1022,8 @@
      "id": "t-starbucks-unsweetened-iced-coffee-blonde-roast-48oz"
     }
    ],
-   "default": "p-starbucks-iced-coffee-unsweetened-premium-coffee-bever-48oz"
+   "default": "p-starbucks-iced-coffee-unsweetened-premium-coffee-bever-48oz",
+   "dept": "beverages"
   },
   "starbucks-caramel-creamer": {
    "options": [
@@ -1042,7 +1084,8 @@
    ],
    "name": "Starbucks Zero Caramel Macchiato creamer",
    "who": "Nicole",
-   "default": "p-starbucks-zero-caramel-macchiato-creamer-28oz"
+   "default": "p-starbucks-zero-caramel-macchiato-creamer-28oz",
+   "dept": "beverages"
   },
   "beef-broth": {
    "options": [
@@ -1055,7 +1098,8 @@
      "id": "p-swanson-beef-broth-32oz"
     }
    ],
-   "default": "p-swanson-beef-broth-32oz"
+   "default": "p-swanson-beef-broth-32oz",
+   "dept": "pantry"
   },
   "chicken-broth": {
    "options": [
@@ -1102,7 +1146,8 @@
      "id": "t-good-gather-organic-chicken-bone-broth-32oz"
     }
    ],
-   "default": "p-swanson-chicken-broth-32oz"
+   "default": "p-swanson-chicken-broth-32oz",
+   "dept": "pantry"
   },
   "pepperoncini": {
    "options": [
@@ -1115,7 +1160,8 @@
      "id": "p-mezzetta-golden-greek-peperoncini-16oz"
     }
    ],
-   "default": "p-mezzetta-golden-greek-peperoncini-16oz"
+   "default": "p-mezzetta-golden-greek-peperoncini-16oz",
+   "dept": "pantry"
   },
   "ranch-seasoning": {
    "options": [
@@ -1128,7 +1174,8 @@
      "id": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz"
     }
    ],
-   "default": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz"
+   "default": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz",
+   "dept": "pantry"
   },
   "coconut-aminos": {
    "options": [
@@ -1181,7 +1228,8 @@
      "id": "t-coconut-secret-coconut-aminos-8oz"
     }
    ],
-   "default": "p-coconut-secret-coconut-aminos-8oz"
+   "default": "p-coconut-secret-coconut-aminos-8oz",
+   "dept": "pantry"
   },
   "rice-vinegar": {
    "options": [
@@ -1199,7 +1247,8 @@
      "id": "p-marukan-rice-vinegar-12oz"
     }
    ],
-   "default": "p-marukan-rice-vinegar-12oz"
+   "default": "p-marukan-rice-vinegar-12oz",
+   "dept": "pantry"
   },
   "sesame-oil": {
    "options": [
@@ -1212,7 +1261,8 @@
      "id": "p-ty-ling-pure-sesame-oil-6-2oz"
     }
    ],
-   "default": "p-ty-ling-pure-sesame-oil-6-2oz"
+   "default": "p-ty-ling-pure-sesame-oil-6-2oz",
+   "dept": "pantry"
   },
   "marinara": {
    "options": [
@@ -1261,7 +1311,8 @@
      "id": "t-rao-s-homemade-sensitive-marinara-sauce-24oz"
     }
    ],
-   "default": "p-rao-s-homemade-marinara-sauce-24oz"
+   "default": "p-rao-s-homemade-marinara-sauce-24oz",
+   "dept": "pantry"
   },
   "onion-powder": {
    "options": [
@@ -1274,7 +1325,8 @@
      "id": "p-publix-onion-powder-6-3oz"
     }
    ],
-   "default": "p-publix-onion-powder-6-3oz"
+   "default": "p-publix-onion-powder-6-3oz",
+   "dept": "spices"
   },
   "dry-mustard": {
    "options": [
@@ -1287,7 +1339,8 @@
      "id": "p-colman-s-powder-mustard-57g"
     }
    ],
-   "default": "p-colman-s-powder-mustard-57g"
+   "default": "p-colman-s-powder-mustard-57g",
+   "dept": "spices"
   },
   "ranch": {
    "options": [
@@ -1347,14 +1400,16 @@
      "size": "12oz",
      "price": 3.57,
      "deal": {
-      "kind": "sale",
-      "text": "Rollback, was $4.38"
+      "kind": "rollback",
+      "text": "Rollback, was $4.38",
+      "was": 4.38
      },
      "url": "https://www.walmart.com/ip/Walden-Farms-Ranch-Dressing-12oz/10313751",
      "id": "w-walden-farms-ranch-12oz"
     }
    ],
-   "default": "p-hidden-valley-original-ranch-dressing-8oz"
+   "default": "p-hidden-valley-original-ranch-dressing-8oz",
+   "dept": "pantry"
   },
   "pickles": {
    "options": [
@@ -1367,7 +1422,8 @@
      "id": "p-mt-olive-kosher-baby-dills-24oz"
     }
    ],
-   "default": "p-mt-olive-kosher-baby-dills-24oz"
+   "default": "p-mt-olive-kosher-baby-dills-24oz",
+   "dept": "pantry"
   },
   "walnuts": {
    "options": [
@@ -1380,7 +1436,8 @@
      "id": "p-fisher-chef-s-naturals-chopped-walnuts-10oz"
     }
    ],
-   "default": "p-fisher-chef-s-naturals-chopped-walnuts-10oz"
+   "default": "p-fisher-chef-s-naturals-chopped-walnuts-10oz",
+   "dept": "pantry"
   },
   "salsa": {
    "options": [
@@ -1399,7 +1456,8 @@
      "id": "p-publix-salsa-mild-16oz"
     }
    ],
-   "default": "p-publix-salsa-mild-16oz"
+   "default": "p-publix-salsa-mild-16oz",
+   "dept": "pantry"
   },
   "worcestershire": {
    "options": [
@@ -1412,7 +1470,8 @@
      "id": "p-lea-perrins-worcestershire-sauce-5oz"
     }
    ],
-   "default": "p-lea-perrins-worcestershire-sauce-5oz"
+   "default": "p-lea-perrins-worcestershire-sauce-5oz",
+   "dept": "pantry"
   },
   "mustard": {
    "options": [
@@ -1425,7 +1484,8 @@
      "id": "p-french-s-classic-yellow-mustard-8oz"
     }
    ],
-   "default": "p-french-s-classic-yellow-mustard-8oz"
+   "default": "p-french-s-classic-yellow-mustard-8oz",
+   "dept": "pantry"
   },
   "sun-dried-tomatoes": {
    "options": [
@@ -1444,7 +1504,8 @@
      "id": "p-california-sun-dry-julienne-sun-dried-tomatoes-with-he-8oz"
     }
    ],
-   "default": "p-california-sun-dry-julienne-sun-dried-tomatoes-with-he-8oz"
+   "default": "p-california-sun-dry-julienne-sun-dried-tomatoes-with-he-8oz",
+   "dept": "pantry"
   },
   "caesar-dressing": {
    "options": [
@@ -1458,7 +1519,8 @@
      "id": "p-ken-s-steak-house-creamy-caesar-dressing-16oz"
     }
    ],
-   "default": "p-ken-s-steak-house-creamy-caesar-dressing-16oz"
+   "default": "p-ken-s-steak-house-creamy-caesar-dressing-16oz",
+   "dept": "pantry"
   },
   "mayo": {
    "options": [
@@ -1505,7 +1567,8 @@
      "id": "t-primal-kitchen-mayo-with-avocado-oil"
     }
    ],
-   "default": "p-hellmann-s-real-mayonnaise-30oz"
+   "default": "p-hellmann-s-real-mayonnaise-30oz",
+   "dept": "pantry"
   },
   "butter": {
    "options": [
@@ -1527,8 +1590,9 @@
      "size": "4 x 4oz",
      "price": 9.27,
      "deal": {
-      "kind": "sale",
-      "text": "Rollback, was $10.32"
+      "kind": "rollback",
+      "text": "Rollback, was $10.32",
+      "was": 10.32
      },
      "url": "https://www.walmart.com/ip/Kerrygold-Salted-Irish-Butter-Sticks-4x4oz/2766961692",
      "flags": [
@@ -1567,7 +1631,7 @@
      "size": "14oz",
      "price": 9.24,
      "deal": {
-      "kind": "sale",
+      "kind": "rollback",
       "text": "Rollback"
      },
      "url": "https://www.walmart.com/ip/Kerrygold-14oz-Softer-Butter-Tub/16951309124",
@@ -1602,7 +1666,8 @@
      "id": "t-kerrygold-grass-fed-pure-irish-butter-sticks-8oz"
     }
    ],
-   "default": "p-kerrygold-grass-fed-salted-butter-sticks-2-x-4oz"
+   "default": "p-kerrygold-grass-fed-salted-butter-sticks-2-x-4oz",
+   "dept": "dairy"
   },
   "quest": {
    "options": [
@@ -1681,7 +1746,8 @@
      "id": "t-quest-21g-protein-bar-cookies-cream"
     }
    ],
-   "default": "p-quest-protein-bars-chocolate-chip-cookie-dough-4ct"
+   "default": "p-quest-protein-bars-chocolate-chip-cookie-dough-4ct",
+   "dept": "snacks"
   },
   "quest-crackers": {
    "options": [
@@ -1697,7 +1763,8 @@
      "id": "p-quest-protein-crackers-zesty-ranch"
     }
    ],
-   "default": "p-quest-protein-crackers-zesty-ranch"
+   "default": "p-quest-protein-crackers-zesty-ranch",
+   "dept": "snacks"
   },
   "crystal-light-different": {
    "options": [
@@ -1744,7 +1811,8 @@
     }
    ],
    "note": "Any flavor except Raspberry Lemonade.",
-   "default": "p-crystal-light-peach-iced-tea-drink-mix-6ct"
+   "default": "p-crystal-light-peach-iced-tea-drink-mix-6ct",
+   "dept": "beverages"
   },
   "parmesan": {
    "options": [
@@ -2060,7 +2128,7 @@
     }
    ],
    "name": "Everything bagel seasoning",
-   "dept": "spices",
+   "dept": "pantry",
    "default": "p-badia-everything-bagel-seasoning"
   },
   "sugar-free-syrup": {
@@ -2361,7 +2429,7 @@
     }
    ],
    "name": "Coffee",
-   "dept": "pantry",
+   "dept": "beverages",
    "default": "p-folgers-classic-roast-ground-coffee-25-9oz"
   },
   "lays-variety": {
@@ -2587,7 +2655,7 @@
     }
    ],
    "name": "Rachael Ray Nutrish dog food",
-   "dept": "other",
+   "dept": "pets",
    "default": "p-rachael-ray-nutrish-dry-real-beef-pea-brown-rice-dog-f-5lb"
   },
   "quest-milkshake-vanilla": {
@@ -2619,7 +2687,7 @@
    ],
    "name": "Quest Vanilla Protein Milkshake",
    "who": "Shea",
-   "dept": "snacks",
+   "dept": "beverages",
    "default": "p-quest-vanilla-protein-milkshake"
   },
   "quest-milkshake-strawberry": {
@@ -2650,7 +2718,7 @@
    ],
    "name": "Quest Strawberry Protein Milkshake",
    "who": "Shea",
-   "dept": "snacks",
+   "dept": "beverages",
    "default": "p-quest-strawberry-protein-milkshake"
   },
   "quest-cookie-dough": {
@@ -2741,7 +2809,7 @@
    ],
    "name": "Bai Zambia Bing Cherry",
    "who": "Shea",
-   "dept": "snacks",
+   "dept": "beverages",
    "note": "Target does not carry Bai.",
    "default": "p-bai-zambia-bing-cherry-18oz"
   },
@@ -2828,7 +2896,7 @@
    ],
    "name": "Magic Spoon cereal",
    "who": "Shea",
-   "dept": "snacks",
+   "dept": "pantry",
    "default": "p-magic-spoon-fruity-protein-cereal"
   },
   "halo-top": {
@@ -2900,7 +2968,7 @@
    ],
    "name": "Halo Top ice cream",
    "who": "Nicole",
-   "dept": "snacks",
+   "dept": "frozen",
    "default": "p-halo-top-light-ice-cream-cookies-cream-1pt"
   },
   "keto-ice-cream": {
@@ -2970,7 +3038,7 @@
    ],
    "name": "Rebel or Keto Pint ice cream",
    "who": "Shea",
-   "dept": "snacks",
+   "dept": "frozen",
    "note": "Pick whichever is on deal.",
    "default": "p-rebel-ice-cream-coffee-chip-1pt"
   },
@@ -3156,8 +3224,12 @@
       "clean",
       "brand"
      ],
-     "note": "A BOGO 25% off meat sticks deal was listed with no dates, so the deal is left off.",
-     "id": "t-tillamook-zero-sugar-original-meat-stick-1oz"
+     "note": "The BOGO 25% off meat sticks deal had no dates, so it is shown only until the next Target refresh.",
+     "id": "t-tillamook-zero-sugar-original-meat-stick-1oz",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO 25% off meat sticks"
+     }
     }
    ],
    "name": "Beef meat sticks",
@@ -3220,8 +3292,12 @@
      "flags": [
       "brand"
      ],
-     "note": "A price of about $4.29 and a Buy 2 for $7 deal were listed; both were unconfirmed, and the deal had no dates, so they are left off.",
-     "id": "t-vital-pursuit-max-pro-frozen-pepperoni-6oz"
+     "note": "A unit price of about $4.29 was listed but unconfirmed, so it is left off. The Buy 2 for $7 deal had no dates, so it is shown only until the next Target refresh.",
+     "id": "t-vital-pursuit-max-pro-frozen-pepperoni-6oz",
+     "deal": {
+      "kind": "multi",
+      "text": "Buy 2 for $7"
+     }
     }
    ],
    "name": "Vital pizza",
@@ -3429,7 +3505,7 @@
    ],
    "name": "Paper plates",
    "who": "Household",
-   "dept": "other",
+   "dept": "paper",
    "default": "p-publix-everyday-paper-plates-8-5-8-inch"
   },
   "plastic-straws": {
@@ -3469,7 +3545,7 @@
    ],
    "name": "Plastic straws",
    "who": "Household",
-   "dept": "other",
+   "dept": "paper",
    "default": "p-celebrations-plastic-straws-flexible"
   },
   "toilet-paper": {
@@ -3544,7 +3620,7 @@
    ],
    "name": "Toilet paper",
    "who": "Household",
-   "dept": "other",
+   "dept": "paper",
    "default": "p-angel-soft-toilet-paper-12-mega-rolls-12-rolls"
   },
   "paper-towels": {
@@ -3635,7 +3711,7 @@
    ],
    "name": "Paper towels",
    "who": "Household",
-   "dept": "other",
+   "dept": "paper",
    "default": "p-viva-signature-cloth-choose-a-sheet-paper-towels-8-rolls"
   }
  },
@@ -4021,7 +4097,18 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 8.25
+   "save": 8.25,
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 8.25,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Parm Crisps",
@@ -4030,7 +4117,18 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 10.29
+   "save": 10.29,
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 10.29,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Top Speedz Seed Crackers",
@@ -4039,7 +4137,18 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 10.29
+   "save": 10.29,
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 10.29,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Good Foods Traditional Chunky Guacamole",
@@ -4048,7 +4157,18 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 6.79
+   "save": 6.79,
+   "dept": "produce",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 6.79,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Chosen Foods 100% Pure Avocado Oil Spray",
@@ -4056,7 +4176,17 @@
    "kind": "bogo",
    "from": "2026-12-03",
    "to": "2026-12-09",
-   "store": "publix"
+   "store": "publix",
+   "dept": "spices",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Just Bare Chicken Breast Fillets",
@@ -4068,6 +4198,17 @@
    "save": 8.79,
    "keys": [
     "chicken-breasts"
+   ],
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 8.79,
+     "text": "BOGO"
+    }
    ]
   },
   {
@@ -4080,6 +4221,17 @@
    "save": 7.75,
    "keys": [
     "greek-yogurt"
+   ],
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 7.75,
+     "text": "BOGO"
+    }
    ]
   },
   {
@@ -4091,6 +4243,16 @@
    "store": "publix",
    "keys": [
     "sour-cream"
+   ],
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "text": "BOGO"
+    }
    ]
   },
   {
@@ -4104,6 +4266,17 @@
    "keys": [
     "beef-broth",
     "chicken-broth"
+   ],
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 6.69,
+     "text": "BOGO"
+    }
    ]
   },
   {
@@ -4113,7 +4286,18 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 9.29
+   "save": 9.29,
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 9.29,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Galbani Fresh Mozzarella Cheese",
@@ -4122,7 +4306,18 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 9.29
+   "save": 9.29,
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 9.29,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Belgioioso Shredded Parmesan Cheese",
@@ -4134,6 +4329,17 @@
    "save": 7.75,
    "keys": [
     "parmesan"
+   ],
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 7.75,
+     "text": "BOGO"
+    }
    ]
   },
   {
@@ -4146,6 +4352,17 @@
    "save": 3.79,
    "keys": [
     "avocados"
+   ],
+   "dept": "produce",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 3.79,
+     "text": "BOGO"
+    }
    ]
   },
   {
@@ -4158,6 +4375,17 @@
    "save": 5.65,
    "keys": [
     "salad-greens"
+   ],
+   "dept": "produce",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 5.65,
+     "text": "BOGO"
+    }
    ]
   },
   {
@@ -4167,7 +4395,18 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 4.79
+   "save": 4.79,
+   "dept": "frozen",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 4.79,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Bumble Bee Premium Chicken Breast",
@@ -4176,7 +4415,18 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 4.45
+   "save": 4.45,
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 4.45,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Vlasic Pickles",
@@ -4189,7 +4439,18 @@
    "keys": [
     "pickles"
    ],
-   "alertOnly": true
+   "alertOnly": true,
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 5.49,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Pompeian Imported Olive Oil",
@@ -4202,7 +4463,18 @@
    "keys": [
     "olive-oil"
    ],
-   "alertOnly": true
+   "alertOnly": true,
+   "dept": "spices",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 13.99,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Mission Tortilla Chips",
@@ -4215,7 +4487,18 @@
    "keys": [
     "tortilla-chips"
    ],
-   "alertOnly": true
+   "alertOnly": true,
+   "dept": "kids",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 4.25,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Mission Flour Tortillas",
@@ -4228,7 +4511,18 @@
    "keys": [
     "flour-tortillas"
    ],
-   "alertOnly": true
+   "alertOnly": true,
+   "dept": "kids",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 6.09,
+     "text": "BOGO"
+    }
+   ]
   },
   {
    "name": "Lakanto Sweeteners",
@@ -4241,7 +4535,314 @@
    "keys": [
     "lakanto"
    ],
-   "alertOnly": true
+   "alertOnly": true,
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "save": 12.39,
+     "text": "BOGO"
+    }
+   ]
+  },
+  {
+   "name": "Vital Pursuit Max Pro Frozen Pepperoni",
+   "why": "The family's preferred frozen pizza, Buy 2 for $7 at Target. A unit price of about $4.29 was listed but unconfirmed, so it is left off.",
+   "keys": [
+    "vital-pizza"
+   ],
+   "dept": "frozen",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "multi",
+     "text": "Buy 2 for $7"
+    }
+   ]
+  },
+  {
+   "name": "Tillamook Zero Sugar Original Meat Stick",
+   "why": "Clean meat sticks, the family's brand, BOGO 25% off at Target.",
+   "keys": [
+    "beef-meat-sticks"
+   ],
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "bogo",
+     "text": "BOGO 25% off meat sticks",
+     "price": 1.79,
+     "size": "1oz"
+    }
+   ]
+  },
+  {
+   "name": "Truvia Allulose + Stevia + Monk Fruit",
+   "why": "Allulose sweetener, the kind we look for, on sale at Target.",
+   "keys": [
+    "lakanto"
+   ],
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "sale",
+     "text": "Sale, regular $10.99, plus $1.75 coupon",
+     "price": 9.99,
+     "was": 10.99,
+     "size": "14oz"
+    }
+   ]
+  },
+  {
+   "name": "Marketside Organic Grass-Fed Ground Beef",
+   "why": "Organic grass-fed beef on Rollback at the Keylime Dr Walmart.",
+   "keys": [
+    "ground-beef"
+   ],
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "walmart",
+     "kind": "rollback",
+     "text": "Rollback, was $7.47",
+     "price": 6.57,
+     "was": 7.47,
+     "size": "1lb 85/15"
+    },
+    {
+     "store": "walmart",
+     "kind": "rollback",
+     "text": "Rollback, was $20.97",
+     "price": 17.84,
+     "was": 20.97,
+     "size": "3lb 85/15"
+    },
+    {
+     "store": "walmart",
+     "kind": "rollback",
+     "text": "Rollback, was $8.27",
+     "price": 7.44,
+     "was": 8.27,
+     "size": "1lb 93/7"
+    }
+   ]
+  },
+  {
+   "name": "Kerrygold Salted Irish Butter",
+   "why": "Grass-fed butter on Rollback at the Keylime Dr Walmart.",
+   "keys": [
+    "butter"
+   ],
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "walmart",
+     "kind": "rollback",
+     "text": "Rollback, was $10.32",
+     "price": 9.27,
+     "was": 10.32,
+     "size": "4 x 4oz sticks",
+     "url": "https://www.walmart.com/ip/Kerrygold-Salted-Irish-Butter-Sticks-4x4oz/2766961692"
+    },
+    {
+     "store": "walmart",
+     "kind": "rollback",
+     "text": "Rollback",
+     "price": 9.24,
+     "size": "14oz tub"
+    }
+   ]
+  },
+  {
+   "name": "Primal Kitchen Dairy-Free Ranch with Avocado Oil",
+   "why": "Clean ranch on sale at Target.",
+   "keys": [
+    "ranch"
+   ],
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "sale",
+     "text": "Sale, was $5.49",
+     "price": 4.79,
+     "was": 5.49,
+     "size": "8oz"
+    }
+   ]
+  },
+  {
+   "name": "Primal Kitchen Mayo with Avocado Oil",
+   "why": "Clean mayo on sale at Target.",
+   "keys": [
+    "mayo"
+   ],
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "sale",
+     "text": "Sale, regular $7.99 to $10.49",
+     "price": 7.49
+    }
+   ]
+  },
+  {
+   "name": "Spectrum Naturals Cold Pressed Refined Avocado Oil",
+   "why": "Single-ingredient avocado oil on Rollback at the Keylime Dr Walmart.",
+   "dept": "spices",
+   "offers": [
+    {
+     "store": "walmart",
+     "kind": "rollback",
+     "text": "Rollback, was $11.23",
+     "price": 9.97,
+     "was": 11.23,
+     "size": "16 fl oz",
+     "url": "https://www.walmart.com/ip/Spectrum-Naturals-Cold-Pressed-Refined-Avocado-Oil-16-fl-oz/779517116"
+    }
+   ]
+  },
+  {
+   "name": "Planters Deluxe Salted Mixed Nuts",
+   "why": "Salted mixed nuts, a short-ingredient keto snack, on Rollback at the Keylime Dr Walmart.",
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "walmart",
+     "kind": "rollback",
+     "text": "Rollback, was $19.96",
+     "price": 17.96,
+     "was": 19.96,
+     "size": "34 oz",
+     "url": "https://www.walmart.com/ip/Planters-Deluxe-Mixed-Nuts-with-Cashews-Almonds-Pecans-Pistachios-Hazelnuts-Sea-Salt-2-13-lb-Container/118729804"
+    }
+   ]
+  },
+  {
+   "name": "Horizon Organic Butter Sticks",
+   "why": "Organic butter on a Price cut at the Keylime Dr Walmart.",
+   "keys": [
+    "butter"
+   ],
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "walmart",
+     "kind": "pricecut",
+     "text": "Price cut, was $8.94",
+     "price": 7.57,
+     "was": 8.94,
+     "size": "16 oz unsalted",
+     "url": "https://www.walmart.com/ip/Horizon-Organic-Unsalted-Butter-16-oz-4-Sticks/10898801"
+    },
+    {
+     "store": "walmart",
+     "kind": "pricecut",
+     "text": "Price cut, was $8.94",
+     "price": 7.57,
+     "was": 8.94,
+     "size": "16 oz salted",
+     "url": "https://www.walmart.com/ip/Horizon-Organic-Salted-Butter-16-oz-4-Sticks/10898800"
+    }
+   ]
+  },
+  {
+   "name": "Mission Meats Organic Grass-Fed Beef Sticks",
+   "why": "Organic grass-fed, zero-sugar meat sticks on a Price cut at the Keylime Dr Walmart.",
+   "keys": [
+    "beef-meat-sticks"
+   ],
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "walmart",
+     "kind": "pricecut",
+     "text": "Price cut, was $26.99",
+     "price": 22.94,
+     "was": 26.99,
+     "size": "12 ct",
+     "url": "https://www.walmart.com/ip/Mission-Meats-USDA-Organic-Grass-Fed-Beef-Sticks-Zero-Sugar-7g-Protein-0-75-oz-12ct/18035503980"
+    }
+   ]
+  },
+  {
+   "name": "Archer Spicy Ancestral Blend Beef Sticks",
+   "why": "Grass-fed, zero-sugar beef sticks on a Price cut at the Keylime Dr Walmart.",
+   "keys": [
+    "beef-meat-sticks"
+   ],
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "walmart",
+     "kind": "pricecut",
+     "text": "Price cut, was $38.99",
+     "price": 24.99,
+     "was": 38.99,
+     "size": "18 ct",
+     "url": "https://www.walmart.com/ip/Archer-Spicy-Ancestral-Blend-Beef-Sticks-0-85-oz-Each-18-Count-Grass-Fed-Organ-Meats-Gluten-Free-Zero-Sugar/18265550634"
+    }
+   ]
+  },
+  {
+   "name": "PREVAIL Grass-Fed Beef Jerky",
+   "why": "Grass-fed, grass-finished jerky on a Price cut at the Keylime Dr Walmart.",
+   "keys": [
+    "beef-jerky"
+   ],
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "walmart",
+     "kind": "pricecut",
+     "text": "Price cut, was $11.99",
+     "price": 9.0,
+     "was": 11.99,
+     "size": "3-pack",
+     "url": "https://www.walmart.com/ip/PREVAIL-Jerky-Original-Beef-Jerky-Allergy-Friendly-3-Pack-Certified-Gluten-Free-Paleo-Certified-100-Grass-Fed-Grass-Finished-Low-Sodium-Soy-Free-12g/210252778"
+    }
+   ]
+  },
+  {
+   "name": "Chosen Foods EVOO and Avocado Oil Blend",
+   "why": "Clean olive and avocado oil blend on a Price cut at the Keylime Dr Walmart.",
+   "dept": "spices",
+   "offers": [
+    {
+     "store": "walmart",
+     "kind": "pricecut",
+     "text": "Price cut, was $28.00",
+     "price": 23.05,
+     "was": 28.0,
+     "size": "750 ml",
+     "url": "https://www.walmart.com/ip/Chosen-Foods-Extra-Virgin-Olive-Oil-Avocado-Oil-50-50-Blend-750ml/3272453041"
+    }
+   ]
+  },
+  {
+   "name": "Pork King Good Pork Rinds Variety",
+   "why": "Keto pork rinds on a Deal at the Keylime Dr Walmart.",
+   "keys": [
+    "pork-rinds"
+   ],
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "walmart",
+     "kind": "deal",
+     "text": "Deal, was $20.99",
+     "price": 18.89,
+     "was": 20.99,
+     "size": "6 pack",
+     "url": "https://www.walmart.com/ip/Pork-King-Good-Pork-Rinds-Variety-6-Pack-Keto-Snacks/401067318"
+    }
+   ]
   }
  ]
 }

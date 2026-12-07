@@ -401,7 +401,7 @@ test('the week of Nov 29 has seven days, real recipes, and leftover lunches', ()
   assert.equal(by('italian-sausage'), undefined);
   assert.equal(by('pita'), undefined);
   assert.doesNotMatch(JSON.stringify(built), /shrimp|salmon|seafood/i);
-  assert.deepEqual(built.sections.map(section => section.id), ['produce', 'meat', 'dairy', 'pantry', 'snacks', 'kids']);
+  assert.deepEqual(built.sections.map(section => section.id), ['produce', 'meat', 'dairy', 'beverages', 'pantry', 'snacks', 'kids']);
 });
 
 test('Nicole\'s Nov 27 grocery edits for the week of Nov 29', () => {
@@ -492,14 +492,14 @@ test('Nicole\'s Nov 27 grocery edits for the week of Nov 29', () => {
   assert.equal(planItem('ratio-yogurt-strawberry').qty, '4 cups');
   assert.equal(planItem('crystal-light-different').name, 'Crystal Light (a different flavor)');
   assert.equal(planItem('crystal-light-different').qty, undefined);
-  assert.equal(planItem('crystal-light-different').section, 'snacks');
+  assert.equal(planItem('crystal-light-different').section, 'beverages');
   assert.equal(planItem('starbucks-brewed-coffee').name, 'Starbucks unsweetened brewed coffee');
   assert.equal(planItem('starbucks-brewed-coffee').qty, undefined);
   assert.equal(planItem('starbucks-brewed-coffee').note, 'Refrigerated');
-  assert.equal(planItem('starbucks-brewed-coffee').section, 'dairy');
+  assert.equal(planItem('starbucks-brewed-coffee').section, 'beverages');
   assert.equal(planItem('starbucks-caramel-creamer').name, 'Starbucks zero sugar caramel creamer');
   assert.equal(planItem('starbucks-caramel-creamer').qty, '1');
-  assert.equal(planItem('starbucks-caramel-creamer').section, 'dairy');
+  assert.equal(planItem('starbucks-caramel-creamer').section, 'beverages');
 
   assert.equal(builtItem('minced-garlic').name, 'Minced garlic');
   assert.equal(builtItem('minced-garlic').qty, '1 jar');
@@ -515,14 +515,14 @@ test('Nicole\'s Nov 27 grocery edits for the week of Nov 29', () => {
   assert.equal(builtSection('ratio-yogurt-strawberry'), 'dairy');
   assert.equal(builtItem('crystal-light-different').name, 'Crystal Light (a different flavor)');
   assert.equal(builtItem('crystal-light-different').qty, '');
-  assert.equal(builtSection('crystal-light-different'), 'snacks');
+  assert.equal(builtSection('crystal-light-different'), 'beverages');
   assert.equal(builtItem('starbucks-brewed-coffee').name, 'Starbucks unsweetened brewed coffee');
   assert.equal(builtItem('starbucks-brewed-coffee').qty, '');
   assert.equal(builtItem('starbucks-brewed-coffee').note, 'Refrigerated');
-  assert.equal(builtSection('starbucks-brewed-coffee'), 'dairy');
+  assert.equal(builtSection('starbucks-brewed-coffee'), 'beverages');
   assert.equal(builtItem('starbucks-caramel-creamer').name, 'Starbucks zero sugar caramel creamer');
   assert.equal(builtItem('starbucks-caramel-creamer').qty, '1');
-  assert.equal(builtSection('starbucks-caramel-creamer'), 'dairy');
+  assert.equal(builtSection('starbucks-caramel-creamer'), 'beverages');
   const cheeseLines = built.sections.flatMap(section => section.items).filter(item => /cheddar/i.test(item.name) && !/cracker/i.test(item.name));
   assert.deepEqual(cheeseLines.map(item => item.name), ['Shredded mild cheddar cheese']);
 });
