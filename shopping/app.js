@@ -203,11 +203,11 @@
   }
 
   function swapFoot(key, info) {
-    const stayed = 'A store you pick stays for this week on this device. Next week the list goes back to the cheapest store.';
+    const stayed = 'A store you pick stays for this week on this device. Next week the list goes back to the cheapest store for this brand.';
     if (info.overridden) {
       return stayed + ' <button type="button" class="btn-quiet" data-act="pick-reset" data-key="' + K.esc(key) + '">Clear this week\'s pick</button>';
     }
-    if (info.byPrice) return 'Showing the cheapest store. ' + stayed;
+    if (info.byPrice) return 'Showing the cheapest store for this brand. ' + stayed;
     return 'A store you pick stays for this week on this device. The family default comes from the kitchen repo.';
   }
 

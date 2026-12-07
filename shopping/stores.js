@@ -185,6 +185,31 @@
     if (unit === 'mega') return { basis: 'mega', qty: qty };
     return null;
   }
+  // The brand is the first word of the product name. Case and punctuation are ignored,
+  // so "Rao's" matches "Raos" and "Philadelphia" matches "Philadelphia Original".
+  // A generic first word has to match the next word too, so Good & Gather does not
+  // match another Good brand, and Vital Farms does not match Vital Pursuit.
+  const AMBIGUOUS_BRAND = {
+    good: 1, great: 1, vital: 1, coconut: 1, magic: 1, halo: 1, angel: 1, pacific: 1,
+    free: 1, farmer: 1, up: 1, eight: 1, hidden: 1, bobs: 1, bob: 1, in: 1, old: 1,
+    big: 1, best: 1, simply: 1
+  };
+  function nameTokens(name) {
+    return String(name || '').toLowerCase()
+      .replace(/['’]/g, '')
+      .replace(/&/g, ' ')
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean);
+  }
+  function sameBrand(a, b) {
+    const left = nameTokens(a && a.name != null ? a.name : a);
+    const right = nameTokens(b && b.name != null ? b.name : b);
+    if (!left.length || !right.length || left[0] !== right[0]) return false;
+    if (!AMBIGUOUS_BRAND[left[0]]) return true;
+    return !!(left[1] && right[1] && left[1] === right[1]);
+  }
   function storeCount(list) {
     const seen = [];
     list.forEach(function (c) { if (seen.indexOf(c.option.store) === -1) seen.push(c.option.store); });
@@ -243,9 +268,11 @@
   function priceChoice(entry, asOf, doc) {
     const authored = defaultOption(entry);
     const keep = { option: authored, byPrice: false, basis: null };
-    if (!entry || !entry.options || !asOf || !doc) return keep;
+    if (!entry || !entry.options || !asOf || !doc || !authored) return keep;
     const groups = {};
     entry.options.forEach(function (option, index) {
+      // Only the family's brand can move the row. A store brand or a different brand stays off.
+      if (option.id !== authored.id && !sameBrand(option, authored)) return;
       const pay = currentPay(option, asOf, doc);
       if (pay == null) return;
       const measured = measureOf(option.size);
@@ -472,7 +499,7 @@
   return {
     PICKS_KEY: PICKS_KEY, PICKS_SCHEMA: PICKS_SCHEMA, NOT_LOOKED_UP: NOT_LOOKED_UP, FLAG_LABEL: FLAG_LABEL,
     emptyPicks: emptyPicks, readPicks: readPicks, adoptLegacyPicks: adoptLegacyPicks, shoppingDate: shoppingDate,
-    entryOf: entryOf, defaultOption: defaultOption, chosenOption: chosenOption, priceChoice: priceChoice,
+    entryOf: entryOf, defaultOption: defaultOption, chosenOption: chosenOption, sameBrand: sameBrand, priceChoice: priceChoice,
     dealState: dealState, dealLabel: dealLabel, liveDeal: liveDeal, dealsFor: dealsFor, shortDate: shortDate, money: money,
     storeAsOf: storeAsOf, nextRefreshDate: nextRefreshDate, offersOf: offersOf, liveOffers: liveOffers,
     locate: locate, whereText: whereText, describe: describe, groupByLocation: groupByLocation, storesCarrying: storesCarrying,
