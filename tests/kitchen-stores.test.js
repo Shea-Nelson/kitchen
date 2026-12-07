@@ -118,3 +118,18 @@ test('the shopping store keeps the Occasionally picks and drops junk', () => {
   assert.equal(out.prefs.sortBy, 'department');
   assert.deepEqual(S.readStore(null).weeks, {});
 });
+
+
+test('every catalog item, Occasionally card, and suggestion has a real category', () => {
+  const sectionIds = new Set(listDoc.sections.map(s => s.id));
+  assert.equal(sectionIds.has('other'), false);
+  Object.entries(doc.items).forEach(([key, entry]) => {
+    assert.ok(sectionIds.has(entry.dept), key + ' dept ' + entry.dept);
+  });
+  doc.occasionally.forEach(o => {
+    assert.ok(sectionIds.has(doc.items[o.key].dept), o.key + ' Occasionally has no category');
+  });
+  doc.interesting.forEach(d => {
+    assert.ok(sectionIds.has(d.dept), d.name + ' suggestion dept ' + d.dept);
+  });
+});

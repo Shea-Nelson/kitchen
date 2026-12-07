@@ -15,6 +15,7 @@
   let picks = ST.emptyPicks();
   const openSwaps = new Set();
   let today = '';
+  let mealFilter = 'all';
 
   function announce(text) { $('live').textContent = ''; setTimeout(function () { $('live').textContent = text; }, 30); }
 
@@ -93,7 +94,7 @@
         const o = occEntry(key);
         const entry = ST.entryOf(storesDoc, key);
         if (!o || !entry || planned.has(key)) return;
-        rows.push({ key: key, name: o.name, qty: '', note: entry.note || '', for: ['Occasionally' + (o.who ? ' · ' + o.who : '')], checkKey: 'occ|' + key, sectionId: entry.dept || 'other', kind: 'occ' });
+        rows.push({ key: key, name: o.name, qty: '', note: entry.note || '', for: ['Occasionally' + (o.who ? ' · ' + o.who : '')], checkKey: 'occ|' + key, sectionId: entry.dept || 'pantry', kind: 'occ' });
       });
       rows.forEach(function (r) { r.info = ST.describe(storesDoc, picks, today, r.key, r.sectionId); });
     }
@@ -101,9 +102,19 @@
     return rows;
   }
 
+  function visibleRows() {
+    const rows = allItemRows();
+    if (!mealFilter || mealFilter === 'all') return rows;
+    return rows.filter(function (r) { return (r.mealIds || []).indexOf(mealFilter) !== -1; });
+  }
+
+  function selectedMeal() {
+    return (list.meals || []).find(function (m) { return m.id === mealFilter; }) || null;
+  }
+
   function counts() {
     const b = bucket();
-    const rows = allItemRows();
+    const rows = visibleRows();
     const done = rows.filter(function (r) { return b.checked[r.checkKey]; }).length;
     return { done: done, total: rows.length };
   }
@@ -196,7 +207,7 @@
 
   function sectionOptions() {
     const ids = (listDoc.sections || []).map(function (s) { return s; });
-    return ids.map(function (s) { return '<option value="' + K.esc(s.id) + '"' + (s.id === 'other' ? ' selected' : '') + '>' + K.esc(s.title) + '</option>'; }).join('');
+    return ids.map(function (s) { return '<option value="' + K.esc(s.id) + '"' + (s.id === 'pantry' ? ' selected' : '') + '>' + K.esc(s.title) + '</option>'; }).join('');
   }
 
   // The store-section view the page always had: Produce, Meat and deli, Dairy, and so on.
@@ -207,7 +218,7 @@
     });
     const loose = rows.filter(function (r) { return !known.has(r.sectionId); });
     if (loose.length) groups.push({ id: 'added', title: 'Added by hand', hint: '', items: loose });
-    return groups;
+    return groups.filter(function (g) { return g.id !== 'other' || g.items.length; });
   }
 
   function groupsForRender(rows) {
@@ -225,7 +236,7 @@
 
   function cardHtml(o, b, onList) {
     const entry = ST.entryOf(storesDoc, o.key);
-    const info = ST.describe(storesDoc, picks, today, o.key, entry.dept || 'other');
+    const info = ST.describe(storesDoc, picks, today, o.key, entry.dept || 'pantry');
     const mine = b.occ.indexOf(o.key) !== -1;
     const state = mine ? '<span class="c-state">On this week\'s list</span>' : onList.has(o.key) ? '<span class="c-state">Already on this week\'s list</span>'
       : '<button type="button" class="btn-ghost add-btn" data-act="occ-add" data-key="' + K.esc(o.key) + '" aria-label="Add ' + K.esc(o.name) + ' to this week">Add</button>';
@@ -275,6 +286,22 @@
       '<p class="asof' + (old ? ' stale' : '') + '">Aisles, prices and deals checked ' + K.esc(ST.shortDate(storesDoc.asOf)) + '.' + (old ? ' Deals may have ended, so only ones still running are highlighted.' : '') + '</p>';
   }
 
+  function mealFilterHtml() {
+    const meals = list.meals || [];
+    if (!meals.length) return '';
+    const meal = selectedMeal();
+    const options = ['<option value="all"' + (mealFilter === 'all' ? ' selected' : '') + '>All meals</option>']
+      .concat(meals.map(function (m) {
+        return '<option value="' + K.esc(m.id) + '"' + (mealFilter === m.id ? ' selected' : '') + '>' + K.esc(m.label) + '</option>';
+      }));
+    const status = meal
+      ? 'Showing items for ' + meal.label + '.'
+      : 'Showing the full list for this week.';
+    return '<div class="meal-filter no-print"><label for="mealFilter">Show items for</label>' +
+      '<select id="mealFilter" data-act="meal-filter" aria-describedby="mealStatus">' + options.join('') + '</select>' +
+      '<p class="meal-status" id="mealStatus">' + K.esc(status) + '</p></div>';
+  }
+
   function sortToggleHtml() {
     if (!storesDoc) return '';
     const loc = store.prefs.sortBy === 'location';
@@ -288,14 +315,22 @@
     const b = bucket();
     const c = counts();
     const pct = c.total ? Math.round(100 * c.done / c.total) : 0;
-    const groups = groupsForRender(allItemRows());
-    const onHand = list.onHand.length
-      ? '<p class="on-hand"><strong>Already on hand, not listed:</strong> ' + list.onHand.map(function (o) { return K.esc(o.name) + ' (' + K.esc(o.for) + ')'; }).join('; ') + '.</p>' : '';
+    const rows = visibleRows();
+    const groups = groupsForRender(rows);
+    const shownOnHand = (list.onHand || []).filter(function (o) {
+      return mealFilter === 'all' || (o.mealIds || []).indexOf(mealFilter) !== -1;
+    });
+    const onHand = shownOnHand.length
+      ? '<p class="on-hand"><strong>Already on hand, not listed:</strong> ' + shownOnHand.map(function (o) { return K.esc(o.name) + ' (' + K.esc(o.for) + ')'; }).join('; ') + '.</p>' : '';
+    const emptyMeal = mealFilter !== 'all' && !rows.length
+      ? '<p class="empty-meal">Nothing on this week\'s list is tagged for ' + K.esc((selectedMeal() && selectedMeal().label) || 'that meal') + '. Those items still show under All meals.</p>'
+      : '';
+    const extras = mealFilter === 'all' ? interestedHtml(b) + occasionallyHtml(b) : '';
     $('app').innerHTML =
       (recovery ? '<div class="banner" role="alert">' + K.esc(recovery) + '</div>' : '') +
       '<section class="shop-head"><p class="kicker">' + K.esc(list.title) + '</p><h1>Shopping list</h1>' +
       '<p class="lede">' + K.esc(list.note) + '</p>' + storeLineHtml() +
-      (list.dinners.length ? '<p class="dinners"><span class="sr">Dinners on this list: </span>' + list.dinners.map(function (d) { return '<span>' + K.esc(d) + '</span>'; }).join('') + '</p>' : '') +
+      mealFilterHtml() +
       onHand +
       '<div class="progress" role="group" aria-label="Progress"><div class="count-row"><div class="count"><strong id="done">' + c.done + '</strong> of <span id="total">' + c.total + '</span> in the cart</div>' +
         '<button type="button" class="btn-ghost toggle no-print" data-act="hide" aria-pressed="' + !!store.prefs.hideChecked + '"><span class="dot" aria-hidden="true"></span>Hide checked</button></div>' +
@@ -306,8 +341,8 @@
         '<button type="button" class="btn-ghost" data-act="print">Print</button>' +
         sortToggleHtml() +
       '</div></section>' +
-      '<div class="aisles' + (store.prefs.hideChecked ? ' hide-checked' : '') + '">' + groups.map(function (g) { return sectionHtml(g, b); }).join('') + '</div>' +
-      interestedHtml(b) + occasionallyHtml(b) +
+      '<div class="aisles' + (store.prefs.hideChecked ? ' hide-checked' : '') + '">' + emptyMeal + groups.map(function (g) { return sectionHtml(g, b); }).join('') + '</div>' +
+      extras +
       '<form class="add no-print" id="addForm"><label for="newItem" class="add-label">Add an item</label><div class="add-row"><input id="newItem" type="text" maxlength="120" autocomplete="off" placeholder="Paper towels, coffee…" enterkeyhint="done"><label class="sr" for="newSection">Store section</label><select id="newSection">' + sectionOptions() + '</select><button type="submit" class="btn">Add</button></div></form>' +
       '<div class="reset-row no-print"><button type="button" class="btn-danger" data-act="clear"' + (c.done ? '' : ' disabled') + '>Clear checked</button><span class="meta">Unchecks everything for this week. Added items stay.</span></div>' +
       '<details class="banner device-note no-print"><summary>Checks and picks stay on this device</summary><p>Your checks, added items and swap picks are saved in this browser. They do not sync to another phone. Use Copy list or Share to send the list to someone else. The family default for each item is set in the kitchen repo.</p></details>';
@@ -329,10 +364,12 @@
   }
 
   function textCopy() {
-    if (!storesDoc) return S.plainText(list, bucket().checked, bucket().added);
+    const filtered = S.filterList(list, mealFilter);
+    const added = mealFilter === 'all' ? bucket().added : [];
+    if (!storesDoc) return S.plainText(filtered, bucket().checked, added);
     const names = {};
     Object.keys(storesDoc.stores).forEach(function (id) { names[id] = storesDoc.stores[id].name; });
-    return ST.plainText(list.title, groupsForRender(allItemRows()), bucket().checked, names);
+    return ST.plainText(filtered.title, groupsForRender(visibleRows()), bucket().checked, names);
   }
 
   function ask(title, body, okLabel) {
@@ -397,7 +434,7 @@
       const d = storesDoc.interesting[Number(btn.dataset.i)];
       if (d) {
         const b = bucket();
-        if (!b.added.some(function (a) { return a.label === d.name; })) b.added.push({ id: 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), label: d.name, section: 'other' });
+        if (!b.added.some(function (a) { return a.label === d.name; })) b.added.push({ id: 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), label: d.name, section: d.dept || 'pantry' });
         save(); render();
         announce(d.name + ' added.');
       }
@@ -432,6 +469,13 @@
 
   function onChange(event) {
     const input = event.target;
+    if (input.id === 'mealFilter') {
+      mealFilter = input.value || 'all';
+      const meal = selectedMeal();
+      render();
+      announce(meal ? 'Showing items for ' + meal.label + '.' : 'Showing all meals.');
+      return;
+    }
     if (input.type === 'radio' && input.dataset.key && storesDoc) {
       const entry = ST.entryOf(storesDoc, input.dataset.key);
       const def = ST.defaultOption(entry);
@@ -456,7 +500,7 @@
     event.preventDefault();
     const label = ($('newItem').value || '').trim().slice(0, 120);
     if (!label) { $('newItem').focus(); return; }
-    const section = $('newSection').value || 'other';
+    const section = $('newSection').value || 'pantry';
     bucket().added.push({ id: 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), label: label, section: section });
     save(); render();
     $('newSection').value = section;

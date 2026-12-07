@@ -14,6 +14,14 @@
 
   function dayShort(iso) { return DAY_SHORT[new Date(iso + 'T12:00:00Z').getUTCDay()]; }
 
+  function shortText(value, max) {
+    const text = String(value || '').replace(/\s+/g, ' ').trim();
+    if (text.length <= max) return text;
+    const cut = text.slice(0, max - 1);
+    const at = cut.lastIndexOf(' ');
+    return (at > 20 ? cut.slice(0, at) : cut).replace(/[.,;:]$/, '') + '…';
+  }
+
   // "2026-11-13" is that day's dinner, "2026-11-11 breakfast" is a meal, anything else is shown as written.
   function forLabel(tag, week, short) {
     const m = /^(\d{4}-\d{2}-\d{2})(?: (\w+))?$/.exec(tag);
@@ -22,6 +30,98 @@
     const meal = m[2] || 'dinner';
     if (meal === 'dinner') return dayShort(m[1]) + ' ' + ((short && short[m[1]]) || (day ? day.title : 'dinner'));
     return dayShort(m[1]) + ' ' + meal;
+  }
+
+  // One entry per breakfast, lunch, and dinner on the week's plan. SkipDates drop only that dinner.
+  function weekMeals(week, plan) {
+    const skip = new Set((plan && plan.skipDates) || []);
+    const short = (plan && plan.dinnerShort) || {};
+    const meals = [];
+    (week.days || []).forEach(function (day) {
+      if (day.breakfast && String(day.breakfast).trim()) {
+        meals.push({
+          id: day.date + '|breakfast',
+          date: day.date,
+          slot: 'breakfast',
+          title: String(day.breakfast).trim(),
+          label: dayShort(day.date) + ' breakfast · ' + shortText(day.breakfast, 52)
+        });
+      }
+      if (day.lunch && String(day.lunch).trim()) {
+        meals.push({
+          id: day.date + '|lunch',
+          date: day.date,
+          slot: 'lunch',
+          title: String(day.lunch).trim(),
+          label: dayShort(day.date) + ' lunch · ' + shortText(day.lunch, 52)
+        });
+      }
+      if (!skip.has(day.date)) {
+        const title = short[day.date] || day.title || 'dinner';
+        meals.push({
+          id: day.date + '|dinner',
+          date: day.date,
+          slot: 'dinner',
+          title: title,
+          label: dayShort(day.date) + ' dinner · ' + shortText(title, 52)
+        });
+      }
+    });
+    return meals;
+  }
+
+  // Map a free-text for-tag such as "lunches" or "Yogurt breakfast" to a meal slot. Snack has no plan slot.
+  function slotFromText(tag) {
+    const lower = String(tag || '').toLowerCase();
+    if (/\bbreakfasts?\b/.test(lower) || /weekday eggs/.test(lower)) return 'breakfast';
+    if (/\blunches\b/.test(lower) || /roll-ups/.test(lower) || /^lunch\b/.test(lower) || /backup lunch/.test(lower)) return 'lunch';
+    if (/\bdinners?\b/.test(lower)) return 'dinner';
+    if (/\bsnacks?\b/.test(lower)) return 'snack';
+    return null;
+  }
+
+  function mealIdsForTags(tags, meals) {
+    const known = {};
+    (meals || []).forEach(function (m) { known[m.id] = m; });
+    const ids = [];
+    function add(id) {
+      if (known[id] && ids.indexOf(id) === -1) ids.push(id);
+    }
+    (tags || []).forEach(function (tag) {
+      const m = /^(\d{4}-\d{2}-\d{2})(?: (\w+))?$/.exec(tag);
+      if (m) {
+        add(m[1] + '|' + (m[2] || 'dinner'));
+        return;
+      }
+      const slot = slotFromText(tag);
+      if (!slot) return;
+      (meals || []).forEach(function (meal) {
+        if (meal.slot === slot) add(meal.id);
+      });
+    });
+    return ids;
+  }
+
+  function filterList(list, mealId) {
+    if (!list || !mealId || mealId === 'all') return list;
+    const sections = (list.sections || []).map(function (s) {
+      return Object.assign({}, s, {
+        items: (s.items || []).filter(function (i) { return (i.mealIds || []).indexOf(mealId) !== -1; })
+      });
+    }).filter(function (s) { return s.items.length; });
+    const onHand = (list.onHand || []).filter(function (o) { return (o.mealIds || []).indexOf(mealId) !== -1; });
+    const meal = (list.meals || []).find(function (m) { return m.id === mealId; }) || null;
+    return Object.assign({}, list, { sections: sections, onHand: onHand, filter: mealId, filterMeal: meal });
+  }
+
+  function unmappedItems(list) {
+    const out = [];
+    (list.sections || []).forEach(function (s) {
+      (s.items || []).forEach(function (i) {
+        if (!i.mealIds || !i.mealIds.length) out.push(i);
+      });
+    });
+    return out;
   }
 
   function sumQty(parts) {
@@ -48,6 +148,7 @@
     const plan = (listDoc.weeks || {})[week.id] || {};
     const skip = new Set(plan.skipDates || []);
     const short = plan.dinnerShort || {};
+    const meals = weekMeals(week, plan);
     const items = new Map();
     const onHand = [];
     const dinners = [];
@@ -59,10 +160,18 @@
       const scale = recipe.servings ? (day.servings || recipe.servings) / recipe.servings : 1;
       (recipe.ingredients || []).forEach(function (ing) {
         const key = ing.groceryKey || ing.id;
-        if (ing.group === 'on-hand') { onHand.push({ name: ing.groceryName || ing.name, for: forLabel(day.date, week, short) }); return; }
+        if (ing.group === 'on-hand') {
+          onHand.push({
+            name: ing.groceryName || ing.name,
+            for: forLabel(day.date, week, short),
+            tags: [day.date],
+            mealIds: mealIdsForTags([day.date], meals)
+          });
+          return;
+        }
         if (ing.group !== 'shop' && ing.group !== 'pantry') return; // kid starch stays off unless the week adds it
         const item = items.get(key) || {
-          key: key, name: ing.groceryName || ing.name, section: sectionOf[key] || (ing.group === 'pantry' ? 'spices' : 'other'),
+          key: key, name: ing.groceryName || ing.name, section: sectionOf[key] || (ing.group === 'pantry' ? 'spices' : 'produce'),
           parts: [], tags: [], note: '', qty: ''
         };
         if (typeof ing.amount === 'number' && ing.unit) {
@@ -78,7 +187,7 @@
     (plan.items || []).forEach(function (entry) {
       const existing = items.get(entry.key);
       if (entry.hide) { hidden.add(entry.key); items.delete(entry.key); return; }
-      const item = existing || { key: entry.key, name: entry.name || entry.key, section: entry.section || sectionOf[entry.key] || 'other', parts: [], tags: [], note: '', qty: '' };
+      const item = existing || { key: entry.key, name: entry.name || entry.key, section: entry.section || sectionOf[entry.key] || 'pantry', parts: [], tags: [], note: '', qty: '' };
       if (entry.name) item.name = entry.name;
       if (entry.section) item.section = entry.section;
       if (entry.qty) item.qty = entry.qty;
@@ -101,7 +210,7 @@
       items.set(entry.key, {
         key: entry.key,
         name: entry.name || entry.key,
-        section: entry.section || sectionOf[entry.key] || 'other',
+        section: entry.section || sectionOf[entry.key] || 'pantry',
         parts: [],
         tags: entry.for || [],
         note: entry.note || '',
@@ -110,18 +219,21 @@
     });
 
     items.forEach(function (item) {
+      const mealIds = mealIdsForTags(item.tags, meals);
       const out = {
         key: item.key,
         name: item.name.charAt(0).toUpperCase() + item.name.slice(1),
         qty: item.qty || sumQty(item.parts),
         note: item.note,
+        tags: item.tags.slice(),
+        mealIds: mealIds,
         for: item.tags.toSorted().map(function (tag) { return forLabel(tag, week, short); }),
         checkKey: 'item|' + item.key
       };
       let section = sections.find(function (s) { return s.id === item.section; });
       if (!section) {
-        section = sections.find(function (s) { return s.id === 'other'; });
-        if (!section) { section = { id: 'other', title: 'Other', hint: '', items: [] }; sections.push(section); sectionIds.add('other'); }
+        // Do not invent an Other bucket. An unknown section id is a data error and stays off this grouping.
+        return;
       }
       section.items.push(out);
     });
@@ -137,6 +249,7 @@
       title: week.title,
       note: plan.note || '',
       dinners: dinners.map(function (d) { return forLabel(d, week, short); }),
+      meals: meals,
       onHand: onHand,
       sections: sections.filter(function (s) { return s.items.length; })
     };
@@ -174,12 +287,16 @@
       Object.keys(w.checked || {}).forEach(function (k) { if (w.checked[k] === true && k.length < 160) checked[k] = true; });
       const added = (Array.isArray(w.added) ? w.added : []).filter(function (a) {
         return a && typeof a.id === 'string' && typeof a.label === 'string' && a.label.trim();
-      }).map(function (a) { return { id: a.id.slice(0, 40), label: a.label.slice(0, 120), section: String(a.section || 'added') }; });
+      }).map(function (a) { return { id: a.id.slice(0, 40), label: a.label.slice(0, 120), section: String(a.section || 'pantry') }; });
       const occ = (Array.isArray(w.occ) ? w.occ : []).filter(function (k, i, all) { return typeof k === 'string' && k.length < 80 && all.indexOf(k) === i; });
       data.weeks[id] = { checked: checked, added: added, occ: occ };
     });
     return data;
   }
 
-  return { STORAGE_KEY: STORAGE_KEY, SCHEMA: SCHEMA, MEALS: MEALS, buildList: buildList, plainText: plainText, readStore: readStore, emptyStore: emptyStore, forLabel: forLabel };
+  return {
+    STORAGE_KEY: STORAGE_KEY, SCHEMA: SCHEMA, MEALS: MEALS,
+    buildList: buildList, plainText: plainText, readStore: readStore, emptyStore: emptyStore, forLabel: forLabel,
+    weekMeals: weekMeals, mealIdsForTags: mealIdsForTags, filterList: filterList, unmappedItems: unmappedItems, slotFromText: slotFromText
+  };
 });

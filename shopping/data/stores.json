@@ -60,7 +60,8 @@
     }
    ],
    "note": "Boar's Head is the family deli brand, so no Wright.",
-   "default": "p-boar-s-head-sweet-slice-smoked-uncured-ham"
+   "default": "p-boar-s-head-sweet-slice-smoked-uncured-ham",
+   "dept": "meat"
   },
   "ham": {
    "options": [
@@ -74,7 +75,8 @@
     }
    ],
    "name": "Diced cooked ham",
-   "default": "p-smithfield-anytime-favorites-diced-ham-8oz"
+   "default": "p-smithfield-anytime-favorites-diced-ham-8oz",
+   "dept": "meat"
   },
   "bacon": {
    "options": [
@@ -190,7 +192,8 @@
      "id": "w-marketside-uncured-thick-cut-bacon-12oz"
     }
    ],
-   "default": "p-applegate-naturals-hickory-smoked-no-sugar-uncured-bac-8oz"
+   "default": "p-applegate-naturals-hickory-smoked-no-sugar-uncured-bac-8oz",
+   "dept": "meat"
   },
   "breakfast-sausage": {
    "options": [
@@ -203,7 +206,8 @@
      "id": "p-jimmy-dean-premium-pork-regular-sausage-roll-16oz"
     }
    ],
-   "default": "p-jimmy-dean-premium-pork-regular-sausage-roll-16oz"
+   "default": "p-jimmy-dean-premium-pork-regular-sausage-roll-16oz",
+   "dept": "meat"
   },
   "pepperoni": {
    "options": [
@@ -216,7 +220,8 @@
      "id": "p-hormel-original-pepperoni-6oz"
     }
    ],
-   "default": "p-hormel-original-pepperoni-6oz"
+   "default": "p-hormel-original-pepperoni-6oz",
+   "dept": "meat"
   },
   "ground-beef": {
    "options": [
@@ -306,7 +311,8 @@
     }
    ],
    "note": "Grass-fed is the family default. Publix ground beef has not been looked up yet.",
-   "default": "w-marketside-organic-grass-fed-ground-beef-85-15-1lb"
+   "default": "w-marketside-organic-grass-fed-ground-beef-85-15-1lb",
+   "dept": "meat"
   },
   "chicken-thighs": {
    "options": [
@@ -355,7 +361,8 @@
     }
    ],
    "note": "No bone-in, skin-on thighs found yet. These are the closest matches, so no default is set.",
-   "default": null
+   "default": null,
+   "dept": "meat"
   },
   "salmon-fillets": {
    "options": [
@@ -406,7 +413,8 @@
     }
    ],
    "note": "Wild-caught is the family default.",
-   "default": "w-great-value-wild-caught-pink-salmon-skin-on-fillets-fr-2lb"
+   "default": "w-great-value-wild-caught-pink-salmon-skin-on-fillets-fr-2lb",
+   "dept": "meat"
   },
   "eggs": {
    "options": [
@@ -458,7 +466,8 @@
      "id": "t-vital-farms-organic-pasture-raised-large-eggs-12ct"
     }
    ],
-   "default": "p-publix-large-eggs-12ct"
+   "default": "p-publix-large-eggs-12ct",
+   "dept": "dairy"
   },
   "mild-cheddar": {
    "options": [
@@ -546,7 +555,8 @@
     }
    ],
    "note": "Cheddar stays mild. The default is the sale mild cheddar.",
-   "default": "p-publix-mild-cheddar-shredded-cheese-8oz"
+   "default": "p-publix-mild-cheddar-shredded-cheese-8oz",
+   "dept": "dairy"
   },
   "cheddar-slices": {
    "options": [
@@ -566,7 +576,8 @@
      "id": "p-publix-mild-cheddar-cheese-slices-8oz"
     }
    ],
-   "default": "p-publix-mild-cheddar-cheese-slices-8oz"
+   "default": "p-publix-mild-cheddar-cheese-slices-8oz",
+   "dept": "dairy"
   },
   "mozzarella": {
    "options": [
@@ -604,7 +615,8 @@
     }
    ],
    "note": "Tillamook is the family favorite. Default is the plain Publix shred.",
-   "default": "p-publix-mozzarella-low-moisture-part-skim-shredded-chee-8oz"
+   "default": "p-publix-mozzarella-low-moisture-part-skim-shredded-chee-8oz",
+   "dept": "dairy"
   },
   "heavy-cream": {
    "options": [
@@ -656,7 +668,8 @@
      "id": "t-good-gather-organic-heavy-whipping-cream-16oz"
     }
    ],
-   "default": "p-publix-heavy-whipping-cream-1pt"
+   "default": "p-publix-heavy-whipping-cream-1pt",
+   "dept": "dairy"
   },
   "cream-cheese": {
    "options": [
@@ -714,7 +727,8 @@
      "id": "t-philadelphia-cream-cheese"
     }
    ],
-   "default": "p-philadelphia-original-cream-cheese-8oz"
+   "default": "p-philadelphia-original-cream-cheese-8oz",
+   "dept": "dairy"
   },
   "sour-cream": {
    "options": [
@@ -816,7 +830,8 @@
      "id": "w-breakstone-s-all-natural-sour-cream-16oz"
     }
    ],
-   "default": "p-daisy-sour-cream-pure-and-natural-14oz"
+   "default": "p-daisy-sour-cream-pure-and-natural-14oz",
+   "dept": "dairy"
   },
   "greek-yogurt": {
    "options": [
@@ -833,7 +848,8 @@
      "id": "p-cabot-creamery-whole-milk-plain-greek-yogurt-2lb"
     }
    ],
-   "default": "p-cabot-creamery-whole-milk-plain-greek-yogurt-2lb"
+   "default": "p-cabot-creamery-whole-milk-plain-greek-yogurt-2lb",
+   "dept": "dairy"
   },
   "ratio-yogurt": {
    "options": [
@@ -892,7 +908,8 @@
     }
    ],
    "note": "Standing order is 8 Ratio cups in total.",
-   "default": "p-ratio-protein-vanilla-dairy-snack-5-3oz"
+   "default": "p-ratio-protein-vanilla-dairy-snack-5-3oz",
+   "dept": "dairy"
   },
   "ratio-yogurt-strawberry": {
    "options": [
@@ -920,7 +937,8 @@
      "id": "w-ratio-protein-strawberry-4-cups-21-2oz"
     }
    ],
-   "default": "p-ratio-protein-strawberry-dairy-snack-5-3oz"
+   "default": "p-ratio-protein-strawberry-dairy-snack-5-3oz",
+   "dept": "dairy"
   },
   "starbucks-brewed-coffee": {
    "options": [
@@ -981,7 +999,8 @@
      "id": "t-starbucks-unsweetened-iced-coffee-blonde-roast-48oz"
     }
    ],
-   "default": "p-starbucks-iced-coffee-unsweetened-premium-coffee-bever-48oz"
+   "default": "p-starbucks-iced-coffee-unsweetened-premium-coffee-bever-48oz",
+   "dept": "beverages"
   },
   "starbucks-caramel-creamer": {
    "options": [
@@ -1042,7 +1061,8 @@
    ],
    "name": "Starbucks Zero Caramel Macchiato creamer",
    "who": "Nicole",
-   "default": "p-starbucks-zero-caramel-macchiato-creamer-28oz"
+   "default": "p-starbucks-zero-caramel-macchiato-creamer-28oz",
+   "dept": "beverages"
   },
   "beef-broth": {
    "options": [
@@ -1055,7 +1075,8 @@
      "id": "p-swanson-beef-broth-32oz"
     }
    ],
-   "default": "p-swanson-beef-broth-32oz"
+   "default": "p-swanson-beef-broth-32oz",
+   "dept": "pantry"
   },
   "chicken-broth": {
    "options": [
@@ -1102,7 +1123,8 @@
      "id": "t-good-gather-organic-chicken-bone-broth-32oz"
     }
    ],
-   "default": "p-swanson-chicken-broth-32oz"
+   "default": "p-swanson-chicken-broth-32oz",
+   "dept": "pantry"
   },
   "pepperoncini": {
    "options": [
@@ -1115,7 +1137,8 @@
      "id": "p-mezzetta-golden-greek-peperoncini-16oz"
     }
    ],
-   "default": "p-mezzetta-golden-greek-peperoncini-16oz"
+   "default": "p-mezzetta-golden-greek-peperoncini-16oz",
+   "dept": "pantry"
   },
   "ranch-seasoning": {
    "options": [
@@ -1128,7 +1151,8 @@
      "id": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz"
     }
    ],
-   "default": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz"
+   "default": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz",
+   "dept": "pantry"
   },
   "coconut-aminos": {
    "options": [
@@ -1181,7 +1205,8 @@
      "id": "t-coconut-secret-coconut-aminos-8oz"
     }
    ],
-   "default": "p-coconut-secret-coconut-aminos-8oz"
+   "default": "p-coconut-secret-coconut-aminos-8oz",
+   "dept": "pantry"
   },
   "rice-vinegar": {
    "options": [
@@ -1199,7 +1224,8 @@
      "id": "p-marukan-rice-vinegar-12oz"
     }
    ],
-   "default": "p-marukan-rice-vinegar-12oz"
+   "default": "p-marukan-rice-vinegar-12oz",
+   "dept": "pantry"
   },
   "sesame-oil": {
    "options": [
@@ -1212,7 +1238,8 @@
      "id": "p-ty-ling-pure-sesame-oil-6-2oz"
     }
    ],
-   "default": "p-ty-ling-pure-sesame-oil-6-2oz"
+   "default": "p-ty-ling-pure-sesame-oil-6-2oz",
+   "dept": "pantry"
   },
   "marinara": {
    "options": [
@@ -1261,7 +1288,8 @@
      "id": "t-rao-s-homemade-sensitive-marinara-sauce-24oz"
     }
    ],
-   "default": "p-rao-s-homemade-marinara-sauce-24oz"
+   "default": "p-rao-s-homemade-marinara-sauce-24oz",
+   "dept": "pantry"
   },
   "onion-powder": {
    "options": [
@@ -1274,7 +1302,8 @@
      "id": "p-publix-onion-powder-6-3oz"
     }
    ],
-   "default": "p-publix-onion-powder-6-3oz"
+   "default": "p-publix-onion-powder-6-3oz",
+   "dept": "spices"
   },
   "dry-mustard": {
    "options": [
@@ -1287,7 +1316,8 @@
      "id": "p-colman-s-powder-mustard-57g"
     }
    ],
-   "default": "p-colman-s-powder-mustard-57g"
+   "default": "p-colman-s-powder-mustard-57g",
+   "dept": "spices"
   },
   "ranch": {
    "options": [
@@ -1354,7 +1384,8 @@
      "id": "w-walden-farms-ranch-12oz"
     }
    ],
-   "default": "p-hidden-valley-original-ranch-dressing-8oz"
+   "default": "p-hidden-valley-original-ranch-dressing-8oz",
+   "dept": "pantry"
   },
   "pickles": {
    "options": [
@@ -1367,7 +1398,8 @@
      "id": "p-mt-olive-kosher-baby-dills-24oz"
     }
    ],
-   "default": "p-mt-olive-kosher-baby-dills-24oz"
+   "default": "p-mt-olive-kosher-baby-dills-24oz",
+   "dept": "pantry"
   },
   "walnuts": {
    "options": [
@@ -1380,7 +1412,8 @@
      "id": "p-fisher-chef-s-naturals-chopped-walnuts-10oz"
     }
    ],
-   "default": "p-fisher-chef-s-naturals-chopped-walnuts-10oz"
+   "default": "p-fisher-chef-s-naturals-chopped-walnuts-10oz",
+   "dept": "pantry"
   },
   "salsa": {
    "options": [
@@ -1399,7 +1432,8 @@
      "id": "p-publix-salsa-mild-16oz"
     }
    ],
-   "default": "p-publix-salsa-mild-16oz"
+   "default": "p-publix-salsa-mild-16oz",
+   "dept": "pantry"
   },
   "worcestershire": {
    "options": [
@@ -1412,7 +1446,8 @@
      "id": "p-lea-perrins-worcestershire-sauce-5oz"
     }
    ],
-   "default": "p-lea-perrins-worcestershire-sauce-5oz"
+   "default": "p-lea-perrins-worcestershire-sauce-5oz",
+   "dept": "pantry"
   },
   "mustard": {
    "options": [
@@ -1425,7 +1460,8 @@
      "id": "p-french-s-classic-yellow-mustard-8oz"
     }
    ],
-   "default": "p-french-s-classic-yellow-mustard-8oz"
+   "default": "p-french-s-classic-yellow-mustard-8oz",
+   "dept": "pantry"
   },
   "sun-dried-tomatoes": {
    "options": [
@@ -1444,7 +1480,8 @@
      "id": "p-california-sun-dry-julienne-sun-dried-tomatoes-with-he-8oz"
     }
    ],
-   "default": "p-california-sun-dry-julienne-sun-dried-tomatoes-with-he-8oz"
+   "default": "p-california-sun-dry-julienne-sun-dried-tomatoes-with-he-8oz",
+   "dept": "pantry"
   },
   "caesar-dressing": {
    "options": [
@@ -1458,7 +1495,8 @@
      "id": "p-ken-s-steak-house-creamy-caesar-dressing-16oz"
     }
    ],
-   "default": "p-ken-s-steak-house-creamy-caesar-dressing-16oz"
+   "default": "p-ken-s-steak-house-creamy-caesar-dressing-16oz",
+   "dept": "pantry"
   },
   "mayo": {
    "options": [
@@ -1505,7 +1543,8 @@
      "id": "t-primal-kitchen-mayo-with-avocado-oil"
     }
    ],
-   "default": "p-hellmann-s-real-mayonnaise-30oz"
+   "default": "p-hellmann-s-real-mayonnaise-30oz",
+   "dept": "pantry"
   },
   "butter": {
    "options": [
@@ -1602,7 +1641,8 @@
      "id": "t-kerrygold-grass-fed-pure-irish-butter-sticks-8oz"
     }
    ],
-   "default": "p-kerrygold-grass-fed-salted-butter-sticks-2-x-4oz"
+   "default": "p-kerrygold-grass-fed-salted-butter-sticks-2-x-4oz",
+   "dept": "dairy"
   },
   "quest": {
    "options": [
@@ -1681,7 +1721,8 @@
      "id": "t-quest-21g-protein-bar-cookies-cream"
     }
    ],
-   "default": "p-quest-protein-bars-chocolate-chip-cookie-dough-4ct"
+   "default": "p-quest-protein-bars-chocolate-chip-cookie-dough-4ct",
+   "dept": "snacks"
   },
   "quest-crackers": {
    "options": [
@@ -1697,7 +1738,8 @@
      "id": "p-quest-protein-crackers-zesty-ranch"
     }
    ],
-   "default": "p-quest-protein-crackers-zesty-ranch"
+   "default": "p-quest-protein-crackers-zesty-ranch",
+   "dept": "snacks"
   },
   "crystal-light-different": {
    "options": [
@@ -1744,7 +1786,8 @@
     }
    ],
    "note": "Any flavor except Raspberry Lemonade.",
-   "default": "p-crystal-light-peach-iced-tea-drink-mix-6ct"
+   "default": "p-crystal-light-peach-iced-tea-drink-mix-6ct",
+   "dept": "beverages"
   },
   "parmesan": {
    "options": [
@@ -2060,7 +2103,7 @@
     }
    ],
    "name": "Everything bagel seasoning",
-   "dept": "spices",
+   "dept": "pantry",
    "default": "p-badia-everything-bagel-seasoning"
   },
   "sugar-free-syrup": {
@@ -2361,7 +2404,7 @@
     }
    ],
    "name": "Coffee",
-   "dept": "pantry",
+   "dept": "beverages",
    "default": "p-folgers-classic-roast-ground-coffee-25-9oz"
   },
   "lays-variety": {
@@ -2587,7 +2630,7 @@
     }
    ],
    "name": "Rachael Ray Nutrish dog food",
-   "dept": "other",
+   "dept": "pets",
    "default": "p-rachael-ray-nutrish-dry-real-beef-pea-brown-rice-dog-f-5lb"
   },
   "quest-milkshake-vanilla": {
@@ -2619,7 +2662,7 @@
    ],
    "name": "Quest Vanilla Protein Milkshake",
    "who": "Shea",
-   "dept": "snacks",
+   "dept": "beverages",
    "default": "p-quest-vanilla-protein-milkshake"
   },
   "quest-milkshake-strawberry": {
@@ -2650,7 +2693,7 @@
    ],
    "name": "Quest Strawberry Protein Milkshake",
    "who": "Shea",
-   "dept": "snacks",
+   "dept": "beverages",
    "default": "p-quest-strawberry-protein-milkshake"
   },
   "quest-cookie-dough": {
@@ -2741,7 +2784,7 @@
    ],
    "name": "Bai Zambia Bing Cherry",
    "who": "Shea",
-   "dept": "snacks",
+   "dept": "beverages",
    "note": "Target does not carry Bai.",
    "default": "p-bai-zambia-bing-cherry-18oz"
   },
@@ -2828,7 +2871,7 @@
    ],
    "name": "Magic Spoon cereal",
    "who": "Shea",
-   "dept": "snacks",
+   "dept": "pantry",
    "default": "p-magic-spoon-fruity-protein-cereal"
   },
   "halo-top": {
@@ -2900,7 +2943,7 @@
    ],
    "name": "Halo Top ice cream",
    "who": "Nicole",
-   "dept": "snacks",
+   "dept": "frozen",
    "default": "p-halo-top-light-ice-cream-cookies-cream-1pt"
   },
   "keto-ice-cream": {
@@ -2970,7 +3013,7 @@
    ],
    "name": "Rebel or Keto Pint ice cream",
    "who": "Shea",
-   "dept": "snacks",
+   "dept": "frozen",
    "note": "Pick whichever is on deal.",
    "default": "p-rebel-ice-cream-coffee-chip-1pt"
   },
@@ -3429,7 +3472,7 @@
    ],
    "name": "Paper plates",
    "who": "Household",
-   "dept": "other",
+   "dept": "paper",
    "default": "p-publix-everyday-paper-plates-8-5-8-inch"
   },
   "plastic-straws": {
@@ -3469,7 +3512,7 @@
    ],
    "name": "Plastic straws",
    "who": "Household",
-   "dept": "other",
+   "dept": "paper",
    "default": "p-celebrations-plastic-straws-flexible"
   },
   "toilet-paper": {
@@ -3544,7 +3587,7 @@
    ],
    "name": "Toilet paper",
    "who": "Household",
-   "dept": "other",
+   "dept": "paper",
    "default": "p-angel-soft-toilet-paper-12-mega-rolls-12-rolls"
   },
   "paper-towels": {
@@ -3635,7 +3678,7 @@
    ],
    "name": "Paper towels",
    "who": "Household",
-   "dept": "other",
+   "dept": "paper",
    "default": "p-viva-signature-cloth-choose-a-sheet-paper-towels-8-rolls"
   }
  },
@@ -4021,7 +4064,8 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 8.25
+   "save": 8.25,
+   "dept": "pantry"
   },
   {
    "name": "Parm Crisps",
@@ -4030,7 +4074,8 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 10.29
+   "save": 10.29,
+   "dept": "snacks"
   },
   {
    "name": "Top Speedz Seed Crackers",
@@ -4039,7 +4084,8 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 10.29
+   "save": 10.29,
+   "dept": "snacks"
   },
   {
    "name": "Good Foods Traditional Chunky Guacamole",
@@ -4048,7 +4094,8 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 6.79
+   "save": 6.79,
+   "dept": "produce"
   },
   {
    "name": "Chosen Foods 100% Pure Avocado Oil Spray",
@@ -4056,7 +4103,8 @@
    "kind": "bogo",
    "from": "2026-12-03",
    "to": "2026-12-09",
-   "store": "publix"
+   "store": "publix",
+   "dept": "spices"
   },
   {
    "name": "Just Bare Chicken Breast Fillets",
@@ -4068,7 +4116,8 @@
    "save": 8.79,
    "keys": [
     "chicken-breasts"
-   ]
+   ],
+   "dept": "meat"
   },
   {
    "name": "Fage Greek Strained Yogurt",
@@ -4080,7 +4129,8 @@
    "save": 7.75,
    "keys": [
     "greek-yogurt"
-   ]
+   ],
+   "dept": "dairy"
   },
   {
    "name": "Fage Sour Cream",
@@ -4091,7 +4141,8 @@
    "store": "publix",
    "keys": [
     "sour-cream"
-   ]
+   ],
+   "dept": "dairy"
   },
   {
    "name": "Imagine Broth",
@@ -4104,7 +4155,8 @@
    "keys": [
     "beef-broth",
     "chicken-broth"
-   ]
+   ],
+   "dept": "pantry"
   },
   {
    "name": "Vita Classic Smoked Atlantic Salmon",
@@ -4113,7 +4165,8 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 9.29
+   "save": 9.29,
+   "dept": "meat"
   },
   {
    "name": "Galbani Fresh Mozzarella Cheese",
@@ -4122,7 +4175,8 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 9.29
+   "save": 9.29,
+   "dept": "dairy"
   },
   {
    "name": "Belgioioso Shredded Parmesan Cheese",
@@ -4134,7 +4188,8 @@
    "save": 7.75,
    "keys": [
     "parmesan"
-   ]
+   ],
+   "dept": "dairy"
   },
   {
    "name": "Tropical Avocado",
@@ -4146,7 +4201,8 @@
    "save": 3.79,
    "keys": [
     "avocados"
-   ]
+   ],
+   "dept": "produce"
   },
   {
    "name": "Fresh Express Salad Blends",
@@ -4158,7 +4214,8 @@
    "save": 5.65,
    "keys": [
     "salad-greens"
-   ]
+   ],
+   "dept": "produce"
   },
   {
    "name": "Pictsweet Farms Air Fryer Vegetables",
@@ -4167,7 +4224,8 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 4.79
+   "save": 4.79,
+   "dept": "frozen"
   },
   {
    "name": "Bumble Bee Premium Chicken Breast",
@@ -4176,7 +4234,8 @@
    "from": "2026-12-03",
    "to": "2026-12-09",
    "store": "publix",
-   "save": 4.45
+   "save": 4.45,
+   "dept": "pantry"
   },
   {
    "name": "Vlasic Pickles",
@@ -4189,7 +4248,8 @@
    "keys": [
     "pickles"
    ],
-   "alertOnly": true
+   "alertOnly": true,
+   "dept": "pantry"
   },
   {
    "name": "Pompeian Imported Olive Oil",
@@ -4202,7 +4262,8 @@
    "keys": [
     "olive-oil"
    ],
-   "alertOnly": true
+   "alertOnly": true,
+   "dept": "spices"
   },
   {
    "name": "Mission Tortilla Chips",
@@ -4215,7 +4276,8 @@
    "keys": [
     "tortilla-chips"
    ],
-   "alertOnly": true
+   "alertOnly": true,
+   "dept": "kids"
   },
   {
    "name": "Mission Flour Tortillas",
@@ -4228,7 +4290,8 @@
    "keys": [
     "flour-tortillas"
    ],
-   "alertOnly": true
+   "alertOnly": true,
+   "dept": "kids"
   },
   {
    "name": "Lakanto Sweeteners",
@@ -4241,7 +4304,8 @@
    "keys": [
     "lakanto"
    ],
-   "alertOnly": true
+   "alertOnly": true,
+   "dept": "pantry"
   }
  ]
 }

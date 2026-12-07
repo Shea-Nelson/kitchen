@@ -228,6 +228,9 @@ The recipe page lists the days of the week you are viewing. The planner opens on
    - `for` tags: `"2026-11-13"` is that day's dinner, `"2026-11-13 breakfast"` is a meal, and any other text is shown as written.
    - `dinnerShort`: optional short dinner names for the tags.
    - `skipDates`: optional dates whose dinner should not be shopped for.
+   - Sections (the "By section" grouping) are Produce, Meat and deli, Dairy and eggs, Beverages, Frozen, Pantry, Spices and oils, Snacks, For the kids, Paper & household, and Pets. Every item, including Occasionally cards and "You might be interested in" suggestions, has one of these. There is no Other bucket.
+
+The Shopping page has a "Show items for" menu with All meals plus each breakfast, lunch, and dinner on that week's plan. Picking a meal keeps only the items that meal needs, still in Publix walking order, with aisles, deals, and swaps. An item used by more than one meal appears whenever any of those meals is selected. All meals restores the full list. Occasionals and "You might be interested in" are hidden while a single meal is selected, so they stay out of the way. Meal mapping is derived from recipe dinners and each item's `for` tags; items that cannot be mapped (for example drinks, snack-only tags when the plan has no snack slot, or an unassigned dinner) stay on the full list only.
 
 Checks and hand-added items stay in this browser under `kitchen.shopping.v1`, keyed by week. They do not sync between phones. Copy or Share sends a plain-text copy.
 

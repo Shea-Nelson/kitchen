@@ -16,6 +16,14 @@
       "title": "Dairy and eggs"
     },
     {
+      "id": "beverages",
+      "title": "Beverages"
+    },
+    {
+      "id": "frozen",
+      "title": "Frozen"
+    },
+    {
       "id": "pantry",
       "title": "Pantry",
       "hint": "Check the shelf before buying."
@@ -26,150 +34,186 @@
       "hint": "Usually on hand. Check before buying."
     },
     {
-      "id": "frozen",
-      "title": "Frozen"
-    },
-    {
       "id": "snacks",
-      "title": "Snacks and drinks"
+      "title": "Snacks"
     },
     {
       "id": "kids",
       "title": "For the kids"
     },
     {
-      "id": "other",
-      "title": "Other"
+      "id": "paper",
+      "title": "Paper & household"
+    },
+    {
+      "id": "pets",
+      "title": "Pets"
     }
   ],
   "sectionOf": {
-    "broccoli": "produce",
-    "garlic": "produce",
-    "salad-greens": "produce",
-    "parsley": "produce",
-    "cauliflower": "produce",
-    "mushrooms": "produce",
-    "romaine": "produce",
+    "asparagus": "produce",
     "avocados": "produce",
-    "green-pepper": "produce",
-    "berries": "produce",
     "baby-spinach": "produce",
+    "bell-peppers": "produce",
+    "berries": "produce",
+    "broccoli": "produce",
+    "brussels-sprouts": "produce",
+    "butter-lettuce": "produce",
+    "cabbage": "produce",
+    "cauliflower": "produce",
+    "celery": "produce",
+    "cilantro": "produce",
+    "coleslaw-mix": "produce",
+    "cranberries": "produce",
+    "cucumbers": "produce",
+    "garlic": "produce",
+    "ginger": "produce",
+    "green-beans": "produce",
+    "green-onions": "produce",
+    "green-pepper": "produce",
     "lemons": "produce",
-    "sirloin": "meat",
-    "ham": "meat",
-    "italian-sausage": "meat",
-    "pepperoni": "meat",
-    "chicken-breasts": "meat",
-    "breakfast-sausage": "meat",
+    "lettuce-heads": "produce",
+    "limes": "produce",
+    "minced-garlic": "produce",
+    "mushrooms": "produce",
+    "onion": "produce",
+    "orange": "produce",
+    "parsley": "produce",
+    "poultry-herbs": "produce",
+    "red-onion": "produce",
+    "romaine": "produce",
+    "rosemary": "produce",
+    "salad-greens": "produce",
+    "spinach": "produce",
+    "thyme": "produce",
+    "tomatoes": "produce",
+    "yellow-onion": "produce",
+    "yellow-onions": "produce",
     "bacon": "meat",
+    "breakfast-sausage": "meat",
+    "chicken-breasts": "meat",
+    "chicken-thighs": "meat",
+    "chuck-roast": "meat",
+    "deli-ham": "meat",
     "deli-turkey": "meat",
+    "ground-beef": "meat",
+    "ground-pork": "meat",
+    "ground-turkey": "meat",
+    "ham": "meat",
+    "hot-dogs": "meat",
+    "italian-sausage": "meat",
+    "italian-sausage-links": "meat",
+    "pepperoni": "meat",
+    "pork-chops": "meat",
+    "pork-loin": "meat",
+    "pork-shoulder": "meat",
+    "prime-rib": "meat",
+    "salmon-fillets": "meat",
+    "sirloin": "meat",
+    "turkey-breast": "meat",
     "butter": "dairy",
-    "parmesan": "dairy",
-    "heavy-cream": "dairy",
     "cheddar": "dairy",
+    "cheddar-slices": "dairy",
+    "coffee-creamer": "dairy",
     "cream-cheese": "dairy",
-    "mozzarella": "dairy",
     "eggs": "dairy",
     "greek-yogurt": "dairy",
-    "string-cheese": "dairy",
+    "heavy-cream": "dairy",
+    "mild-cheddar": "dairy",
+    "mozzarella": "dairy",
+    "parmesan": "dairy",
+    "provolone": "dairy",
     "ratio-yogurt": "dairy",
-    "starbucks-coffee": "dairy",
-    "coffee-creamer": "dairy",
-    "marinara": "pantry",
-    "ranch": "pantry",
-    "mustard": "pantry",
-    "pickles": "pantry",
-    "sugar-free-syrup": "pantry",
-    "almond-flour": "pantry",
-    "walnuts": "pantry",
-    "everything-seasoning": "pantry",
-    "chicken-broth": "pantry",
-    "olive-oil": "spices",
-    "salt": "spices",
-    "black-pepper": "spices",
-    "garlic-powder": "spices",
-    "smoked-paprika": "spices",
-    "onion-powder": "spices",
-    "dry-mustard": "spices",
-    "italian-seasoning": "spices",
-    "oregano": "spices",
-    "quest": "snacks",
-    "crystal-light": "snacks",
-    "pork-rinds": "snacks",
-    "kids-pizza": "kids",
-    "chips": "kids",
-    "coleslaw-mix": "produce",
-    "green-onions": "produce",
-    "ginger": "produce",
-    "lettuce-heads": "produce",
-    "tomatoes": "produce",
-    "red-onion": "produce",
-    "limes": "produce",
-    "cilantro": "produce",
-    "ground-pork": "meat",
-    "chuck-roast": "meat",
-    "ground-turkey": "meat",
-    "hot-dogs": "meat",
-    "cheddar-slices": "dairy",
+    "ratio-yogurt-strawberry": "dairy",
     "sour-cream": "dairy",
-    "coconut-aminos": "pantry",
-    "rice-vinegar": "pantry",
-    "sesame-oil": "pantry",
-    "ranch-seasoning": "pantry",
-    "salsa": "pantry",
+    "starbucks-coffee": "dairy",
+    "string-cheese": "dairy",
+    "bai-zambia": "beverages",
+    "coffee": "beverages",
+    "crystal-light": "beverages",
+    "crystal-light-different": "beverages",
+    "quest-milkshake-strawberry": "beverages",
+    "quest-milkshake-vanilla": "beverages",
+    "starbucks-brewed-coffee": "beverages",
+    "starbucks-caramel-creamer": "beverages",
+    "water": "beverages",
+    "freschetta-pizza": "frozen",
+    "halo-top": "frozen",
+    "keto-ice-cream": "frozen",
+    "vital-pizza": "frozen",
+    "almond-flour": "pantry",
     "beef-broth": "pantry",
-    "worcestershire": "pantry",
+    "caesar-dressing": "pantry",
+    "chicken-broth": "pantry",
+    "coconut-aminos": "pantry",
+    "diced-tomatoes": "pantry",
+    "dijon": "pantry",
+    "everything-seasoning": "pantry",
+    "horseradish": "pantry",
+    "lakanto": "pantry",
+    "lime-juice": "pantry",
+    "magic-spoon": "pantry",
+    "marinara": "pantry",
     "mayo": "pantry",
+    "mustard": "pantry",
+    "olives": "pantry",
+    "pepperoncini": "pantry",
+    "pickles": "pantry",
+    "ranch": "pantry",
+    "ranch-seasoning": "pantry",
+    "rice-vinegar": "pantry",
+    "salsa": "pantry",
     "sauerkraut": "pantry",
+    "sesame-oil": "pantry",
+    "sugar-free-syrup": "pantry",
+    "sun-dried-tomatoes": "pantry",
+    "sweetener": "pantry",
+    "tomato-paste": "pantry",
+    "tomato-sauce": "pantry",
+    "walnuts": "pantry",
+    "worcestershire": "pantry",
+    "xanthan": "pantry",
+    "black-pepper": "spices",
     "chili-powder": "spices",
     "cumin": "spices",
-    "rice": "kids",
+    "dry-mustard": "spices",
+    "garlic-powder": "spices",
+    "italian-seasoning": "spices",
+    "olive-oil": "spices",
+    "onion-powder": "spices",
+    "oregano": "spices",
+    "salt": "spices",
+    "smoked-paprika": "spices",
+    "beef-jerky": "snacks",
+    "beef-meat-sticks": "snacks",
+    "pork-rinds": "snacks",
+    "quest": "snacks",
+    "quest-cookie-dough": "snacks",
+    "quest-crackers": "snacks",
+    "quest-oatmeal-choc-chip": "snacks",
+    "quest-peanutty-caramel": "snacks",
+    "chips": "kids",
+    "corn-tortillas": "kids",
     "dinner-rolls": "kids",
     "flour-tortillas": "kids",
     "hamburger-buns": "kids",
-    "hot-dog-buns": "kids",
-    "green-beans": "produce",
-    "brussels-sprouts": "produce",
-    "cranberries": "produce",
-    "orange": "produce",
-    "poultry-herbs": "produce",
-    "yellow-onion": "produce",
-    "celery": "produce",
-    "bell-peppers": "produce",
-    "butter-lettuce": "produce",
-    "cucumbers": "produce",
-    "chicken-thighs": "meat",
-    "ground-beef": "meat",
-    "turkey-breast": "meat",
-    "pork-chops": "meat",
-    "deli-ham": "meat",
-    "pepperoncini": "pantry",
-    "tomato-paste": "pantry",
-    "caesar-dressing": "pantry",
-    "olives": "pantry",
-    "sweetener": "pantry",
-    "xanthan": "pantry",
-    "coffee": "pantry",
-    "quest-crackers": "snacks",
-    "tater-tots": "kids",
-    "pumpkin-pie": "kids",
-    "provolone": "dairy",
-    "diced-tomatoes": "pantry",
-    "tomato-sauce": "pantry",
-    "italian-sausage-links": "meat",
     "hoagie-rolls": "kids",
+    "hot-dog-buns": "kids",
+    "kids-pizza": "kids",
+    "lays-variety": "kids",
+    "mozzarella-kids": "kids",
+    "pita": "kids",
+    "potatoes-mash": "kids",
+    "pumpkin-pie": "kids",
+    "rice": "kids",
     "slider-buns": "kids",
+    "tater-tots": "kids",
     "tortilla-chips": "kids",
-    "salmon-fillets": "meat",
-    "asparagus": "produce",
-    "sun-dried-tomatoes": "pantry",
-    "pork-loin": "meat",
-    "prime-rib": "meat",
-    "horseradish": "pantry",
-    "dijon": "pantry",
-    "rosemary": "produce",
-    "thyme": "produce",
-    "spinach": "produce"
+    "paper-plates": "paper",
+    "paper-towels": "paper",
+    "plastic-straws": "paper",
+    "toilet-paper": "paper",
+    "dog-food": "pets"
   },
   "regulars": [
     {
@@ -188,13 +232,13 @@
     {
       "key": "starbucks-brewed-coffee",
       "name": "Starbucks unsweetened brewed coffee",
-      "section": "dairy",
+      "section": "beverages",
       "note": "Refrigerated. Every week."
     },
     {
       "key": "starbucks-caramel-creamer",
       "name": "Starbucks zero sugar caramel creamer",
-      "section": "dairy",
+      "section": "beverages",
       "qty": "1",
       "note": "Every week."
     }
@@ -401,13 +445,13 @@
         {
           "key": "starbucks-brewed-coffee",
           "name": "Starbucks unsweetened brewed coffee",
-          "section": "dairy",
+          "section": "beverages",
           "note": "Refrigerated. Every week."
         },
         {
           "key": "starbucks-caramel-creamer",
           "name": "Starbucks zero sugar caramel creamer",
-          "section": "dairy",
+          "section": "beverages",
           "qty": "1",
           "note": "Every week."
         },
@@ -867,13 +911,13 @@
         {
           "key": "starbucks-brewed-coffee",
           "name": "Starbucks unsweetened brewed coffee",
-          "section": "dairy",
+          "section": "beverages",
           "note": "Refrigerated. Every week."
         },
         {
           "key": "starbucks-caramel-creamer",
           "name": "Starbucks zero sugar caramel creamer",
-          "section": "dairy",
+          "section": "beverages",
           "qty": "1",
           "note": "Every week."
         },
@@ -1053,7 +1097,7 @@
           "key": "crystal-light",
           "name": "Crystal Light",
           "qty": "qty: confirm",
-          "section": "snacks"
+          "section": "beverages"
         },
         {
           "key": "pork-rinds",
@@ -1524,13 +1568,13 @@
         {
           "key": "starbucks-brewed-coffee",
           "name": "Starbucks unsweetened brewed coffee",
-          "section": "dairy",
+          "section": "beverages",
           "note": "Refrigerated. Every week."
         },
         {
           "key": "starbucks-caramel-creamer",
           "name": "Starbucks zero sugar caramel creamer",
-          "section": "dairy",
+          "section": "beverages",
           "qty": "1",
           "note": "Every week."
         },
@@ -1672,7 +1716,7 @@
         {
           "key": "coffee",
           "name": "Coffee",
-          "section": "pantry",
+          "section": "beverages",
           "note": "Check supply; extra adults this week.",
           "for": [
             "breakfasts"
@@ -1755,7 +1799,7 @@
         {
           "key": "crystal-light",
           "name": "Crystal Light Raspberry Lemonade",
-          "section": "snacks",
+          "section": "beverages",
           "qty": "1 box (10 packets)",
           "note": "Same as the Nov 16 order.",
           "for": [
@@ -2190,7 +2234,7 @@
         {
           "key": "starbucks-brewed-coffee",
           "name": "Starbucks unsweetened brewed coffee",
-          "section": "dairy",
+          "section": "beverages",
           "note": "Refrigerated",
           "for": [
             "2026-12-01 breakfast"
@@ -2199,7 +2243,7 @@
         {
           "key": "starbucks-caramel-creamer",
           "name": "Starbucks zero sugar caramel creamer",
-          "section": "dairy",
+          "section": "beverages",
           "qty": "1"
         },
         {
@@ -2338,7 +2382,7 @@
         {
           "key": "crystal-light-different",
           "name": "Crystal Light (a different flavor)",
-          "section": "snacks",
+          "section": "beverages",
           "for": [
             "drinks"
           ]
@@ -2737,7 +2781,7 @@
         {
           "key": "starbucks-brewed-coffee",
           "name": "Starbucks unsweetened brewed coffee",
-          "section": "dairy",
+          "section": "beverages",
           "note": "Refrigerated",
           "for": [
             "2026-12-08 breakfast"
@@ -2746,7 +2790,7 @@
         {
           "key": "starbucks-caramel-creamer",
           "name": "Starbucks zero sugar caramel creamer",
-          "section": "dairy",
+          "section": "beverages",
           "qty": "1"
         },
         {
@@ -2842,7 +2886,7 @@
         {
           "key": "crystal-light-different",
           "name": "Crystal Light (a different flavor)",
-          "section": "snacks",
+          "section": "beverages",
           "for": [
             "drinks"
           ]
@@ -3439,7 +3483,7 @@
         {
           "key": "starbucks-brewed-coffee",
           "name": "Starbucks unsweetened brewed coffee",
-          "section": "dairy",
+          "section": "beverages",
           "note": "Refrigerated",
           "for": [
             "2026-12-15 breakfast"
@@ -3448,7 +3492,7 @@
         {
           "key": "starbucks-caramel-creamer",
           "name": "Starbucks zero sugar caramel creamer",
-          "section": "dairy",
+          "section": "beverages",
           "qty": "1"
         },
         {
@@ -3613,7 +3657,7 @@
         {
           "key": "crystal-light-different",
           "name": "Crystal Light (a different flavor)",
-          "section": "snacks",
+          "section": "beverages",
           "for": [
             "drinks"
           ]
@@ -4135,7 +4179,7 @@
         {
           "key": "starbucks-brewed-coffee",
           "name": "Starbucks unsweetened brewed coffee",
-          "section": "dairy",
+          "section": "beverages",
           "note": "Refrigerated. Every week.",
           "for": [
             "2026-12-22 breakfast"
@@ -4144,7 +4188,7 @@
         {
           "key": "starbucks-caramel-creamer",
           "name": "Starbucks zero sugar caramel creamer",
-          "section": "dairy",
+          "section": "beverages",
           "qty": "1"
         },
         {
