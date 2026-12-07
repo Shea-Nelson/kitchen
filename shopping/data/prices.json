@@ -63,6 +63,49 @@
   }
  ],
  "items": {
+  "deli-ham": {
+   "name": "deli ham",
+   "category": "meat",
+   "defaultId": "p-boar-s-head-sweet-slice-smoked-uncured-ham",
+   "quotes": [
+    {
+     "id": "p-boar-s-head-sweet-slice-smoked-uncured-ham",
+     "store": "publix",
+     "name": "Boar's Head Sweet Slice Smoked Uncured Ham",
+     "size": "per lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 14.49
+      }
+     ]
+    },
+    {
+     "id": "w-prima-della-deli-ham-per-lb",
+     "store": "walmart",
+     "name": "Prima Della Deli Ham",
+     "size": "per lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 7.97
+      }
+     ]
+    },
+    {
+     "id": "t-kretschmar-honey-ham-per-lb",
+     "store": "target",
+     "name": "Kretschmar Honey Ham",
+     "size": "per lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 9.99
+      }
+     ]
+    }
+   ]
+  },
   "bacon": {
    "name": "bacon",
    "category": "meat",
@@ -238,6 +281,30 @@
        "price": 8.19
       }
      ]
+    },
+    {
+     "id": "p-thousand-hills-grass-fed-ground-beef-85-15-1lb",
+     "store": "publix",
+     "name": "Thousand Hills Grass-Fed Ground Beef 85/15",
+     "size": "1lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 13.79
+      }
+     ]
+    },
+    {
+     "id": "p-maverick-ranch-organic-ground-beef-85-15-1lb",
+     "store": "publix",
+     "name": "Maverick Ranch Organic Ground Beef 85/15",
+     "size": "1lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 12.69
+      }
+     ]
     }
    ]
   },
@@ -356,6 +423,18 @@
    "category": "dairy",
    "defaultId": "p-publix-large-eggs-12ct",
    "quotes": [
+    {
+     "id": "p-publix-large-eggs-12ct",
+     "store": "publix",
+     "name": "Publix Large Eggs",
+     "size": "12ct",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.43
+      }
+     ]
+    },
     {
      "id": "w-vital-farms-pasture-raised-large-brown-eggs-12ct",
      "store": "walmart",
@@ -486,6 +565,18 @@
    "defaultId": "p-publix-heavy-whipping-cream-1pt",
    "quotes": [
     {
+     "id": "p-publix-heavy-whipping-cream-1pt",
+     "store": "publix",
+     "name": "Publix Heavy Whipping Cream",
+     "size": "1pt",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.87
+      }
+     ]
+    },
+    {
      "id": "w-great-value-heavy-whipping-cream-16oz",
      "store": "walmart",
      "name": "Great Value Heavy Whipping Cream",
@@ -553,6 +644,18 @@
    "defaultId": "p-philadelphia-original-cream-cheese-8oz",
    "quotes": [
     {
+     "id": "p-philadelphia-original-cream-cheese-8oz",
+     "store": "publix",
+     "name": "Philadelphia Original Cream Cheese",
+     "size": "8oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 4.87
+      }
+     ]
+    },
+    {
      "id": "w-philadelphia-original-cream-cheese-block-8oz",
      "store": "walmart",
      "name": "Philadelphia Original Cream Cheese block",
@@ -613,6 +716,20 @@
       {
        "date": "2026-12-07",
        "price": 2.99
+      }
+     ]
+    },
+    {
+     "id": "p-publix-cream-cheese-8oz",
+     "store": "publix",
+     "name": "Publix Cream Cheese",
+     "size": "8oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.83,
+       "was": 2.19,
+       "deal": "sale"
       }
      ]
     }
@@ -709,6 +826,49 @@
     }
    ]
   },
+  "greek-yogurt": {
+   "name": "greek yogurt",
+   "category": "dairy",
+   "defaultId": "p-cabot-creamery-whole-milk-plain-greek-yogurt-2lb",
+   "quotes": [
+    {
+     "id": "p-cabot-creamery-whole-milk-plain-greek-yogurt-2lb",
+     "store": "publix",
+     "name": "Cabot Creamery Whole Milk Plain Greek Yogurt",
+     "size": "2lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 6.41
+      }
+     ]
+    },
+    {
+     "id": "w-bettergoods-plain-whole-milk-greek-yogurt-32oz",
+     "store": "walmart",
+     "name": "bettergoods Plain Whole Milk Greek Yogurt",
+     "size": "32oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.93
+      }
+     ]
+    },
+    {
+     "id": "t-good-gather-greek-plain-whole-milk-yogurt-32oz",
+     "store": "target",
+     "name": "Good & Gather Greek Plain Whole Milk Yogurt",
+     "size": "32oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.99
+      }
+     ]
+    }
+   ]
+  },
   "ratio-yogurt": {
    "name": "ratio yogurt",
    "category": "dairy",
@@ -766,6 +926,18 @@
       {
        "date": "2026-12-07",
        "price": 6.97
+      }
+     ]
+    },
+    {
+     "id": "t-ratio-protein-strawberry-dairy-snack-5-3oz",
+     "store": "target",
+     "name": "Ratio Protein Strawberry Dairy Snack",
+     "size": "5.3oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.89
       }
      ]
     }
@@ -911,11 +1083,68 @@
     }
    ]
   },
+  "beef-broth": {
+   "name": "beef broth",
+   "category": "pantry",
+   "defaultId": "p-swanson-beef-broth-32oz",
+   "quotes": [
+    {
+     "id": "p-swanson-beef-broth-32oz",
+     "store": "publix",
+     "name": "Swanson Beef Broth",
+     "size": "32oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.39
+      }
+     ]
+    },
+    {
+     "id": "t-swanson-100-natural-gluten-free-beef-broth-32oz",
+     "store": "target",
+     "name": "Swanson 100% Natural Gluten-Free Beef Broth",
+     "size": "32oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.19
+      }
+     ]
+    },
+    {
+     "id": "w-swanson-beef-broth-32oz",
+     "store": "walmart",
+     "name": "Swanson Beef Broth",
+     "size": "32oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.98,
+       "was": 2.27,
+       "deal": "rollback"
+      }
+     ]
+    }
+   ]
+  },
   "chicken-broth": {
    "name": "chicken broth",
    "category": "pantry",
    "defaultId": "p-swanson-chicken-broth-32oz",
    "quotes": [
+    {
+     "id": "p-swanson-chicken-broth-32oz",
+     "store": "publix",
+     "name": "Swanson Chicken Broth",
+     "size": "32oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.39
+      }
+     ]
+    },
     {
      "id": "w-great-value-organic-chicken-broth-32oz",
      "store": "walmart",
@@ -961,6 +1190,49 @@
       {
        "date": "2026-12-07",
        "price": 3.99
+      }
+     ]
+    }
+   ]
+  },
+  "ranch-seasoning": {
+   "name": "ranch seasoning",
+   "category": "pantry",
+   "defaultId": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz",
+   "quotes": [
+    {
+     "id": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz",
+     "store": "publix",
+     "name": "Hidden Valley Original Ranch Seasoning & Dressing Mix",
+     "size": "1oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.19
+      }
+     ]
+    },
+    {
+     "id": "w-hidden-valley-original-ranch-seasoning-salad-dressing-mix-1oz",
+     "store": "walmart",
+     "name": "Hidden Valley Original Ranch Seasoning & Salad Dressing Mix",
+     "size": "1oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.12
+      }
+     ]
+    },
+    {
+     "id": "t-hidden-valley-original-ranch-seasoning-dressing-mix-1oz",
+     "store": "target",
+     "name": "Hidden Valley Original Ranch Seasoning & Dressing Mix",
+     "size": "1oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.29
       }
      ]
     }
@@ -1030,6 +1302,18 @@
        "price": 6.89
       }
      ]
+    },
+    {
+     "id": "p-greenwise-coconut-aminos-10oz",
+     "store": "publix",
+     "name": "GreenWise Coconut Aminos",
+     "size": "10oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 6.87
+      }
+     ]
     }
    ]
   },
@@ -1050,6 +1334,73 @@
        "deal": "sale"
       }
      ]
+    },
+    {
+     "id": "t-good-gather-rice-vinegar-12-7floz",
+     "store": "target",
+     "name": "Good & Gather Rice Vinegar",
+     "size": "12.7floz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.69
+      }
+     ]
+    },
+    {
+     "id": "w-marukan-genuine-brewed-rice-vinegar-12floz",
+     "store": "walmart",
+     "name": "Marukan Genuine Brewed Rice Vinegar",
+     "size": "12floz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.97
+      }
+     ]
+    }
+   ]
+  },
+  "sesame-oil": {
+   "name": "sesame oil",
+   "category": "pantry",
+   "defaultId": "p-ty-ling-pure-sesame-oil-6-2oz",
+   "quotes": [
+    {
+     "id": "w-imperial-dragon-100-pure-sesame-seed-oil-5floz",
+     "store": "walmart",
+     "name": "Imperial Dragon 100% Pure Sesame Seed Oil",
+     "size": "5floz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.48
+      }
+     ]
+    },
+    {
+     "id": "t-good-gather-organic-virgin-sesame-oil-8-45floz",
+     "store": "target",
+     "name": "Good & Gather Organic Virgin Sesame Oil",
+     "size": "8.45floz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 4.99
+      }
+     ]
+    },
+    {
+     "id": "p-kikkoman-pure-sesame-oil-5oz",
+     "store": "publix",
+     "name": "Kikkoman Pure Sesame Oil",
+     "size": "5oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 4.75
+      }
+     ]
     }
    ]
   },
@@ -1058,6 +1409,18 @@
    "category": "pantry",
    "defaultId": "p-rao-s-homemade-marinara-sauce-24oz",
    "quotes": [
+    {
+     "id": "p-rao-s-homemade-marinara-sauce-24oz",
+     "store": "publix",
+     "name": "Rao's Homemade Marinara Sauce",
+     "size": "24oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 10.39
+      }
+     ]
+    },
     {
      "id": "w-rao-s-homemade-marinara-sauce-24oz",
      "store": "walmart",
@@ -1306,6 +1669,18 @@
    "defaultId": "p-quest-protein-bars-chocolate-chip-cookie-dough-4ct",
    "quotes": [
     {
+     "id": "p-quest-protein-bars-chocolate-chip-cookie-dough-4ct",
+     "store": "publix",
+     "name": "Quest Protein Bars, Chocolate Chip Cookie Dough",
+     "size": "4ct",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 13.59
+      }
+     ]
+    },
+    {
      "id": "w-quest-protein-bar-s-mores-4ct",
      "store": "walmart",
      "name": "Quest Protein Bar, S'mores",
@@ -1350,6 +1725,49 @@
       {
        "date": "2026-12-07",
        "price": 10.39
+      }
+     ]
+    }
+   ]
+  },
+  "quest-crackers": {
+   "name": "quest crackers",
+   "category": "snacks",
+   "defaultId": "p-quest-protein-crackers-zesty-ranch",
+   "quotes": [
+    {
+     "id": "p-quest-protein-crackers-zesty-ranch",
+     "store": "publix",
+     "name": "Quest Protein Crackers, Zesty Ranch",
+     "size": "1.55oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.43
+      }
+     ]
+    },
+    {
+     "id": "t-quest-zesty-ranch-cheese-crackers-4-pk-4-23oz",
+     "store": "target",
+     "name": "Quest Zesty Ranch Cheese Crackers (4 pk)",
+     "size": "4.23oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 7.49
+      }
+     ]
+    },
+    {
+     "id": "w-quest-protein-crackers-zesty-ranch-4ct",
+     "store": "walmart",
+     "name": "Quest Protein Crackers, Zesty Ranch",
+     "size": "4ct",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 8.17
       }
      ]
     }
@@ -2460,6 +2878,672 @@
       {
        "date": "2026-12-07",
        "price": 7.48
+      }
+     ]
+    },
+    {
+     "id": "t-hothands-10pk-hand-warmers-value-pack-10-pair",
+     "store": "target",
+     "name": "HotHands 10pk Hand Warmers Value Pack",
+     "size": "10 pair",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 7.49
+      }
+     ]
+    }
+   ]
+  },
+  "yellow-onion": {
+   "name": "yellow onion",
+   "category": "produce",
+   "defaultId": "p-yellow-onions-publix-3lb-bag",
+   "quotes": [
+    {
+     "id": "p-yellow-onions-publix-3lb-bag",
+     "store": "publix",
+     "name": "Yellow onions (Publix), 3lb bag",
+     "size": "3lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.99
+      }
+     ]
+    },
+    {
+     "id": "w-yellow-onions-fresh-produce-3lb-bag",
+     "store": "walmart",
+     "name": "Yellow onions (Fresh Produce), 3lb bag",
+     "size": "3lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.39
+      }
+     ]
+    },
+    {
+     "id": "t-yellow-onions-organic-2lb-bag",
+     "store": "target",
+     "name": "Yellow onions (organic), 2lb bag",
+     "size": "2lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.19
+      }
+     ]
+    }
+   ]
+  },
+  "green-beans": {
+   "name": "green beans",
+   "category": "produce",
+   "defaultId": "p-green-beans-publix-1lb-bag",
+   "quotes": [
+    {
+     "id": "p-green-beans-publix-1lb-bag",
+     "store": "publix",
+     "name": "Green beans (Publix), 1lb bag",
+     "size": "1lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.5
+      }
+     ]
+    },
+    {
+     "id": "w-green-beans-fresh-produce-bagged-by-weight-1-66lb",
+     "store": "walmart",
+     "name": "Green beans (Fresh Produce), bagged by weight",
+     "size": "1.66lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.17
+      }
+     ]
+    },
+    {
+     "id": "t-green-beans-good-gather-12oz",
+     "store": "target",
+     "name": "Green beans (Good & Gather), 12oz",
+     "size": "12oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.69
+      }
+     ]
+    }
+   ]
+  },
+  "coleslaw-mix": {
+   "name": "coleslaw mix",
+   "category": "produce",
+   "defaultId": "w-marketside-tri-color-cole-slaw-16oz",
+   "quotes": [
+    {
+     "id": "w-marketside-tri-color-cole-slaw-16oz",
+     "store": "walmart",
+     "name": "Marketside Tri-Color Cole Slaw",
+     "size": "16oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.14
+      }
+     ]
+    },
+    {
+     "id": "t-good-gather-tri-color-coleslaw-8oz",
+     "store": "target",
+     "name": "Good & Gather Tri-Color Coleslaw",
+     "size": "8oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.19
+      }
+     ]
+    },
+    {
+     "id": "p-publix-coleslaw-16oz",
+     "store": "publix",
+     "name": "Publix Coleslaw",
+     "size": "16oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.29
+      }
+     ]
+    }
+   ]
+  },
+  "green-onions": {
+   "name": "green onions",
+   "category": "produce",
+   "defaultId": "w-green-onions-fresh-produce-bunch-1-bunch",
+   "quotes": [
+    {
+     "id": "w-green-onions-fresh-produce-bunch-1-bunch",
+     "store": "walmart",
+     "name": "Green onions (Fresh Produce), bunch",
+     "size": "1 bunch",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.1
+      }
+     ]
+    },
+    {
+     "id": "t-green-onions-organic-bunch-4-5oz",
+     "store": "target",
+     "name": "Green onions (organic), bunch",
+     "size": "4.5oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.99
+      }
+     ]
+    },
+    {
+     "id": "p-green-onions-publix-bunch-1-bunch",
+     "store": "publix",
+     "name": "Green onions (Publix), bunch",
+     "size": "1 bunch",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.37
+      }
+     ]
+    }
+   ]
+  },
+  "ginger": {
+   "name": "ginger",
+   "category": "produce",
+   "defaultId": "w-ginger-root-fresh-produce",
+   "quotes": [
+    {
+     "id": "w-ginger-root-fresh-produce",
+     "store": "walmart",
+     "name": "Ginger root (Fresh Produce)",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.39
+      }
+     ]
+    },
+    {
+     "id": "t-ginger-frieda-s-organic-8oz",
+     "store": "target",
+     "name": "Ginger (Frieda's Organic), 8oz",
+     "size": "8oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.99
+      }
+     ]
+    },
+    {
+     "id": "p-ginger-root-publix-per-lb",
+     "store": "publix",
+     "name": "Ginger root (Publix)",
+     "size": "per lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 5.53
+      }
+     ]
+    }
+   ]
+  },
+  "limes": {
+   "name": "limes",
+   "category": "produce",
+   "defaultId": "w-limes-fresh-produce-each",
+   "quotes": [
+    {
+     "id": "w-limes-fresh-produce-each",
+     "store": "walmart",
+     "name": "Limes (Fresh Produce), each",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 0.2
+      }
+     ]
+    },
+    {
+     "id": "t-limes-fresh-produce-each",
+     "store": "target",
+     "name": "Limes (Fresh Produce), each",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 0.39
+      }
+     ]
+    },
+    {
+     "id": "p-limes-publix-each",
+     "store": "publix",
+     "name": "Limes (Publix), each",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 0.55
+      }
+     ]
+    }
+   ]
+  },
+  "cilantro": {
+   "name": "cilantro",
+   "category": "produce",
+   "defaultId": "w-cilantro-fresh-produce-bunch-1-bunch",
+   "quotes": [
+    {
+     "id": "w-cilantro-fresh-produce-bunch-1-bunch",
+     "store": "walmart",
+     "name": "Cilantro (Fresh Produce), bunch",
+     "size": "1 bunch",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 0.93
+      }
+     ]
+    },
+    {
+     "id": "t-cilantro-organic-bunch-1ct",
+     "store": "target",
+     "name": "Cilantro (organic), bunch",
+     "size": "1ct",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.79
+      }
+     ]
+    },
+    {
+     "id": "p-cilantro-publix-bunch",
+     "store": "publix",
+     "name": "Cilantro (Publix), bunch",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.65
+      }
+     ]
+    }
+   ]
+  },
+  "romaine": {
+   "name": "romaine",
+   "category": "produce",
+   "defaultId": "w-romaine-hearts-fresh-produce-3-count-3ct",
+   "quotes": [
+    {
+     "id": "w-romaine-hearts-fresh-produce-3-count-3ct",
+     "store": "walmart",
+     "name": "Romaine hearts (Fresh Produce), 3 count",
+     "size": "3ct",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.67
+      }
+     ]
+    },
+    {
+     "id": "t-romaine-hearts-good-gather-3-count-3ct",
+     "store": "target",
+     "name": "Romaine hearts (Good & Gather), 3 count",
+     "size": "3ct",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 4.79
+      }
+     ]
+    }
+   ]
+  },
+  "cucumbers": {
+   "name": "cucumbers",
+   "category": "produce",
+   "defaultId": "w-cucumbers-fresh-produce-each",
+   "quotes": [
+    {
+     "id": "w-cucumbers-fresh-produce-each",
+     "store": "walmart",
+     "name": "Cucumbers (Fresh Produce), each",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 0.4
+      }
+     ]
+    },
+    {
+     "id": "t-cucumbers-english-each",
+     "store": "target",
+     "name": "Cucumbers (English), each",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 0.99
+      }
+     ]
+    },
+    {
+     "id": "p-cucumbers-publix-each",
+     "store": "publix",
+     "name": "Cucumbers (Publix), each",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.09
+      }
+     ]
+    }
+   ]
+  },
+  "broccoli": {
+   "name": "broccoli",
+   "category": "produce",
+   "defaultId": "w-broccoli-crowns-fresh-produce-about-0-75lb-each",
+   "quotes": [
+    {
+     "id": "w-broccoli-crowns-fresh-produce-about-0-75lb-each",
+     "store": "walmart",
+     "name": "Broccoli crowns (Fresh Produce), about 0.75lb each",
+     "size": "0.75lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 1.72
+      }
+     ]
+    },
+    {
+     "id": "t-broccoli-bunch-each",
+     "store": "target",
+     "name": "Broccoli bunch, each",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.39
+      }
+     ]
+    },
+    {
+     "id": "p-broccoli-publix-each-bunch",
+     "store": "publix",
+     "name": "Broccoli (Publix), each bunch",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.33,
+       "was": 4.41,
+       "deal": "sale"
+      }
+     ]
+    }
+   ]
+  },
+  "berries": {
+   "name": "berries",
+   "category": "produce",
+   "defaultId": "w-strawberries-fresh-produce-2lb-container",
+   "quotes": [
+    {
+     "id": "w-strawberries-fresh-produce-2lb-container",
+     "store": "walmart",
+     "name": "Strawberries (Fresh Produce), 2lb container",
+     "size": "2lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 11.12
+      }
+     ]
+    },
+    {
+     "id": "t-strawberries-fresh-produce-2lb-container",
+     "store": "target",
+     "name": "Strawberries (Fresh Produce), 2lb container",
+     "size": "2lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 10.89
+      }
+     ]
+    },
+    {
+     "id": "p-strawberries-publix-1lb-package",
+     "store": "publix",
+     "name": "Strawberries (Publix), 1lb package",
+     "size": "1lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 5.53
+      }
+     ]
+    }
+   ]
+  },
+  "cabbage": {
+   "name": "cabbage",
+   "category": "produce",
+   "defaultId": "w-green-cabbage-fresh-produce-whole-head",
+   "quotes": [
+    {
+     "id": "w-green-cabbage-fresh-produce-whole-head",
+     "store": "walmart",
+     "name": "Green cabbage (Fresh Produce), whole head",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.41
+      }
+     ]
+    },
+    {
+     "id": "t-green-cabbage-organic-whole-head",
+     "store": "target",
+     "name": "Green cabbage (organic), whole head",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.89
+      }
+     ]
+    },
+    {
+     "id": "p-green-cabbage-publix-whole-head",
+     "store": "publix",
+     "name": "Green cabbage (Publix), whole head",
+     "size": "",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.71
+      }
+     ]
+    }
+   ]
+  },
+  "chuck-roast": {
+   "name": "chuck roast",
+   "category": "meat",
+   "defaultId": "w-chuck-roast-choice-angus-tray-about-2-3lb",
+   "quotes": [
+    {
+     "id": "w-chuck-roast-choice-angus-tray-about-2-3lb",
+     "store": "walmart",
+     "name": "Chuck roast (Choice Angus), tray about 2.3lb",
+     "size": "2.3lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 22.43
+      }
+     ]
+    },
+    {
+     "id": "p-chuck-roast-publix-boneless-per-lb",
+     "store": "publix",
+     "name": "Chuck roast (Publix, boneless), per lb",
+     "size": "per lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 13.29
+      }
+     ]
+    }
+   ]
+  },
+  "pork-shoulder": {
+   "name": "pork shoulder",
+   "category": "meat",
+   "defaultId": "w-smithfield-heritage-duroc-boneless-pork-shoulder-butt-roast-3-8lb",
+   "quotes": [
+    {
+     "id": "w-smithfield-heritage-duroc-boneless-pork-shoulder-butt-roast-3-8lb",
+     "store": "walmart",
+     "name": "Smithfield Heritage Duroc Boneless Pork Shoulder Butt Roast",
+     "size": "3.8lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 14.16
+      }
+     ]
+    },
+    {
+     "id": "p-boneless-boston-butt-publix-per-lb",
+     "store": "publix",
+     "name": "Boneless Boston butt (Publix), per lb",
+     "size": "per lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 4.75
+      }
+     ]
+    }
+   ]
+  },
+  "chocolate-chips": {
+   "name": "chocolate chips",
+   "category": "pantry",
+   "defaultId": "w-nestle-toll-house-semi-sweet-chocolate-baking-chips-12oz",
+   "quotes": [
+    {
+     "id": "w-nestle-toll-house-semi-sweet-chocolate-baking-chips-12oz",
+     "store": "walmart",
+     "name": "Nestle Toll House Semi-Sweet Chocolate Baking Chips",
+     "size": "12oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.97
+      }
+     ]
+    },
+    {
+     "id": "t-good-gather-semi-sweet-chocolate-morsels-12oz",
+     "store": "target",
+     "name": "Good & Gather Semi-Sweet Chocolate Morsels",
+     "size": "12oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 2.99
+      }
+     ]
+    },
+    {
+     "id": "p-lily-s-dark-chocolate-baking-chips-9oz",
+     "store": "publix",
+     "name": "Lily's Dark Chocolate Baking Chips",
+     "size": "9oz",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 9.97
+      }
+     ]
+    }
+   ]
+  },
+  "ground-pork": {
+   "name": "ground pork",
+   "category": "meat",
+   "defaultId": "p-ground-pork-publix-per-lb",
+   "quotes": [
+    {
+     "id": "p-ground-pork-publix-per-lb",
+     "store": "publix",
+     "name": "Ground pork (Publix), per lb",
+     "size": "per lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 3.87
+      }
+     ]
+    },
+    {
+     "id": "w-smithfield-all-natural-ground-pork-1-5lb",
+     "store": "walmart",
+     "name": "Smithfield All Natural Ground Pork",
+     "size": "1.5lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 6.92
+      }
+     ]
+    },
+    {
+     "id": "t-good-gather-ground-pork-1lb",
+     "store": "target",
+     "name": "Good & Gather Ground Pork",
+     "size": "1lb",
+     "points": [
+      {
+       "date": "2026-12-07",
+       "price": 4.39
       }
      ]
     }

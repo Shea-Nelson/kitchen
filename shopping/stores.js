@@ -472,6 +472,36 @@
     const swapped = !exact.length && !(original && original.id === best.option.id);
     return { option: best.option, swapped: swapped, missing: false };
   }
+  // The cheapest priced option for an item at a store other than storeId. The same brand as the unpriced pick
+  // wins first, then the same kind of package size. Missing prices never count.
+  function cheapestElsewhere(entry, storeId, ref, when, doc) {
+    const all = [];
+    ((entry && entry.options) || []).forEach(function (option, index) {
+      if (option.store === storeId) return;
+      const pay = packagePay(option, when, doc);
+      if (pay == null) return;
+      all.push({ option: option, pay: pay, index: index });
+    });
+    if (!all.length) return null;
+    let pool = ref ? all.filter(function (c) { return sameBrand(c.option, ref); }) : [];
+    if (!pool.length) pool = all;
+    const want = ref ? measureOf(ref.size) : null;
+    if (want) {
+      const same = pool.filter(function (c) { const m = measureOf(c.option.size); return m && m.basis === want.basis; });
+      if (same.length) pool = same;
+    }
+    function unit(c) {
+      const m = measureOf(c.option.size);
+      return want && m && m.basis === want.basis && m.qty > 0 ? c.pay / m.qty : c.pay;
+    }
+    let best = pool[0];
+    for (let i = 1; i < pool.length; i++) {
+      const a = unit(pool[i]);
+      const b = unit(best);
+      if (a < b - 1e-9 || (Math.abs(a - b) <= 1e-9 && pool[i].index < best.index)) best = pool[i];
+    }
+    return best;
+  }
   function describe(doc, picks, today, key, sectionId, priceAsOf, allAt) {
     const entry = entryOf(doc, key);
     const when = priceAsOf || today;
@@ -486,9 +516,17 @@
       forcedStore = allAt;
       if (placed.swapped) swapFrom = option;
       option = placed.option;
-      const herePay = option ? packagePay(option, when, doc) : null;
-      const therePay = natural && natural.store !== allAt ? packagePay(natural, when, doc) : null;
-      if (herePay == null && therePay != null) priceFrom = { store: natural.store, pay: therePay, option: natural };
+    }
+    // A store with no price of its own borrows one. First the week's cheapest pick when it is at another store,
+    // then the cheapest priced option at any other store. A real price here always wins.
+    const buyStore = forcedStore || (option && option.store) || null;
+    if (buyStore && !(option && packagePay(option, when, doc) != null)) {
+      const therePay = natural && natural.store !== buyStore ? packagePay(natural, when, doc) : null;
+      if (therePay != null) priceFrom = { store: natural.store, pay: therePay, option: natural };
+      else {
+        const found = cheapestElsewhere(entry, buyStore, option || natural, when, doc);
+        if (found) priceFrom = { store: found.option.store, pay: found.pay, option: found.option };
+      }
     }
     const loc = locate(doc, option || (forcedStore ? { store: forcedStore } : null), sectionId);
     const optionDeal = option ? liveDeal(option.deal, today, storeAsOf(doc, option.store), option.store, doc) : null;
