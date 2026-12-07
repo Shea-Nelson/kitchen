@@ -2595,12 +2595,26 @@
     {
      "name": "Quest Vanilla Protein Milkshake",
      "store": "publix",
+     "size": "14oz",
      "url": "https://www.publix.com/pd/quest-vanilla-protein-milkshake/RIO-PCI-631156",
      "aisle": "Aisle 1 - Sports Drinks",
-     "flags": [
-      "brand"
-     ],
      "id": "p-quest-vanilla-protein-milkshake"
+    },
+    {
+     "name": "Quest Nutrition 45g High Protein Vanilla Milkshake",
+     "store": "walmart",
+     "size": "14oz",
+     "price": 3.97,
+     "url": "https://www.walmart.com/ip/Quest-Nutrition-45g-High-Protein-Vanilla-Milkshake-14oz-Ready-to-Drink-1-Count/14941950318",
+     "id": "w-quest-vanilla-protein-milkshake-14oz"
+    },
+    {
+     "name": "Quest 45g High Vanilla Protein Milkshake",
+     "store": "target",
+     "size": "14oz",
+     "price": 3.99,
+     "url": "https://www.target.com/p/quest-45g-high-vanilla-protein-milkshake-14-fl-oz/-/A-94919119",
+     "id": "t-quest-vanilla-protein-milkshake-14oz"
     }
    ],
    "name": "Quest Vanilla Protein Milkshake",
@@ -2613,12 +2627,25 @@
     {
      "name": "Quest Strawberry Protein Milkshake",
      "store": "publix",
+     "size": "14oz",
      "url": "https://www.publix.com/pd/quest-strawberry-protein-milkshake/RIO-PCI-631160",
      "aisle": "Aisle 1 - Sports Drinks",
-     "flags": [
-      "brand"
-     ],
      "id": "p-quest-strawberry-protein-milkshake"
+    },
+    {
+     "name": "Quest Nutrition 45g High Protein Strawberry Milkshake",
+     "store": "walmart",
+     "size": "14oz",
+     "price": 3.97,
+     "id": "w-quest-strawberry-protein-milkshake-14oz"
+    },
+    {
+     "name": "Quest 45g High Strawberry Protein Milkshake",
+     "store": "target",
+     "size": "14oz",
+     "price": 3.99,
+     "url": "https://www.target.com/p/quest-45g-high-strawberry-protein-milkshake-14-fl-oz/-/A-94919424",
+     "id": "t-quest-strawberry-protein-milkshake-14oz"
     }
    ],
    "name": "Quest Strawberry Protein Milkshake",
@@ -2727,8 +2754,9 @@
      "flags": [
       "brand"
      ],
-     "note": "Aisle not looked up yet.",
-     "id": "p-magic-spoon-fruity-protein-cereal"
+     "id": "p-magic-spoon-fruity-protein-cereal",
+     "aisle": "Aisle 2 - Cereal",
+     "size": "7oz"
     },
     {
      "name": "Magic Spoon Cocoa Protein Cereal",
@@ -2737,7 +2765,7 @@
      "flags": [
       "brand"
      ],
-     "note": "Aisle not looked up yet.",
+     "note": "Listed on Publix.com. This flavor's aisle was not in the Dec 7 lookup.",
      "id": "p-magic-spoon-cocoa-protein-cereal"
     },
     {
@@ -2747,7 +2775,7 @@
      "flags": [
       "brand"
      ],
-     "note": "Aisle not looked up yet.",
+     "note": "Listed on Publix.com. This flavor's aisle was not in the Dec 7 lookup.",
      "id": "p-magic-spoon-peanut-butter-protein-cereal"
     },
     {
@@ -2806,11 +2834,27 @@
   "halo-top": {
    "options": [
     {
+     "name": "Halo Top Light Ice Cream, Cookies & Cream",
+     "store": "publix",
+     "size": "1pt",
+     "url": "https://www.publix.com/pd/halo-top-ice-cream-light-cookies-and-cream/RIO-PCI-536327",
+     "aisle": "Aisle 11 - Ice Cream",
+     "id": "p-halo-top-light-ice-cream-cookies-cream-1pt"
+    },
+    {
+     "name": "Halo Top Light Ice Cream, Chocolate Caramel Brownie",
+     "store": "publix",
+     "size": "1pt",
+     "url": "https://www.publix.com/pd/halo-top-ice-cream-light-chocolate-caramel-brownie/RIO-PCI-598249",
+     "note": "The Dec 7 lookup assumed Aisle 11 from other Halo Top pints; that aisle was not confirmed for this flavor.",
+     "id": "p-halo-top-light-ice-cream-chocolate-caramel-brownie-1pt"
+    },
+    {
      "name": "Halo Top Light Ice Cream, Vanilla Bean",
      "store": "publix",
      "size": "1pt",
      "url": "https://www.publix.com/search?searchTerm=halo+top+ice+cream&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Listed on Publix.com. This flavor was not in the Dec 7 aisle lookup.",
      "id": "p-halo-top-light-ice-cream-vanilla-bean-1pt"
     },
     {
@@ -2818,7 +2862,7 @@
      "store": "publix",
      "size": "1pt",
      "url": "https://www.publix.com/search?searchTerm=halo+top+ice+cream&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Listed on Publix.com. This flavor was not in the Dec 7 aisle lookup.",
      "id": "p-halo-top-light-ice-cream-sea-salt-caramel-1pt"
     },
     {
@@ -2826,39 +2870,63 @@
      "store": "publix",
      "size": "1pt",
      "url": "https://www.publix.com/search?searchTerm=halo+top+ice+cream&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Listed on Publix.com. This flavor was not in the Dec 7 aisle lookup.",
      "id": "p-halo-top-light-ice-cream-peanut-butter-cup-1pt"
     },
     {
-     "name": "Halo Top Light Ice Cream, Cookies & Cream",
-     "store": "publix",
-     "size": "1pt",
-     "url": "https://www.publix.com/search?searchTerm=halo+top+ice+cream&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-halo-top-light-ice-cream-cookies-cream-1pt"
+     "name": "Halo Top Chocolate Caramel Brownie Light Ice Cream",
+     "store": "walmart",
+     "size": "16oz",
+     "price": 4.62,
+     "url": "https://www.walmart.com/ip/Halo-Top-Chocolate-Caramel-Brownie-Light-Ice-Cream-With-A-Good-Source-of-Protein-Lower-Calorie-Frozen-Dessert-16-fl-oz-Pint/663023993",
+     "id": "w-halo-top-chocolate-caramel-brownie-16oz"
     },
     {
-     "name": "Halo Top Light Ice Cream, Chocolate Caramel Brownie",
-     "store": "publix",
-     "size": "1pt",
-     "url": "https://www.publix.com/search?searchTerm=halo+top+ice+cream&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-halo-top-light-ice-cream-chocolate-caramel-brownie-1pt"
+     "name": "Halo Top Peanut Butter Cup Light Ice Cream",
+     "store": "walmart",
+     "size": "16oz",
+     "price": 4.62,
+     "url": "https://www.walmart.com/ip/Halo-Top-Peanut-Butter-Cup-Light-Ice-Cream-16-fl-oz-Pint/115170583",
+     "id": "w-halo-top-peanut-butter-cup-16oz"
+    },
+    {
+     "name": "Halo Top Chocolate Caramel Brownie Frozen Ice Cream",
+     "store": "target",
+     "size": "16oz",
+     "price": 4.69,
+     "url": "https://www.target.com/p/halo-top-chocolate-caramel-brownie-frozen-ice-cream-16-fl-oz/-/A-89145046",
+     "id": "t-halo-top-chocolate-caramel-brownie-16oz"
     }
    ],
    "name": "Halo Top ice cream",
    "who": "Nicole",
    "dept": "snacks",
-   "default": "p-halo-top-light-ice-cream-vanilla-bean-1pt"
+   "default": "p-halo-top-light-ice-cream-cookies-cream-1pt"
   },
   "keto-ice-cream": {
    "options": [
+    {
+     "name": "Rebel Ice Cream, Coffee Chip",
+     "store": "publix",
+     "size": "1pt",
+     "url": "https://www.publix.com/pd/rebel-ice-cream-coffee-chip/RIO-PCI-570887",
+     "aisle": "Aisle 11 - Ice Cream",
+     "id": "p-rebel-ice-cream-coffee-chip-1pt"
+    },
+    {
+     "name": "Keto Pint Ice Cream, Salted Caramel",
+     "store": "publix",
+     "size": "1pt",
+     "url": "https://www.publix.com/pd/keto-pint-ice-cream-salted-caramel/RIO-PCI-598283",
+     "aisle": "Aisle 11 - Ice Cream",
+     "id": "p-keto-pint-ice-cream-salted-caramel-1pt"
+    },
     {
      "name": "Rebel Ice Cream, Natural Vanilla",
      "store": "publix",
      "size": "1pt",
      "url": "https://www.publix.com/search?searchTerm=rebel+ice+cream&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Listed on Publix.com. This flavor was not in the Dec 7 aisle lookup.",
      "id": "p-rebel-ice-cream-natural-vanilla-1pt"
     },
     {
@@ -2866,7 +2934,7 @@
      "store": "publix",
      "size": "1pt",
      "url": "https://www.publix.com/search?searchTerm=rebel+ice+cream&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Listed on Publix.com. This flavor was not in the Dec 7 aisle lookup.",
      "id": "p-rebel-ice-cream-butter-pecan-1pt"
     },
     {
@@ -2874,52 +2942,99 @@
      "store": "publix",
      "size": "1pt",
      "url": "https://www.publix.com/search?searchTerm=rebel+ice+cream&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Listed on Publix.com. This flavor was not in the Dec 7 aisle lookup.",
      "id": "p-rebel-ice-cream-triple-chocolate-1pt"
-    },
-    {
-     "name": "Keto Pint Ice Cream, Salted Caramel",
-     "store": "publix",
-     "size": "1pt",
-     "url": "https://www.publix.com/search?searchTerm=keto+pint+ice+cream&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-keto-pint-ice-cream-salted-caramel-1pt"
     },
     {
      "name": "Keto Pint Ice Cream, Zero Added Sugar, Strawberry",
      "store": "publix",
      "size": "1pt",
      "url": "https://www.publix.com/search?searchTerm=keto+pint+ice+cream&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Listed on Publix.com. This flavor was not in the Dec 7 aisle lookup.",
      "id": "p-keto-pint-ice-cream-zero-added-sugar-strawberry-1pt"
+    },
+    {
+     "name": "Rebel Ice Cream, Triple Chocolate",
+     "store": "walmart",
+     "price": 5.48,
+     "url": "https://www.walmart.com/ip/Rebel-Ice-Cream-Triple-Chocolate/718284933",
+     "id": "w-rebel-ice-cream-triple-chocolate"
+    },
+    {
+     "name": "Rebel Ice Cream, Vanilla",
+     "store": "walmart",
+     "price": 5.48,
+     "url": "https://www.walmart.com/ip/Rebel-Ice-Cream-Vanilla/288054607",
+     "id": "w-rebel-ice-cream-vanilla"
     }
    ],
    "name": "Rebel or Keto Pint ice cream",
    "who": "Shea",
    "dept": "snacks",
-   "note": "Pick whichever is on deal. No deals found yet.",
-   "default": "p-rebel-ice-cream-natural-vanilla-1pt"
+   "note": "Pick whichever is on deal.",
+   "default": "p-rebel-ice-cream-coffee-chip-1pt"
   },
   "beef-jerky": {
    "options": [
     {
      "name": "Tillamook Country Smoker Zero Sugar Original Beef Jerky",
      "store": "publix",
-     "url": "https://www.publix.com/search?searchTerm=tillamook+jerky&srt=products",
+     "size": "2.2oz",
+     "url": "https://www.publix.com/pd/tillamook-country-smoker-zero-sugar-original-beef-jerky/RIO-PCI-578958",
+     "aisle": "Meat & Cheese Snacks",
      "flags": [
       "clean",
       "brand"
      ],
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
      "id": "p-tillamook-country-smoker-zero-sugar-original-beef-jerk"
     },
     {
-     "name": "Chomps beef jerky",
+     "name": "Tillamook Country Smoker Zero Sugar Jerky, Original",
+     "store": "walmart",
+     "size": "6.5oz",
+     "url": "https://www.walmart.com/ip/Tillamook-Country-Smoker-Zero-Sugar-Jerky-Original-6-5-oz/628648157",
      "flags": [
-      "clean"
+      "clean",
+      "brand"
      ],
-     "note": "Not looked up yet.",
-     "id": "x-chomps-beef-jerky"
+     "note": "A price was listed but could not be matched to this pack, so it is left off.",
+     "id": "w-tillamook-country-smoker-zero-sugar-original-6-5oz"
+    },
+    {
+     "name": "Tillamook Country Smoker Sea Salt & Pepper Beef Jerky, 2-pack",
+     "store": "walmart",
+     "size": "2 x 8oz",
+     "price": 25.94,
+     "url": "https://www.walmart.com/ip/2-pack-Tillamook-Country-Smoker-Sea-Salt-Pepper-Beef-Jerky-8-oz-Bag/3877870990",
+     "flags": [
+      "clean",
+      "brand"
+     ],
+     "id": "w-tillamook-country-smoker-sea-salt-pepper-2x8oz"
+    },
+    {
+     "name": "Tillamook Country Smoker Zero Sugar Sweet N Tender Beef Jerky",
+     "store": "walmart",
+     "size": "11.3oz",
+     "price": 26.8,
+     "url": "https://www.walmart.com/ip/Tillamook-Country-Smoker-Zero-Sugar-Sweet-N-Tender-Beef-Jerky-11-3-Ounce/17694122744",
+     "flags": [
+      "clean",
+      "brand"
+     ],
+     "id": "w-tillamook-country-smoker-zero-sugar-sweet-n-tender-11-3oz"
+    },
+    {
+     "name": "Tillamook Zero Sugar Original Beef Jerky",
+     "store": "target",
+     "size": "6.5oz",
+     "url": "https://www.target.com/p/tillamook-zero-sugar-original-beef-jerky-6-5oz/-/A-81807273",
+     "flags": [
+      "clean",
+      "brand"
+     ],
+     "note": "A price of about $12.79 was listed but was unconfirmed, so it is left off.",
+     "id": "t-tillamook-zero-sugar-original-beef-jerky-6-5oz"
     }
    ],
    "name": "Beef jerky",
@@ -2943,6 +3058,28 @@
      "id": "p-chomps-grass-fed-finished-sea-salt-beef-jerky-snack-st-8ct"
     },
     {
+     "name": "Chomps Original Beef Mini Meat Sticks",
+     "store": "publix",
+     "size": "14ct",
+     "url": "https://www.publix.com/pd/chomps-back-to-school-original-beef-mini-meat-sticks-14-count/RIO-PCI-632941",
+     "aisle": "Meat & Cheese Snacks",
+     "flags": [
+      "clean"
+     ],
+     "id": "p-chomps-original-beef-mini-meat-sticks-14ct"
+    },
+    {
+     "name": "Chomps Grass-Fed Original Beef Sticks",
+     "store": "publix",
+     "size": "8 x 1.15oz",
+     "flags": [
+      "clean",
+      "grass-fed"
+     ],
+     "note": "Seen at Publix. No product page or price was recorded.",
+     "id": "p-chomps-grass-fed-original-sticks-8x1-15oz"
+    },
+    {
      "name": "Chomps Grass-Fed & Finished Original Beef Jerky Sticks",
      "store": "walmart",
      "size": "8ct",
@@ -2953,6 +3090,16 @@
       "grass-fed"
      ],
      "id": "w-chomps-grass-fed-finished-original-beef-jerky-sticks-8ct"
+    },
+    {
+     "name": "Chomps Original Beef Chomplings",
+     "store": "walmart",
+     "price": 7.67,
+     "url": "https://www.walmart.com/ip/Chomps-Original-Beef-Chomplings/553906197",
+     "flags": [
+      "clean"
+     ],
+     "id": "w-chomps-original-beef-chomplings"
     },
     {
      "name": "Chomps Original Beef Jerky Sticks",
@@ -2976,24 +3123,41 @@
      "id": "t-chomps-chomplings-beef-mini-sticks"
     },
     {
-     "name": "Jack Link's Grass-Fed Teriyaki Beef Sticks",
+     "name": "Tillamook Country Smoker Zero Sugar Original Smoked Sausages",
      "store": "walmart",
-     "size": "10ct",
-     "price": 9.98,
-     "flags": [
-      "grass-fed"
-     ],
-     "note": "Check the ingredient list.",
-     "id": "w-jack-link-s-grass-fed-teriyaki-beef-sticks-10ct"
-    },
-    {
-     "name": "Tillamook meat sticks",
+     "size": "3oz",
+     "price": 3.97,
+     "url": "https://www.walmart.com/ip/Tillamook-Country-Smoker-3oz-Zero-Sugar-Original-Flavor-Smoked-Sausages-in-a-Bag/5349984079",
      "flags": [
       "clean",
       "brand"
      ],
-     "note": "Not looked up yet.",
-     "id": "x-tillamook-meat-sticks"
+     "id": "w-tillamook-zero-sugar-original-smoked-sausages-3oz"
+    },
+    {
+     "name": "Tillamook Country Smoker Zero Sugar Original Smoked Sausages",
+     "store": "walmart",
+     "size": "10oz",
+     "price": 12.97,
+     "url": "https://www.walmart.com/ip/Tillamook-Country-Smoker-Zero-Sugar-Original-Keto-Friendly-Smoked-Sausages-10-oz-Bag/886016864",
+     "flags": [
+      "clean",
+      "brand"
+     ],
+     "id": "w-tillamook-zero-sugar-original-smoked-sausages-10oz"
+    },
+    {
+     "name": "Tillamook Zero Sugar Original Meat Stick",
+     "store": "target",
+     "size": "1oz",
+     "price": 1.79,
+     "url": "https://www.target.com/p/tillamook-zero-sugar-original-individually-wrapped-meat-stick-9g-protein-1oz/-/A-1010125411",
+     "flags": [
+      "clean",
+      "brand"
+     ],
+     "note": "A BOGO 25% off meat sticks deal was listed with no dates, so the deal is left off.",
+     "id": "t-tillamook-zero-sugar-original-meat-stick-1oz"
     }
    ],
    "name": "Beef meat sticks",
@@ -3008,11 +3172,11 @@
      "name": "Vital Pursuit Max Pro Uncured Pepperoni Pizza",
      "store": "publix",
      "size": "6oz",
-     "url": "https://www.publix.com/search?searchTerm=vital+pizza&srt=products",
+     "url": "https://www.publix.com/pd/vital-pursuit-max-pro-uncured-pepperoni-pizza/RIO-PCI-636292",
      "flags": [
       "brand"
      ],
-     "note": "Listed on Publix.com. Aisle and price not looked up yet. Check it is the Vital pizza.",
+     "warn": "Not carried at Publix St John's Plaza.",
      "id": "p-vital-pursuit-max-pro-uncured-pepperoni-pizza-6oz"
     },
     {
@@ -3023,7 +3187,7 @@
      "flags": [
       "brand"
      ],
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Listed on Publix.com. Only the pepperoni was checked at St John's Plaza, and that one is not carried there.",
      "id": "p-vital-pursuit-max-pro-cheese-lovers-pizza-6oz"
     },
     {
@@ -3034,18 +3198,58 @@
      "flags": [
       "brand"
      ],
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Listed on Publix.com. Only the pepperoni was checked at St John's Plaza, and that one is not carried there.",
      "id": "p-vital-pursuit-max-pro-chicken-mozzarella-pizza-6oz"
+    },
+    {
+     "name": "Vital Pursuit Four Cheese Personal Pizza",
+     "store": "walmart",
+     "size": "6oz",
+     "price": 3.98,
+     "url": "https://www.walmart.com/ip/Vital-Pursuit-Four-Cheese-Personal-Pizza-High-Protein-GLP-1-Friendly-Frozen-Pizza-Air-Fryer-Ready-6-oz-Frozen/106128692",
+     "flags": [
+      "brand"
+     ],
+     "id": "w-vital-pursuit-four-cheese-personal-pizza-6oz"
+    },
+    {
+     "name": "Vital Pursuit Max Pro Frozen Pepperoni",
+     "store": "target",
+     "size": "6oz",
+     "url": "https://www.target.com/p/vital-pursuit-max-pro-frozen-pepperoni-6oz/-/A-94984528",
+     "flags": [
+      "brand"
+     ],
+     "note": "A price of about $4.29 and a Buy 2 for $7 deal were listed; both were unconfirmed, and the deal had no dates, so they are left off.",
+     "id": "t-vital-pursuit-max-pro-frozen-pepperoni-6oz"
     }
    ],
    "name": "Vital pizza",
    "who": "Family",
    "dept": "frozen",
-   "note": "Pizza-night swap.",
-   "default": "p-vital-pursuit-max-pro-uncured-pepperoni-pizza-6oz"
+   "note": "Pizza-night swap. The Publix pepperoni is not carried at St John's Plaza.",
+   "default": "t-vital-pursuit-max-pro-frozen-pepperoni-6oz"
   },
   "freschetta-pizza": {
    "options": [
+    {
+     "name": "Freschetta Classic Supreme Naturally Rising Crust Frozen Pizza",
+     "store": "publix",
+     "size": "30.88oz",
+     "price": 6.71,
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-03",
+      "to": "2026-12-09"
+     },
+     "url": "https://www.publix.com/pd/freschetta-classic-supreme-naturally-rising-crust-frozen-pizza/RIO-PCI-154662",
+     "aisle": "Aisle 10 - Pizza",
+     "flags": [
+      "brand"
+     ],
+     "id": "p-freschetta-classic-supreme-naturally-rising-crust-froz-30-88oz"
+    },
     {
      "name": "Freschetta Pepperoni Naturally Rising Crust Frozen Pizza",
      "store": "publix",
@@ -3060,7 +3264,7 @@
      "flags": [
       "brand"
      ],
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Publix BOGO was already on this flavor. Its aisle and price were not in the Dec 7 lookup.",
      "id": "p-freschetta-pepperoni-naturally-rising-crust-frozen-piz-27-35oz"
     },
     {
@@ -3077,7 +3281,7 @@
      "flags": [
       "brand"
      ],
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Publix BOGO was already on this flavor. Its aisle and price were not in the Dec 7 lookup.",
      "id": "p-freschetta-pepperoni-brick-oven-crust-frozen-pizza-22-70oz"
     },
     {
@@ -3094,70 +3298,133 @@
      "flags": [
       "brand"
      ],
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Publix BOGO was already on this flavor. Its aisle and price were not in the Dec 7 lookup.",
      "id": "p-freschetta-four-cheese-medley-naturally-rising-crust-f-26-11oz"
     },
     {
-     "name": "Freschetta Classic Supreme Naturally Rising Crust Frozen Pizza",
-     "store": "publix",
-     "size": "30.88oz",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09"
-     },
-     "url": "https://www.publix.com/search?searchTerm=freschetta+pizza&srt=products",
+     "name": "Freschetta Pepperoni Naturally Rising Crust Frozen Pizza",
+     "store": "walmart",
+     "size": "27.34oz",
+     "price": 5.82,
+     "url": "https://www.walmart.com/ip/Freschetta-Pepperoni-Naturally-Rising-Crust-Frozen-Pizza-27-34-oz/10292977",
      "flags": [
       "brand"
      ],
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-freschetta-classic-supreme-naturally-rising-crust-froz-30-88oz"
+     "id": "w-freschetta-pepperoni-naturally-rising-crust-27-34oz"
+    },
+    {
+     "name": "Freschetta Canadian Bacon and Pineapple Naturally Rising Crust Frozen Pizza",
+     "store": "walmart",
+     "size": "27.5oz",
+     "price": 5.82,
+     "url": "https://www.walmart.com/ip/Freschetta-Canadian-Bacon-and-Pineapple-Naturally-Rising-Crust-Frozen-Pizza-27-5-oz/10313666",
+     "flags": [
+      "brand"
+     ],
+     "id": "w-freschetta-canadian-bacon-pineapple-27-5oz"
+    },
+    {
+     "name": "Freschetta Naturally Rising Crust Pizza, Signature Pepperoni",
+     "store": "target",
+     "size": "27.35oz",
+     "price": 5.89,
+     "url": "https://www.target.com/p/freschetta-naturally-rising-crust-pizza-signature-pepperoni-27-35oz/-/A-13374368",
+     "flags": [
+      "brand"
+     ],
+     "id": "t-freschetta-naturally-rising-crust-signature-pepperoni-27-35oz"
+    },
+    {
+     "name": "Freschetta Naturally Rising Crust Pizza, Four Cheese Medley",
+     "store": "target",
+     "size": "26.11oz",
+     "url": "https://www.target.com/p/freschetta-naturally-rising-crust-pizza-four-cheese-medley-26-11oz/-/A-13376392",
+     "flags": [
+      "brand"
+     ],
+     "id": "t-freschetta-naturally-rising-crust-four-cheese-26-11oz"
     }
    ],
    "name": "Freschetta pizza",
    "who": "Family",
    "dept": "frozen",
-   "note": "Pizza-night swap. Publix BOGO covers Freschetta pizza this week.",
-   "default": "p-freschetta-pepperoni-naturally-rising-crust-frozen-piz-27-35oz"
+   "note": "Pizza-night swap. Publix BOGO covers Freschetta pizza through Dec 9.",
+   "default": "p-freschetta-classic-supreme-naturally-rising-crust-froz-30-88oz"
   },
   "paper-plates": {
    "options": [
     {
      "name": "Publix Everyday Paper Plates, 8-5/8 Inch",
      "store": "publix",
-     "url": "https://www.publix.com/search?searchTerm=paper+plates&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "size": "48ct",
+     "url": "https://www.publix.com/pd/publix-everyday-plates-paper-8-58-inches/RIO-PPR-163205",
+     "aisle": "Aisle 9 - Paper Products",
      "id": "p-publix-everyday-paper-plates-8-5-8-inch"
     },
     {
      "name": "Dixie Ultra Plates",
      "store": "publix",
-     "url": "https://www.publix.com/search?searchTerm=paper+plates&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "size": "44ct",
+     "deal": {
+      "kind": "multi",
+      "text": "2 for $12",
+      "from": "2026-12-03",
+      "to": "2026-12-09",
+      "price": 12.0
+     },
+     "url": "https://www.publix.com/pd/dixie-ultra-plates/RIO-PPR-159398",
      "id": "p-dixie-ultra-plates"
     },
     {
-     "name": "Hefty Soak Proof Plates, 8.875 Inch",
+     "name": "Dixie Plates, 8-1/2 Inch",
      "store": "publix",
-     "url": "https://www.publix.com/search?searchTerm=paper+plates&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-hefty-soak-proof-plates-8-875-inch"
+     "size": "90ct",
+     "deal": {
+      "kind": "multi",
+      "text": "2 for $12",
+      "from": "2026-12-03",
+      "to": "2026-12-09",
+      "price": 12.0
+     },
+     "url": "https://www.publix.com/pd/dixie-plates-8-12-inch/RIO-PPR-548152",
+     "id": "p-dixie-plates-8-1-2-inch-90ct"
     },
     {
-     "name": "Chinet Classic White Dinner Plates, Compostable",
-     "store": "publix",
-     "url": "https://www.publix.com/search?searchTerm=paper+plates&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-chinet-classic-white-dinner-plates-compostable"
+     "name": "Dixie Ultra Disposable Paper Plates, 10 Inch",
+     "store": "walmart",
+     "size": "50ct",
+     "price": 6.84,
+     "url": "https://www.walmart.com/ip/Dixie-Ultra-Disposable-Paper-Plates-10-Multi-Color-50-Count/5163206548",
+     "id": "w-dixie-ultra-disposable-paper-plates-10-inch-50ct"
     },
     {
-     "name": "Publix Ultra Strong Paper Plates, 8.5 Inch",
-     "store": "publix",
-     "size": "70 plates",
-     "url": "https://www.publix.com/search?searchTerm=paper+plates&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-publix-ultra-strong-paper-plates-8-5-inch-70-plates"
+     "name": "Chinet Classic White Dinner Plates, 10-3/8 Inch",
+     "store": "walmart",
+     "size": "30ct",
+     "price": 5.48,
+     "id": "w-chinet-classic-10-3-8-30ct"
+    },
+    {
+     "name": "Great Value 8.5-Inch Disposable Paper Plates",
+     "store": "walmart",
+     "size": "100ct",
+     "url": "https://www.walmart.com/ip/Great-Value-8-5-Inch-Disposable-Paper-Plates-100-Count-Soak-Proof-and-Microwave-Safe/885116895",
+     "note": "A price was listed but could not be matched to this pack, so it is left off.",
+     "id": "w-great-value-8-5-inch-paper-plates-100ct"
+    },
+    {
+     "name": "Dixie Everyday Dinner Paper Plates, 8.5 Inch",
+     "store": "target",
+     "price": 3.39,
+     "url": "https://www.target.com/p/dixie-everyday-dinner-paper-plates-8-5/-/A-86856404",
+     "id": "t-dixie-everyday-dinner-paper-plates-8-5"
+    },
+    {
+     "name": "Dixie Ultra Paper Plates, 10-1/16 Inch",
+     "store": "target",
+     "price": 3.29,
+     "url": "https://www.target.com/p/dixie-ultra-10-1-16-paper-plates/-/A-79621085",
+     "id": "t-dixie-ultra-10-1-16-paper-plates"
     }
    ],
    "name": "Paper plates",
@@ -3170,24 +3437,34 @@
     {
      "name": "Celebrations Plastic Straws, Flexible",
      "store": "publix",
-     "url": "https://www.publix.com/search?searchTerm=plastic+straws&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "size": "50ct",
+     "url": "https://www.publix.com/pd/celebrations-plastic-straws-flexible/RIO-PCI-572766",
+     "aisle": "Aisle 9",
      "id": "p-celebrations-plastic-straws-flexible"
     },
     {
-     "name": "Celebrations Smoothie Plastic Straws, 8.5 Inch",
-     "store": "publix",
-     "url": "https://www.publix.com/search?searchTerm=plastic+straws&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-celebrations-smoothie-plastic-straws-8-5-inch"
+     "name": "Great Value Plastic Disposable Flexible Straws",
+     "store": "walmart",
+     "size": "100ct",
+     "price": 1.62,
+     "url": "https://www.walmart.com/ip/Great-Value-Plastic-Disposable-Flexible-Straws-Multi-Color-100-Count/13045044",
+     "id": "w-great-value-plastic-disposable-flexible-straws-100ct"
     },
     {
-     "name": "Party Goods Neon Flex Straws",
-     "store": "publix",
+     "name": "Dealworthy Plastic Flexible Straws",
+     "store": "target",
+     "size": "100ct",
+     "price": 1.79,
+     "url": "https://www.target.com/p/plastic-flexible-straws-100ct-dealworthy-8482/-/A-89685930",
+     "id": "t-dealworthy-plastic-flexible-straws-100ct"
+    },
+    {
+     "name": "up&up Straws",
+     "store": "target",
      "size": "50ct",
-     "url": "https://www.publix.com/search?searchTerm=plastic+straws&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-party-goods-neon-flex-straws-50ct"
+     "price": 3.19,
+     "url": "https://www.target.com/p/straws-50ct-1-69oz-up-38-up-8482/-/A-84301666",
+     "id": "t-up-and-up-straws-50ct"
     }
    ],
    "name": "Plastic straws",
@@ -3201,40 +3478,68 @@
      "name": "Angel Soft Toilet Paper, 12 Mega Rolls",
      "store": "publix",
      "size": "12 rolls",
-     "url": "https://www.publix.com/search?searchTerm=toilet+paper&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "price": 9.79,
+     "url": "https://www.publix.com/pd/angel-soft-angel-soft-toilet-paper-12-mega-rolls/RIO-PCI-599063",
+     "aisle": "Aisle 9 - Bathroom Tissue",
      "id": "p-angel-soft-toilet-paper-12-mega-rolls-12-rolls"
-    },
-    {
-     "name": "Charmin Ultra Soft Toilet Paper, 9 Mega Rolls",
-     "store": "publix",
-     "size": "9ct",
-     "url": "https://www.publix.com/search?searchTerm=toilet+paper&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-charmin-ultra-soft-toilet-paper-9-mega-rolls-9ct"
     },
     {
      "name": "Charmin Ultra Strong Toilet Paper, 12 Mega Rolls",
      "store": "publix",
      "size": "12ct",
-     "url": "https://www.publix.com/search?searchTerm=toilet+paper&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "price": 14.99,
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $20.49",
+      "from": "2026-12-03",
+      "to": "2026-12-09",
+      "price": 14.99
+     },
      "id": "p-charmin-ultra-strong-toilet-paper-12-mega-rolls-12ct"
     },
     {
-     "name": "Quilted Northern Ultra Soft & Strong Bathroom Tissue",
+     "name": "Charmin Ultra Soft Toilet Paper, 9 Mega Rolls",
      "store": "publix",
-     "size": "12 rolls",
-     "url": "https://www.publix.com/search?searchTerm=toilet+paper&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-quilted-northern-ultra-soft-strong-bathroom-tissue-12-rolls"
+     "size": "9ct",
+     "url": "https://www.publix.com/pd/charmin-ultra-soft-toilet-paper-9-mega-rolls/RIO-PCI-163937",
+     "id": "p-charmin-ultra-soft-toilet-paper-9-mega-rolls-9ct"
     },
     {
-     "name": "Publix Bathroom Tissue, Mega Rolls, Super Soft",
-     "store": "publix",
-     "url": "https://www.publix.com/search?searchTerm=toilet+paper&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-publix-bathroom-tissue-mega-rolls-super-soft"
+     "name": "Angel Soft Toilet Paper, 9 Mega Rolls",
+     "store": "walmart",
+     "size": "9 rolls",
+     "price": 7.48,
+     "url": "https://www.walmart.com/ip/Angel-Soft-2-Ply-Toilet-Paper-9-Mega-Rolls/708542578",
+     "id": "w-angel-soft-toilet-paper-9-mega-rolls"
+    },
+    {
+     "name": "Cottonelle Ultra Soft Toilet Paper, 12 Mega Rolls",
+     "store": "walmart",
+     "size": "12 rolls",
+     "price": 11.98,
+     "id": "w-cottonelle-ultra-soft-12-mega"
+    },
+    {
+     "name": "Charmin Ultra Soft Toilet Paper, 12 Mega Rolls",
+     "store": "walmart",
+     "size": "12 rolls",
+     "price": 14.97,
+     "id": "w-charmin-ultra-soft-12-mega"
+    },
+    {
+     "name": "Charmin Ultra Soft Toilet Paper",
+     "store": "target",
+     "price": 7.99,
+     "url": "https://www.target.com/p/charmin-ultra-soft-toilet-paper/-/A-54605734",
+     "note": "Pack size was not listed.",
+     "id": "t-charmin-ultra-soft-toilet-paper"
+    },
+    {
+     "name": "Cottonelle Ultra Clean Strong Toilet Paper",
+     "store": "target",
+     "price": 6.99,
+     "url": "https://www.target.com/p/cottonelle-ultra-clean-strong-toilet-paper/-/A-54605787",
+     "id": "t-cottonelle-ultra-clean-strong-toilet-paper"
     }
    ],
    "name": "Toilet paper",
@@ -3255,48 +3560,77 @@
       "to": "2026-12-09"
      },
      "url": "https://www.publix.com/search?searchTerm=paper+towels&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "note": "Publix BOGO was already on this pack. Its aisle was not in the Dec 7 lookup.",
      "id": "p-viva-signature-cloth-choose-a-sheet-paper-towels-8-rolls"
     },
     {
      "name": "Bounty Paper Towels Select-A-Size",
      "store": "publix",
-     "size": "6ct",
-     "url": "https://www.publix.com/search?searchTerm=paper+towels&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet. Coupon available.",
-     "id": "p-bounty-paper-towels-select-a-size-6ct"
+     "size": "12ct",
+     "price": 22.19,
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $29.99",
+      "from": "2026-12-03",
+      "to": "2026-12-09",
+      "price": 22.19
+     },
+     "url": "https://www.publix.com/pd/bounty-paper-towels-select-a-size-12-count/RIO-PCI-578208",
+     "id": "p-bounty-paper-towels-select-a-size-12ct"
     },
     {
      "name": "Bounty Paper Towels Select-A-Size",
      "store": "publix",
-     "size": "12ct",
-     "url": "https://www.publix.com/search?searchTerm=paper+towels&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-bounty-paper-towels-select-a-size-12ct"
+     "size": "6ct",
+     "url": "https://www.publix.com/pd/bounty-paper-towels-select-a-size-6-count/RIO-PCI-535674",
+     "aisle": "Aisle 9",
+     "id": "p-bounty-paper-towels-select-a-size-6ct"
     },
     {
      "name": "Scott Paper Towels, Choose-A-Sheet, Double Rolls",
      "store": "publix",
      "size": "6 rolls",
-     "url": "https://www.publix.com/search?searchTerm=paper+towels&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
+     "url": "https://www.publix.com/pd/scott-paper-towels-fast-absorbing-choose-a-sheet-double-rolls-one-ply/RIO-PCI-600107",
      "id": "p-scott-paper-towels-choose-a-sheet-double-rolls-6-rolls"
     },
     {
-     "name": "Publix Ultra Paper Towels, Double Rolls",
-     "store": "publix",
-     "size": "12 rolls",
-     "url": "https://www.publix.com/search?searchTerm=paper+towels&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-publix-ultra-paper-towels-double-rolls-12-rolls"
+     "name": "Scott Paper Towels Choose-A-Sheet, 6 Double Rolls",
+     "store": "walmart",
+     "size": "6 rolls",
+     "price": 6.96,
+     "url": "https://www.walmart.com/ip/Scott-Paper-Towels-Choose-A-Sheet-6-Double-Rolls/8886020987",
+     "id": "w-scott-paper-towels-choose-a-sheet-6-double-rolls"
     },
     {
-     "name": "Brawny Pick-A-Size Paper Towels",
-     "store": "publix",
+     "name": "Viva Signature Cloth Paper Towels, 6 Double Rolls",
+     "store": "walmart",
      "size": "6 rolls",
-     "url": "https://www.publix.com/search?searchTerm=paper+towels&srt=products",
-     "note": "Listed on Publix.com. Aisle and price not looked up yet.",
-     "id": "p-brawny-pick-a-size-paper-towels-6-rolls"
+     "price": 11.68,
+     "url": "https://www.walmart.com/ip/Viva-Signature-Cloth-Paper-Towels-6-Double-Rolls/14707971816",
+     "id": "w-viva-signature-cloth-6-double-rolls"
+    },
+    {
+     "name": "Bounty Paper Towels Select-A-Size, 6 Mega Rolls",
+     "store": "walmart",
+     "size": "6 Mega rolls",
+     "price": 22.46,
+     "url": "https://www.walmart.com/ip/Bounty-Paper-Towels-Select-A-Size-White-6-Mega-Rolls-164-Sheets-Per-Roll/14580319069",
+     "id": "w-bounty-select-a-size-6-mega-rolls"
+    },
+    {
+     "name": "Bravo Paper Towels Make-A-Size, 6 Triple Rolls",
+     "store": "target",
+     "size": "6 rolls",
+     "price": 11.89,
+     "url": "https://www.target.com/p/bravo-paper-towels-6-rolls/-/A-90048938",
+     "id": "t-bravo-paper-towels-6-triple-rolls"
+    },
+    {
+     "name": "Bounty Select-A-Size Paper Towels",
+     "store": "target",
+     "url": "https://www.target.com/p/bounty-select-a-size-paper-towels/-/A-54406334",
+     "note": "A sale was listed but the price could not be matched, and no dates were given, so the deal is left off.",
+     "id": "t-bounty-select-a-size-paper-towels"
     }
    ],
    "name": "Paper towels",
