@@ -169,7 +169,12 @@
   function flagChips(option) {
     return (option.flags || []).filter(function (f) { return ST.FLAG_LABEL[f]; }).map(function (f) { return '<span class="flag f-' + K.esc(f) + '">' + K.esc(ST.FLAG_LABEL[f]) + '</span>'; }).join('');
   }
-  function priceText(option) { return typeof option.price === 'number' ? ST.money(option.price) : 'price not checked'; }
+  function priceText(option, info) {
+    if (info && info.priceFrom && typeof info.priceFrom.pay === 'number') {
+      return '~' + ST.money(info.priceFrom.pay) + ', est. from ' + shortStore(info.priceFrom.store) + ' price';
+    }
+    return typeof option.price === 'number' ? ST.money(option.price) : 'price not checked';
+  }
 
   function whereHtml(info, spell) {
     if (!info) return '';
@@ -184,14 +189,15 @@
     const o = info.option;
     if (!o && info.forcedStore) {
       const from = info.swapFrom ? '<span class="from">' + K.esc(info.swapFrom.name) + '</span> — ' : '';
-      return '<span class="buy none">' + from + 'No ' + K.esc(shortStore(info.forcedStore)) + ' match in the lookup. Price not checked.</span>';
+      const price = info.priceFrom ? K.esc(priceText(null, info)) : 'Price not checked';
+      return '<span class="buy none">' + from + 'No ' + K.esc(shortStore(info.forcedStore)) + ' match in the lookup. ' + price + '.</span>';
     }
     if (!o) return '<span class="buy none">No default pick yet. Open Swap to choose.</span>';
     const warn = o.warn ? '<span class="warn">' + K.esc(o.warn) + '</span>' : '';
     const deal = info.deal ? dealPill(ST.dealLabel(info.deal), info.deal.kind) : '';
     const swapped = info.swapFrom ? '<span class="swapped"><span class="from">' + K.esc(info.swapFrom.name) + '</span> swapped for</span>' : '';
     return swapped + '<span class="buy"><span class="store ' + storeClass(o.store) + '">' + K.esc(storeName(o.store)) + '</span><strong>' + K.esc(o.name) + '</strong>' +
-      (o.size ? '<span class="size">' + K.esc(o.size) + '</span>' : '') + '<span class="price">' + K.esc(priceText(o)) + '</span></span>' +
+      (o.size ? '<span class="size">' + K.esc(o.size) + '</span>' : '') + '<span class="price">' + K.esc(priceText(o, info)) + '</span></span>' +
       (deal || flagChips(o) ? '<span class="tags">' + deal + flagChips(o) + '</span>' : '') + warn;
   }
 
@@ -400,7 +406,7 @@
   }
 
   function sumTallies(tallies) {
-    const all = { id: 'all', count: 0, open: 0, amount: 0, left: 0, priced: 0, missing: 0, missingOpen: 0 };
+    const all = { id: 'all', count: 0, open: 0, amount: 0, left: 0, priced: 0, missing: 0, missingOpen: 0, borrowed: 0 };
     tallies.forEach(function (t) {
       all.count += t.count;
       all.open += t.open;
@@ -409,6 +415,7 @@
       all.priced += t.priced;
       all.missing += t.missing;
       all.missingOpen += t.missingOpen;
+      all.borrowed += t.borrowed || 0;
     });
     all.amount = Math.round(all.amount * 100) / 100;
     all.left = Math.round(all.left * 100) / 100;
@@ -428,6 +435,7 @@
     if (cost) bits.push(cost);
     const missing = focus ? missingNote(focus) : '';
     if (missing) bits.push(missing);
+    if (focus && focus.borrowed) bits.push(focus.borrowed + (focus.borrowed === 1 ? ' price estimated from another store' : ' prices estimated from another store'));
     if (active === 'all') {
       const assigned = tallies.reduce(function (n, t) { return n + t.count; }, 0);
       const loose = base.length - assigned;
