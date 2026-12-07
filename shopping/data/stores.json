@@ -3713,6 +3713,22 @@
    "who": "Household",
    "dept": "paper",
    "default": "p-viva-signature-cloth-choose-a-sheet-paper-towels-8-rolls"
+  },
+  "hand-warmers": {
+   "options": [
+    {
+     "name": "HotHands Hand Warmers, 10-pair value pack",
+     "store": "walmart",
+     "size": "10 pair",
+     "price": 7.48,
+     "note": "Aisle I22 at the Titusville Walmart, per Giles on Dec 7.",
+     "id": "w-hothands-hand-warmers-10-pair"
+    }
+   ],
+   "name": "HotHands hand warmers",
+   "who": "Household",
+   "dept": "paper",
+   "default": "w-hothands-hand-warmers-10-pair"
   }
  },
  "occasionally": [

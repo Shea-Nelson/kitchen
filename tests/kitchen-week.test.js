@@ -544,13 +544,22 @@ test('the week of Dec 6 is locked with the review picks', () => {
     'ranch', 'caesar-dressing', 'pickles', 'walnuts']) {
     assert.ok(!ids.includes(gone), gone + ' should be off the list');
   }
-  assert.ok(ids.includes('pork-chops'));
+  // Mon Dec 7 grocery changes (via Giles): Monday's dinner ingredients are off the list; the dinner stays planned.
+  assert.ok(!ids.includes('pork-chops'), 'pork chops should be off the list');
+  assert.match(dec6.grocery.flatMap(s => s.items).find(i => i.id === 'romaine').label, /^Romaine hearts, 1 three-pack/);
+  assert.ok(ids.includes('hand-warmers'));
+  assert.ok(ids.includes('chocolate-chips'));
   const dec6List = JSON.parse(require('node:fs').readFileSync(require('node:path').join(root, 'shopping/data/lists.json'), 'utf8')).weeks['2026-12-06'];
   for (const gone of ['ham', 'pepperoni', 'mozzarella', 'caesar-dressing', 'walnuts']) {
     assert.ok(!dec6List.items.some(i => i.key === gone && !i.hide), gone + ' should be off the shopping list');
     assert.ok(dec6List.items.some(i => i.key === gone && i.hide), gone + ' should be hidden');
   }
   assert.equal(dec6List.note, dec6.groceryNote);
+  assert.deepEqual(dec6List.skipDates, ['2026-12-07']);
+  assert.ok(dec6List.items.some(i => i.key === 'pork-chops' && i.hide));
+  assert.equal(dec6List.items.find(i => i.key === 'romaine').qty, '1 three-pack');
+  assert.equal(dec6List.items.find(i => i.key === 'hand-warmers').section, 'paper');
+  assert.equal(dec6List.items.find(i => i.key === 'chocolate-chips').qty, '1 bag');
   assert.doesNotMatch(JSON.stringify(dec6), /swiss/i);
 });
 

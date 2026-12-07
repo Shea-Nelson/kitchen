@@ -2493,7 +2493,7 @@
       ]
     },
     "2026-12-06": {
-      "note": "Locked Mon Dec 7 with the review picks: Monday is garlic butter pork chops instead of chicken fajitas, Thursday is a leftovers night, and the broccoli ham bake moves to Friday. Garlic Parmesan chicken is dropped. Minced garlic is off the list at the reviewer's request; use the garlic you have. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart. Second review send (Mon Dec 7, 8:49 AM): the reviewer also left off diced ham, breakfast sausage, pepperoni, shredded mozzarella, pepperoncini, onion powder, dry mustard, ranch, Caesar dressing, dill pickles and chopped walnuts; use what you have.",
+      "note": "Locked Mon Dec 7 with the review picks: Monday is garlic butter pork chops instead of chicken fajitas, Thursday is a leftovers night, and the broccoli ham bake moves to Friday. Garlic Parmesan chicken is dropped. Minced garlic is off the list at the reviewer's request; use the garlic you have. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart. Second review send (Mon Dec 7, 8:49 AM): the reviewer also left off diced ham, breakfast sausage, pepperoni, shredded mozzarella, pepperoncini, onion powder, dry mustard, ranch, Caesar dressing, dill pickles and chopped walnuts; use what you have. Grocery changes sent Mon Dec 7, 1:08 PM (via Giles): Monday's garlic butter pork chops and Caesar salad ingredients are off this list at the reviewer's request (the boneless pork chops, and romaine goes from 3 three-packs to 1 for Sunday's chef salads); the dinner itself is unchanged. Added HotHands hand warmers (10-pair value pack, $7.48 at the Titusville Walmart, aisle I22) and 1 bag of chocolate chips.",
       "dinnerShort": {
         "2026-12-06": "pot roast",
         "2026-12-07": "pork chops",
@@ -2588,11 +2588,10 @@
           "key": "romaine",
           "name": "Romaine hearts",
           "section": "produce",
-          "qty": "3 three-packs",
-          "note": "1 Sun after-church chef salads, 2 (about 4 1/2 hearts) Mon Caesar salad.",
+          "qty": "1 three-pack",
+          "note": "Sun after-church chef salads.",
           "for": [
-            "2026-12-06 lunch",
-            "2026-12-07"
+            "2026-12-06 lunch"
           ]
         },
         {
@@ -2635,16 +2634,6 @@
           "note": "Sun pot roast.",
           "for": [
             "2026-12-06"
-          ]
-        },
-        {
-          "key": "pork-chops",
-          "name": "Boneless pork chops, about 1 inch thick",
-          "section": "meat",
-          "qty": "6 (about 3 lb)",
-          "note": "Mon garlic butter pork chops.",
-          "for": [
-            "2026-12-07"
           ]
         },
         {
@@ -2892,6 +2881,20 @@
           ]
         },
         {
+          "key": "chocolate-chips",
+          "name": "Chocolate chips",
+          "section": "pantry",
+          "qty": "1 bag",
+          "note": "Added at the reviewer's request (Mon Dec 7)."
+        },
+        {
+          "key": "hand-warmers",
+          "name": "HotHands hand warmers, 10-pair value pack",
+          "section": "paper",
+          "qty": "1",
+          "note": "$7.48 at the Titusville Walmart, aisle I22. Added at the reviewer's request (Mon Dec 7)."
+        },
+        {
           "key": "garlic",
           "hide": true
         },
@@ -3086,7 +3089,14 @@
         {
           "key": "walnuts",
           "hide": true
+        },
+        {
+          "key": "pork-chops",
+          "hide": true
         }
+      ],
+      "skipDates": [
+        "2026-12-07"
       ]
     },
     "2026-12-13": {
