@@ -1,7 +1,7 @@
 {
   "schema": "kitchen.weeks",
   "schemaVersion": 1,
-  "authoring": "Nov 10 afternoon swap for Sun Nov 8 through Sat Nov 14, 2026. Sunday Vital frozen pizza (store-bought, already eaten). Monday Kevin's frozen teriyaki (store-bought). Tuesday pizza night (one-time swap: Finn has friends over; no church Wednesday, Veterans Day). Wednesday garlic Parmesan chicken with side salad (chicken already on hand; moved from Tuesday this week only). Thursday broccoli ham bake. Friday garlic butter steak bites. Saturday out of town (also away Sunday Nov 15). Standing rule remains Wednesday is pizza night. Egg roll in a bowl and pork carnitas dropped. No seafood. No nutrition figures. Week of Nov 15–21, 2026 added Fri Nov 13 as the plan for review; swaps can still change it. Week of Nov 22–28, 2026 added Fri Nov 20 as the plan for review (Thanksgiving week; grandparents visiting); swaps can still change it. Updated later Fri Nov 20: Thursday dinner is at Dawn's in Cocoa Beach, not at home; leftover-turkey lunches were replaced. Updated Mon Nov 23: Monday dinner is grilled burgers with Pop Pop (no written recipe). Lemon garlic chicken thighs is unassigned, not rescheduled. The week may change because plans are chaotic. Week of Nov 29–Dec 5, 2026 added as a fresh plan for review. Saturday dinner is Jacob's wedding reception. Week of Dec 6–12, 2026 added as a proposed plan for review, not locked.",
+  "authoring": "Nov 10 afternoon swap for Sun Nov 8 through Sat Nov 14, 2026. Sunday Vital frozen pizza (store-bought, already eaten). Monday Kevin's frozen teriyaki (store-bought). Tuesday pizza night (one-time swap: Finn has friends over; no church Wednesday, Veterans Day). Wednesday garlic Parmesan chicken with side salad (chicken already on hand; moved from Tuesday this week only). Thursday broccoli ham bake. Friday garlic butter steak bites. Saturday out of town (also away Sunday Nov 15). Standing rule remains Wednesday is pizza night. Egg roll in a bowl and pork carnitas dropped. No seafood. No nutrition figures. Week of Nov 15–21, 2026 added Fri Nov 13 as the plan for review; swaps can still change it. Week of Nov 22–28, 2026 added Fri Nov 20 as the plan for review (Thanksgiving week; grandparents visiting); swaps can still change it. Updated later Fri Nov 20: Thursday dinner is at Dawn's in Cocoa Beach, not at home; leftover-turkey lunches were replaced. Updated Mon Nov 23: Monday dinner is grilled burgers with Pop Pop (no written recipe). Lemon garlic chicken thighs is unassigned, not rescheduled. The week may change because plans are chaotic. Week of Nov 29–Dec 5, 2026 added as a fresh plan for review. Saturday dinner is Jacob's wedding reception. Week of Dec 6–12, 2026 added as a proposed plan for review, not locked. Locked Mon Dec 7, 2026 with the review picks for Dec 6–12: Sunday pot roast as planned; Monday garlic butter pork chops (swapped from sheet-pan chicken fajitas); Tuesday egg roll in a bowl, Wednesday pizza night, Saturday pork carnitas approved; Thursday leftovers night (no new cooking); Friday broccoli ham bake (moved from Thursday); garlic Parmesan chicken dropped. Minced garlic removed from the list at the reviewer's request.",
   "household": "Family of five. Home-cooked dinners are written for about 6 adult portions. Adults eat keto or low-carb. Kid starches are optional and listed on their own. Store-bought nights and away nights have no invented recipes. Wednesday is always pizza night.",
   "weeks": [
     {
@@ -1505,7 +1505,7 @@
       "startsOn": "2026-12-06",
       "endsOn": "2026-12-12",
       "title": "Sun Dec 6 – Sat Dec 12, 2026",
-      "groceryNote": "Proposed plan for review, not locked. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "groceryNote": "Locked Mon Dec 7 with the review picks: Monday is garlic butter pork chops instead of chicken fajitas, Thursday is a leftovers night, and the broccoli ham bake moves to Friday. Garlic Parmesan chicken is dropped. Minced garlic is off the list at the reviewer's request; use the garlic you have. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
       "days": [
         {
           "date": "2026-12-06",
@@ -1520,12 +1520,12 @@
         {
           "date": "2026-12-07",
           "weekday": "Monday",
-          "title": "Sheet-pan chicken fajitas",
-          "recipeId": "sheet-pan-chicken-fajitas",
+          "title": "Garlic butter pork chops",
+          "recipeId": "garlic-butter-pork-chops",
           "servings": 6,
           "breakfast": "Cabot plain Greek yogurt with strawberries and walnuts; Ratio yogurt cups for the kids; eggs for anyone who wants them",
           "lunch": "Leftover Mississippi pot roast (if any); backup: deli turkey and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "No evening plans, so keep it quick. Sheet-pan chicken fajitas, 425°F for 20 to 25 minutes, until the chicken is 165°F. Lettuce wraps or bowls with sour cream, mild cheddar, avocado, and salsa. Flour tortillas for the kids, not on this list. Chili powder, cumin, smoked paprika, garlic powder, and olive oil are on the shelf."
+          "dinnerNote": "Swapped in for chicken fajitas at review. No evening plans. About 6 boneless pork chops (about 3 lb), seared in batches 4 to 5 minutes a side until 145°F, basted with butter and garlic, then rested 3 minutes. Caesar salad on the side: romaine, Caesar dressing (check the label for sugar), and Parmesan from the shelf. Use the garlic you have; butter and spices are on the shelf. Rice for the kids, not on this list."
         },
         {
           "date": "2026-12-08",
@@ -1534,8 +1534,8 @@
           "recipeId": "egg-roll-bowl",
           "servings": 6,
           "breakfast": "Two Quest donuts or a Quest bar with coffee; scrambled eggs for everyone else",
-          "lunch": "Leftover sheet-pan chicken fajitas (if any); backup: chef salads with deli turkey and ham",
-          "dinnerNote": "Recycle day. Egg roll in a bowl, about 20 minutes: ground pork to 160°F with coleslaw, ginger, and coconut aminos. Use minced garlic from the jar. Rice for the kids, not on this list."
+          "lunch": "Leftover garlic butter pork chops (if any); backup: chef salads with deli turkey and ham",
+          "dinnerNote": "Recycle day. Egg roll in a bowl, about 20 minutes: ground pork to 160°F with coleslaw, ginger, and coconut aminos. Use the garlic you have (minced garlic is off this list). Rice for the kids, not on this list."
         },
         {
           "date": "2026-12-09",
@@ -1550,22 +1550,22 @@
         {
           "date": "2026-12-10",
           "weekday": "Thursday",
-          "title": "Broccoli ham bake",
-          "recipeId": "broccoli-ham-bake",
+          "title": "Leftovers night",
+          "recipeId": null,
           "servings": 6,
           "breakfast": "Leftover sausage and cheddar egg bake (if any); backup: Cabot yogurt or a Quest bar",
-          "lunch": "Leftover pizza bowls (if any); backup: chef salads with deli turkey and ham",
-          "dinnerNote": "Make the broccoli ham bake ahead and reheat so dinner is done by about 5:30. PACA MS boys basketball 6:30–7:30 PM overlaps Family Prism Concert 7–9:30 PM at Titusville High. Heat the oven to 375°F and bake until bubbling, about 25 minutes; the ham is already cooked (about 165°F in the center). Use minced garlic and mild cheddar. Dinner rolls for the kids, not on this list."
+          "lunch": "Chef salads with deli turkey and ham, or turkey and cheese roll-ups with pickles and string cheese; save the week's leftovers for dinner",
+          "dinnerNote": "Review pick: leftovers night, no new cooking. Reheat what is left from the week (pork chops, egg roll in a bowl, pizza bowls) until steaming hot (165°F). Eat by about 5:30: PACA MS boys basketball 6:30–7:30 PM overlaps Family Prism Concert 7–9:30 PM at Titusville High. Backup if the fridge is bare: turkey and cheese roll-ups and string cheese."
         },
         {
           "date": "2026-12-11",
           "weekday": "Friday",
-          "title": "Garlic Parmesan chicken",
-          "recipeId": "garlic-parmesan-chicken",
+          "title": "Broccoli ham bake",
+          "recipeId": "broccoli-ham-bake",
           "servings": 6,
           "breakfast": "Cabot plain Greek yogurt or a Quest bar; Ratio cups for the kids; eggs for anyone",
-          "lunch": "Leftover broccoli ham bake (if any); backup: deli turkey and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Garlic Parmesan chicken, 400°F for 20 to 30 minutes, until 165°F, with a side salad. Use minced garlic from the jar. Parmesan and butter are on the shelf. Chicken for this dinner is on the list; the recipe card's on-hand note is from an earlier week. One child is at a sleepover from 3 PM Friday through noon Saturday and may miss this dinner. Keep the usual about 6."
+          "lunch": "Leftovers from Thursday (if any); backup: deli turkey and cheese roll-ups with pickles and string cheese",
+          "dinnerNote": "Moved from Thursday at the reviewer's request. Broccoli ham bake: heat the oven to 375°F and bake until bubbling, about 25 minutes; the ham is already cooked (about 165°F in the center). Use the garlic you have and mild cheddar. Dinner rolls for the kids, not on this list. One child is at a sleepover from 3 PM Friday through noon Saturday and may miss this dinner. Keep the usual about 6."
         },
         {
           "date": "2026-12-12",
@@ -1574,8 +1574,8 @@
           "recipeId": "pork-carnitas",
           "servings": 6,
           "breakfast": "Fried eggs and sheet-pan bacon with strawberries, for about 6. One child is at a sleepover until noon and may miss breakfast.",
-          "lunch": "Leftover garlic Parmesan chicken (if any); backup: deli turkey and cheese roll-ups. The sleepover runs through noon, so that child may miss lunch.",
-          "dinnerNote": "Eat early, before the Titusville Christmas Parade (5–9 PM). Pork carnitas: 3 1/2 lb pork shoulder at 325°F until it shreds (about 3 hours), then broiled. Cabbage, cilantro, and lime. Use minced garlic from the jar. Cumin, chili powder, and oregano are on the shelf. Corn tortillas for the kids, not on this list."
+          "lunch": "Leftover broccoli ham bake (if any); backup: deli turkey and cheese roll-ups. The sleepover runs through noon, so that child may miss lunch.",
+          "dinnerNote": "Eat early, before the Titusville Christmas Parade (5–9 PM). Pork carnitas: 3 1/2 lb pork shoulder at 325°F until it shreds (about 3 hours), then broiled. Cabbage, cilantro, and lime. Use the garlic you have (minced garlic is off this list). Cumin, chili powder, and oregano are on the shelf. Corn tortillas for the kids, not on this list."
         }
       ],
       "grocery": [
@@ -1585,15 +1585,7 @@
           "items": [
             {
               "id": "yellow-onion",
-              "label": "Yellow onions, 3 — 2 Mon fajitas, 1 Sat carnitas."
-            },
-            {
-              "id": "bell-peppers",
-              "label": "Bell peppers, 4 — Mon fajitas, mixed colors."
-            },
-            {
-              "id": "minced-garlic",
-              "label": "Minced garlic, 1 jar — Replaces fresh garlic (Tue egg roll, Thu ham bake, Fri chicken, Sat carnitas)."
+              "label": "Yellow onions, 1 — Sat carnitas."
             },
             {
               "id": "green-beans",
@@ -1617,35 +1609,23 @@
             },
             {
               "id": "limes",
-              "label": "Limes, 4 — 2 Mon fajitas, about 2 for Sat carnitas (1/4 cup juice)."
-            },
-            {
-              "id": "butter-lettuce",
-              "label": "Butter lettuce, 1 head — Mon fajita wraps."
-            },
-            {
-              "id": "avocados",
-              "label": "Avocados, 2 — Mon fajitas."
+              "label": "Limes, 2 — Sat carnitas (1/4 cup juice)."
             },
             {
               "id": "cilantro",
-              "label": "Cilantro, 1 bunch — Mon optional, Sat carnitas (1/2 cup)."
+              "label": "Cilantro, 1 bunch — Sat carnitas (1/2 cup)."
             },
             {
               "id": "romaine",
-              "label": "Romaine hearts, 1 three-pack — Sun after-church chef salads."
+              "label": "Romaine hearts, 3 three-packs — 1 Sun after-church chef salads, 2 (about 4 1/2 hearts) Mon Caesar salad."
             },
             {
               "id": "cucumbers",
               "label": "Cucumbers, 2 — Sun lunch."
             },
             {
-              "id": "salad-greens",
-              "label": "Salad greens, 1 bag — Fri side salad."
-            },
-            {
               "id": "broccoli",
-              "label": "Broccoli, about 1 1/2 lb — Thu ham bake (about 6 cups)."
+              "label": "Broccoli, about 1 1/2 lb — Fri ham bake (about 6 cups)."
             },
             {
               "id": "berries",
@@ -1662,8 +1642,8 @@
               "label": "Boneless beef chuck roast, 5 lb — Sun pot roast."
             },
             {
-              "id": "chicken-breasts",
-              "label": "Boneless skinless chicken breasts, 6 lb — 3 lb Mon fajitas, 3 lb Fri garlic Parmesan chicken. Friday's card still says on hand from an earlier week; buy it this week."
+              "id": "pork-chops",
+              "label": "Boneless pork chops, about 1 inch thick, 6 (about 3 lb) — Mon garlic butter pork chops."
             },
             {
               "id": "ground-pork",
@@ -1679,7 +1659,7 @@
             },
             {
               "id": "ham",
-              "label": "Diced cooked ham, 12 oz — Thu ham bake."
+              "label": "Diced cooked ham, 12 oz — Fri ham bake."
             },
             {
               "id": "deli-ham",
@@ -1709,7 +1689,7 @@
             },
             {
               "id": "mild-cheddar",
-              "label": "Shredded mild cheddar cheese, 3 1/2 cups + 6 oz — 1 1/2 cups Mon fajitas, 2 cups Wed egg bake, 6 oz Thu ham bake, lunches. Mild, not sharp."
+              "label": "Shredded mild cheddar cheese, 2 cups + 6 oz — 2 cups Wed egg bake, 6 oz Fri ham bake, lunches. Mild, not sharp."
             },
             {
               "id": "mozzarella",
@@ -1717,15 +1697,11 @@
             },
             {
               "id": "heavy-cream",
-              "label": "Heavy cream, 1 pint — 1 cup Thu ham bake, 1/2 cup Wed egg bake."
+              "label": "Heavy cream, 1 pint — 1/2 cup Wed egg bake, 1 cup Fri ham bake."
             },
             {
               "id": "cream-cheese",
-              "label": "Cream cheese, 4 oz — Thu ham bake."
-            },
-            {
-              "id": "sour-cream",
-              "label": "Sour cream, 8 oz — Mon fajitas (1 cup)."
+              "label": "Cream cheese, 4 oz — Fri ham bake."
             },
             {
               "id": "greek-yogurt",
@@ -1782,24 +1758,20 @@
               "label": "Chicken broth, 1/2 cup — Check the shelf. Sat carnitas."
             },
             {
-              "id": "salsa",
-              "label": "Salsa, no sugar added, 1 cup — Check first. Mon fajitas."
-            },
-            {
               "id": "marinara",
               "label": "Rao's marinara, 1 jar (24 oz) — Wed uses 1 1/2 cups."
             },
             {
               "id": "onion-powder",
-              "label": "Onion powder, 1 tsp — Check first. Thu ham bake."
+              "label": "Onion powder, 1 tsp — Check first. Fri ham bake."
             },
             {
               "id": "dry-mustard",
-              "label": "Dry mustard, 1/2 tsp — Check first. Thu ham bake."
+              "label": "Dry mustard, 1/2 tsp — Check first. Fri ham bake."
             },
             {
               "id": "ranch",
-              "label": "Ranch dressing — Check first. Sun lunch and Fri salad."
+              "label": "Ranch dressing — Check first. Sun lunch."
             },
             {
               "id": "pickles",
@@ -1808,6 +1780,10 @@
             {
               "id": "walnuts",
               "label": "Chopped walnuts — Check first. Mon yogurt."
+            },
+            {
+              "id": "caesar-dressing",
+              "label": "Caesar dressing, about 1/2 cup — Check first and check the label for sugar. Mon Caesar salad."
             }
           ],
           "pantry": true
