@@ -179,6 +179,36 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "credit": "Mmm...chicken fajitas",
       "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied."
+    },
+    {
+      "file": "recipes/assets/photos/smash-burgers.jpg",
+      "sourceTitle": "File:Cali Smash Burger.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cali_Smash_Burger.jpg",
+      "author": "JIP",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work",
+      "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied."
+    },
+    {
+      "file": "recipes/assets/photos/herb-crusted-pork-loin.jpg",
+      "sourceTitle": "File:Roast pork loin (5647644620).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roast_pork_loin_(5647644620).jpg",
+      "author": "Father.Jack",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "Roast pork loin",
+      "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied."
+    },
+    {
+      "file": "recipes/assets/photos/prime-rib.jpg",
+      "sourceTitle": "File:Prime Rib cooked rare.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Rib_cooked_rare.jpg",
+      "author": "GRALISTAIR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work",
+      "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied."
     }
   ]
 }

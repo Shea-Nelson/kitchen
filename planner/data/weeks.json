@@ -1,14 +1,14 @@
 {
   "schema": "kitchen.weeks",
   "schemaVersion": 1,
-  "authoring": "Nov 10 afternoon swap for Sun Nov 8 through Sat Nov 14, 2026. Sunday Vital frozen pizza (store-bought, already eaten). Monday Kevin's frozen teriyaki (store-bought). Tuesday pizza night (one-time swap: Finn has friends over; no church Wednesday, Veterans Day). Wednesday garlic Parmesan chicken with side salad (chicken already on hand; moved from Tuesday this week only). Thursday broccoli ham bake. Friday garlic butter steak bites. Saturday out of town (also away Sunday Nov 15). Standing rule remains Wednesday is pizza night. Egg roll in a bowl and pork carnitas dropped. No seafood. No nutrition figures. Week of Nov 15–21, 2026 added Fri Nov 13 as the plan for review; swaps can still change it. Week of Nov 22–28, 2026 added Fri Nov 20 as the plan for review (Thanksgiving week; grandparents visiting); swaps can still change it. Updated later Fri Nov 20: Thursday dinner is at Dawn's in Cocoa Beach, not at home; leftover-turkey lunches were replaced. Updated Mon Nov 23: Monday dinner is grilled burgers with Pop Pop (no written recipe). Lemon garlic chicken thighs is unassigned, not rescheduled. The week may change because plans are chaotic. Week of Nov 29–Dec 5, 2026 added as a fresh plan for review. Saturday dinner is Jacob's wedding reception. Week of Dec 6–12, 2026 added as a proposed plan for review, not locked. Locked Mon Dec 7, 2026 with the review picks for Dec 6–12: Sunday pot roast as planned; Monday garlic butter pork chops (swapped from sheet-pan chicken fajitas); Tuesday egg roll in a bowl, Wednesday pizza night, Saturday pork carnitas approved; Thursday leftovers night (no new cooking); Friday broccoli ham bake (moved from Thursday); garlic Parmesan chicken dropped. Minced garlic removed from the list at the reviewer's request. Week of Dec 13–19, 2026 added as a proposed plan for review, not locked. Mon Dec 7 second review send: dinners unchanged; 11 grocery leave-offs applied (diced ham, breakfast sausage, pepperoni, mozzarella, pepperoncini, onion powder, dry mustard, ranch, Caesar dressing, dill pickles, chopped walnuts). Locked Mon Dec 7, 2026 with the review picks for Dec 13–19: all seven dinners approved as planned (Sunday slow-cooker shredded beef taco bowls, Monday lemon garlic chicken thighs, Tuesday turkey burger lettuce wraps, Wednesday pizza night, Thursday garlic butter salmon and asparagus, Friday bacon ranch chicken bake, Saturday Tuscan chicken); no grocery edits.",
+  "authoring": "Nov 10 afternoon swap for Sun Nov 8 through Sat Nov 14, 2026. Sunday Vital frozen pizza (store-bought, already eaten). Monday Kevin's frozen teriyaki (store-bought). Tuesday pizza night (one-time swap: Finn has friends over; no church Wednesday, Veterans Day). Wednesday garlic Parmesan chicken with side salad (chicken already on hand; moved from Tuesday this week only). Thursday broccoli ham bake. Friday garlic butter steak bites. Saturday out of town (also away Sunday Nov 15). Standing rule remains Wednesday is pizza night. Egg roll in a bowl and pork carnitas dropped. No seafood. No nutrition figures. Week of Nov 15\u201321, 2026 added Fri Nov 13 as the plan for review; swaps can still change it. Week of Nov 22\u201328, 2026 added Fri Nov 20 as the plan for review (Thanksgiving week; grandparents visiting); swaps can still change it. Updated later Fri Nov 20: Thursday dinner is at Dawn's in Cocoa Beach, not at home; leftover-turkey lunches were replaced. Updated Mon Nov 23: Monday dinner is grilled burgers with Pop Pop (no written recipe). Lemon garlic chicken thighs is unassigned, not rescheduled. The week may change because plans are chaotic. Week of Nov 29\u2013Dec 5, 2026 added as a fresh plan for review. Saturday dinner is Jacob's wedding reception. Week of Dec 6\u201312, 2026 added as a proposed plan for review, not locked. Locked Mon Dec 7, 2026 with the review picks for Dec 6\u201312: Sunday pot roast as planned; Monday garlic butter pork chops (swapped from sheet-pan chicken fajitas); Tuesday egg roll in a bowl, Wednesday pizza night, Saturday pork carnitas approved; Thursday leftovers night (no new cooking); Friday broccoli ham bake (moved from Thursday); garlic Parmesan chicken dropped. Minced garlic removed from the list at the reviewer's request. Week of Dec 13\u201319, 2026 added as a proposed plan for review, not locked. Mon Dec 7 second review send: dinners unchanged; 11 grocery leave-offs applied (diced ham, breakfast sausage, pepperoni, mozzarella, pepperoncini, onion powder, dry mustard, ranch, Caesar dressing, dill pickles, chopped walnuts). Locked Mon Dec 7, 2026 with the review picks for Dec 13\u201319: all seven dinners approved as planned (Sunday slow-cooker shredded beef taco bowls, Monday lemon garlic chicken thighs, Tuesday turkey burger lettuce wraps, Wednesday pizza night, Thursday garlic butter salmon and asparagus, Friday bacon ranch chicken bake, Saturday Tuscan chicken); no grocery edits. Week of Dec 20\u201326, 2026 added as a proposed plan for review, not locked. Christmas week: Thursday is Christmas Eve and Friday is Christmas Day; both dinners are festive and easy to swap if plans change.",
   "household": "Family of five. Home-cooked dinners are written for about 6 adult portions. Adults eat keto or low-carb. Kid starches are optional and listed on their own. Store-bought nights and away nights have no invented recipes. Wednesday is always pizza night.",
   "weeks": [
     {
       "id": "2026-11-08",
       "startsOn": "2026-11-08",
       "endsOn": "2026-11-14",
-      "title": "Sun Nov 8 – Sat Nov 14, 2026",
+      "title": "Sun Nov 8 \u2013 Sat Nov 14, 2026",
       "groceryNote": "Written shopping list for the remaining home-cooked dinners this week (Tue pizza bowls, Wed chicken already on hand, Thu ham bake, Fri steak bites). It does not resize when you change one dinner's portions. Pantry staples, salt, and pepper: check the shelf before buying. Nothing here orders food. Do not buy more chicken. Items only needed for egg roll in a bowl or carnitas are removed. No seafood.",
       "days": [
         {
@@ -93,11 +93,11 @@
             },
             {
               "id": "ham",
-              "label": "Cooked ham, about 2.5–3 lb (Thursday broccoli ham bake)"
+              "label": "Cooked ham, about 2.5\u20133 lb (Thursday broccoli ham bake)"
             },
             {
               "id": "chicken",
-              "label": "Boneless skinless chicken breasts, about 3 lb — already on hand for Wednesday. Check the amount and that it stays safe to cook. Do not buy more."
+              "label": "Boneless skinless chicken breasts, about 3 lb \u2014 already on hand for Wednesday. Check the amount and that it stays safe to cook. Do not buy more."
             },
             {
               "id": "sausage",
@@ -167,7 +167,7 @@
             },
             {
               "id": "starbucks-brewed-coffee",
-              "label": "Starbucks unsweetened brewed coffee — Refrigerated"
+              "label": "Starbucks unsweetened brewed coffee \u2014 Refrigerated"
             },
             {
               "id": "starbucks-caramel-creamer",
@@ -270,11 +270,11 @@
           "items": [
             {
               "id": "vital-pizza",
-              "label": "Vital frozen pizza — Sunday, already eaten"
+              "label": "Vital frozen pizza \u2014 Sunday, already eaten"
             },
             {
               "id": "kevins-teriyaki",
-              "label": "Kevin's Natural Foods frozen teriyaki — Monday night"
+              "label": "Kevin's Natural Foods frozen teriyaki \u2014 Monday night"
             }
           ]
         },
@@ -316,7 +316,7 @@
       "id": "2026-11-15",
       "startsOn": "2026-11-15",
       "endsOn": "2026-11-21",
-      "title": "Sun Nov 15 – Sat Nov 21, 2026",
+      "title": "Sun Nov 15 \u2013 Sat Nov 21, 2026",
       "groceryNote": "Plan for review, posted Fri Nov 13. One combined list for all seven dinners plus breakfasts, lunches, snacks, and kid sides. Nothing is confirmed on hand this week; check the pantry, spices, butter, and garlic before buying. Yogurt, Quest, and Crystal Light amounts still need confirming. Nothing here orders food. No seafood.",
       "days": [
         {
@@ -337,7 +337,7 @@
           "servings": 6,
           "breakfast": "Cabot 10% milkfat plain Greek yogurt with a few berries and walnuts",
           "lunch": "Leftover egg roll in a bowl; otherwise turkey and cheese roll-ups",
-          "dinnerNote": "Chicken breasts under a cream cheese ranch layer with cheddar and bacon, side salad. Bake at 400°F until 165°F. Rolls for the kids."
+          "dinnerNote": "Chicken breasts under a cream cheese ranch layer with cheddar and bacon, side salad. Bake at 400\u00b0F until 165\u00b0F. Rolls for the kids."
         },
         {
           "date": "2026-11-17",
@@ -377,7 +377,7 @@
           "servings": 6,
           "breakfast": "Weekday scrambled eggs with sheet-pan bacon",
           "lunch": "Leftover broccoli ham bake if available; otherwise deli turkey and cheese roll-ups",
-          "dinnerNote": "Quick skillet turkey burgers with cheddar in lettuce wraps, cooked to 165°F. Buns for the kids. Early release and a sleepover night."
+          "dinnerNote": "Quick skillet turkey burgers with cheddar in lettuce wraps, cooked to 165\u00b0F. Buns for the kids. Early release and a sleepover night."
         },
         {
           "date": "2026-11-21",
@@ -397,75 +397,75 @@
           "items": [
             {
               "id": "coleslaw-mix",
-              "label": "Coleslaw mix, 2 bags (about 14 oz each) — Sun egg roll"
+              "label": "Coleslaw mix, 2 bags (about 14 oz each) \u2014 Sun egg roll"
             },
             {
               "id": "green-onions",
-              "label": "Green onions, 2 bunches — Sun egg roll, Mon chicken"
+              "label": "Green onions, 2 bunches \u2014 Sun egg roll, Mon chicken"
             },
             {
               "id": "ginger",
-              "label": "Fresh ginger, 1 small knob — Sun egg roll"
+              "label": "Fresh ginger, 1 small knob \u2014 Sun egg roll"
             },
             {
               "id": "garlic",
-              "label": "Garlic, 2 heads — check supply"
+              "label": "Garlic, 2 heads \u2014 check supply"
             },
             {
               "id": "romaine",
-              "label": "Romaine, 4 heads — 2 for Tue taco bowls, 2 for lunches"
+              "label": "Romaine, 4 heads \u2014 2 for Tue taco bowls, 2 for lunches"
             },
             {
               "id": "salad-greens",
-              "label": "Salad greens, 2 bags — Mon and Sat side salads"
+              "label": "Salad greens, 2 bags \u2014 Mon and Sat side salads"
             },
             {
               "id": "lettuce-heads",
-              "label": "Butter or iceberg lettuce, 2 heads — Fri wraps"
+              "label": "Butter or iceberg lettuce, 2 heads \u2014 Fri wraps"
             },
             {
               "id": "tomatoes",
-              "label": "Tomatoes, 2 — Fri wraps"
+              "label": "Tomatoes, 2 \u2014 Fri wraps"
             },
             {
               "id": "red-onion",
-              "label": "Red onion, 1 — Fri wraps"
+              "label": "Red onion, 1 \u2014 Fri wraps"
             },
             {
               "id": "avocados",
-              "label": "Avocados, 2 — Tue taco bowls"
+              "label": "Avocados, 2 \u2014 Tue taco bowls"
             },
             {
               "id": "limes",
-              "label": "Limes, 2 — Tue taco bowls"
+              "label": "Limes, 2 \u2014 Tue taco bowls"
             },
             {
               "id": "cilantro",
-              "label": "Cilantro, 1 bunch — Tue taco bowls"
+              "label": "Cilantro, 1 bunch \u2014 Tue taco bowls"
             },
             {
               "id": "broccoli",
-              "label": "Broccoli, 3 lb — Thu ham bake"
+              "label": "Broccoli, 3 lb \u2014 Thu ham bake"
             },
             {
               "id": "cauliflower",
-              "label": "Cauliflower, 2 heads — Sat mash"
+              "label": "Cauliflower, 2 heads \u2014 Sat mash"
             },
             {
               "id": "mushrooms",
-              "label": "Mushrooms, 1.5 lb — 8 oz Wed pizza bowls, 1 lb Sat steak bites"
+              "label": "Mushrooms, 1.5 lb \u2014 8 oz Wed pizza bowls, 1 lb Sat steak bites"
             },
             {
               "id": "green-pepper",
-              "label": "Green pepper, 1 — Wed pizza bowls"
+              "label": "Green pepper, 1 \u2014 Wed pizza bowls"
             },
             {
               "id": "berries",
-              "label": "Berries, 1 small pack — Mon yogurt breakfast"
+              "label": "Berries, 1 small pack \u2014 Mon yogurt breakfast"
             },
             {
               "id": "parsley",
-              "label": "Fresh parsley, 1 small bunch — optional garnish"
+              "label": "Fresh parsley, 1 small bunch \u2014 optional garnish"
             }
           ]
         },
@@ -475,51 +475,51 @@
           "items": [
             {
               "id": "ground-pork",
-              "label": "Ground pork, 3 lb — Sun egg roll"
+              "label": "Ground pork, 3 lb \u2014 Sun egg roll"
             },
             {
               "id": "chicken-breasts",
-              "label": "Boneless skinless chicken breasts, about 3.5 lb — Mon bake"
+              "label": "Boneless skinless chicken breasts, about 3.5 lb \u2014 Mon bake"
             },
             {
               "id": "chuck-roast",
-              "label": "Boneless beef chuck roast, about 3.5 lb — Tue taco bowls"
+              "label": "Boneless beef chuck roast, about 3.5 lb \u2014 Tue taco bowls"
             },
             {
               "id": "italian-sausage",
-              "label": "Italian sausage, 1 lb, no added sugar — Wed pizza bowls"
+              "label": "Italian sausage, 1 lb, no added sugar \u2014 Wed pizza bowls"
             },
             {
               "id": "pepperoni",
-              "label": "Pepperoni, 4 oz — Wed pizza bowls"
+              "label": "Pepperoni, 4 oz \u2014 Wed pizza bowls"
             },
             {
               "id": "ham",
-              "label": "Cooked ham, about 2.5–3 lb — Thu ham bake"
+              "label": "Cooked ham, about 2.5\u20133 lb \u2014 Thu ham bake"
             },
             {
               "id": "ground-turkey",
-              "label": "Ground turkey (93% lean), 3 lb — Fri burgers"
+              "label": "Ground turkey (93% lean), 3 lb \u2014 Fri burgers"
             },
             {
               "id": "sirloin",
-              "label": "Sirloin steak, about 4 lb — Sat steak bites"
+              "label": "Sirloin steak, about 4 lb \u2014 Sat steak bites"
             },
             {
               "id": "breakfast-sausage",
-              "label": "Breakfast sausage, 1 lb — Wed egg bake"
+              "label": "Breakfast sausage, 1 lb \u2014 Wed egg bake"
             },
             {
               "id": "bacon",
-              "label": "Bacon, 2 lb — Mon chicken bake (8 oz), Fri and Sat breakfasts"
+              "label": "Bacon, 2 lb \u2014 Mon chicken bake (8 oz), Fri and Sat breakfasts"
             },
             {
               "id": "deli-turkey",
-              "label": "Deli turkey, 1 lb — lunch roll-ups"
+              "label": "Deli turkey, 1 lb \u2014 lunch roll-ups"
             },
             {
               "id": "hot-dogs",
-              "label": "All-beef hot dogs, 2 packs (16) — Sat lunch"
+              "label": "All-beef hot dogs, 2 packs (16) \u2014 Sat lunch"
             }
           ]
         },
@@ -529,43 +529,43 @@
           "items": [
             {
               "id": "eggs",
-              "label": "Eggs, 3 dozen — egg bake, Fri scrambled eggs, Sat pancakes, cooking"
+              "label": "Eggs, 3 dozen \u2014 egg bake, Fri scrambled eggs, Sat pancakes, cooking"
             },
             {
               "id": "cheddar",
-              "label": "Shredded mild cheddar, 2 lb — Mon, Tue, Thu dinners, egg bake, roll-ups"
+              "label": "Shredded mild cheddar, 2 lb \u2014 Mon, Tue, Thu dinners, egg bake, roll-ups"
             },
             {
               "id": "cheddar-slices",
-              "label": "Mild cheddar slices, 12 — Fri burgers"
+              "label": "Mild cheddar slices, 12 \u2014 Fri burgers"
             },
             {
               "id": "mozzarella",
-              "label": "Mozzarella, 8 oz — Wed pizza bowls"
+              "label": "Mozzarella, 8 oz \u2014 Wed pizza bowls"
             },
             {
               "id": "heavy-cream",
-              "label": "Heavy cream, 1 pint — Thu ham bake (1 cup), egg bake, eggs"
+              "label": "Heavy cream, 1 pint \u2014 Thu ham bake (1 cup), egg bake, eggs"
             },
             {
               "id": "cream-cheese",
-              "label": "Cream cheese, 8 oz — Mon chicken bake (4 oz), Thu ham bake (4 oz)"
+              "label": "Cream cheese, 8 oz \u2014 Mon chicken bake (4 oz), Thu ham bake (4 oz)"
             },
             {
               "id": "sour-cream",
-              "label": "Sour cream, 16 oz — Mon chicken bake, Tue taco bowls"
+              "label": "Sour cream, 16 oz \u2014 Mon chicken bake, Tue taco bowls"
             },
             {
               "id": "butter",
-              "label": "Kerrygold butter, 1 lb — check supply"
+              "label": "Kerrygold butter, 1 lb \u2014 check supply"
             },
             {
               "id": "string-cheese",
-              "label": "String cheese, 1 pack — Thu lunch"
+              "label": "String cheese, 1 pack \u2014 Thu lunch"
             },
             {
               "id": "greek-yogurt",
-              "label": "Cabot 10% milkfat plain Greek yogurt — qty: confirm"
+              "label": "Cabot 10% milkfat plain Greek yogurt \u2014 qty: confirm"
             },
             {
               "id": "ratio-yogurt",
@@ -573,7 +573,7 @@
             },
             {
               "id": "starbucks-brewed-coffee",
-              "label": "Starbucks unsweetened brewed coffee — Refrigerated"
+              "label": "Starbucks unsweetened brewed coffee \u2014 Refrigerated"
             },
             {
               "id": "starbucks-caramel-creamer",
@@ -588,67 +588,67 @@
           "items": [
             {
               "id": "coconut-aminos",
-              "label": "Coconut aminos or tamari — Sun egg roll (1/2 cup)"
+              "label": "Coconut aminos or tamari \u2014 Sun egg roll (1/2 cup)"
             },
             {
               "id": "rice-vinegar",
-              "label": "Rice vinegar — Sun egg roll"
+              "label": "Rice vinegar \u2014 Sun egg roll"
             },
             {
               "id": "sesame-oil",
-              "label": "Sesame oil — Sun egg roll"
+              "label": "Sesame oil \u2014 Sun egg roll"
             },
             {
               "id": "ranch-seasoning",
-              "label": "Dry ranch seasoning mix, 1 packet (about 1 oz) — Mon chicken bake"
+              "label": "Dry ranch seasoning mix, 1 packet (about 1 oz) \u2014 Mon chicken bake"
             },
             {
               "id": "ranch",
-              "label": "Ranch dressing — side salads and lunches"
+              "label": "Ranch dressing \u2014 side salads and lunches"
             },
             {
               "id": "salsa",
-              "label": "Salsa, no sugar added, 1 jar (16 oz) — Tue taco bowls"
+              "label": "Salsa, no sugar added, 1 jar (16 oz) \u2014 Tue taco bowls"
             },
             {
               "id": "beef-broth",
-              "label": "Beef broth, small carton — Tue taco bowls (1/2 cup)"
+              "label": "Beef broth, small carton \u2014 Tue taco bowls (1/2 cup)"
             },
             {
               "id": "marinara",
-              "label": "Low-sugar marinara, such as Rao's, 1 jar (24 oz) — Wed pizza bowls"
+              "label": "Low-sugar marinara, such as Rao's, 1 jar (24 oz) \u2014 Wed pizza bowls"
             },
             {
               "id": "worcestershire",
-              "label": "Worcestershire sauce — Fri burgers"
+              "label": "Worcestershire sauce \u2014 Fri burgers"
             },
             {
               "id": "mayo",
-              "label": "Mayonnaise, such as avocado oil mayo — Fri wraps"
+              "label": "Mayonnaise, such as avocado oil mayo \u2014 Fri wraps"
             },
             {
               "id": "mustard",
-              "label": "Mustard — Fri wraps, lunch roll-ups"
+              "label": "Mustard \u2014 Fri wraps, lunch roll-ups"
             },
             {
               "id": "pickles",
-              "label": "Pickles — Fri wraps, Thu lunch"
+              "label": "Pickles \u2014 Fri wraps, Thu lunch"
             },
             {
               "id": "sauerkraut",
-              "label": "Sauerkraut — Sat lunch"
+              "label": "Sauerkraut \u2014 Sat lunch"
             },
             {
               "id": "almond-flour",
-              "label": "Almond flour — Sat pancakes"
+              "label": "Almond flour \u2014 Sat pancakes"
             },
             {
               "id": "sugar-free-syrup",
-              "label": "Sugar-free syrup — Sat pancakes"
+              "label": "Sugar-free syrup \u2014 Sat pancakes"
             },
             {
               "id": "walnuts",
-              "label": "Walnuts — Mon yogurt breakfast"
+              "label": "Walnuts \u2014 Mon yogurt breakfast"
             }
           ]
         },
@@ -659,11 +659,11 @@
           "items": [
             {
               "id": "chili-powder",
-              "label": "Chili powder — Tue taco bowls"
+              "label": "Chili powder \u2014 Tue taco bowls"
             },
             {
               "id": "cumin",
-              "label": "Ground cumin — Tue taco bowls"
+              "label": "Ground cumin \u2014 Tue taco bowls"
             },
             {
               "id": "oregano",
@@ -683,11 +683,11 @@
             },
             {
               "id": "dry-mustard",
-              "label": "Dry mustard — Thu ham bake"
+              "label": "Dry mustard \u2014 Thu ham bake"
             },
             {
               "id": "italian-seasoning",
-              "label": "Italian seasoning — Wed pizza bowls"
+              "label": "Italian seasoning \u2014 Wed pizza bowls"
             },
             {
               "id": "olive-oil",
@@ -709,15 +709,15 @@
           "items": [
             {
               "id": "quest",
-              "label": "Quest donuts or bars — qty: confirm"
+              "label": "Quest donuts or bars \u2014 qty: confirm"
             },
             {
               "id": "crystal-light",
-              "label": "Crystal Light — qty: confirm"
+              "label": "Crystal Light \u2014 qty: confirm"
             },
             {
               "id": "pork-rinds",
-              "label": "Pork rinds — Sat lunch and snacks"
+              "label": "Pork rinds \u2014 Sat lunch and snacks"
             }
           ]
         },
@@ -727,27 +727,27 @@
           "items": [
             {
               "id": "rice",
-              "label": "Rice — Sun egg roll (check pantry)"
+              "label": "Rice \u2014 Sun egg roll (check pantry)"
             },
             {
               "id": "dinner-rolls",
-              "label": "Dinner rolls, 1 pack — Mon"
+              "label": "Dinner rolls, 1 pack \u2014 Mon"
             },
             {
               "id": "flour-tortillas",
-              "label": "Flour tortillas, 1 pack — Tue"
+              "label": "Flour tortillas, 1 pack \u2014 Tue"
             },
             {
               "id": "kids-pizza",
-              "label": "Kids' pizza — Wed pizza night"
+              "label": "Kids' pizza \u2014 Wed pizza night"
             },
             {
               "id": "hamburger-buns",
-              "label": "Hamburger buns, 1 pack — Fri"
+              "label": "Hamburger buns, 1 pack \u2014 Fri"
             },
             {
               "id": "hot-dog-buns",
-              "label": "Hot dog buns, 1 pack — Sat lunch"
+              "label": "Hot dog buns, 1 pack \u2014 Sat lunch"
             },
             {
               "id": "chips",
@@ -761,7 +761,7 @@
       "id": "2026-11-22",
       "startsOn": "2026-11-22",
       "endsOn": "2026-11-28",
-      "title": "Sun Nov 22 – Sat Nov 28, 2026",
+      "title": "Sun Nov 22 \u2013 Sat Nov 28, 2026",
       "groceryNote": "Updated Fri Nov 20: Thanksgiving dinner is at Dawn's in Cocoa Beach. One combined list for the week's home meals, breakfasts, lunches, snacks, and kid sides, scaled once. No home Thanksgiving dinner, so turkey breasts, cauliflower mash, Brussels sprouts, cranberry sauce, and related items are off the list. Dinners Sun to Wed and Fri are sized for about 8 because the grandparents are visiting through Fri Nov 27; Wed pizza bowls and Sat are about 6. Thursday is breakfast and a light lunch only. Items marked 'check first' are staples or things likely left from the Nov 16 pickup. Quest amounts still need confirming. Not added (ask first): Rachael Ray dog food (added to the Nov 15 order). OPTI-FREE stays off. Nothing here orders food. No seafood. Updated Mon Nov 23: Monday dinner is grilled burgers with Pop Pop (keto-friendly lettuce wraps or bunless, with the usual toppings; no written recipe). Lemon garlic chicken thighs stays in the cookbook, unassigned, not rescheduled, so chicken thighs, broccoli, and lemons stay on the list for that meal. The week may change because plans are chaotic.",
       "days": [
         {
@@ -792,7 +792,7 @@
           "servings": 8,
           "breakfast": "Two Quest donuts or a Quest bar with coffee; weekday scrambled eggs for everyone else",
           "lunch": "Leftover grilled burgers (if any)",
-          "dinnerNote": "Ground beef, bacon, and cheddar under an egg-and-cream topping, baked at 350°F for 30 to 35 minutes; chopped pickles on top and a side salad. Tater tots for the kids."
+          "dinnerNote": "Ground beef, bacon, and cheddar under an egg-and-cream topping, baked at 350\u00b0F for 30 to 35 minutes; chopped pickles on top and a side salad. Tater tots for the kids."
         },
         {
           "date": "2026-11-25",
@@ -822,7 +822,7 @@
           "servings": 8,
           "breakfast": "Bacon, spinach, and cheddar frittata for about 8",
           "lunch": "Deli turkey and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Boneless chops seared to 145°F with a 3-minute rest and basted with garlic butter, plus a crouton-free Caesar salad. Leftover rolls or rice for the kids. The grandparents' last night on the calendar."
+          "dinnerNote": "Boneless chops seared to 145\u00b0F with a 3-minute rest and basted with garlic butter, plus a crouton-free Caesar salad. Leftover rolls or rice for the kids. The grandparents' last night on the calendar."
         },
         {
           "date": "2026-11-28",
@@ -832,7 +832,7 @@
           "servings": 6,
           "breakfast": "Fried eggs and sheet-pan bacon with strawberries, for about 6",
           "lunch": "Bunless all-beef hot dogs with sauerkraut and pork rinds (buns for the kids)",
-          "dinnerNote": "Gingerbread house day, back to the family of five. Chicken, peppers, and onions roasted at 425°F to 165°F; lettuce wraps or bowls with sour cream, cheese, avocado, and salsa. Flour tortillas for the kids."
+          "dinnerNote": "Gingerbread house day, back to the family of five. Chicken, peppers, and onions roasted at 425\u00b0F to 165\u00b0F; lettuce wraps or bowls with sour cream, cheese, avocado, and salsa. Flour tortillas for the kids."
         }
       ],
       "grocery": [
@@ -842,15 +842,15 @@
           "items": [
             {
               "id": "garlic",
-              "label": "Garlic, 2 heads — About 13 cloves this week. Check supply first."
+              "label": "Garlic, 2 heads \u2014 About 13 cloves this week. Check supply first."
             },
             {
               "id": "lemons",
-              "label": "Lemons, 2 — Unassigned lemon garlic chicken thighs; not rescheduled."
+              "label": "Lemons, 2 \u2014 Unassigned lemon garlic chicken thighs; not rescheduled."
             },
             {
               "id": "broccoli",
-              "label": "Broccoli crowns, 3 lb — Unassigned lemon garlic chicken thighs; not rescheduled."
+              "label": "Broccoli crowns, 3 lb \u2014 Unassigned lemon garlic chicken thighs; not rescheduled."
             },
             {
               "id": "green-beans",
@@ -858,11 +858,11 @@
             },
             {
               "id": "yellow-onion",
-              "label": "Yellow onions, 3 — 1 Tue, 2 Sat."
+              "label": "Yellow onions, 3 \u2014 1 Tue, 2 Sat."
             },
             {
               "id": "celery",
-              "label": "Celery, 1 bunch — For Thursday's snack board."
+              "label": "Celery, 1 bunch \u2014 For Thursday's snack board."
             },
             {
               "id": "bell-peppers",
@@ -870,7 +870,7 @@
             },
             {
               "id": "romaine",
-              "label": "Romaine hearts, 4 three-packs — 2 for Sun chef salads, 2 for Fri Caesar."
+              "label": "Romaine hearts, 4 three-packs \u2014 2 for Sun chef salads, 2 for Fri Caesar."
             },
             {
               "id": "salad-greens",
@@ -920,11 +920,11 @@
             },
             {
               "id": "chicken-thighs",
-              "label": "Bone-in, skin-on chicken thighs, about 5 lb (12 to 14) — Unassigned lemon garlic chicken thighs; not rescheduled."
+              "label": "Bone-in, skin-on chicken thighs, about 5 lb (12 to 14) \u2014 Unassigned lemon garlic chicken thighs; not rescheduled."
             },
             {
               "id": "ground-beef",
-              "label": "Ground beef (grass-fed if available), 4 1/2 lb — 3 lb Tue casserole, 1 1/2 lb Wed pizza bowls (or no-sugar Italian sausage if the store has it)."
+              "label": "Ground beef (grass-fed if available), 4 1/2 lb \u2014 3 lb Tue casserole, 1 1/2 lb Wed pizza bowls (or no-sugar Italian sausage if the store has it)."
             },
             {
               "id": "pepperoni",
@@ -940,15 +940,15 @@
             },
             {
               "id": "breakfast-sausage",
-              "label": "Breakfast sausage, 2 rolls (16 oz each) — The egg bake uses about 1 1/2 lb."
+              "label": "Breakfast sausage, 2 rolls (16 oz each) \u2014 The egg bake uses about 1 1/2 lb."
             },
             {
               "id": "bacon",
-              "label": "Bacon, about 4 lb — 1 1/2 lb Sun breakfast, 12 oz Tue casserole, 12 oz Fri frittata, 12 oz Sat breakfast."
+              "label": "Bacon, about 4 lb \u2014 1 1/2 lb Sun breakfast, 12 oz Tue casserole, 12 oz Fri frittata, 12 oz Sat breakfast."
             },
             {
               "id": "deli-turkey",
-              "label": "Deli turkey, 3 lb — Sunday chef salads and Friday roll-ups."
+              "label": "Deli turkey, 3 lb \u2014 Sunday chef salads and Friday roll-ups."
             },
             {
               "id": "deli-ham",
@@ -956,7 +956,7 @@
             },
             {
               "id": "hot-dogs",
-              "label": "All-beef hot dogs, 1 pack (8) — Saturday lunch."
+              "label": "All-beef hot dogs, 1 pack (8) \u2014 Saturday lunch."
             }
           ]
         },
@@ -966,7 +966,7 @@
           "items": [
             {
               "id": "eggs",
-              "label": "Eggs, 8 dozen — About 86: 16 Sun, 6 Tue casserole, 18 Wed egg bake, 14 Fri frittata, 12 Sat, 8 hard-boiled for Sunday salads, plus weekday eggs. Count what is left first."
+              "label": "Eggs, 8 dozen \u2014 About 86: 16 Sun, 6 Tue casserole, 18 Wed egg bake, 14 Fri frittata, 12 Sat, 8 hard-boiled for Sunday salads, plus weekday eggs. Count what is left first."
             },
             {
               "id": "cheddar",
@@ -990,7 +990,7 @@
             },
             {
               "id": "butter",
-              "label": "Kerrygold butter, 1/2 lb (2 sticks), plus what is on hand — The week uses about 2 sticks. Check supply."
+              "label": "Kerrygold butter, 1/2 lb (2 sticks), plus what is on hand \u2014 The week uses about 2 sticks. Check supply."
             },
             {
               "id": "string-cheese",
@@ -998,7 +998,7 @@
             },
             {
               "id": "greek-yogurt",
-              "label": "Cabot plain Greek yogurt, 1 tub (2 lb) — Same as the Nov 16 order (Cabot whole milk plain Greek, 2 lb, x1, which was kept). First choice is Cabot 10% milkfat plain Greek."
+              "label": "Cabot plain Greek yogurt, 1 tub (2 lb) \u2014 Same as the Nov 16 order (Cabot whole milk plain Greek, 2 lb, x1, which was kept). First choice is Cabot 10% milkfat plain Greek."
             },
             {
               "id": "ratio-yogurt",
@@ -1006,7 +1006,7 @@
             },
             {
               "id": "starbucks-brewed-coffee",
-              "label": "Starbucks unsweetened brewed coffee — Refrigerated"
+              "label": "Starbucks unsweetened brewed coffee \u2014 Refrigerated"
             },
             {
               "id": "starbucks-caramel-creamer",
@@ -1036,11 +1036,11 @@
             },
             {
               "id": "marinara",
-              "label": "Rao's marinara, 1 jar (24 oz) — Uses 1 1/2 cups."
+              "label": "Rao's marinara, 1 jar (24 oz) \u2014 Uses 1 1/2 cups."
             },
             {
               "id": "caesar-dressing",
-              "label": "Caesar dressing, 1 bottle — Check the label for added sugar."
+              "label": "Caesar dressing, 1 bottle \u2014 Check the label for added sugar."
             },
             {
               "id": "salsa",
@@ -1056,27 +1056,27 @@
             },
             {
               "id": "mustard",
-              "label": "Yellow mustard — Check supply."
+              "label": "Yellow mustard \u2014 Check supply."
             },
             {
               "id": "worcestershire",
-              "label": "Worcestershire sauce — Check supply."
+              "label": "Worcestershire sauce \u2014 Check supply."
             },
             {
               "id": "ranch",
-              "label": "Ranch dressing, 16 oz — Some may be left from the Nov 16 pickup. Check first."
+              "label": "Ranch dressing, 16 oz \u2014 Some may be left from the Nov 16 pickup. Check first."
             },
             {
               "id": "walnuts",
-              "label": "Chopped walnuts — Likely on hand from the Nov 16 pickup."
+              "label": "Chopped walnuts \u2014 Likely on hand from the Nov 16 pickup."
             },
             {
               "id": "sauerkraut",
-              "label": "Sauerkraut — Likely on hand from the Nov 16 pickup. Saturday lunch."
+              "label": "Sauerkraut \u2014 Likely on hand from the Nov 16 pickup. Saturday lunch."
             },
             {
               "id": "coffee",
-              "label": "Coffee — Check supply; extra adults this week."
+              "label": "Coffee \u2014 Check supply; extra adults this week."
             }
           ],
           "pantry": true
@@ -1087,39 +1087,39 @@
           "items": [
             {
               "id": "olive-oil",
-              "label": "Olive oil — Check supply."
+              "label": "Olive oil \u2014 Check supply."
             },
             {
               "id": "salt",
-              "label": "Salt — Check first."
+              "label": "Salt \u2014 Check first."
             },
             {
               "id": "black-pepper",
-              "label": "Black pepper — Check first."
+              "label": "Black pepper \u2014 Check first."
             },
             {
               "id": "garlic-powder",
-              "label": "Garlic powder — Check first."
+              "label": "Garlic powder \u2014 Check first."
             },
             {
               "id": "smoked-paprika",
-              "label": "Smoked paprika — Check first."
+              "label": "Smoked paprika \u2014 Check first."
             },
             {
               "id": "oregano",
-              "label": "Dried oregano — Check first."
+              "label": "Dried oregano \u2014 Check first."
             },
             {
               "id": "chili-powder",
-              "label": "Chili powder — Check first."
+              "label": "Chili powder \u2014 Check first."
             },
             {
               "id": "cumin",
-              "label": "Ground cumin — Check first."
+              "label": "Ground cumin \u2014 Check first."
             },
             {
               "id": "italian-seasoning",
-              "label": "Italian seasoning — Check first."
+              "label": "Italian seasoning \u2014 Check first."
             }
           ],
           "pantry": true
@@ -1130,15 +1130,15 @@
           "items": [
             {
               "id": "quest",
-              "label": "Quest donuts or bars, qty: confirm — No amount on record yet."
+              "label": "Quest donuts or bars, qty: confirm \u2014 No amount on record yet."
             },
             {
               "id": "quest-crackers",
-              "label": "Quest protein crackers, Cheddar Blast, 1 box (4 ct) — Added to the Nov 15 order; worth keeping as a regular."
+              "label": "Quest protein crackers, Cheddar Blast, 1 box (4 ct) \u2014 Added to the Nov 15 order; worth keeping as a regular."
             },
             {
               "id": "crystal-light",
-              "label": "Crystal Light Raspberry Lemonade, 1 box (10 packets) — Same as the Nov 16 order."
+              "label": "Crystal Light Raspberry Lemonade, 1 box (10 packets) \u2014 Same as the Nov 16 order."
             },
             {
               "id": "pork-rinds",
@@ -1152,11 +1152,11 @@
           "items": [
             {
               "id": "dinner-rolls",
-              "label": "Dinner rolls, 1 pack (12) — Extras go with Friday dinner."
+              "label": "Dinner rolls, 1 pack (12) \u2014 Extras go with Friday dinner."
             },
             {
               "id": "rice",
-              "label": "Rice — Check the pantry."
+              "label": "Rice \u2014 Check the pantry."
             },
             {
               "id": "tater-tots",
@@ -1172,11 +1172,11 @@
             },
             {
               "id": "hot-dog-buns",
-              "label": "Hot dog buns, 1 pack — Saturday lunch."
+              "label": "Hot dog buns, 1 pack \u2014 Saturday lunch."
             },
             {
               "id": "chips",
-              "label": "Lay's variety pack, 1 (18 ct) — Same as the Nov 16 order."
+              "label": "Lay's variety pack, 1 (18 ct) \u2014 Same as the Nov 16 order."
             }
           ]
         }
@@ -1186,7 +1186,7 @@
       "id": "2026-11-29",
       "startsOn": "2026-11-29",
       "endsOn": "2026-12-05",
-      "title": "Sun Nov 29 – Sat Dec 5, 2026",
+      "title": "Sun Nov 29 \u2013 Sat Dec 5, 2026",
       "groceryNote": "Fresh plan for review. Yogurt, Quest crackers and chips amounts match the Nov 16 order; Quest donuts/bars still need an amount. Saturday hot dogs are only needed if you're not eating at Jacob's reception. Grocery list edited by Nicole on Nov 27. Nothing here orders food; Giles owns the Walmart cart.",
       "days": [
         {
@@ -1197,7 +1197,7 @@
           "servings": 8,
           "breakfast": "Scrambled eggs with sheet-pan bacon and strawberries, for about 6 (12 eggs, 1 1/2 lb bacon)",
           "lunch": "After church: chef salads with deli turkey, ham, hard-boiled eggs, cheddar, grape tomatoes, cucumber, and ranch (before gingerbread houses at 1)",
-          "dinnerNote": "Start the slow cooker before church. No beans. Gingerbread houses 1–4 PM. Tortilla chips for the kids."
+          "dinnerNote": "Start the slow cooker before church. No beans. Gingerbread houses 1\u20134 PM. Tortilla chips for the kids."
         },
         {
           "date": "2026-11-30",
@@ -1207,7 +1207,7 @@
           "servings": 6,
           "breakfast": "Cabot plain Greek yogurt with strawberries and walnuts; Ratio yogurt cups for the kids; eggs for anyone who wants them",
           "lunch": "Leftover beef chili (if any); backup: deli turkey and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Bacon cheeseburger casserole with a side salad, sized for about 6: 2 1/4 lb ground beef browned to 160°F with 1 small onion, 9 oz bacon, 2 garlic cloves, 1 1/2 tbsp tomato paste, 1 1/2 tbsp yellow mustard, and 2 tsp Worcestershire; 2 1/4 cups cheddar; 5 eggs whisked with 1/2 cup plus 1 tbsp heavy cream. Bake at 350°F for 30 to 35 minutes until set (160°F). Top with about 6 tbsp chopped pickles. Tater tots for the kids."
+          "dinnerNote": "Bacon cheeseburger casserole with a side salad, sized for about 6: 2 1/4 lb ground beef browned to 160\u00b0F with 1 small onion, 9 oz bacon, 2 garlic cloves, 1 1/2 tbsp tomato paste, 1 1/2 tbsp yellow mustard, and 2 tsp Worcestershire; 2 1/4 cups cheddar; 5 eggs whisked with 1/2 cup plus 1 tbsp heavy cream. Bake at 350\u00b0F for 30 to 35 minutes until set (160\u00b0F). Top with about 6 tbsp chopped pickles. Tater tots for the kids."
         },
         {
           "date": "2026-12-01",
@@ -1217,7 +1217,7 @@
           "servings": 6,
           "breakfast": "Two Quest donuts or a Quest bar with coffee; scrambled eggs for everyone else",
           "lunch": "Leftover Bacon cheeseburger casserole (if any); backup: chef salads with deli turkey and ham",
-          "dinnerNote": "Busy night (concessions 5:30–7, orchestra rehearsal 6–8:30). About 25 to 30 minutes on two sheet pans; eat by about 5. Caesar salad, no croutons. Hoagie rolls or rice for the kids."
+          "dinnerNote": "Busy night (concessions 5:30\u20137, orchestra rehearsal 6\u20138:30). About 25 to 30 minutes on two sheet pans; eat by about 5. Caesar salad, no croutons. Hoagie rolls or rice for the kids."
         },
         {
           "date": "2026-12-02",
@@ -1225,9 +1225,9 @@
           "title": "Pizza night",
           "recipeId": "keto-pizza-bowls",
           "servings": 6,
-          "breakfast": "Sausage and cheddar egg bake (makes two mornings): 18 eggs, 1 lb breakfast sausage browned to 160°F, 2 cups cheddar, 1/2 cup heavy cream, 350°F for 35 to 40 minutes until set (160°F).",
+          "breakfast": "Sausage and cheddar egg bake (makes two mornings): 18 eggs, 1 lb breakfast sausage browned to 160\u00b0F, 2 cups cheddar, 1/2 cup heavy cream, 350\u00b0F for 35 to 40 minutes until set (160\u00b0F).",
           "lunch": "Leftover sheet-pan sausage and peppers (if any); backup: turkey and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Eat early; Route 56 game night at 6 PM. Kids' pizza (takeout or frozen). Adults: crustless keto pizza bowls, 1 1/2 lb ground beef browned to 160°F, 1 1/2 cups Rao's, 3 cups mozzarella, about 3 oz pepperoni, 400°F."
+          "dinnerNote": "Eat early; Route 56 game night at 6 PM. Kids' pizza (takeout or frozen). Adults: crustless keto pizza bowls, 1 1/2 lb ground beef browned to 160\u00b0F, 1 1/2 cups Rao's, 3 cups mozzarella, about 3 oz pepperoni, 400\u00b0F."
         },
         {
           "date": "2026-12-03",
@@ -1257,7 +1257,7 @@
           "servings": 6,
           "breakfast": "Fried eggs and sheet-pan bacon with strawberries, for about 6",
           "lunch": "Leftover crack chicken lettuce wraps (if any), early before the 1 PM wedding; backup: deli turkey and cheese roll-ups",
-          "dinnerNote": "Reception 5–11 PM. If you're not eating there: bunless all-beef hot dogs with sauerkraut and pork rinds (buns for the kids)."
+          "dinnerNote": "Reception 5\u201311 PM. If you're not eating there: bunless all-beef hot dogs with sauerkraut and pork rinds (buns for the kids)."
         }
       ],
       "grocery": [
@@ -1267,47 +1267,47 @@
           "items": [
             {
               "id": "yellow-onion",
-              "label": "Yellow onions, 4 — 1 Sun chili, 1 Mon casserole, 2 Tue."
+              "label": "Yellow onions, 4 \u2014 1 Sun chili, 1 Mon casserole, 2 Tue."
             },
             {
               "id": "bell-peppers",
-              "label": "Bell peppers, 5 — 1 green for Sun chili, 4 mixed for Tue."
+              "label": "Bell peppers, 5 \u2014 1 green for Sun chili, 4 mixed for Tue."
             },
             {
               "id": "minced-garlic",
-              "label": "Minced garlic, 1 jar — Replaces fresh garlic (Sun chili, Mon casserole, Tue, Thu)."
+              "label": "Minced garlic, 1 jar \u2014 Replaces fresh garlic (Sun chili, Mon casserole, Tue, Thu)."
             },
             {
               "id": "green-onions",
-              "label": "Green onions, 2 bunches — Sun chili, Fri chicken."
+              "label": "Green onions, 2 bunches \u2014 Sun chili, Fri chicken."
             },
             {
               "id": "cauliflower",
-              "label": "Cauliflower, 2 large heads — Thu."
+              "label": "Cauliflower, 2 large heads \u2014 Thu."
             },
             {
               "id": "mushrooms",
-              "label": "Baby bella mushrooms, 16 oz — Thu."
+              "label": "Baby bella mushrooms, 16 oz \u2014 Thu."
             },
             {
               "id": "romaine",
-              "label": "Romaine hearts, 2 three-packs — Sun chef salads, Tue Caesar."
+              "label": "Romaine hearts, 2 three-packs \u2014 Sun chef salads, Tue Caesar."
             },
             {
               "id": "salad-greens",
-              "label": "Spring mix, 3 containers (5 oz) — 2 Mon casserole side salad, 1 Thu."
+              "label": "Spring mix, 3 containers (5 oz) \u2014 2 Mon casserole side salad, 1 Thu."
             },
             {
               "id": "butter-lettuce",
-              "label": "Butter lettuce, 2 heads — Fri."
+              "label": "Butter lettuce, 2 heads \u2014 Fri."
             },
             {
               "id": "cucumbers",
-              "label": "Cucumbers, 2 — Sun lunch, Fri."
+              "label": "Cucumbers, 2 \u2014 Sun lunch, Fri."
             },
             {
               "id": "berries",
-              "label": "Strawberries, 2 lb — Sun, Mon, Sat breakfasts."
+              "label": "Strawberries, 2 lb \u2014 Sun, Mon, Sat breakfasts."
             }
           ]
         },
@@ -1317,39 +1317,39 @@
           "items": [
             {
               "id": "ground-beef",
-              "label": "Ground beef 80/20 (grass-fed if available), 7 3/4 lb — 4 lb Sun chili, 2 1/4 lb Mon casserole, 1 1/2 lb Wed pizza bowls."
+              "label": "Ground beef 80/20 (grass-fed if available), 7 3/4 lb \u2014 4 lb Sun chili, 2 1/4 lb Mon casserole, 1 1/2 lb Wed pizza bowls."
             },
             {
               "id": "chicken-breasts",
-              "label": "Boneless skinless chicken breasts, 4 lb — Fri."
+              "label": "Boneless skinless chicken breasts, 4 lb \u2014 Fri."
             },
             {
               "id": "italian-sausage-links",
-              "label": "Italian sausage links, no added sugar, 3 1/2 lb — Tue."
+              "label": "Italian sausage links, no added sugar, 3 1/2 lb \u2014 Tue."
             },
             {
               "id": "sirloin",
-              "label": "Sirloin steak, 4 lb — Thu."
+              "label": "Sirloin steak, 4 lb \u2014 Thu."
             },
             {
               "id": "deli-ham",
-              "label": "Sliced ham (Wright uncured, as before), 1 1/4 lb — Sun chef salads and backups."
+              "label": "Sliced ham (Wright uncured, as before), 1 1/4 lb \u2014 Sun chef salads and backups."
             },
             {
               "id": "bacon",
-              "label": "Bacon, about 4 1/2 lb — 1 1/2 lb Sun breakfast, 9 oz Mon casserole, 12 oz Fri chicken, 1 1/2 lb Sat breakfast."
+              "label": "Bacon, about 4 1/2 lb \u2014 1 1/2 lb Sun breakfast, 9 oz Mon casserole, 12 oz Fri chicken, 1 1/2 lb Sat breakfast."
             },
             {
               "id": "breakfast-sausage",
-              "label": "Breakfast sausage, 1 roll (16 oz) — Wed egg bake."
+              "label": "Breakfast sausage, 1 roll (16 oz) \u2014 Wed egg bake."
             },
             {
               "id": "pepperoni",
-              "label": "Pepperoni, 1 pack (3.5 oz) — Wed."
+              "label": "Pepperoni, 1 pack (3.5 oz) \u2014 Wed."
             },
             {
               "id": "hot-dogs",
-              "label": "All-beef hot dogs, 1 pack (8) — Sat backup if not eating at the reception."
+              "label": "All-beef hot dogs, 1 pack (8) \u2014 Sat backup if not eating at the reception."
             }
           ]
         },
@@ -1359,35 +1359,35 @@
           "items": [
             {
               "id": "eggs",
-              "label": "Eggs, 6 dozen — 12 Sun, 6 hard-boiled Sun lunch, 5 Mon casserole, 18 Wed egg bake, 12 Sat, plus weekday eggs. Count what's left first."
+              "label": "Eggs, 6 dozen \u2014 12 Sun, 6 hard-boiled Sun lunch, 5 Mon casserole, 18 Wed egg bake, 12 Sat, plus weekday eggs. Count what's left first."
             },
             {
               "id": "mild-cheddar",
-              "label": "Shredded mild cheddar cheese, 8 cups — Replaces the sharp cheddar. Covers Sun chili, 2 1/4 cups Mon casserole, Wed egg bake, Fri chicken, lunches."
+              "label": "Shredded mild cheddar cheese, 8 cups \u2014 Replaces the sharp cheddar. Covers Sun chili, 2 1/4 cups Mon casserole, Wed egg bake, Fri chicken, lunches."
             },
             {
               "id": "mozzarella",
-              "label": "Shredded mozzarella, 16 oz bag — Wed."
+              "label": "Shredded mozzarella, 16 oz bag \u2014 Wed."
             },
             {
               "id": "cream-cheese",
-              "label": "Cream cheese, 3 blocks (8 oz) — 4 oz Thu, 16 oz Fri."
+              "label": "Cream cheese, 3 blocks (8 oz) \u2014 4 oz Thu, 16 oz Fri."
             },
             {
               "id": "heavy-cream",
-              "label": "Heavy cream, 1 pint — Mon casserole, Wed egg bake."
+              "label": "Heavy cream, 1 pint \u2014 Mon casserole, Wed egg bake."
             },
             {
               "id": "sour-cream",
-              "label": "Sour cream, 16 oz — Sun chili."
+              "label": "Sour cream, 16 oz \u2014 Sun chili."
             },
             {
               "id": "greek-yogurt",
-              "label": "Cabot 10% milkfat plain Greek yogurt, 1 tub (2 lb) — Same as the Nov 16 order; confirm."
+              "label": "Cabot 10% milkfat plain Greek yogurt, 1 tub (2 lb) \u2014 Same as the Nov 16 order; confirm."
             },
             {
               "id": "ratio-yogurt",
-              "label": "Ratio protein yogurt cups, vanilla (kids), 1 pack (4 cups) — Same as the Nov 16 order; confirm."
+              "label": "Ratio protein yogurt cups, vanilla (kids), 1 pack (4 cups) \u2014 Same as the Nov 16 order; confirm."
             },
             {
               "id": "ratio-yogurt-strawberry",
@@ -1395,7 +1395,7 @@
             },
             {
               "id": "starbucks-brewed-coffee",
-              "label": "Starbucks unsweetened brewed coffee — Refrigerated"
+              "label": "Starbucks unsweetened brewed coffee \u2014 Refrigerated"
             },
             {
               "id": "starbucks-caramel-creamer",
@@ -1417,7 +1417,7 @@
             },
             {
               "id": "tomato-paste",
-              "label": "Tomato paste, 1 small can — 2 tbsp Sun chili, about 1 1/2 tbsp Mon casserole."
+              "label": "Tomato paste, 1 small can \u2014 2 tbsp Sun chili, about 1 1/2 tbsp Mon casserole."
             },
             {
               "id": "marinara",
@@ -1429,11 +1429,11 @@
             },
             {
               "id": "mustard",
-              "label": "Yellow mustard — Check first. Mon casserole."
+              "label": "Yellow mustard \u2014 Check first. Mon casserole."
             },
             {
               "id": "worcestershire",
-              "label": "Worcestershire sauce — Check first. Mon casserole."
+              "label": "Worcestershire sauce \u2014 Check first. Mon casserole."
             },
             {
               "id": "caesar-dressing",
@@ -1441,19 +1441,19 @@
             },
             {
               "id": "ranch",
-              "label": "Ranch dressing — Check first."
+              "label": "Ranch dressing \u2014 Check first."
             },
             {
               "id": "pickles",
-              "label": "Dill pickles — Check first. Mon casserole topping and backup lunches."
+              "label": "Dill pickles \u2014 Check first. Mon casserole topping and backup lunches."
             },
             {
               "id": "sauerkraut",
-              "label": "Sauerkraut — Check first."
+              "label": "Sauerkraut \u2014 Check first."
             },
             {
               "id": "walnuts",
-              "label": "Chopped walnuts — Check first."
+              "label": "Chopped walnuts \u2014 Check first."
             }
           ],
           "pantry": true
@@ -1476,7 +1476,7 @@
             },
             {
               "id": "pork-rinds",
-              "label": "Pork rinds, 1 bag (5 oz) — Sat backup if not eating at the reception."
+              "label": "Pork rinds, 1 bag (5 oz) \u2014 Sat backup if not eating at the reception."
             }
           ]
         },
@@ -1486,11 +1486,11 @@
           "items": [
             {
               "id": "tortilla-chips",
-              "label": "Tortilla chips, 1 bag — Sun."
+              "label": "Tortilla chips, 1 bag \u2014 Sun."
             },
             {
               "id": "tater-tots",
-              "label": "Frozen tater tots, 1 bag (32 oz) — Mon, for the kids."
+              "label": "Frozen tater tots, 1 bag (32 oz) \u2014 Mon, for the kids."
             },
             {
               "id": "chips",
@@ -1504,7 +1504,7 @@
       "id": "2026-12-06",
       "startsOn": "2026-12-06",
       "endsOn": "2026-12-12",
-      "title": "Sun Dec 6 – Sat Dec 12, 2026",
+      "title": "Sun Dec 6 \u2013 Sat Dec 12, 2026",
       "groceryNote": "Locked Mon Dec 7 with the review picks: Monday is garlic butter pork chops instead of chicken fajitas, Thursday is a leftovers night, and the broccoli ham bake moves to Friday. Garlic Parmesan chicken is dropped. Minced garlic is off the list at the reviewer's request; use the garlic you have. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart. Second review send (Mon Dec 7, 8:49 AM): the reviewer also left off diced ham, breakfast sausage, pepperoni, shredded mozzarella, pepperoncini, onion powder, dry mustard, ranch, Caesar dressing, dill pickles and chopped walnuts; use what you have.",
       "days": [
         {
@@ -1515,7 +1515,7 @@
           "servings": 8,
           "breakfast": "Scrambled eggs with sheet-pan bacon and strawberries, for about 6 (12 eggs, 1 1/2 lb bacon)",
           "lunch": "After church: chef salads with deli turkey, ham, hard-boiled eggs, cheddar, grape tomatoes, cucumber, and ranch",
-          "dinnerNote": "Start the slow cooker before church; eat around 5, before Christmas Worship Celebration 6–8 PM. Church is 10–11:30 AM. About 8 portions, so Monday has leftover: 5 lb boneless chuck roast, 2 lb green beans, 1 stick of butter (check the shelf; Kerrygold stays off this list), 1 ranch packet, 10 pepperoncini plus 1/4 cup brine, and 1/2 cup beef broth. On low about 8 hours, until it shreds (about 195°F to 205°F). Dinner rolls for the kids, not on this list."
+          "dinnerNote": "Start the slow cooker before church; eat around 5, before Christmas Worship Celebration 6\u20138 PM. Church is 10\u201311:30 AM. About 8 portions, so Monday has leftover: 5 lb boneless chuck roast, 2 lb green beans, 1 stick of butter (check the shelf; Kerrygold stays off this list), 1 ranch packet, 10 pepperoncini plus 1/4 cup brine, and 1/2 cup beef broth. On low about 8 hours, until it shreds (about 195\u00b0F to 205\u00b0F). Dinner rolls for the kids, not on this list."
         },
         {
           "date": "2026-12-07",
@@ -1525,7 +1525,7 @@
           "servings": 6,
           "breakfast": "Cabot plain Greek yogurt with strawberries and walnuts; Ratio yogurt cups for the kids; eggs for anyone who wants them",
           "lunch": "Leftover Mississippi pot roast (if any); backup: deli turkey and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Swapped in for chicken fajitas at review. No evening plans. About 6 boneless pork chops (about 3 lb), seared in batches 4 to 5 minutes a side until 145°F, basted with butter and garlic, then rested 3 minutes. Caesar salad on the side: romaine, Caesar dressing (check the label for sugar), and Parmesan from the shelf. Use the garlic you have; butter and spices are on the shelf. Rice for the kids, not on this list."
+          "dinnerNote": "Swapped in for chicken fajitas at review. No evening plans. About 6 boneless pork chops (about 3 lb), seared in batches 4 to 5 minutes a side until 145\u00b0F, basted with butter and garlic, then rested 3 minutes. Caesar salad on the side: romaine, Caesar dressing (check the label for sugar), and Parmesan from the shelf. Use the garlic you have; butter and spices are on the shelf. Rice for the kids, not on this list."
         },
         {
           "date": "2026-12-08",
@@ -1535,7 +1535,7 @@
           "servings": 6,
           "breakfast": "Two Quest donuts or a Quest bar with coffee; scrambled eggs for everyone else",
           "lunch": "Leftover garlic butter pork chops (if any); backup: chef salads with deli turkey and ham",
-          "dinnerNote": "Recycle day. Egg roll in a bowl, about 20 minutes: ground pork to 160°F with coleslaw, ginger, and coconut aminos. Use the garlic you have (minced garlic is off this list). Rice for the kids, not on this list."
+          "dinnerNote": "Recycle day. Egg roll in a bowl, about 20 minutes: ground pork to 160\u00b0F with coleslaw, ginger, and coconut aminos. Use the garlic you have (minced garlic is off this list). Rice for the kids, not on this list."
         },
         {
           "date": "2026-12-09",
@@ -1543,9 +1543,9 @@
           "title": "Pizza night",
           "recipeId": "keto-pizza-bowls",
           "servings": 6,
-          "breakfast": "Sausage and cheddar egg bake (makes two mornings): 18 eggs, 1 lb breakfast sausage browned to 160°F, 2 cups mild cheddar, 1/2 cup heavy cream, 350°F for 35 to 40 minutes until set (160°F).",
+          "breakfast": "Sausage and cheddar egg bake (makes two mornings): 18 eggs, 1 lb breakfast sausage browned to 160\u00b0F, 2 cups mild cheddar, 1/2 cup heavy cream, 350\u00b0F for 35 to 40 minutes until set (160\u00b0F).",
           "lunch": "Leftover egg roll in a bowl (if any); backup: turkey and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Eat early, before PRISM Dress Rehearsal at 4 PM if possible (rehearsal 4–6 PM, then Route 56 6–8:15 PM). Kids' pizza (takeout or frozen), not on this list. Adults: crustless keto pizza bowls, 1 1/2 lb ground beef browned to 160°F, 1 1/2 cups Rao's, 3 cups mozzarella, about 3 oz pepperoni, 400°F."
+          "dinnerNote": "Eat early, before PRISM Dress Rehearsal at 4 PM if possible (rehearsal 4\u20136 PM, then Route 56 6\u20138:15 PM). Kids' pizza (takeout or frozen), not on this list. Adults: crustless keto pizza bowls, 1 1/2 lb ground beef browned to 160\u00b0F, 1 1/2 cups Rao's, 3 cups mozzarella, about 3 oz pepperoni, 400\u00b0F."
         },
         {
           "date": "2026-12-10",
@@ -1555,7 +1555,7 @@
           "servings": 6,
           "breakfast": "Leftover sausage and cheddar egg bake (if any); backup: Cabot yogurt or a Quest bar",
           "lunch": "Chef salads with deli turkey and ham, or turkey and cheese roll-ups with pickles and string cheese; save the week's leftovers for dinner",
-          "dinnerNote": "Review pick: leftovers night, no new cooking. Reheat what is left from the week (pork chops, egg roll in a bowl, pizza bowls) until steaming hot (165°F). Eat by about 5:30: PACA MS boys basketball 6:30–7:30 PM overlaps Family Prism Concert 7–9:30 PM at Titusville High. Backup if the fridge is bare: turkey and cheese roll-ups and string cheese."
+          "dinnerNote": "Review pick: leftovers night, no new cooking. Reheat what is left from the week (pork chops, egg roll in a bowl, pizza bowls) until steaming hot (165\u00b0F). Eat by about 5:30: PACA MS boys basketball 6:30\u20137:30 PM overlaps Family Prism Concert 7\u20139:30 PM at Titusville High. Backup if the fridge is bare: turkey and cheese roll-ups and string cheese."
         },
         {
           "date": "2026-12-11",
@@ -1565,7 +1565,7 @@
           "servings": 6,
           "breakfast": "Cabot plain Greek yogurt or a Quest bar; Ratio cups for the kids; eggs for anyone",
           "lunch": "Leftovers from Thursday (if any); backup: deli turkey and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Moved from Thursday at the reviewer's request. Broccoli ham bake: heat the oven to 375°F and bake until bubbling, about 25 minutes; the ham is already cooked (about 165°F in the center). Use the garlic you have and mild cheddar. Dinner rolls for the kids, not on this list. One child is at a sleepover from 3 PM Friday through noon Saturday and may miss this dinner. Keep the usual about 6."
+          "dinnerNote": "Moved from Thursday at the reviewer's request. Broccoli ham bake: heat the oven to 375\u00b0F and bake until bubbling, about 25 minutes; the ham is already cooked (about 165\u00b0F in the center). Use the garlic you have and mild cheddar. Dinner rolls for the kids, not on this list. One child is at a sleepover from 3 PM Friday through noon Saturday and may miss this dinner. Keep the usual about 6."
         },
         {
           "date": "2026-12-12",
@@ -1575,7 +1575,7 @@
           "servings": 6,
           "breakfast": "Fried eggs and sheet-pan bacon with strawberries, for about 6. One child is at a sleepover until noon and may miss breakfast.",
           "lunch": "Leftover broccoli ham bake (if any); backup: deli turkey and cheese roll-ups. The sleepover runs through noon, so that child may miss lunch.",
-          "dinnerNote": "Eat early, before the Titusville Christmas Parade (5–9 PM). Pork carnitas: 3 1/2 lb pork shoulder at 325°F until it shreds (about 3 hours), then broiled. Cabbage, cilantro, and lime. Use the garlic you have (minced garlic is off this list). Cumin, chili powder, and oregano are on the shelf. Corn tortillas for the kids, not on this list."
+          "dinnerNote": "Eat early, before the Titusville Christmas Parade (5\u20139 PM). Pork carnitas: 3 1/2 lb pork shoulder at 325\u00b0F until it shreds (about 3 hours), then broiled. Cabbage, cilantro, and lime. Use the garlic you have (minced garlic is off this list). Cumin, chili powder, and oregano are on the shelf. Corn tortillas for the kids, not on this list."
         }
       ],
       "grocery": [
@@ -1585,51 +1585,51 @@
           "items": [
             {
               "id": "yellow-onion",
-              "label": "Yellow onions, 1 — Sat carnitas."
+              "label": "Yellow onions, 1 \u2014 Sat carnitas."
             },
             {
               "id": "green-beans",
-              "label": "Fresh green beans, 2 lb — Sun pot roast."
+              "label": "Fresh green beans, 2 lb \u2014 Sun pot roast."
             },
             {
               "id": "coleslaw-mix",
-              "label": "Coleslaw mix, 2 bags (about 14 oz each) — Tue egg roll."
+              "label": "Coleslaw mix, 2 bags (about 14 oz each) \u2014 Tue egg roll."
             },
             {
               "id": "cabbage",
-              "label": "Shredded cabbage, 2 cups — Sat carnitas."
+              "label": "Shredded cabbage, 2 cups \u2014 Sat carnitas."
             },
             {
               "id": "green-onions",
-              "label": "Green onions, 1 bunch — Tue egg roll (about 6)."
+              "label": "Green onions, 1 bunch \u2014 Tue egg roll (about 6)."
             },
             {
               "id": "ginger",
-              "label": "Fresh ginger, 1 small knob — Tue egg roll (1 1/2 tbsp)."
+              "label": "Fresh ginger, 1 small knob \u2014 Tue egg roll (1 1/2 tbsp)."
             },
             {
               "id": "limes",
-              "label": "Limes, 2 — Sat carnitas (1/4 cup juice)."
+              "label": "Limes, 2 \u2014 Sat carnitas (1/4 cup juice)."
             },
             {
               "id": "cilantro",
-              "label": "Cilantro, 1 bunch — Sat carnitas (1/2 cup)."
+              "label": "Cilantro, 1 bunch \u2014 Sat carnitas (1/2 cup)."
             },
             {
               "id": "romaine",
-              "label": "Romaine hearts, 3 three-packs — 1 Sun after-church chef salads, 2 (about 4 1/2 hearts) Mon Caesar salad."
+              "label": "Romaine hearts, 3 three-packs \u2014 1 Sun after-church chef salads, 2 (about 4 1/2 hearts) Mon Caesar salad."
             },
             {
               "id": "cucumbers",
-              "label": "Cucumbers, 2 — Sun lunch."
+              "label": "Cucumbers, 2 \u2014 Sun lunch."
             },
             {
               "id": "broccoli",
-              "label": "Broccoli, about 1 1/2 lb — Fri ham bake (about 6 cups)."
+              "label": "Broccoli, about 1 1/2 lb \u2014 Fri ham bake (about 6 cups)."
             },
             {
               "id": "berries",
-              "label": "Strawberries, 2 lb — Sun, Mon, and Sat breakfasts."
+              "label": "Strawberries, 2 lb \u2014 Sun, Mon, and Sat breakfasts."
             }
           ]
         },
@@ -1639,31 +1639,31 @@
           "items": [
             {
               "id": "chuck-roast",
-              "label": "Boneless beef chuck roast, 5 lb — Sun pot roast."
+              "label": "Boneless beef chuck roast, 5 lb \u2014 Sun pot roast."
             },
             {
               "id": "pork-chops",
-              "label": "Boneless pork chops, about 1 inch thick, 6 (about 3 lb) — Mon garlic butter pork chops."
+              "label": "Boneless pork chops, about 1 inch thick, 6 (about 3 lb) \u2014 Mon garlic butter pork chops."
             },
             {
               "id": "ground-pork",
-              "label": "Ground pork, 3 lb — Tue egg roll."
+              "label": "Ground pork, 3 lb \u2014 Tue egg roll."
             },
             {
               "id": "ground-beef",
-              "label": "Ground beef 80/20 (grass-fed if available), 1 1/2 lb — Wed pizza bowls."
+              "label": "Ground beef 80/20 (grass-fed if available), 1 1/2 lb \u2014 Wed pizza bowls."
             },
             {
               "id": "pork-shoulder",
-              "label": "Boneless pork shoulder, 3 1/2 lb — Sat carnitas."
+              "label": "Boneless pork shoulder, 3 1/2 lb \u2014 Sat carnitas."
             },
             {
               "id": "deli-ham",
-              "label": "Sliced ham (Wright uncured, as before), 1 1/4 lb — Sun chef salads and backup lunches."
+              "label": "Sliced ham (Wright uncured, as before), 1 1/4 lb \u2014 Sun chef salads and backup lunches."
             },
             {
               "id": "bacon",
-              "label": "Bacon, 3 lb — 1 1/2 lb Sun breakfast, 1 1/2 lb Sat breakfast."
+              "label": "Bacon, 3 lb \u2014 1 1/2 lb Sun breakfast, 1 1/2 lb Sat breakfast."
             }
           ]
         },
@@ -1673,27 +1673,27 @@
           "items": [
             {
               "id": "eggs",
-              "label": "Eggs, 5 dozen — 12 Sun breakfast, 6 hard-boiled Sun lunch, 18 Wed egg bake, 12 Sat breakfast, plus weekday eggs. Count what's left first."
+              "label": "Eggs, 5 dozen \u2014 12 Sun breakfast, 6 hard-boiled Sun lunch, 18 Wed egg bake, 12 Sat breakfast, plus weekday eggs. Count what's left first."
             },
             {
               "id": "mild-cheddar",
-              "label": "Shredded mild cheddar cheese, 2 cups + 6 oz — 2 cups Wed egg bake, 6 oz Fri ham bake, lunches. Mild, not sharp."
+              "label": "Shredded mild cheddar cheese, 2 cups + 6 oz \u2014 2 cups Wed egg bake, 6 oz Fri ham bake, lunches. Mild, not sharp."
             },
             {
               "id": "heavy-cream",
-              "label": "Heavy cream, 1 pint — 1/2 cup Wed egg bake, 1 cup Fri ham bake."
+              "label": "Heavy cream, 1 pint \u2014 1/2 cup Wed egg bake, 1 cup Fri ham bake."
             },
             {
               "id": "cream-cheese",
-              "label": "Cream cheese, 4 oz — Fri ham bake."
+              "label": "Cream cheese, 4 oz \u2014 Fri ham bake."
             },
             {
               "id": "greek-yogurt",
-              "label": "Cabot 10% milkfat plain Greek yogurt, 1 tub (2 lb) — Same as the Nov 16 order; confirm."
+              "label": "Cabot 10% milkfat plain Greek yogurt, 1 tub (2 lb) \u2014 Same as the Nov 16 order; confirm."
             },
             {
               "id": "ratio-yogurt",
-              "label": "Ratio protein yogurt cups, vanilla (kids), 1 pack (4 cups) — Same as the Nov 16 order; confirm."
+              "label": "Ratio protein yogurt cups, vanilla (kids), 1 pack (4 cups) \u2014 Same as the Nov 16 order; confirm."
             },
             {
               "id": "ratio-yogurt-strawberry",
@@ -1701,7 +1701,7 @@
             },
             {
               "id": "starbucks-brewed-coffee",
-              "label": "Starbucks unsweetened brewed coffee — Refrigerated"
+              "label": "Starbucks unsweetened brewed coffee \u2014 Refrigerated"
             },
             {
               "id": "starbucks-caramel-creamer",
@@ -1715,31 +1715,31 @@
           "items": [
             {
               "id": "beef-broth",
-              "label": "Beef broth, 1/2 cup — Check the shelf. Sun pot roast."
+              "label": "Beef broth, 1/2 cup \u2014 Check the shelf. Sun pot roast."
             },
             {
               "id": "ranch-seasoning",
-              "label": "Dry ranch seasoning, 1 packet (1 oz) — Sun pot roast."
+              "label": "Dry ranch seasoning, 1 packet (1 oz) \u2014 Sun pot roast."
             },
             {
               "id": "coconut-aminos",
-              "label": "Coconut aminos or tamari, 1/2 cup — Tue egg roll."
+              "label": "Coconut aminos or tamari, 1/2 cup \u2014 Tue egg roll."
             },
             {
               "id": "rice-vinegar",
-              "label": "Rice vinegar, 1 1/2 tbsp — Check first. Tue egg roll."
+              "label": "Rice vinegar, 1 1/2 tbsp \u2014 Check first. Tue egg roll."
             },
             {
               "id": "sesame-oil",
-              "label": "Sesame oil, 1 tbsp — Check first. Tue egg roll."
+              "label": "Sesame oil, 1 tbsp \u2014 Check first. Tue egg roll."
             },
             {
               "id": "chicken-broth",
-              "label": "Chicken broth, 1/2 cup — Check the shelf. Sat carnitas."
+              "label": "Chicken broth, 1/2 cup \u2014 Check the shelf. Sat carnitas."
             },
             {
               "id": "marinara",
-              "label": "Rao's marinara, 1 jar (24 oz) — Wed uses 1 1/2 cups."
+              "label": "Rao's marinara, 1 jar (24 oz) \u2014 Wed uses 1 1/2 cups."
             }
           ],
           "pantry": true
@@ -1768,7 +1768,7 @@
       "id": "2026-12-13",
       "startsOn": "2026-12-13",
       "endsOn": "2026-12-19",
-      "title": "Sun Dec 13 – Sat Dec 19, 2026",
+      "title": "Sun Dec 13 \u2013 Sat Dec 19, 2026",
       "groceryNote": "Locked Mon Dec 7 with the review picks: all seven dinners approved as planned, with no grocery edits. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
       "days": [
         {
@@ -1779,7 +1779,7 @@
           "servings": 6,
           "breakfast": "Scrambled eggs with sheet-pan bacon and strawberries, for about 6 (12 eggs, 1 1/2 lb bacon)",
           "lunch": "After church: leftover pork carnitas (if any) or chef salads with ham, hard-boiled eggs, cheddar, cucumber, and ranch",
-          "dinnerNote": "Start the slow cooker before church; eat around 5:30, before rehearsal at 6:30. Church is 10–11:30 AM. Slow-cooker shredded beef taco bowls, about 6: 3 1/2 lb chuck (grass-fed if available) with taco spices, 1 cup salsa (no sugar added), and 1/2 cup beef broth, on low about 8 hours until it shreds (around 200°F). Serve over romaine with mild cheddar, sour cream, avocado, cilantro, and lime. Flour tortillas for the kids, not on this list."
+          "dinnerNote": "Start the slow cooker before church; eat around 5:30, before rehearsal at 6:30. Church is 10\u201311:30 AM. Slow-cooker shredded beef taco bowls, about 6: 3 1/2 lb chuck (grass-fed if available) with taco spices, 1 cup salsa (no sugar added), and 1/2 cup beef broth, on low about 8 hours until it shreds (around 200\u00b0F). Serve over romaine with mild cheddar, sour cream, avocado, cilantro, and lime. Flour tortillas for the kids, not on this list."
         },
         {
           "date": "2026-12-14",
@@ -1789,7 +1789,7 @@
           "servings": 6,
           "breakfast": "Cabot plain Greek yogurt with strawberries and walnuts; Ratio yogurt cups for the kids; eggs for anyone who wants them",
           "lunch": "Leftover taco bowls (if any); backup: ham and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Eat early, before youth group 6:30–7:30 PM. Lemon garlic chicken thighs with Parmesan roasted broccoli, sized for about 6 (not the 8-portion card): about 3 3/4 lb bone-in, skin-on thighs (9 to 11 thighs) and about 2 1/4 lb broccoli. Oven at 425°F until the thickest thigh is at least 165°F away from the bone (175°F is even better). Use the garlic you have; Parmesan and spices are on the shelf. Rice for the kids, not on this list."
+          "dinnerNote": "Eat early, before youth group 6:30\u20137:30 PM. Lemon garlic chicken thighs with Parmesan roasted broccoli, sized for about 6 (not the 8-portion card): about 3 3/4 lb bone-in, skin-on thighs (9 to 11 thighs) and about 2 1/4 lb broccoli. Oven at 425\u00b0F until the thickest thigh is at least 165\u00b0F away from the bone (175\u00b0F is even better). Use the garlic you have; Parmesan and spices are on the shelf. Rice for the kids, not on this list."
         },
         {
           "date": "2026-12-15",
@@ -1799,7 +1799,7 @@
           "servings": 6,
           "breakfast": "Two Quest donuts or a Quest bar with coffee; scrambled eggs for everyone else",
           "lunch": "Leftover lemon garlic chicken (if any); backup: chef salads with ham",
-          "dinnerNote": "Eat by about 5:30. PACA MS boys basketball is away at 6:30–7:30 PM. Turkey burger lettuce wraps, about 25 to 30 minutes: 3 lb ground turkey cooked to 165°F, mild cheddar slices, lettuce, tomato, red onion, and pickles. Worcestershire, mustard, and mayo are on the shelf. Hamburger buns for the kids, not on this list."
+          "dinnerNote": "Eat by about 5:30. PACA MS boys basketball is away at 6:30\u20137:30 PM. Turkey burger lettuce wraps, about 25 to 30 minutes: 3 lb ground turkey cooked to 165\u00b0F, mild cheddar slices, lettuce, tomato, red onion, and pickles. Worcestershire, mustard, and mayo are on the shelf. Hamburger buns for the kids, not on this list."
         },
         {
           "date": "2026-12-16",
@@ -1807,9 +1807,9 @@
           "title": "Pizza night",
           "recipeId": "keto-pizza-bowls",
           "servings": 6,
-          "breakfast": "Sausage and cheddar egg bake (makes two mornings): 18 eggs, 1 lb breakfast sausage browned to 160°F, 2 cups mild cheddar, 1/2 cup heavy cream, 350°F for 35 to 40 minutes until set (160°F).",
+          "breakfast": "Sausage and cheddar egg bake (makes two mornings): 18 eggs, 1 lb breakfast sausage browned to 160\u00b0F, 2 cups mild cheddar, 1/2 cup heavy cream, 350\u00b0F for 35 to 40 minutes until set (160\u00b0F).",
           "lunch": "Leftover turkey burger lettuce wraps (if any); backup: ham and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Eat early, before Route 56 at 6 PM (6–8:15 PM). Kids' pizza (takeout or frozen), not on this list. Adults: crustless keto pizza bowls, 1 1/2 lb ground beef (grass-fed if available) browned to 160°F, 1 1/2 cups Rao's, 3 cups mozzarella, about 3 oz pepperoni, 400°F."
+          "dinnerNote": "Eat early, before Route 56 at 6 PM (6\u20138:15 PM). Kids' pizza (takeout or frozen), not on this list. Adults: crustless keto pizza bowls, 1 1/2 lb ground beef (grass-fed if available) browned to 160\u00b0F, 1 1/2 cups Rao's, 3 cups mozzarella, about 3 oz pepperoni, 400\u00b0F."
         },
         {
           "date": "2026-12-17",
@@ -1819,7 +1819,7 @@
           "servings": 6,
           "breakfast": "Leftover sausage and cheddar egg bake (if any); backup: Cabot yogurt or a Quest bar",
           "lunch": "Leftover pizza bowls (if any); backup: chef salads with ham",
-          "dinnerNote": "No evening event. Garlic butter salmon and asparagus, about 6: 6 fillets (about 2 1/2 to 3 lb, wild-caught if available) and 1 1/2 lb asparagus, 450°F for 12 to 15 minutes until the thickest part of the salmon is 145°F. Use 1 1/2 sticks of butter from the shelf, plus the garlic you have, and lemon. Go light on the pepper for the asparagus."
+          "dinnerNote": "No evening event. Garlic butter salmon and asparagus, about 6: 6 fillets (about 2 1/2 to 3 lb, wild-caught if available) and 1 1/2 lb asparagus, 450\u00b0F for 12 to 15 minutes until the thickest part of the salmon is 145\u00b0F. Use 1 1/2 sticks of butter from the shelf, plus the garlic you have, and lemon. Go light on the pepper for the asparagus."
         },
         {
           "date": "2026-12-18",
@@ -1829,7 +1829,7 @@
           "servings": 6,
           "breakfast": "Cabot plain Greek yogurt or a Quest bar; Ratio cups for the kids; eggs for anyone",
           "lunch": "Leftover salmon (if any); backup: ham and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Morning exams let out at 11:30; no evening event. Bacon ranch chicken bake, about 6: 3 1/2 lb chicken breasts at 400°F for 25 to 30 minutes until 165°F, under cream cheese, sour cream, and ranch seasoning, topped with mild cheddar, bacon, and green onions. Side salad. Dinner rolls for the kids, not on this list. Can be assembled ahead and baked before dinner."
+          "dinnerNote": "Morning exams let out at 11:30; no evening event. Bacon ranch chicken bake, about 6: 3 1/2 lb chicken breasts at 400\u00b0F for 25 to 30 minutes until 165\u00b0F, under cream cheese, sour cream, and ranch seasoning, topped with mild cheddar, bacon, and green onions. Side salad. Dinner rolls for the kids, not on this list. Can be assembled ahead and baked before dinner."
         },
         {
           "date": "2026-12-19",
@@ -1839,7 +1839,7 @@
           "servings": 6,
           "breakfast": "Fried eggs and sheet-pan bacon with strawberries, for about 6 (12 eggs, 1 1/2 lb bacon)",
           "lunch": "Leftover bacon ranch chicken bake (if any); backup: ham and cheese roll-ups with pickles and string cheese",
-          "dinnerNote": "Tuscan chicken, about 6: 3 lb chicken breasts seared and finished at 165°F in a creamy spinach and sun-dried tomato sauce with 5 garlic cloves, 3/4 cup heavy cream, 1/2 cup chicken broth, 5 oz baby spinach, and 1/2 cup oil-packed sun-dried tomatoes. Parmesan is on the shelf. Potatoes for the kids, not on this list."
+          "dinnerNote": "Tuscan chicken, about 6: 3 lb chicken breasts seared and finished at 165\u00b0F in a creamy spinach and sun-dried tomato sauce with 5 garlic cloves, 3/4 cup heavy cream, 1/2 cup chicken broth, 5 oz baby spinach, and 1/2 cup oil-packed sun-dried tomatoes. Parmesan is on the shelf. Potatoes for the kids, not on this list."
         }
       ],
       "grocery": [
@@ -1849,67 +1849,67 @@
           "items": [
             {
               "id": "romaine",
-              "label": "Romaine hearts, 2 three-packs — 1 Sun after-church chef salads, 1 (about 2 heads) Sun taco bowls."
+              "label": "Romaine hearts, 2 three-packs \u2014 1 Sun after-church chef salads, 1 (about 2 heads) Sun taco bowls."
             },
             {
               "id": "cucumbers",
-              "label": "Cucumbers, 2 — Sun lunch."
+              "label": "Cucumbers, 2 \u2014 Sun lunch."
             },
             {
               "id": "avocados",
-              "label": "Avocados, 2 — Sun taco bowls."
+              "label": "Avocados, 2 \u2014 Sun taco bowls."
             },
             {
               "id": "cilantro",
-              "label": "Cilantro, 1 bunch — Sun taco bowls (1/4 cup)."
+              "label": "Cilantro, 1 bunch \u2014 Sun taco bowls (1/4 cup)."
             },
             {
               "id": "limes",
-              "label": "Limes, 2 — Sun taco bowls, plus wedges."
+              "label": "Limes, 2 \u2014 Sun taco bowls, plus wedges."
             },
             {
               "id": "lemons",
-              "label": "Lemons, 3 — 2 Mon chicken, 1 Thu salmon."
+              "label": "Lemons, 3 \u2014 2 Mon chicken, 1 Thu salmon."
             },
             {
               "id": "broccoli",
-              "label": "Broccoli, about 2 1/4 lb — Mon chicken, sized for about 6."
+              "label": "Broccoli, about 2 1/4 lb \u2014 Mon chicken, sized for about 6."
             },
             {
               "id": "lettuce-heads",
-              "label": "Butter or iceberg lettuce, 2 heads — Tue turkey burgers."
+              "label": "Butter or iceberg lettuce, 2 heads \u2014 Tue turkey burgers."
             },
             {
               "id": "tomatoes",
-              "label": "Tomatoes, 2 — Tue turkey burgers."
+              "label": "Tomatoes, 2 \u2014 Tue turkey burgers."
             },
             {
               "id": "red-onion",
-              "label": "Red onion, 1 — Tue turkey burgers."
+              "label": "Red onion, 1 \u2014 Tue turkey burgers."
             },
             {
               "id": "asparagus",
-              "label": "Asparagus, 1 1/2 lb — Thu salmon."
+              "label": "Asparagus, 1 1/2 lb \u2014 Thu salmon."
             },
             {
               "id": "parsley",
-              "label": "Fresh parsley, 1 small bunch — Check first. Thu salmon (1 1/2 tbsp, or use dried)."
+              "label": "Fresh parsley, 1 small bunch \u2014 Check first. Thu salmon (1 1/2 tbsp, or use dried)."
             },
             {
               "id": "green-onions",
-              "label": "Green onions, 1 bunch — Fri chicken bake (2)."
+              "label": "Green onions, 1 bunch \u2014 Fri chicken bake (2)."
             },
             {
               "id": "salad-greens",
-              "label": "Salad greens, 1 bag — Fri side salad."
+              "label": "Salad greens, 1 bag \u2014 Fri side salad."
             },
             {
               "id": "baby-spinach",
-              "label": "Baby spinach, 5 oz — Sat Tuscan chicken."
+              "label": "Baby spinach, 5 oz \u2014 Sat Tuscan chicken."
             },
             {
               "id": "berries",
-              "label": "Strawberries, 2 lb — Sun, Mon, and Sat breakfasts."
+              "label": "Strawberries, 2 lb \u2014 Sun, Mon, and Sat breakfasts."
             }
           ]
         },
@@ -1919,43 +1919,43 @@
           "items": [
             {
               "id": "chuck-roast",
-              "label": "Boneless beef chuck roast (grass-fed if available), 3 1/2 lb — Sun taco bowls."
+              "label": "Boneless beef chuck roast (grass-fed if available), 3 1/2 lb \u2014 Sun taco bowls."
             },
             {
               "id": "chicken-thighs",
-              "label": "Bone-in, skin-on chicken thighs, about 3 3/4 lb (9 to 11 thighs) — Mon, sized for about 6."
+              "label": "Bone-in, skin-on chicken thighs, about 3 3/4 lb (9 to 11 thighs) \u2014 Mon, sized for about 6."
             },
             {
               "id": "ground-turkey",
-              "label": "Ground turkey (93% lean), 3 lb — Tue lettuce wraps."
+              "label": "Ground turkey (93% lean), 3 lb \u2014 Tue lettuce wraps."
             },
             {
               "id": "ground-beef",
-              "label": "Ground beef 80/20 (grass-fed if available), 1 1/2 lb — Wed pizza bowls."
+              "label": "Ground beef 80/20 (grass-fed if available), 1 1/2 lb \u2014 Wed pizza bowls."
             },
             {
               "id": "salmon-fillets",
-              "label": "Salmon fillets, 6 (about 2 1/2 to 3 lb, wild-caught if available) — Thu."
+              "label": "Salmon fillets, 6 (about 2 1/2 to 3 lb, wild-caught if available) \u2014 Thu."
             },
             {
               "id": "chicken-breasts",
-              "label": "Boneless skinless chicken breasts, 6 1/2 lb — 3 1/2 lb Fri bake, 3 lb Sat Tuscan chicken."
+              "label": "Boneless skinless chicken breasts, 6 1/2 lb \u2014 3 1/2 lb Fri bake, 3 lb Sat Tuscan chicken."
             },
             {
               "id": "bacon",
-              "label": "Bacon, 3 1/2 lb — 1 1/2 lb Sun breakfast, 8 oz Fri bake, 1 1/2 lb Sat breakfast."
+              "label": "Bacon, 3 1/2 lb \u2014 1 1/2 lb Sun breakfast, 8 oz Fri bake, 1 1/2 lb Sat breakfast."
             },
             {
               "id": "breakfast-sausage",
-              "label": "Breakfast sausage, 1 roll (16 oz) — Wed egg bake."
+              "label": "Breakfast sausage, 1 roll (16 oz) \u2014 Wed egg bake."
             },
             {
               "id": "pepperoni",
-              "label": "Pepperoni, 1 pack (3.5 oz) — Wed."
+              "label": "Pepperoni, 1 pack (3.5 oz) \u2014 Wed."
             },
             {
               "id": "deli-ham",
-              "label": "Sliced ham (Wright uncured, as before), 1 1/4 lb — Sun chef salads and backup lunches."
+              "label": "Sliced ham (Wright uncured, as before), 1 1/4 lb \u2014 Sun chef salads and backup lunches."
             }
           ]
         },
@@ -1965,39 +1965,39 @@
           "items": [
             {
               "id": "eggs",
-              "label": "Eggs, 5 dozen — 12 Sun breakfast, 6 hard-boiled Sun lunch, 18 Wed egg bake, 12 Sat breakfast, plus weekday eggs. Count what's left first."
+              "label": "Eggs, 5 dozen \u2014 12 Sun breakfast, 6 hard-boiled Sun lunch, 18 Wed egg bake, 12 Sat breakfast, plus weekday eggs. Count what's left first."
             },
             {
               "id": "mild-cheddar",
-              "label": "Shredded mild cheddar cheese, 5 cups — 1 1/2 cups Sun taco bowls, 2 cups Wed egg bake, 1 1/2 cups Fri bake, plus lunches. Mild, not sharp."
+              "label": "Shredded mild cheddar cheese, 5 cups \u2014 1 1/2 cups Sun taco bowls, 2 cups Wed egg bake, 1 1/2 cups Fri bake, plus lunches. Mild, not sharp."
             },
             {
               "id": "cheddar-slices",
-              "label": "Mild cheddar slices, 12 — Tue turkey burgers. Mild, not sharp."
+              "label": "Mild cheddar slices, 12 \u2014 Tue turkey burgers. Mild, not sharp."
             },
             {
               "id": "mozzarella",
-              "label": "Shredded mozzarella, 16 oz bag — Wed pizza bowls (3 cups)."
+              "label": "Shredded mozzarella, 16 oz bag \u2014 Wed pizza bowls (3 cups)."
             },
             {
               "id": "heavy-cream",
-              "label": "Heavy cream, 1 pint — 1/2 cup Wed egg bake, 3/4 cup Sat Tuscan chicken."
+              "label": "Heavy cream, 1 pint \u2014 1/2 cup Wed egg bake, 3/4 cup Sat Tuscan chicken."
             },
             {
               "id": "cream-cheese",
-              "label": "Cream cheese, 4 oz — Fri chicken bake."
+              "label": "Cream cheese, 4 oz \u2014 Fri chicken bake."
             },
             {
               "id": "sour-cream",
-              "label": "Sour cream, 16 oz — 1 cup Sun taco bowls, 1/2 cup Fri bake."
+              "label": "Sour cream, 16 oz \u2014 1 cup Sun taco bowls, 1/2 cup Fri bake."
             },
             {
               "id": "greek-yogurt",
-              "label": "Cabot 10% milkfat plain Greek yogurt, 1 tub (2 lb) — Same as the Nov 16 order; confirm."
+              "label": "Cabot 10% milkfat plain Greek yogurt, 1 tub (2 lb) \u2014 Same as the Nov 16 order; confirm."
             },
             {
               "id": "ratio-yogurt",
-              "label": "Ratio protein yogurt cups, vanilla (kids), 1 pack (4 cups) — Same as the Nov 16 order; confirm."
+              "label": "Ratio protein yogurt cups, vanilla (kids), 1 pack (4 cups) \u2014 Same as the Nov 16 order; confirm."
             },
             {
               "id": "ratio-yogurt-strawberry",
@@ -2005,7 +2005,7 @@
             },
             {
               "id": "starbucks-brewed-coffee",
-              "label": "Starbucks unsweetened brewed coffee — Refrigerated"
+              "label": "Starbucks unsweetened brewed coffee \u2014 Refrigerated"
             },
             {
               "id": "starbucks-caramel-creamer",
@@ -2020,59 +2020,59 @@
           "items": [
             {
               "id": "salsa",
-              "label": "Salsa, no sugar added, 1 cup — Check first. Sun taco bowls."
+              "label": "Salsa, no sugar added, 1 cup \u2014 Check first. Sun taco bowls."
             },
             {
               "id": "beef-broth",
-              "label": "Beef broth, 1/2 cup — Check the shelf. Sun taco bowls."
+              "label": "Beef broth, 1/2 cup \u2014 Check the shelf. Sun taco bowls."
             },
             {
               "id": "marinara",
-              "label": "Rao's marinara, 1 jar (24 oz) — Wed uses 1 1/2 cups."
+              "label": "Rao's marinara, 1 jar (24 oz) \u2014 Wed uses 1 1/2 cups."
             },
             {
               "id": "worcestershire",
-              "label": "Worcestershire sauce, 1 tbsp — Check first. Tue turkey burgers."
+              "label": "Worcestershire sauce, 1 tbsp \u2014 Check first. Tue turkey burgers."
             },
             {
               "id": "mustard",
-              "label": "Mustard — Check first. Tue turkey burgers."
+              "label": "Mustard \u2014 Check first. Tue turkey burgers."
             },
             {
               "id": "mayo",
-              "label": "Mayonnaise — Check first. Tue turkey burgers."
+              "label": "Mayonnaise \u2014 Check first. Tue turkey burgers."
             },
             {
               "id": "pickles",
-              "label": "Dill pickles — Check first. Tue burgers and backup lunches."
+              "label": "Dill pickles \u2014 Check first. Tue burgers and backup lunches."
             },
             {
               "id": "ranch-seasoning",
-              "label": "Dry ranch seasoning, 1 packet (1 oz) — Fri chicken bake (2 tbsp)."
+              "label": "Dry ranch seasoning, 1 packet (1 oz) \u2014 Fri chicken bake (2 tbsp)."
             },
             {
               "id": "ranch",
-              "label": "Ranch dressing — Check first. Sun lunch and Fri salad."
+              "label": "Ranch dressing \u2014 Check first. Sun lunch and Fri salad."
             },
             {
               "id": "sun-dried-tomatoes",
-              "label": "Oil-packed sun-dried tomatoes, 1/2 cup drained — Sat Tuscan chicken."
+              "label": "Oil-packed sun-dried tomatoes, 1/2 cup drained \u2014 Sat Tuscan chicken."
             },
             {
               "id": "chicken-broth",
-              "label": "Chicken broth, 1/2 cup — Check the shelf. Sat Tuscan chicken."
+              "label": "Chicken broth, 1/2 cup \u2014 Check the shelf. Sat Tuscan chicken."
             },
             {
               "id": "garlic",
-              "label": "Garlic, 2 heads — Check first. Mon, Thu, and Sat use cloves; no minced jar."
+              "label": "Garlic, 2 heads \u2014 Check first. Mon, Thu, and Sat use cloves; no minced jar."
             },
             {
               "id": "butter",
-              "label": "Salted butter, 1 1/2 sticks — Check the shelf. Thu salmon. Kerrygold stays off a new purchase if you already have it."
+              "label": "Salted butter, 1 1/2 sticks \u2014 Check the shelf. Thu salmon. Kerrygold stays off a new purchase if you already have it."
             },
             {
               "id": "walnuts",
-              "label": "Chopped walnuts — Check first. Mon yogurt."
+              "label": "Chopped walnuts \u2014 Check first. Mon yogurt."
             }
           ]
         },
@@ -2091,6 +2091,326 @@
             {
               "id": "crystal-light-different",
               "label": "Crystal Light (a different flavor)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20",
+      "startsOn": "2026-12-20",
+      "endsOn": "2026-12-26",
+      "title": "Sun Dec 20 \u2013 Sat Dec 26, 2026",
+      "groceryNote": "Proposed plan for review, not locked. Christmas week: Thursday is Christmas Eve and Friday is Christmas Day; both dinners are festive and easy to swap if plans change. Sunday dinner is late and quick after gingerbread houses in Palm Beach Shores. Eat pizza early Wednesday for Route 56. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "days": [
+        {
+          "date": "2026-12-20",
+          "weekday": "Sunday",
+          "title": "Smash burgers",
+          "recipeId": "smash-burgers",
+          "servings": 6,
+          "breakfast": "Early scrambled eggs with sheet-pan bacon, for about 6 (12 eggs, 1 1/2 lb bacon), before leaving for Palm Beach Shores.",
+          "lunch": "Lunch is at the gingerbread house gathering in Palm Beach Shores. Backup to pack: ham and cheese roll-ups with string cheese.",
+          "dinnerNote": "Eat when you get home, around 7:30. Gingerbread houses in Palm Beach Shores run 10 AM\u20135 PM and overlap church at 10\u201311:30 AM. Smash burgers, about 6, 20 to 25 minutes: 3 lb ground beef (grass-fed if available) smashed in a hot skillet until 160\u00b0F, mild cheddar, lettuce, tomato, and red onion. Use much less Worcestershire; mustard, mayo, and pickles are on the shelf. Side salad. Hamburger buns for the kids, not on this list."
+        },
+        {
+          "date": "2026-12-21",
+          "weekday": "Monday",
+          "title": "Garlic Parmesan chicken",
+          "recipeId": "garlic-parmesan-chicken",
+          "servings": 6,
+          "breakfast": "Cabot plain Greek yogurt with strawberries and walnuts; Ratio yogurt cups for the kids; eggs for anyone who wants them.",
+          "lunch": "Leftover smash burgers (if any); backup: ham and cheese roll-ups with pickles and string cheese.",
+          "dinnerNote": "No evening event. Christmas break starts (no school). Garlic Parmesan chicken, about 6: 3 lb chicken breasts at 400\u00b0F for 20 to 30 minutes until 165\u00b0F, coated with butter, garlic, Parmesan, and oregano. Use the garlic you have; Parmesan and spices are on the shelf. Side salad. This dinner has no separate kid starch."
+        },
+        {
+          "date": "2026-12-22",
+          "weekday": "Tuesday",
+          "title": "Sheet-pan Italian sausage with peppers and onions",
+          "recipeId": "sheet-pan-italian-sausage-peppers",
+          "servings": 6,
+          "breakfast": "Two Quest donuts or a Quest bar with coffee; scrambled eggs for everyone else.",
+          "lunch": "Leftover garlic Parmesan chicken (if any); backup: chef salads with ham.",
+          "dinnerNote": "No evening event. Sheet-pan Italian sausage with peppers and onions, about 6: 3 1/2 lb Italian sausage (no added sugar) and 4 peppers plus 2 onions at 425\u00b0F until the sausage is 160\u00b0F, finished with Parmesan. Caesar salad with no croutons. Hoagie rolls or rice for the kids, not on this list. Use the garlic you have."
+        },
+        {
+          "date": "2026-12-23",
+          "weekday": "Wednesday",
+          "title": "Pizza night",
+          "recipeId": "keto-pizza-bowls",
+          "servings": 6,
+          "breakfast": "Sausage and cheddar egg bake (makes two mornings): 18 eggs, 1 lb breakfast sausage browned to 160\u00b0F, 2 cups mild cheddar, 1/2 cup heavy cream, 350\u00b0F for 35 to 40 minutes until set (160\u00b0F).",
+          "lunch": "Leftover sausage and peppers (if any); backup: ham and cheese roll-ups with pickles and string cheese.",
+          "dinnerNote": "Eat early, before Route 56 at 6 PM (6\u20138:15 PM). Kids' pizza (takeout or frozen), not on this list. Adults: crustless keto pizza bowls, 1 1/2 lb ground beef (grass-fed if available) browned to 160\u00b0F, 1 1/2 cups Rao's, 3 cups mozzarella, about 3 oz pepperoni, 400\u00b0F."
+        },
+        {
+          "date": "2026-12-24",
+          "weekday": "Thursday",
+          "title": "Herb-crusted pork loin",
+          "recipeId": "herb-crusted-pork-loin",
+          "servings": 6,
+          "breakfast": "Leftover sausage and cheddar egg bake (if any); backup: Cabot yogurt or a Quest bar.",
+          "lunch": "Leftover pizza bowls (if any); backup: chef salads with ham.",
+          "dinnerNote": "Christmas Eve, festive dinner \u2014 easy to swap if plans change. No evening event is on the calendar. Herb-crusted pork loin with Dijon cream, roasted Brussels sprouts, and buttered green beans, about 6: 4 lb boneless pork loin at 375\u00b0F until the center is 145\u00b0F, then rest 10 minutes. Herb crust is Dijon, garlic, rosemary, and thyme. Use the garlic you have; butter from the shelf (Kerrygold stays off a new purchase if you already have it). Dinner rolls for the kids, not on this list."
+        },
+        {
+          "date": "2026-12-25",
+          "weekday": "Friday",
+          "title": "Prime rib",
+          "recipeId": "prime-rib",
+          "servings": 6,
+          "breakfast": "Cabot plain Greek yogurt or a Quest bar; Ratio cups for the kids; eggs for anyone.",
+          "lunch": "Leftover pork loin (if any); backup: ham and cheese roll-ups with pickles and string cheese.",
+          "dinnerNote": "Christmas Day, festive dinner \u2014 easy to swap if plans change. Prime rib with horseradish cream, cauliflower mash, and garlic green beans, about 6 with leftover for Saturday lunch: about 6 lb bone-in standing rib roast (grass-fed if available). Roast at 450\u00b0F for 20 minutes, then 325\u00b0F until the center is 130 to 135\u00b0F for medium-rare (or 145\u00b0F for medium), then rest 20 minutes. Use the garlic, rosemary, and thyme you have; butter and cream from the shelf. Dinner rolls for the kids, not on this list."
+        },
+        {
+          "date": "2026-12-26",
+          "weekday": "Saturday",
+          "title": "Slow-cooker crack chicken",
+          "recipeId": "slow-cooker-crack-chicken",
+          "servings": 8,
+          "breakfast": "Fried eggs and sheet-pan bacon with strawberries, for about 6 (12 eggs, 1 1/2 lb bacon).",
+          "lunch": "Leftover prime rib (if any); backup: ham and cheese roll-ups with pickles and string cheese.",
+          "dinnerNote": "Easy day after Christmas. Start the slow cooker by noon. Slow-cooker crack chicken, about 8 (extra for leftovers): 4 lb chicken breasts with cream cheese and ranch seasoning, on low 4 to 6 hours until 165\u00b0F, then cheddar, bacon, and green onions. Serve in butter lettuce with cucumber. Slider buns for the kids, not on this list."
+        }
+      ],
+      "grocery": [
+        {
+          "id": "produce",
+          "title": "Produce",
+          "items": [
+            {
+              "id": "butter-lettuce",
+              "label": "Butter lettuce, 4 heads \u2014 2 Sun smash burgers, 2 Sat crack chicken."
+            },
+            {
+              "id": "tomatoes",
+              "label": "Tomatoes, 2 \u2014 Sun smash burgers."
+            },
+            {
+              "id": "red-onion",
+              "label": "Red onion, 1 \u2014 Sun smash burgers."
+            },
+            {
+              "id": "salad-greens",
+              "label": "Salad greens, 2 bags \u2014 Sun and Mon side salads."
+            },
+            {
+              "id": "romaine",
+              "label": "Romaine hearts, 2 three-packs \u2014 1 Tue Caesar salad, 1 chef-salad lunches."
+            },
+            {
+              "id": "cucumbers",
+              "label": "Cucumbers, 2 \u2014 Sat crack chicken, plus lunches."
+            },
+            {
+              "id": "bell-peppers",
+              "label": "Bell peppers, 4 \u2014 Tue sausage."
+            },
+            {
+              "id": "yellow-onions",
+              "label": "Yellow onions, 2 \u2014 Tue sausage."
+            },
+            {
+              "id": "brussels-sprouts",
+              "label": "Brussels sprouts, 2 lb \u2014 Thu pork loin."
+            },
+            {
+              "id": "green-beans",
+              "label": "Fresh green beans, 4 lb \u2014 2 lb Thu, 2 lb Fri."
+            },
+            {
+              "id": "cauliflower",
+              "label": "Cauliflower, 2 large heads \u2014 Fri mash."
+            },
+            {
+              "id": "green-onions",
+              "label": "Green onions, 1 bunch \u2014 Sat crack chicken."
+            },
+            {
+              "id": "garlic",
+              "label": "Garlic, 2 heads \u2014 Check first. Mon, Tue, Thu, and Fri use cloves; no minced jar."
+            },
+            {
+              "id": "rosemary",
+              "label": "Fresh rosemary, 1 small bunch \u2014 Check first (or use dried). Thu and Fri."
+            },
+            {
+              "id": "thyme",
+              "label": "Fresh thyme, 1 small bunch \u2014 Check first (or use dried). Thu and Fri."
+            },
+            {
+              "id": "berries",
+              "label": "Strawberries, 2 lb \u2014 Sun, Mon, and Sat breakfasts."
+            }
+          ]
+        },
+        {
+          "id": "meat",
+          "title": "Meat and deli",
+          "items": [
+            {
+              "id": "ground-beef",
+              "label": "Ground beef 80/20 (grass-fed if available), 4 1/2 lb \u2014 3 lb Sun smash burgers, 1 1/2 lb Wed pizza bowls."
+            },
+            {
+              "id": "chicken-breasts",
+              "label": "Boneless skinless chicken breasts, 7 lb \u2014 3 lb Mon garlic Parmesan chicken, 4 lb Sat crack chicken."
+            },
+            {
+              "id": "italian-sausage-links",
+              "label": "Italian sausage links, no added sugar, 3 1/2 lb \u2014 Tue."
+            },
+            {
+              "id": "pork-loin",
+              "label": "Boneless pork loin, 4 lb \u2014 Thu Christmas Eve."
+            },
+            {
+              "id": "prime-rib",
+              "label": "Bone-in standing rib roast (grass-fed if available), about 6 lb (about 3 ribs) \u2014 Fri Christmas Day."
+            },
+            {
+              "id": "bacon",
+              "label": "Bacon, 3 3/4 lb \u2014 1 1/2 lb Sun breakfast, 12 oz Sat crack chicken, 1 1/2 lb Sat breakfast."
+            },
+            {
+              "id": "breakfast-sausage",
+              "label": "Breakfast sausage, 1 roll (16 oz) \u2014 Wed egg bake."
+            },
+            {
+              "id": "pepperoni",
+              "label": "Pepperoni, 1 pack (3.5 oz) \u2014 Wed."
+            },
+            {
+              "id": "deli-ham",
+              "label": "Sliced ham (Wright uncured, as before), 1 1/4 lb \u2014 lunches; skip if you still have enough."
+            }
+          ]
+        },
+        {
+          "id": "dairy",
+          "title": "Dairy and eggs",
+          "items": [
+            {
+              "id": "eggs",
+              "label": "Eggs, 5 dozen \u2014 12 Sun breakfast, 18 Wed egg bake, 12 Sat breakfast, plus weekday eggs. Count what's left first."
+            },
+            {
+              "id": "mild-cheddar",
+              "label": "Shredded mild cheddar cheese, 5 cups \u2014 2 cups Wed egg bake, 2 cups Sat crack chicken, plus lunches. Mild, not sharp."
+            },
+            {
+              "id": "cheddar-slices",
+              "label": "Mild cheddar slices, 12 \u2014 Sun smash burgers. Mild, not sharp."
+            },
+            {
+              "id": "mozzarella",
+              "label": "Shredded mozzarella, 16 oz bag \u2014 Wed pizza bowls (3 cups)."
+            },
+            {
+              "id": "heavy-cream",
+              "label": "Heavy cream, 1 pint \u2014 1/2 cup Wed egg bake, 1/2 cup Fri cauliflower mash."
+            },
+            {
+              "id": "cream-cheese",
+              "label": "Cream cheese, 16 oz (2 blocks) \u2014 Sat crack chicken."
+            },
+            {
+              "id": "sour-cream",
+              "label": "Sour cream, 16 oz \u2014 1/2 cup Thu Dijon cream, 1 cup Fri horseradish cream."
+            },
+            {
+              "id": "parmesan",
+              "label": "Grated Parmesan \u2014 Check the shelf. Mon chicken and Tue sausage."
+            },
+            {
+              "id": "greek-yogurt",
+              "label": "Cabot 10% milkfat plain Greek yogurt, 1 tub (2 lb) \u2014 Same as the usual order; confirm."
+            },
+            {
+              "id": "ratio-yogurt",
+              "label": "Ratio protein yogurt cups, vanilla (kids), 1 pack (4 cups) \u2014 Standing total is 8 cups with the strawberry pack."
+            },
+            {
+              "id": "ratio-yogurt-strawberry",
+              "label": "Ratio yogurt strawberry, 4 cups."
+            },
+            {
+              "id": "starbucks-brewed-coffee",
+              "label": "Starbucks unsweetened brewed coffee \u2014 Refrigerated. Every week."
+            },
+            {
+              "id": "starbucks-caramel-creamer",
+              "label": "Starbucks zero sugar caramel creamer, 1."
+            }
+          ]
+        },
+        {
+          "id": "pantry",
+          "title": "Pantry (check the shelf first)",
+          "pantry": true,
+          "items": [
+            {
+              "id": "worcestershire",
+              "label": "Worcestershire sauce, 1 tsp \u2014 Check first. Sun smash burgers; use much less than a usual burger mix."
+            },
+            {
+              "id": "mustard",
+              "label": "Mustard \u2014 Check first. Sun burgers."
+            },
+            {
+              "id": "mayo",
+              "label": "Mayonnaise \u2014 Check first. Sun burgers."
+            },
+            {
+              "id": "pickles",
+              "label": "Dill pickles \u2014 Check first. Sun burgers and backup lunches."
+            },
+            {
+              "id": "ranch",
+              "label": "Ranch dressing \u2014 Check first. Sun and Mon salads, plus lunches."
+            },
+            {
+              "id": "caesar-dressing",
+              "label": "Caesar dressing \u2014 Check first. Tue salad (no croutons). Check the label for sugar."
+            },
+            {
+              "id": "marinara",
+              "label": "Rao's marinara, 1 jar (24 oz) \u2014 Wed uses 1 1/2 cups."
+            },
+            {
+              "id": "dijon",
+              "label": "Dijon mustard \u2014 Check first. Thu crust and cream, Fri horseradish cream."
+            },
+            {
+              "id": "horseradish",
+              "label": "Prepared horseradish, 1 jar \u2014 Check first. Fri cream (3 tbsp)."
+            },
+            {
+              "id": "ranch-seasoning",
+              "label": "Dry ranch seasoning, 2 packets (1 oz each) \u2014 Sat crack chicken."
+            },
+            {
+              "id": "butter",
+              "label": "Salted butter, about 2 sticks \u2014 Check the shelf. Thu, Fri, and the chicken coating. Kerrygold stays off a new purchase if you already have it."
+            },
+            {
+              "id": "walnuts",
+              "label": "Chopped walnuts \u2014 Check first. Mon yogurt."
+            }
+          ]
+        },
+        {
+          "id": "snacks",
+          "title": "Snacks and drinks",
+          "items": [
+            {
+              "id": "quest",
+              "label": "Quest donuts or bars, qty: confirm"
+            },
+            {
+              "id": "quest-crackers",
+              "label": "Quest protein crackers, Cheddar Blast, 1 box (4 ct)"
             }
           ]
         }
