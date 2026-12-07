@@ -121,7 +121,14 @@
 
   function storeClass(id) { return 's-' + String(id || 'none').replace(/[^a-z0-9]/gi, ''); }
   function storeName(id) { return id && storesDoc.stores[id] ? storesDoc.stores[id].name : 'No store yet'; }
-  function dealPill(label, kind) { return '<span class="deal ' + (kind === 'bogo' ? 'bogo' : 'sale') + '">' + K.esc(label) + '</span>'; }
+  function dealPill(label, kind) {
+    const cls = kind === 'bogo' ? 'bogo' : kind === 'rollback' ? 'rollback' : kind === 'pricecut' ? 'pricecut' : 'sale';
+    return '<span class="deal ' + cls + '">' + K.esc(label) + '</span>';
+  }
+  function storeBadge(id) {
+    const short = storeName(id).split(' ')[0];
+    return '<span class="store ' + storeClass(id) + '">' + K.esc(short) + '</span>';
+  }
   function flagChips(option) {
     return (option.flags || []).filter(function (f) { return ST.FLAG_LABEL[f]; }).map(function (f) { return '<span class="flag f-' + K.esc(f) + '">' + K.esc(ST.FLAG_LABEL[f]) + '</span>'; }).join('');
   }
@@ -154,13 +161,16 @@
   // A deal on a different brand than the pick (alertOnly) reads as "Also on sale", and does not light up the row.
   function alertPills(info) {
     return info.alerts.map(function (a) {
-      return dealPill((a.alertOnly ? 'Also at Publix: ' : 'Publix ') + a.text + ' · thru ' + ST.shortDate(a.to), a.alertOnly ? 'sale' : a.kind);
+      const store = storeName(a.store || 'publix').split(' ')[0];
+      const prefix = a.alertOnly ? ('Also at ' + store + ': ') : (store + ' ');
+      const thru = a.to ? ' · thru ' + ST.shortDate(a.to) : '';
+      return dealPill(prefix + a.text + thru, a.alertOnly ? 'sale' : a.kind);
     }).join('');
   }
 
   function optionHtml(key, o, info) {
     const sel = !!info.option && info.option.id === o.id;
-    const live = ST.liveDeal(o.deal, today, storesDoc.asOf);
+    const live = ST.liveDeal(o.deal, today, ST.storeAsOf(storesDoc, o.store), o.store, storesDoc);
     const def = ST.defaultOption(info.entry);
     const rid = 'sw-' + key.replace(/[^a-z0-9-]/gi, '-') + '-' + o.id;
     return '<label class="opt' + (sel ? ' sel' : '') + '"><input type="radio" id="' + K.esc(rid) + '" name="sw-' + K.esc(key) + '" value="' + K.esc(o.id) + '" data-key="' + K.esc(key) + '"' + (sel ? ' checked' : '') + '>' +
@@ -261,20 +271,45 @@
       (more.length ? '<details class="more"><summary>More we sometimes buy <span>' + more.length + '</span></summary><ul class="picks">' + more.map(function (o) { return cardHtml(o, b, onList); }).join('') + '</ul></details>' : '') + '</section>';
   }
 
+  function interestedSubhead(items) {
+    const stores = [];
+    let earliest = null;
+    let hasUndated = false;
+    items.forEach(function (d) {
+      (d.offers || []).forEach(function (o) {
+        if (o.store && stores.indexOf(o.store) === -1) stores.push(o.store);
+        if (o.to) { if (!earliest || o.to < earliest) earliest = o.to; }
+        else hasUndated = true;
+      });
+    });
+    const names = stores.map(function (s) { return storeName(s).split(' ')[0]; });
+    let text = names.join(' · ');
+    if (earliest) text += ' · through ' + ST.shortDate(earliest);
+    if (hasUndated) text += (earliest ? '. Undated deals last until the next store refresh' : ' · until the next store refresh');
+    return text;
+  }
+  function offerHtml(o) {
+    const bits = [storeBadge(o.store)];
+    if (typeof o.price === 'number') bits.push('<span class="price">' + K.esc(ST.money(o.price)) + '</span>');
+    if (o.size) bits.push('<span class="size">' + K.esc(o.size) + '</span>');
+    bits.push(dealPill(ST.dealLabel(o), o.kind));
+    return '<span class="c-offer">' + bits.join('') + '</span>';
+  }
   function interestedHtml(b) {
     if (!storesDoc) return '';
     const items = ST.interestingFor(storesDoc, onListKeys(), today);
     if (!items.length) return '';
-    const ends = items.map(function (d) { return d.to; }).sort()[0];
-    return '<section class="extras interested no-print" aria-labelledby="h-int"><div class="aisle-head"><h2 id="h-int">You might be interested in</h2><span class="left">Publix BOGO · through ' + K.esc(ST.shortDate(ends)) + '</span></div>' +
-      '<p class="hint">Buy one, get one free at Publix, picked for keto and short ingredient lists. Read the label first.</p>' +
+    return '<section class="extras interested no-print" aria-labelledby="h-int"><div class="aisle-head"><h2 id="h-int">You might be interested in</h2><span class="left">' + K.esc(interestedSubhead(items)) + '</span></div>' +
+      '<p class="hint">Deals at the local Publix, Target, and Walmart, picked for keto and short ingredient lists. Read the label first.</p>' +
       '<ul class="picks">' + items.map(function (d) {
-        const idx = storesDoc.interesting.indexOf(d);
         const added = b.added.some(function (a) { return a.label === d.name; });
+        const badges = (d.stores || []).map(storeBadge).join('');
+        const offers = (d.offers || []).map(offerHtml).join('');
         return '<li class="pick has-deal"><div class="c-row"><div class="c-main"><span class="c-name">' + K.esc(d.name) + '</span>' +
-          '<span class="tags">' + dealPill('BOGO · thru ' + ST.shortDate(d.to) + (d.save ? ' · save up to $' + d.save.toFixed(2) : ''), 'bogo') + '</span>' +
+          (badges ? '<span class="c-stores">' + badges + '</span>' : '') +
+          (offers ? '<span class="c-offers">' + offers + '</span>' : '') +
           '<span class="c-why">' + K.esc(d.why) + '</span></div>' +
-          (added ? '<span class="c-state">On the list</span>' : '<button type="button" class="btn-ghost add-btn" data-act="int-add" data-i="' + idx + '" aria-label="Add ' + K.esc(d.name) + ' to this week">Add</button>') + '</div></li>';
+          (added ? '<span class="c-state">On the list</span>' : '<button type="button" class="btn-ghost add-btn" data-act="int-add" data-i="' + d.index + '" aria-label="Add ' + K.esc(d.name) + ' to this week">Add</button>') + '</div></li>';
       }).join('') + '</ul></section>';
   }
 

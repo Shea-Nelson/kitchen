@@ -73,6 +73,13 @@ maybe('the shopping page renders at 390px and 1100px with a meal picker', async 
       assert.match(html, /Tue dinner · pizza night/i);
       assert.match(html, /Occasionally/);
       assert.match(html, /You might be interested in/);
+      assert.match(html, /Rollback/);
+      assert.match(html, /was \$7\.47/);
+      assert.match(html, /Buy 2 for \$7/);
+      assert.match(html, /BOGO 25% off meat sticks/);
+      assert.match(html, /Price cut/);
+      assert.match(html, /s-target/);
+      assert.match(html, /s-walmart/);
       assert.doesNotMatch(html, /The shopping list could not be loaded/);
     }
   } finally {
