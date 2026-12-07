@@ -1906,7 +1906,6 @@
             "2026-12-04"
           ]
         },
-
         {
           "key": "cauliflower",
           "name": "Cauliflower",
@@ -2440,14 +2439,14 @@
       ]
     },
     "2026-12-06": {
-      "note": "Proposed plan for review, not locked. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "note": "Locked Mon Dec 7 with the review picks: Monday is garlic butter pork chops instead of chicken fajitas, Thursday is a leftovers night, and the broccoli ham bake moves to Friday. Garlic Parmesan chicken is dropped. Minced garlic is off the list at the reviewer's request; use the garlic you have. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
       "dinnerShort": {
         "2026-12-06": "pot roast",
-        "2026-12-07": "fajitas",
+        "2026-12-07": "pork chops",
         "2026-12-08": "egg roll",
         "2026-12-09": "pizza night",
-        "2026-12-10": "ham bake",
-        "2026-12-11": "garlic chicken",
+        "2026-12-10": "leftovers",
+        "2026-12-11": "ham bake",
         "2026-12-12": "carnitas"
       },
       "items": [
@@ -2455,33 +2454,9 @@
           "key": "yellow-onion",
           "name": "Yellow onions",
           "section": "produce",
-          "qty": "3",
-          "note": "2 Mon fajitas, 1 Sat carnitas.",
+          "qty": "1",
+          "note": "Sat carnitas.",
           "for": [
-            "2026-12-07",
-            "2026-12-12"
-          ]
-        },
-        {
-          "key": "bell-peppers",
-          "name": "Bell peppers",
-          "section": "produce",
-          "qty": "4",
-          "note": "Mon fajitas, mixed colors.",
-          "for": [
-            "2026-12-07"
-          ]
-        },
-        {
-          "key": "minced-garlic",
-          "name": "Minced garlic",
-          "section": "produce",
-          "qty": "1 jar",
-          "note": "Replaces fresh garlic (Tue egg roll, Thu ham bake, Fri chicken, Sat carnitas).",
-          "for": [
-            "2026-12-08",
-            "2026-12-10",
-            "2026-12-11",
             "2026-12-12"
           ]
         },
@@ -2539,31 +2514,10 @@
           "key": "limes",
           "name": "Limes",
           "section": "produce",
-          "qty": "4",
-          "note": "2 Mon fajitas, about 2 for Sat carnitas (1/4 cup juice).",
-          "for": [
-            "2026-12-07",
-            "2026-12-12"
-          ]
-        },
-        {
-          "key": "butter-lettuce",
-          "name": "Butter lettuce",
-          "section": "produce",
-          "qty": "1 head",
-          "note": "Mon fajita wraps.",
-          "for": [
-            "2026-12-07"
-          ]
-        },
-        {
-          "key": "avocados",
-          "name": "Avocados",
-          "section": "produce",
           "qty": "2",
-          "note": "Mon fajitas.",
+          "note": "Sat carnitas (1/4 cup juice).",
           "for": [
-            "2026-12-07"
+            "2026-12-12"
           ]
         },
         {
@@ -2571,9 +2525,8 @@
           "name": "Cilantro",
           "section": "produce",
           "qty": "1 bunch",
-          "note": "Mon optional, Sat carnitas (1/2 cup).",
+          "note": "Sat carnitas (1/2 cup).",
           "for": [
-            "2026-12-07",
             "2026-12-12"
           ]
         },
@@ -2581,10 +2534,11 @@
           "key": "romaine",
           "name": "Romaine hearts",
           "section": "produce",
-          "qty": "1 three-pack",
-          "note": "Sun after-church chef salads.",
+          "qty": "3 three-packs",
+          "note": "1 Sun after-church chef salads, 2 (about 4 1/2 hearts) Mon Caesar salad.",
           "for": [
-            "2026-12-06 lunch"
+            "2026-12-06 lunch",
+            "2026-12-07"
           ]
         },
         {
@@ -2598,23 +2552,13 @@
           ]
         },
         {
-          "key": "salad-greens",
-          "name": "Salad greens",
-          "section": "produce",
-          "qty": "1 bag",
-          "note": "Fri side salad.",
-          "for": [
-            "2026-12-11"
-          ]
-        },
-        {
           "key": "broccoli",
           "name": "Broccoli",
           "section": "produce",
           "qty": "about 1 1/2 lb",
-          "note": "Thu ham bake (about 6 cups).",
+          "note": "Fri ham bake (about 6 cups).",
           "for": [
-            "2026-12-10"
+            "2026-12-11"
           ]
         },
         {
@@ -2640,14 +2584,13 @@
           ]
         },
         {
-          "key": "chicken-breasts",
-          "name": "Boneless skinless chicken breasts",
+          "key": "pork-chops",
+          "name": "Boneless pork chops, about 1 inch thick",
           "section": "meat",
-          "qty": "6 lb",
-          "note": "3 lb Mon fajitas, 3 lb Fri garlic Parmesan chicken. Friday's card still says on hand from an earlier week; buy it this week.",
+          "qty": "6 (about 3 lb)",
+          "note": "Mon garlic butter pork chops.",
           "for": [
-            "2026-12-07",
-            "2026-12-11"
+            "2026-12-07"
           ]
         },
         {
@@ -2685,9 +2628,9 @@
           "name": "Diced cooked ham",
           "section": "meat",
           "qty": "12 oz",
-          "note": "Thu ham bake.",
+          "note": "Fri ham bake.",
           "for": [
-            "2026-12-10"
+            "2026-12-11"
           ]
         },
         {
@@ -2750,12 +2693,11 @@
           "key": "mild-cheddar",
           "name": "Shredded mild cheddar cheese",
           "section": "dairy",
-          "qty": "3 1/2 cups + 6 oz",
-          "note": "1 1/2 cups Mon fajitas, 2 cups Wed egg bake, 6 oz Thu ham bake, lunches. Mild, not sharp.",
+          "qty": "2 cups + 6 oz",
+          "note": "2 cups Wed egg bake, 6 oz Fri ham bake, lunches. Mild, not sharp.",
           "for": [
-            "2026-12-07",
             "2026-12-09 breakfast",
-            "2026-12-10",
+            "2026-12-11",
             "lunches"
           ]
         },
@@ -2774,10 +2716,10 @@
           "name": "Heavy cream",
           "section": "dairy",
           "qty": "1 pint",
-          "note": "1 cup Thu ham bake, 1/2 cup Wed egg bake.",
+          "note": "1/2 cup Wed egg bake, 1 cup Fri ham bake.",
           "for": [
             "2026-12-09 breakfast",
-            "2026-12-10"
+            "2026-12-11"
           ]
         },
         {
@@ -2785,19 +2727,9 @@
           "name": "Cream cheese",
           "section": "dairy",
           "qty": "4 oz",
-          "note": "Thu ham bake.",
+          "note": "Fri ham bake.",
           "for": [
-            "2026-12-10"
-          ]
-        },
-        {
-          "key": "sour-cream",
-          "name": "Sour cream",
-          "section": "dairy",
-          "qty": "8 oz",
-          "note": "Mon fajitas (1 cup).",
-          "for": [
-            "2026-12-07"
+            "2026-12-11"
           ]
         },
         {
@@ -2918,16 +2850,6 @@
           ]
         },
         {
-          "key": "salsa",
-          "name": "Salsa, no sugar added",
-          "section": "pantry",
-          "qty": "1 cup",
-          "note": "Check first. Mon fajitas.",
-          "for": [
-            "2026-12-07"
-          ]
-        },
-        {
           "key": "marinara",
           "name": "Rao's marinara",
           "section": "pantry",
@@ -2938,13 +2860,23 @@
           ]
         },
         {
+          "key": "caesar-dressing",
+          "name": "Caesar dressing",
+          "section": "pantry",
+          "qty": "about 1/2 cup",
+          "note": "Check first and check the label for sugar. Mon Caesar salad.",
+          "for": [
+            "2026-12-07"
+          ]
+        },
+        {
           "key": "onion-powder",
           "name": "Onion powder",
           "section": "pantry",
           "qty": "1 tsp",
-          "note": "Check first. Thu ham bake.",
+          "note": "Check first. Fri ham bake.",
           "for": [
-            "2026-12-10"
+            "2026-12-11"
           ]
         },
         {
@@ -2952,19 +2884,18 @@
           "name": "Dry mustard",
           "section": "pantry",
           "qty": "1/2 tsp",
-          "note": "Check first. Thu ham bake.",
+          "note": "Check first. Fri ham bake.",
           "for": [
-            "2026-12-10"
+            "2026-12-11"
           ]
         },
         {
           "key": "ranch",
           "name": "Ranch dressing",
           "section": "pantry",
-          "note": "Check first. Sun lunch and Fri salad.",
+          "note": "Check first. Sun lunch.",
           "for": [
-            "2026-12-06 lunch",
-            "2026-12-11"
+            "2026-12-06 lunch"
           ]
         },
         {
@@ -3131,6 +3062,38 @@
         },
         {
           "key": "coffee",
+          "hide": true
+        },
+        {
+          "key": "bell-peppers",
+          "hide": true
+        },
+        {
+          "key": "minced-garlic",
+          "hide": true
+        },
+        {
+          "key": "butter-lettuce",
+          "hide": true
+        },
+        {
+          "key": "avocados",
+          "hide": true
+        },
+        {
+          "key": "salad-greens",
+          "hide": true
+        },
+        {
+          "key": "chicken-breasts",
+          "hide": true
+        },
+        {
+          "key": "sour-cream",
+          "hide": true
+        },
+        {
+          "key": "salsa",
           "hide": true
         }
       ]

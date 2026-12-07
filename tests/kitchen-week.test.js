@@ -519,3 +519,23 @@ test('Nicole\'s Nov 27 grocery edits for the week of Nov 29', () => {
   const cheeseLines = built.sections.flatMap(section => section.items).filter(item => /cheddar/i.test(item.name) && !/cracker/i.test(item.name));
   assert.deepEqual(cheeseLines.map(item => item.name), ['Shredded mild cheddar cheese']);
 });
+
+test('the week of Dec 6 is locked with the review picks', () => {
+  const dec6 = weeksDoc.weeks.find(w => w.id === '2026-12-06');
+  assert.deepEqual(dec6.days.map(d => d.recipeId), [
+    'mississippi-pot-roast', 'garlic-butter-pork-chops', 'egg-roll-bowl', 'keto-pizza-bowls',
+    null, 'broccoli-ham-bake', 'pork-carnitas'
+  ]);
+  assert.equal(dec6.days[4].title, 'Leftovers night');
+  assert.ok(dec6.days.every(d => d.servings >= 6));
+  assert.ok(!dec6.days.some(d => d.recipeId === 'garlic-parmesan-chicken' || d.recipeId === 'sheet-pan-chicken-fajitas'));
+  assert.match(dec6.days[2].lunch, /pork chops/);
+  assert.match(dec6.days[6].lunch, /broccoli ham bake/);
+  const ids = dec6.grocery.flatMap(s => s.items.map(i => i.id));
+  for (const gone of ['minced-garlic', 'bell-peppers', 'avocados', 'butter-lettuce', 'chicken-breasts', 'salad-greens', 'sour-cream', 'salsa']) {
+    assert.ok(!ids.includes(gone), gone + ' should be off the list');
+  }
+  assert.ok(ids.includes('pork-chops'));
+  assert.ok(ids.includes('caesar-dressing'));
+  assert.doesNotMatch(JSON.stringify(dec6), /swiss/i);
+});
