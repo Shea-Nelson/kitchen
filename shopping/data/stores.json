@@ -719,6 +719,16 @@
   "sour-cream": {
    "options": [
     {
+     "name": "Daisy Sour Cream, Pure & Natural (squeeze pouch)",
+     "store": "publix",
+     "size": "14oz",
+     "url": "https://www.publix.com/pd/daisy-sour-cream-pure-and-natural/RIO-PCI-516434",
+     "flags": [
+      "brand"
+     ],
+     "id": "p-daisy-sour-cream-pure-and-natural-14oz"
+    },
+    {
      "name": "Daisy Squeeze Sour Cream",
      "store": "target",
      "size": "14oz",
@@ -727,8 +737,7 @@
      "flags": [
       "brand"
      ],
-     "warn": "Target only. The listing says low fat, so check the label.",
-     "note": "The squeeze pouch is the family favorite. Publix only has tubs.",
+     "warn": "The Target listing says low fat, so check the label.",
      "id": "t-daisy-squeeze-sour-cream-14oz"
     },
     {
@@ -740,7 +749,7 @@
      "flags": [
       "brand"
      ],
-     "warn": "Tub, not the squeeze pouch. Publix has no Daisy pouch.",
+     "warn": "Tub, not the squeeze pouch.",
      "id": "p-daisy-pure-natural-sour-cream-tub-1lb"
     },
     {
@@ -807,7 +816,7 @@
      "id": "w-breakstone-s-all-natural-sour-cream-16oz"
     }
    ],
-   "default": "t-daisy-squeeze-sour-cream-14oz"
+   "default": "p-daisy-sour-cream-pure-and-natural-14oz"
   },
   "greek-yogurt": {
    "options": [
