@@ -550,14 +550,14 @@ test('the week of Dec 6 is locked with the review picks', () => {
   assert.doesNotMatch(JSON.stringify(dec6), /swiss/i);
 });
 
-test('the week of Dec 13 is proposed for review', () => {
+test('the week of Dec 13 keeps its planned dinners and list', () => {
   const dec13 = weeksDoc.weeks.find(w => w.id === '2026-12-13');
   assert.deepEqual(dec13.days.map(d => d.recipeId), [
     'slow-cooker-beef-taco-bowls', 'lemon-garlic-chicken-thighs', 'turkey-burger-lettuce-wraps',
     'keto-pizza-bowls', 'garlic-butter-salmon', 'bacon-ranch-chicken-bake', 'tuscan-chicken'
   ]);
   assert.ok(dec13.days.every(d => d.servings === 6));
-  assert.match(dec13.groceryNote, /Proposed plan for review, not locked/);
+  assert.match(dec13.groceryNote, /Locked Mon Dec 7 with the review picks/);
   assert.doesNotMatch(dec13.days[3].dinnerNote, /C418|c418/);
   assert.match(dec13.days[0].dinnerNote, /rehearsal at 6:30/);
   assert.match(dec13.days[1].dinnerNote, /youth group/);
@@ -574,3 +574,18 @@ test('the week of Dec 13 is proposed for review', () => {
   assert.deepEqual(Object.keys(listDoc.weeks['2026-12-13'].dinnerShort), dec13.days.map(d => d.date));
 });
 
+test('the week of Dec 13 is locked with every dinner approved', () => {
+  const dec13 = weeksDoc.weeks.find(w => w.id === '2026-12-13');
+  assert.deepEqual(dec13.days.map(d => d.title), [
+    'Slow-cooker shredded beef taco bowls', 'Lemon garlic chicken thighs', 'Turkey burger lettuce wraps',
+    'Pizza night', 'Garlic butter salmon and asparagus', 'Bacon ranch chicken bake', 'Tuscan chicken'
+  ]);
+  assert.deepEqual(dec13.days.map(d => d.recipeId), [
+    'slow-cooker-beef-taco-bowls', 'lemon-garlic-chicken-thighs', 'turkey-burger-lettuce-wraps',
+    'keto-pizza-bowls', 'garlic-butter-salmon', 'bacon-ranch-chicken-bake', 'tuscan-chicken'
+  ]);
+  assert.ok(dec13.days.every(d => d.servings >= 6));
+  assert.match(dec13.groceryNote, /^Locked Mon Dec 7/);
+  assert.doesNotMatch(dec13.groceryNote, /not locked|proposed/i);
+  assert.doesNotMatch(JSON.stringify(dec13), /swiss/i);
+});
