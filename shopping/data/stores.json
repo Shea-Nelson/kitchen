@@ -23,7 +23,7 @@
    "name": "Publix",
    "place": "St. John's Plaza, 3275 Garden St, Titusville, FL 32796",
    "storeNumber": "1358",
-   "asOf": "2026-12-07"
+   "asOf": "2026-12-10"
   },
   "walmart": {
    "name": "Walmart pickup",
@@ -73,11 +73,17 @@
      "flags": [
       "brand"
      ],
-     "price": 14.49,
+     "price": 9.99,
      "size": "per lb",
      "source": "publix.com",
      "note": "Per the Dec 7 publix.com lookup passed along by Scorpy: $14.49/lb. Not in the Instacart notes; recheck.",
-     "id": "p-boar-s-head-sweet-slice-smoked-uncured-ham"
+     "id": "p-boar-s-head-sweet-slice-smoked-uncured-ham",
+     "deal": {
+      "kind": "sale",
+      "text": "$9.99 lb, save $4.50 lb",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     },
     {
      "name": "Prima Della Deli Ham",
@@ -125,13 +131,6 @@
      "name": "Applegate Naturals Hickory Smoked No Sugar Uncured Bacon",
      "store": "publix",
      "size": "8oz",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $9.00 (save $5.58)",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 9.0
-     },
      "url": "https://www.publix.com/pd/applegate-naturals-naturals-hickory-smoked-no-sugar-uncured-bacon/RIO-PCI-566812",
      "aisle": "Meat",
      "flags": [
@@ -174,7 +173,13 @@
      "size": "16oz",
      "url": "https://www.publix.com/pd/oscar-mayer-naturally-hardwood-smoked-bacon/RIO-PCI-113450",
      "aisle": "Meat",
-     "id": "p-oscar-mayer-naturally-hardwood-smoked-bacon-16oz"
+     "id": "p-oscar-mayer-naturally-hardwood-smoked-bacon-16oz",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     },
     {
      "name": "Applegate Natural No Sugar Uncured Bacon",
@@ -372,12 +377,18 @@
      "name": "Maverick Ranch Organic Ground Beef 85/15",
      "store": "publix",
      "size": "1lb",
-     "price": 12.69,
+     "price": 10.49,
      "url": "https://www.instacart.com/store/publix/products/3138003",
      "source": "instacart",
      "warn": "85/15; the list says 80/20. Not labeled grass-fed.",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store.",
-     "id": "p-maverick-ranch-organic-ground-beef-85-15-1lb"
+     "id": "p-maverick-ranch-organic-ground-beef-85-15-1lb",
+     "deal": {
+      "kind": "sale",
+      "text": "$10.49, save $1.50",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     }
    ],
    "note": "Grass-fed is the family default. Publix ground beef has not been looked up yet.",
@@ -549,10 +560,6 @@
      "name": "Publix Mild Cheddar Shredded Cheese",
      "store": "publix",
      "size": "8oz",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $10"
-     },
      "url": "https://www.publix.com/pd/publix-mild-cheddar-shredded-cheese/RIO-PCI-130363",
      "aisle": "Aisle 16 - Cheese",
      "note": "Sale price; the lookup did not capture dates.",
@@ -561,10 +568,6 @@
     {
      "name": "Publix Mild Cheddar Chunk Cheese",
      "store": "publix",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $5"
-     },
      "url": "https://www.publix.com/pd/publix-mild-cheddar-chunk-cheese/RIO-PCI-113601",
      "aisle": "Aisle 16 - Cheese",
      "note": "Cheapest sale mild cheddar. Shred it at home.",
@@ -583,15 +586,17 @@
      "store": "publix",
      "url": "https://www.publix.com/pd/kraft-mild-cheddar-shredded-cheese/RIO-PCI-113808",
      "aisle": "Aisle 16 - Cheese",
-     "id": "p-kraft-mild-cheddar-shredded-cheese"
+     "id": "p-kraft-mild-cheddar-shredded-cheese",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     },
     {
      "name": "Tillamook Medium Cheddar Cheese Snacks",
      "store": "publix",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $7.00"
-     },
      "url": "https://www.publix.com/pd/tillamook-medium-cheddar-cheese-snacks/RIO-PCI-557050",
      "flags": [
       "brand"
@@ -638,13 +643,6 @@
      "name": "Publix Mild Cheddar Cheese Slices",
      "store": "publix",
      "size": "8oz",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $5",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 5.0
-     },
      "url": "https://www.publix.com/pd/publix-mild-cheddar-cheese-slices/RIO-PCI-134083",
      "aisle": "Aisle 16 - Cheese",
      "id": "p-publix-mild-cheddar-cheese-slices-8oz"
@@ -666,10 +664,6 @@
     {
      "name": "Tillamook Farmstyle Mozzarella Shredded Cheese",
      "store": "publix",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $7.00"
-     },
      "url": "https://www.publix.com/pd/tillamook-farmstyle-mozzarella-shredded-cheese/RIO-PCI-580449",
      "flags": [
       "brand"
@@ -813,12 +807,7 @@
      "name": "Publix Cream Cheese",
      "store": "publix",
      "size": "8oz",
-     "price": 1.83,
-     "deal": {
-      "kind": "sale",
-      "text": "Sale, was $2.19",
-      "was": 2.19
-     },
+     "price": 2.19,
      "source": "instacart",
      "warn": "Store brand, not Philadelphia.",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store. Sale, was $2.19.",
@@ -978,13 +967,6 @@
      "name": "Ratio Protein Vanilla Dairy Snack",
      "store": "publix",
      "size": "5.3oz",
-     "deal": {
-      "kind": "multi",
-      "text": "5 for $6.00",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 6.0
-     },
      "url": "https://www.publix.com/pd/ratio-protein-vanilla-dairy-snack/RIO-PCI-586698",
      "aisle": "Aisle 16 - Yogurt",
      "id": "p-ratio-protein-vanilla-dairy-snack-5-3oz"
@@ -1038,13 +1020,6 @@
      "name": "Ratio Protein Strawberry Dairy Snack",
      "store": "publix",
      "size": "5.3oz",
-     "deal": {
-      "kind": "multi",
-      "text": "5 for $6.00",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 6.0
-     },
      "url": "https://www.publix.com/pd/ratio-protein-strawberry-dairy-snack/RIO-PCI-586699",
      "aisle": "Aisle 16 - Yogurt",
      "id": "p-ratio-protein-strawberry-dairy-snack-5-3oz"
@@ -1140,13 +1115,6 @@
      "store": "publix",
      "size": "28oz",
      "price": 6.49,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 6.49
-     },
      "url": "https://www.publix.com/pd/starbucks-zero-caramel-macchiato-creamer/RIO-PCI-597050",
      "aisle": "Rear Left - Milk",
      "flags": [
@@ -1664,11 +1632,7 @@
      "name": "Publix Salsa Mild",
      "store": "publix",
      "size": "16oz",
-     "price": 2.29,
-     "deal": {
-      "kind": "sale",
-      "text": "Now $2.29, was $2.69"
-     },
+     "price": 2.69,
      "url": "https://www.publix.com/pd/publix-salsa-mild/RIO-PCI-100946",
      "aisle": "Aisle 3 - International Foods - Mexican",
      "warn": "Check the label for no sugar added.",
@@ -1712,12 +1676,6 @@
      "name": "California Sun-Dry Julienne Sun-Dried Tomatoes with Herbs",
      "store": "publix",
      "size": "8oz",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09"
-     },
      "url": "https://www.publix.com/pd/california-sun-dry-julienne-cut-mediterranean-blend-sun-dried-tomatoes-with-herbs/RIO-PCI-107044",
      "aisle": "Produce",
      "id": "p-california-sun-dry-julienne-sun-dried-tomatoes-with-he-8oz"
@@ -1750,7 +1708,7 @@
      "deal": {
       "kind": "bogo",
       "text": "BOGO",
-      "from": "2026-12-03",
+      "from": "2026-12-10",
       "to": "2026-12-16"
      },
      "url": "https://www.publix.com/pd/hellmanns-real-real-mayonnaise-classic/RIO-PCI-101656",
@@ -2020,13 +1978,6 @@
      "store": "publix",
      "size": "6ct",
      "price": 3.83,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 3.83
-     },
      "url": "https://www.publix.com/pd/crystal-light-peach-iced-tea-artificially-flavored-powdered-drink-mix/RIO-PCI-159236",
      "aisle": "Aisle 1 - Flavored Water Enhancers",
      "id": "p-crystal-light-peach-iced-tea-drink-mix-6ct"
@@ -2036,13 +1987,6 @@
      "store": "publix",
      "size": "6ct",
      "price": 3.83,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 3.83
-     },
      "url": "https://www.publix.com/pd/crystal-light-lemonade-naturally-flavored-powdered-drink-mix/RIO-PCI-106218",
      "aisle": "Aisle 1 - Flavored Water Enhancers",
      "id": "p-crystal-light-lemonade-drink-mix-6ct"
@@ -2097,13 +2041,6 @@
      "name": "Publix Provolone Cheese Slices",
      "store": "publix",
      "size": "8oz",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $5.00",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 5.0
-     },
      "url": "https://www.publix.com/pd/publix-not-smoked-provolone-cheese-slices/RIO-PCI-136662",
      "aisle": "Aisle 16 - Cheese",
      "id": "p-publix-provolone-cheese-slices-8oz"
@@ -2123,7 +2060,14 @@
      "flags": [
       "brand"
      ],
-     "id": "p-boar-s-head-ovengold-roasted-turkey-breast"
+     "id": "p-boar-s-head-ovengold-roasted-turkey-breast",
+     "deal": {
+      "kind": "sale",
+      "text": "$13.99 lb, save $2.00 lb",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     },
+     "price": 13.99
     }
    ],
    "name": "Deli turkey",
@@ -2489,13 +2433,6 @@
      "name": "Lakanto Cane Sugar with Monk Fruit",
      "store": "publix",
      "price": 7.79,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 7.79
-     },
      "url": "https://www.publix.com/pd/lakanto-cane-sugar-with-monk-fruit/RIO-PCI-633496",
      "aisle": "Aisle 4 - Sugar",
      "flags": [
@@ -2648,13 +2585,6 @@
      "store": "publix",
      "size": "25.9oz",
      "price": 21.11,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 21.11
-     },
      "url": "https://www.publix.com/pd/folgers-classic-roast-ground-coffee-medium-roast/RIO-PCI-103547",
      "aisle": "Aisle 2 - Coffee & Tea",
      "id": "p-folgers-classic-roast-ground-coffee-25-9oz"
@@ -2730,13 +2660,6 @@
      "name": "Totino's Pepperoni Party Pizza",
      "store": "publix",
      "price": 2.48,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 2.48
-     },
      "url": "https://www.publix.com/pd/totinos-pepperoni-party-pizza/RIO-PCI-110158",
      "aisle": "Aisle 10 - Pizza",
      "id": "p-totino-s-pepperoni-party-pizza"
@@ -2854,11 +2777,6 @@
      "name": "Publix Bakery Hoagie Rolls",
      "store": "publix",
      "size": "4ct",
-     "price": 3.99,
-     "deal": {
-      "kind": "sale",
-      "text": "$3.99, save 50c"
-     },
      "url": "https://www.publix.com/pd/hoagie-rolls-4ct/RIO-BBR-596687",
      "aisle": "Bakery",
      "id": "p-publix-bakery-hoagie-rolls-4ct"
@@ -2875,7 +2793,13 @@
      "store": "publix",
      "url": "https://www.publix.com/pd/toufayan-bakeries-hearth-baked-loaves-classic-white-pita/RIO-PCI-114614",
      "aisle": "Deli",
-     "id": "p-toufayan-hearth-baked-classic-white-pita"
+     "id": "p-toufayan-hearth-baked-classic-white-pita",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     }
    ],
    "name": "Pita",
@@ -2889,16 +2813,15 @@
      "store": "publix",
      "size": "5lb",
      "price": 11.03,
+     "url": "https://www.publix.com/pd/rachael-ray-nutrish-dry-real-beef-pea-and-brown-rice-recipe-dog-food/RIO-PCI-129351",
+     "aisle": "Aisle 8 - Pet Food",
+     "id": "p-rachael-ray-nutrish-dry-real-beef-pea-brown-rice-dog-f-5lb",
      "deal": {
       "kind": "bogo",
       "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 11.03
-     },
-     "url": "https://www.publix.com/pd/rachael-ray-nutrish-dry-real-beef-pea-and-brown-rice-recipe-dog-food/RIO-PCI-129351",
-     "aisle": "Aisle 8 - Pet Food",
-     "id": "p-rachael-ray-nutrish-dry-real-beef-pea-brown-rice-dog-f-5lb"
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     }
    ],
    "name": "Rachael Ray Nutrish dog food",
@@ -3560,12 +3483,6 @@
      "store": "publix",
      "size": "30.88oz",
      "price": 6.71,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09"
-     },
      "url": "https://www.publix.com/pd/freschetta-classic-supreme-naturally-rising-crust-frozen-pizza/RIO-PCI-154662",
      "aisle": "Aisle 10 - Pizza",
      "flags": [
@@ -3577,12 +3494,6 @@
      "name": "Freschetta Pepperoni Naturally Rising Crust Frozen Pizza",
      "store": "publix",
      "size": "27.35oz",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09"
-     },
      "url": "https://www.publix.com/search?searchTerm=freschetta+pizza&srt=products",
      "flags": [
       "brand"
@@ -3594,12 +3505,6 @@
      "name": "Freschetta Pepperoni Brick Oven Crust Frozen Pizza",
      "store": "publix",
      "size": "22.70oz",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09"
-     },
      "url": "https://www.publix.com/search?searchTerm=freschetta+pizza&srt=products",
      "flags": [
       "brand"
@@ -3611,12 +3516,6 @@
      "name": "Freschetta Four Cheese Medley Naturally Rising Crust Frozen Pizza",
      "store": "publix",
      "size": "26.11oz",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-03",
-      "to": "2026-12-09"
-     },
      "url": "https://www.publix.com/search?searchTerm=freschetta+pizza&srt=products",
      "flags": [
       "brand"
@@ -3688,29 +3587,27 @@
      "name": "Dixie Ultra Plates",
      "store": "publix",
      "size": "44ct",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $12",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 12.0
-     },
      "url": "https://www.publix.com/pd/dixie-ultra-plates/RIO-PPR-159398",
-     "id": "p-dixie-ultra-plates"
+     "id": "p-dixie-ultra-plates",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     },
     {
      "name": "Dixie Plates, 8-1/2 Inch",
      "store": "publix",
      "size": "90ct",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $12",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 12.0
-     },
      "url": "https://www.publix.com/pd/dixie-plates-8-12-inch/RIO-PPR-548152",
-     "id": "p-dixie-plates-8-1-2-inch-90ct"
+     "id": "p-dixie-plates-8-1-2-inch-90ct",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     },
     {
      "name": "Dixie Ultra Disposable Paper Plates, 10 Inch",
@@ -3810,14 +3707,7 @@
      "name": "Charmin Ultra Strong Toilet Paper, 12 Mega Rolls",
      "store": "publix",
      "size": "12ct",
-     "price": 14.99,
-     "deal": {
-      "kind": "sale",
-      "text": "Sale, was $20.49",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 14.99
-     },
+     "price": 20.49,
      "id": "p-charmin-ultra-strong-toilet-paper-12-mega-rolls-12ct"
     },
     {
@@ -3825,7 +3715,14 @@
      "store": "publix",
      "size": "9ct",
      "url": "https://www.publix.com/pd/charmin-ultra-soft-toilet-paper-9-mega-rolls/RIO-PCI-163937",
-     "id": "p-charmin-ultra-soft-toilet-paper-9-mega-rolls-9ct"
+     "id": "p-charmin-ultra-soft-toilet-paper-9-mega-rolls-9ct",
+     "deal": {
+      "kind": "sale",
+      "text": "$12.99, save $4.20",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     },
+     "price": 12.99
     },
     {
      "name": "Angel Soft Toilet Paper, 9 Mega Rolls",
@@ -3876,12 +3773,6 @@
      "name": "Viva Signature Cloth Choose-A-Sheet Paper Towels",
      "store": "publix",
      "size": "8 rolls",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO, save up to $21.79",
-      "from": "2026-12-03",
-      "to": "2026-12-09"
-     },
      "url": "https://www.publix.com/search?searchTerm=paper+towels&srt=products",
      "note": "Publix BOGO was already on this pack. Its aisle was not in the Dec 7 lookup.",
      "id": "p-viva-signature-cloth-choose-a-sheet-paper-towels-8-rolls"
@@ -3890,14 +3781,7 @@
      "name": "Bounty Paper Towels Select-A-Size",
      "store": "publix",
      "size": "12ct",
-     "price": 22.19,
-     "deal": {
-      "kind": "sale",
-      "text": "Sale, was $29.99",
-      "from": "2026-12-03",
-      "to": "2026-12-09",
-      "price": 22.19
-     },
+     "price": 29.99,
      "url": "https://www.publix.com/pd/bounty-paper-towels-select-a-size-12-count/RIO-PCI-578208",
      "id": "p-bounty-paper-towels-select-a-size-12ct"
     },
@@ -4030,7 +3914,14 @@
      "url": "https://www.southernsavers.com/publix-weekly-ad-12-9-12-15-or-12-10-12-16/",
      "aisle": "Produce",
      "note": "Publix weekly ad Dec 9-15 (Southern Savers recap); ad price. Priced from Publix weekly ad recap, Dec 7 2026.",
-     "id": "p-green-beans-publix-1lb-bag"
+     "id": "p-green-beans-publix-1lb-bag",
+     "deal": {
+      "kind": "multi",
+      "text": "2 for $5.00",
+      "price": 5.0,
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     },
     {
      "name": "Green beans (Fresh Produce), bagged by weight",
@@ -4298,16 +4189,17 @@
     {
      "name": "Broccoli (Publix), each bunch",
      "store": "publix",
-     "price": 3.33,
-     "deal": {
-      "kind": "sale",
-      "text": "Sale, was $4.41",
-      "was": 4.41
-     },
+     "price": 2.99,
      "url": "https://www.instacart.com/store/publix/products/16614386-broccoli-each",
      "source": "instacart",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store. Sale, was $4.41.",
-     "id": "p-broccoli-publix-each-bunch"
+     "id": "p-broccoli-publix-each-bunch",
+     "deal": {
+      "kind": "sale",
+      "text": "$2.99 each bunch",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     }
    ],
    "dept": "produce",
@@ -4453,11 +4345,17 @@
      "name": "Lily's Dark Chocolate Baking Chips",
      "store": "publix",
      "size": "9oz",
-     "price": 9.97,
+     "price": 5.99,
      "source": "instacart",
      "warn": "Substitute: sugar-free dark chips; Toll House not found on Instacart.",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store.",
-     "id": "p-lily-s-dark-chocolate-baking-chips-9oz"
+     "id": "p-lily-s-dark-chocolate-baking-chips-9oz",
+     "deal": {
+      "kind": "sale",
+      "text": "$5.99",
+      "from": "2026-12-10",
+      "to": "2026-12-16"
+     }
     }
    ],
    "dept": "pantry",
@@ -4874,464 +4772,6 @@
  ],
  "interesting": [
   {
-   "name": "Catalina Crunch Cereal",
-   "why": "Low-carb cereal in the same lane as Magic Spoon. Check the label.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 8.25,
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 8.25,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Parm Crisps",
-   "why": "Crunchy baked cheese snack.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 10.29,
-   "dept": "snacks",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 10.29,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Top Speedz Seed Crackers",
-   "why": "Seed crackers for cheese and dips.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 10.29,
-   "dept": "snacks",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 10.29,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Good Foods Traditional Chunky Guacamole",
-   "why": "Avocado-based, for taco bowls and snacks.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 6.79,
-   "dept": "produce",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 6.79,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Chosen Foods 100% Pure Avocado Oil Spray",
-   "why": "Single-ingredient cooking spray.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "dept": "spices",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Just Bare Chicken Breast Fillets",
-   "why": "Chicken breast fillets for the chicken nights.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 8.79,
-   "keys": [
-    "chicken-breasts"
-   ],
-   "dept": "meat",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 8.79,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Fage Greek Strained Yogurt",
-   "why": "Greek yogurt. Pick plain.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 7.75,
-   "keys": [
-    "greek-yogurt"
-   ],
-   "dept": "dairy",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 7.75,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Fage Sour Cream",
-   "why": "Sour cream for taco bowls.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "keys": [
-    "sour-cream"
-   ],
-   "dept": "dairy",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Imagine Broth",
-   "why": "Broth for the pot roast and Tuscan chicken.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 6.69,
-   "keys": [
-    "beef-broth",
-    "chicken-broth"
-   ],
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 6.69,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Vita Classic Smoked Atlantic Salmon",
-   "why": "Smoked salmon for lunches.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 9.29,
-   "dept": "meat",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 9.29,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Galbani Fresh Mozzarella Cheese",
-   "why": "Fresh mozzarella for pizza night.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 9.29,
-   "dept": "dairy",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 9.29,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Belgioioso Shredded Parmesan Cheese",
-   "why": "Real Parmesan, shredded.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 7.75,
-   "keys": [
-    "parmesan"
-   ],
-   "dept": "dairy",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 7.75,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Tropical Avocado",
-   "why": "Avocados for taco bowls.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 3.79,
-   "keys": [
-    "avocados"
-   ],
-   "dept": "produce",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 3.79,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Fresh Express Salad Blends",
-   "why": "Bagged salad greens.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 5.65,
-   "keys": [
-    "salad-greens"
-   ],
-   "dept": "produce",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 5.65,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Pictsweet Farms Air Fryer Vegetables",
-   "why": "Frozen vegetables for easy sides.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 4.79,
-   "dept": "frozen",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 4.79,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Bumble Bee Premium Chicken Breast",
-   "why": "Canned chicken for quick lunches.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 4.45,
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 4.45,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Vlasic Pickles",
-   "why": "Dill pickles are on the list.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 5.49,
-   "keys": [
-    "pickles"
-   ],
-   "alertOnly": true,
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 5.49,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Pompeian Imported Olive Oil",
-   "why": "Olive oil is a staple.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 13.99,
-   "keys": [
-    "olive-oil"
-   ],
-   "alertOnly": true,
-   "dept": "spices",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 13.99,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Mission Tortilla Chips",
-   "why": "Tortilla chips are a kid staple.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 4.25,
-   "keys": [
-    "tortilla-chips"
-   ],
-   "alertOnly": true,
-   "dept": "kids",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 4.25,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Mission Flour Tortillas",
-   "why": "Flour tortillas are a kid staple.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 6.09,
-   "keys": [
-    "flour-tortillas"
-   ],
-   "alertOnly": true,
-   "dept": "kids",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 6.09,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
-   "name": "Lakanto Sweeteners",
-   "why": "Check which Lakanto products are included. The allulose one is the one we want.",
-   "kind": "bogo",
-   "from": "2026-12-03",
-   "to": "2026-12-09",
-   "store": "publix",
-   "save": 12.39,
-   "keys": [
-    "lakanto"
-   ],
-   "alertOnly": true,
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "save": 12.39,
-     "text": "BOGO"
-    }
-   ]
-  },
-  {
    "name": "Vital Pursuit Max Pro Frozen Pepperoni",
    "why": "The family's preferred frozen pizza, Buy 2 for $7 at Target. A unit price of about $4.29 was listed but unconfirmed, so it is left off.",
    "keys": [
@@ -5626,6 +5066,352 @@
      "url": "https://www.walmart.com/ip/Pork-King-Good-Pork-Rinds-Variety-6-Pack-Keto-Snacks/401067318"
     }
    ]
+  },
+  {
+   "name": "GreenWise Boneless Skinless Chicken Breast",
+   "why": "Chicken breast for the chicken nights. Buy one, get one free.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO"
+    }
+   ],
+   "keys": [
+    "chicken-breasts"
+   ]
+  },
+  {
+   "name": "Jennie-O Ground Turkey",
+   "why": "Lean ground meat for taco bowls and burgers.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 7.75
+    }
+   ],
+   "save": 7.75
+  },
+  {
+   "name": "Happy Egg Co. Organic Brown Eggs",
+   "why": "Organic eggs.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 7.85
+    }
+   ],
+   "save": 7.85,
+   "keys": [
+    "eggs"
+   ]
+  },
+  {
+   "name": "Duke's Mayonnaise",
+   "why": "Sugar-free mayo with a short ingredient list.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 7.67
+    }
+   ],
+   "save": 7.67,
+   "keys": [
+    "mayo"
+   ]
+  },
+  {
+   "name": "Chosen Foods Classic Mayo",
+   "why": "Avocado-oil mayo.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 8.75
+    }
+   ],
+   "save": 8.75,
+   "keys": [
+    "mayo"
+   ]
+  },
+  {
+   "name": "Pompeian Imported Olive Oil",
+   "why": "Olive oil for cooking and dressings.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 13.99
+    }
+   ],
+   "save": 13.99,
+   "keys": [
+    "olive-oil"
+   ]
+  },
+  {
+   "name": "Graza Olive Oil",
+   "why": "Olive oil for finishing and dressings.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 17.99
+    }
+   ],
+   "save": 17.99,
+   "keys": [
+    "olive-oil"
+   ]
+  },
+  {
+   "name": "Belgioioso Fresh Mozzarella Cheese",
+   "why": "Fresh mozzarella for caprese and snacks.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 10.29
+    }
+   ],
+   "save": 10.29,
+   "keys": [
+    "mozzarella"
+   ]
+  },
+  {
+   "name": "Borden Grated Parmesan or Parmesan & Romano Cheese",
+   "why": "Grated parmesan. Check the label for minimal ingredients.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO"
+    }
+   ],
+   "keys": [
+    "parmesan"
+   ]
+  },
+  {
+   "name": "The Greek Gods Greek Style Yogurt",
+   "why": "Greek yogurt. Pick plain.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 6.19
+    }
+   ],
+   "save": 6.19,
+   "keys": [
+    "greek-yogurt"
+   ]
+  },
+  {
+   "name": "Icelandic Provision Skyr Yogurt",
+   "why": "High-protein skyr. Pick plain.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 2.29
+    }
+   ],
+   "save": 2.29
+  },
+  {
+   "name": "Fishwife Tinned Seafood Co. Albacore Tuna",
+   "why": "Tinned albacore tuna for a quick protein.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 8.25
+    }
+   ],
+   "save": 8.25
+  },
+  {
+   "name": "4505 Chicharrones",
+   "why": "Pork rinds for a crunchy keto snack.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 4.15
+    }
+   ],
+   "save": 4.15,
+   "keys": [
+    "pork-rinds"
+   ]
+  },
+  {
+   "name": "Setton Farms Organic Shelled Pistachios",
+   "why": "Low-carb nuts.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 8.75
+    }
+   ],
+   "save": 8.75
+  },
+  {
+   "name": "Yucatan Guacamole",
+   "why": "Guacamole for taco bowls and snacks.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "produce",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 6.19
+    }
+   ],
+   "save": 6.19
+  },
+  {
+   "name": "Taylor Farms Chopped Salad Kit",
+   "why": "Salad kit for quick sides.",
+   "kind": "bogo",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
+   "store": "publix",
+   "dept": "produce",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "text": "BOGO",
+     "save": 5.15
+    }
+   ],
+   "save": 5.15
   }
  ]
 }
