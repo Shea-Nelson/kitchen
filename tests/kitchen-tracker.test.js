@@ -384,9 +384,12 @@ test('tracker is in the kitchen nav and the private-log rules are written down',
     assert.match(html, /src="\.\.\/log\.js"/);
   });
   const readme = fs.readFileSync(path.join(root, 'kitchen/README.md'), 'utf8');
-  assert.match(readme, /ledger\.json/);
+  const reference = fs.readFileSync(path.join(root, 'kitchen/REFERENCE.md'), 'utf8');
   assert.match(readme, /Do not add `ledger\.json`/);
-  assert.match(readme, /not medical advice/);
-  assert.match(readme, /\/tracker\/shea\//);
-  assert.match(readme, /\/tracker\/nicole\//);
+  assert.match(readme, /REFERENCE\.md#food-and-exercise-tracker/);
+  assert.match(reference, /ledger\.json/);
+  assert.match(reference, /Do not add `ledger\.json`/);
+  assert.match(reference, /not medical advice/);
+  assert.match(reference, /\/tracker\/shea\//);
+  assert.match(reference, /\/tracker\/nicole\//);
 });

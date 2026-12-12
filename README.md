@@ -10,13 +10,15 @@ Daily recipes, the week's dinner plan, and the Shopping list, served by GitHub P
   - Shea: https://shea-nelson.github.io/kitchen/tracker/shea/
   - Nicole: https://shea-nelson.github.io/kitchen/tracker/nicole/
 
-The tracker is two pages in this app, one for Shea and one for Nicole. It does not contain a food log, an exercise log, or meal photos. Those stay in one private folder opened in the browser. Both pages read that same folder. How Zhaan updates that folder is in [`kitchen/README.md`](kitchen/README.md).
+The tracker is two pages in this app, one for Shea and one for Nicole. It does not contain a food log, an exercise log, or meal photos. Those stay in one private folder opened in the browser. Both pages read that same folder. How Zhaan updates that folder is in [`kitchen/REFERENCE.md`](kitchen/REFERENCE.md#food-and-exercise-tracker).
 
 Moved here from `Shea-Nelson/workout-app` on Nov 10, 2026. The folder layout is unchanged (`recipes/`, `planner/`, `shopping/`, shared `kitchen/`), so only the repo and the URL prefix changed.
 
-Adding next week's dinners does not require a code change. Append a week to `planner/data/weeks.json` and any new recipes to `recipes/data/recipes.json`. The exact fields, grocery sections, timers, and photo rules are in [`kitchen/README.md`](kitchen/README.md). Past weeks stay in the file and stay browsable.
+Adding next week's dinners does not require a code change. Append a week to `planner/data/weeks.json` and any new recipes to `recipes/data/recipes.json`. The short how-to is [`kitchen/README.md`](kitchen/README.md). The exact fields, grocery sections, timers, and photo rules are in [`kitchen/REFERENCE.md`](kitchen/REFERENCE.md). Past weeks stay in the file and stay browsable.
 
 Tests: `node --test tests/*.test.js`
+
+Publishing: the GitHub Pages workflow runs those tests first and stops if any fail, then publishes only the site folders (`node scripts/build-site.js` builds them into `_site/`). Tests, READMEs, scripts and the price-folding script are not published.
 
 ## Weekly review page
 
