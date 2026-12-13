@@ -1,7 +1,7 @@
 {
  "schema": "kitchen.stores",
  "schemaVersion": 1,
- "asOf": "2026-12-07",
+ "asOf": "2026-12-13",
  "about": "Per-item store options for the Shopping list: the Publix aisle (or department), deals, and Walmart and Target alternatives. Looked up by hand on Dec 7, 2026. Nothing here is a live price. A null price or aisle means it has not been looked up yet.",
  "defaultStore": "publix",
  "refresh": {
@@ -28,7 +28,7 @@
   "walmart": {
    "name": "Walmart pickup",
    "place": "2170 Keylime Dr, Titusville, FL",
-   "asOf": "2026-12-07"
+   "asOf": "2026-12-13"
   },
   "target": {
    "name": "Target",
@@ -1336,7 +1336,8 @@
      "size": "16.9oz",
      "price": 12.23,
      "url": "https://www.walmart.com/ip/BetterBody-Foods-Organic-Coconut-Aminos-Soy-Sauce-Replacement-16-9-fl-oz/972644366",
-     "id": "w-betterbody-organic-coconut-aminos-16-9oz"
+     "id": "w-betterbody-organic-coconut-aminos-16-9oz",
+     "warn": "Unavailable for pickup and delivery at Titusville Walmart on Dec 13, 2026. Last listed price kept."
     },
     {
      "name": "Good & Gather Organic Coconut Aminos",
@@ -1419,7 +1420,7 @@
      "name": "Imperial Dragon 100% Pure Sesame Seed Oil",
      "store": "walmart",
      "size": "5floz",
-     "price": 3.48,
+     "price": 3.32,
      "url": "https://www.walmart.com/ip/10451695",
      "note": "Ty Ling not found; closest pure sesame oil. Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-imperial-dragon-100-pure-sesame-seed-oil-5floz"
@@ -1807,10 +1808,6 @@
      "store": "walmart",
      "size": "14oz",
      "price": 9.24,
-     "deal": {
-      "kind": "rollback",
-      "text": "Rollback"
-     },
      "url": "https://www.walmart.com/ip/Kerrygold-14oz-Softer-Butter-Tub/16951309124",
      "flags": [
       "brand",
@@ -3196,14 +3193,16 @@
      "store": "walmart",
      "price": 5.48,
      "url": "https://www.walmart.com/ip/Rebel-Ice-Cream-Triple-Chocolate/718284933",
-     "id": "w-rebel-ice-cream-triple-chocolate"
+     "id": "w-rebel-ice-cream-triple-chocolate",
+     "warn": "Unavailable for pickup and delivery at Titusville Walmart on Dec 13, 2026. Last listed price kept."
     },
     {
      "name": "Rebel Ice Cream, Vanilla",
      "store": "walmart",
      "price": 5.48,
      "url": "https://www.walmart.com/ip/Rebel-Ice-Cream-Vanilla/288054607",
-     "id": "w-rebel-ice-cream-vanilla"
+     "id": "w-rebel-ice-cream-vanilla",
+     "warn": "Unavailable for pickup and delivery at Titusville Walmart on Dec 13, 2026. Last listed price kept."
     }
    ],
    "name": "Rebel or Keto Pint ice cream",
@@ -3236,7 +3235,9 @@
       "brand"
      ],
      "note": "A price was listed but could not be matched to this pack, so it is left off.",
-     "id": "w-tillamook-country-smoker-zero-sugar-original-6-5oz"
+     "id": "w-tillamook-country-smoker-zero-sugar-original-6-5oz",
+     "warn": "Unavailable for pickup and delivery at Titusville Walmart on Dec 13, 2026.",
+     "price": 9.88
     },
     {
      "name": "Tillamook Country Smoker Sea Salt & Pepper Beef Jerky, 2-pack",
@@ -3248,7 +3249,8 @@
       "clean",
       "brand"
      ],
-     "id": "w-tillamook-country-smoker-sea-salt-pepper-2x8oz"
+     "id": "w-tillamook-country-smoker-sea-salt-pepper-2x8oz",
+     "warn": "Unavailable for pickup and delivery at Titusville Walmart on Dec 13, 2026. Last listed price kept."
     },
     {
      "name": "Tillamook Country Smoker Zero Sugar Sweet N Tender Beef Jerky",
@@ -3260,7 +3262,8 @@
       "clean",
       "brand"
      ],
-     "id": "w-tillamook-country-smoker-zero-sugar-sweet-n-tender-11-3oz"
+     "id": "w-tillamook-country-smoker-zero-sugar-sweet-n-tender-11-3oz",
+     "warn": "Unavailable for pickup and delivery at Titusville Walmart on Dec 13, 2026. Last listed price kept."
     },
     {
      "name": "Tillamook Zero Sugar Original Beef Jerky",
@@ -3382,7 +3385,8 @@
       "clean",
       "brand"
      ],
-     "id": "w-tillamook-zero-sugar-original-smoked-sausages-10oz"
+     "id": "w-tillamook-zero-sugar-original-smoked-sausages-10oz",
+     "warn": "Unavailable for pickup and delivery at Titusville Walmart on Dec 13, 2026. Last listed price kept."
     },
     {
      "name": "Tillamook Zero Sugar Original Meat Stick",
@@ -3630,7 +3634,8 @@
      "size": "100ct",
      "url": "https://www.walmart.com/ip/Great-Value-8-5-Inch-Disposable-Paper-Plates-100-Count-Soak-Proof-and-Microwave-Safe/885116895",
      "note": "A price was listed but could not be matched to this pack, so it is left off.",
-     "id": "w-great-value-8-5-inch-paper-plates-100ct"
+     "id": "w-great-value-8-5-inch-paper-plates-100ct",
+     "price": 5.58
     },
     {
      "name": "Dixie Everyday Dinner Paper Plates, 8.5 Inch",
@@ -3886,7 +3891,7 @@
      "name": "Yellow onions (Fresh Produce), 3lb bag",
      "store": "walmart",
      "size": "3lb",
-     "price": 2.39,
+     "price": 3.4,
      "url": "https://www.walmart.com/ip/10447842",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-yellow-onions-fresh-produce-3lb-bag"
@@ -3927,7 +3932,7 @@
      "name": "Green beans (Fresh Produce), bagged by weight",
      "store": "walmart",
      "size": "1.66lb",
-     "price": 3.17,
+     "price": 3.56,
      "url": "https://www.walmart.com/ip/44391023",
      "note": "sold by weight; listing shows average bag 1.66 lb. Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-green-beans-fresh-produce-bagged-by-weight-1-66lb"
@@ -3986,7 +3991,7 @@
      "name": "Green onions (Fresh Produce), bunch",
      "store": "walmart",
      "size": "1 bunch",
-     "price": 1.1,
+     "price": 0.97,
      "url": "https://www.walmart.com/ip/51259361",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-green-onions-fresh-produce-bunch-1-bunch"
@@ -4056,7 +4061,8 @@
      "price": 0.2,
      "url": "https://www.walmart.com/ip/44391008",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
-     "id": "w-limes-fresh-produce-each"
+     "id": "w-limes-fresh-produce-each",
+     "warn": "Unavailable for pickup and delivery at Titusville Walmart on Dec 13, 2026. Last listed price kept."
     },
     {
      "name": "Limes (Fresh Produce), each",
@@ -4118,7 +4124,7 @@
      "name": "Romaine hearts (Fresh Produce), 3 count",
      "store": "walmart",
      "size": "3ct",
-     "price": 3.67,
+     "price": 3.6,
      "url": "https://www.walmart.com/ip/10532755",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-romaine-hearts-fresh-produce-3-count-3ct"
@@ -4141,7 +4147,7 @@
     {
      "name": "Cucumbers (Fresh Produce), each",
      "store": "walmart",
-     "price": 0.4,
+     "price": 0.76,
      "url": "https://www.walmart.com/ip/44390954",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-cucumbers-fresh-produce-each"
@@ -4244,7 +4250,7 @@
     {
      "name": "Green cabbage (Fresh Produce), whole head",
      "store": "walmart",
-     "price": 2.41,
+     "price": 2.68,
      "url": "https://www.walmart.com/ip/44391042",
      "note": "whole head; list asks for 2 cups shredded. Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-green-cabbage-fresh-produce-whole-head"
@@ -4305,7 +4311,12 @@
      "price": 14.16,
      "url": "https://www.walmart.com/ip/50637814",
      "note": "weight-average tray price. Priced from walmart.com listing via product search, Dec 7 2026.",
-     "id": "w-smithfield-heritage-duroc-boneless-pork-shoulder-butt-roast-3-8lb"
+     "id": "w-smithfield-heritage-duroc-boneless-pork-shoulder-butt-roast-3-8lb",
+     "deal": {
+      "kind": "rollback",
+      "text": "Rollback, was $19.36",
+      "was": 19.36
+     }
     },
     {
      "name": "Boneless Boston butt (Publix), per lb",
@@ -4330,7 +4341,12 @@
      "price": 3.97,
      "url": "https://www.walmart.com/ip/10291379",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
-     "id": "w-nestle-toll-house-semi-sweet-chocolate-baking-chips-12oz"
+     "id": "w-nestle-toll-house-semi-sweet-chocolate-baking-chips-12oz",
+     "deal": {
+      "kind": "rollback",
+      "text": "Rollback, was $4.96",
+      "was": 4.96
+     }
     },
     {
      "name": "Good & Gather Semi-Sweet Chocolate Morsels",
