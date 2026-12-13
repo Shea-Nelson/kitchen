@@ -33,7 +33,7 @@
   "target": {
    "name": "Target",
    "place": "3055 Columbia Blvd, Titusville, FL",
-   "asOf": "2026-12-07"
+   "asOf": "2026-12-13"
   }
  },
  "walkOrder": {
@@ -546,9 +546,13 @@
      "name": "Vital Farms Organic Pasture-Raised Large Eggs",
      "store": "target",
      "size": "12ct",
-     "price": 9.69,
+     "price": 7.75,
      "url": "https://www.target.com/p/vital-farms-organic-pasture-raised-grade-a-large-eggs-12ct/-/A-52235226",
-     "id": "t-vital-farms-organic-pasture-raised-large-eggs-12ct"
+     "id": "t-vital-farms-organic-pasture-raised-large-eggs-12ct",
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $9.69"
+     }
     }
    ],
    "default": "p-publix-large-eggs-12ct",
@@ -1086,8 +1090,8 @@
      "size": "48oz",
      "price": 5.99,
      "deal": {
-      "kind": "multi",
-      "text": "Buy 2 for $11"
+      "kind": "bogo",
+      "text": "Buy 1, get 1 50% off select Starbucks coffee drinks"
      },
      "url": "https://www.target.com/p/starbucks-unsweetened-medium-roast-iced-coffee-48-fl-oz/-/A-15605615",
      "id": "t-starbucks-unsweetened-iced-coffee-medium-roast-48oz"
@@ -1098,8 +1102,8 @@
      "size": "48oz",
      "price": 5.99,
      "deal": {
-      "kind": "multi",
-      "text": "Buy 2 for $11"
+      "kind": "bogo",
+      "text": "Buy 1, get 1 50% off select Starbucks coffee drinks"
      },
      "url": "https://www.target.com/p/starbucks-unsweetened-blonde-roast-iced-coffee-48-fl-oz/-/A-15605614",
      "id": "t-starbucks-unsweetened-iced-coffee-blonde-roast-48oz"
@@ -1543,11 +1547,7 @@
      "name": "Primal Kitchen Dairy-Free Ranch with Avocado Oil",
      "store": "target",
      "size": "8oz",
-     "price": 4.79,
-     "deal": {
-      "kind": "sale",
-      "text": "Sale, was $5.49"
-     },
+     "price": 5.49,
      "url": "https://www.target.com/p/primal-kitchen-dairy-free-ranch-dressing-with-avocado-oil-8-fl-oz/-/A-54409266",
      "flags": [
       "clean"
@@ -1558,12 +1558,16 @@
      "name": "Tessemae's Organic Classic Ranch",
      "store": "target",
      "size": "10oz",
-     "price": 4.99,
+     "price": 3.99,
      "url": "https://www.target.com/p/tessemae-39-s-organic-gluten-free-classic-ranch-dressing-10-fl-oz/-/A-95006435",
      "flags": [
       "clean"
      ],
-     "id": "t-tessemae-s-organic-classic-ranch-10oz"
+     "id": "t-tessemae-s-organic-classic-ranch-10oz",
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $4.99"
+     }
     },
     {
      "name": "G Hughes Zero Sugar Ranch",
@@ -1731,11 +1735,7 @@
     {
      "name": "Primal Kitchen Mayo with Avocado Oil",
      "store": "target",
-     "price": 7.49,
-     "deal": {
-      "kind": "sale",
-      "text": "Sale, regular $7.99 to $10.49"
-     },
+     "price": 7.99,
      "url": "https://www.target.com/p/primal-kitchen-mayo-with-avocado-oil/-/A-95093590",
      "flags": [
       "clean"
@@ -1834,13 +1834,17 @@
      "name": "Kerrygold Grass-Fed Pure Irish Butter sticks",
      "store": "target",
      "size": "8oz",
-     "price": 5.29,
+     "price": 4.76,
      "url": "https://www.target.com/p/kerrygold-grass-fed-pure-irish-butter-sticks-8oz-2ct/-/A-94811442",
      "flags": [
       "brand",
       "grass-fed"
      ],
-     "id": "t-kerrygold-grass-fed-pure-irish-butter-sticks-8oz"
+     "id": "t-kerrygold-grass-fed-pure-irish-butter-sticks-8oz",
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $5.29"
+     }
     }
    ],
    "default": "p-kerrygold-grass-fed-salted-butter-sticks-2-x-4oz",
@@ -1950,7 +1954,7 @@
      "name": "Quest Zesty Ranch Cheese Crackers (4 pk)",
      "store": "target",
      "size": "4.23oz",
-     "price": 7.49,
+     "price": 7.99,
      "url": "https://www.target.com/p/quest-nutrition-zesty-ranch-cheese-crackers-snack-bars-10g-protein-4-23oz-4pk/-/A-94919517",
      "note": "Priced from target.com listing via product search, Dec 7 2026.",
      "id": "t-quest-zesty-ranch-cheese-crackers-4-pk-4-23oz"
@@ -2382,7 +2386,7 @@
      "name": "Good & Gather Almond Flour",
      "store": "target",
      "size": "16oz",
-     "price": 8.69,
+     "price": 9.39,
      "url": "https://www.target.com/p/almond-flour-16oz-good-38-gather-8482/-/A-78016487",
      "id": "t-good-gather-almond-flour-16oz"
     },
@@ -3272,7 +3276,12 @@
       "brand"
      ],
      "note": "A price of about $12.79 was listed but was unconfirmed, so it is left off.",
-     "id": "t-tillamook-zero-sugar-original-beef-jerky-6-5oz"
+     "id": "t-tillamook-zero-sugar-original-beef-jerky-6-5oz",
+     "price": 12.79,
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $13.79"
+     }
     }
    ],
    "name": "Beef jerky",
@@ -3464,10 +3473,7 @@
      ],
      "note": "A unit price of about $4.29 was listed but unconfirmed, so it is left off. The Buy 2 for $7 deal had no dates, so it is shown only until the next Target refresh.",
      "id": "t-vital-pursuit-max-pro-frozen-pepperoni-6oz",
-     "deal": {
-      "kind": "multi",
-      "text": "Buy 2 for $7"
-     }
+     "price": 4.29
     }
    ],
    "name": "Vital pizza",
@@ -3564,7 +3570,12 @@
      "flags": [
       "brand"
      ],
-     "id": "t-freschetta-naturally-rising-crust-four-cheese-26-11oz"
+     "id": "t-freschetta-naturally-rising-crust-four-cheese-26-11oz",
+     "price": 5.89,
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $6.69"
+     }
     }
    ],
    "name": "Freschetta pizza",
@@ -3637,14 +3648,22 @@
      "store": "target",
      "price": 3.39,
      "url": "https://www.target.com/p/dixie-everyday-dinner-paper-plates-8-5/-/A-86856404",
-     "id": "t-dixie-everyday-dinner-paper-plates-8-5"
+     "id": "t-dixie-everyday-dinner-paper-plates-8-5",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO 25% off select disposable tabletop"
+     }
     },
     {
      "name": "Dixie Ultra Paper Plates, 10-1/16 Inch",
      "store": "target",
      "price": 3.29,
      "url": "https://www.target.com/p/dixie-ultra-10-1-16-paper-plates/-/A-79621085",
-     "id": "t-dixie-ultra-10-1-16-paper-plates"
+     "id": "t-dixie-ultra-10-1-16-paper-plates",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO 25% off select disposable tabletop"
+     }
     }
    ],
    "name": "Paper plates",
@@ -3676,7 +3695,11 @@
      "size": "100ct",
      "price": 1.79,
      "url": "https://www.target.com/p/plastic-flexible-straws-100ct-dealworthy-8482/-/A-89685930",
-     "id": "t-dealworthy-plastic-flexible-straws-100ct"
+     "id": "t-dealworthy-plastic-flexible-straws-100ct",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO 25% off select disposable tabletop"
+     }
     },
     {
      "name": "up&up Straws",
@@ -3684,7 +3707,11 @@
      "size": "50ct",
      "price": 3.19,
      "url": "https://www.target.com/p/straws-50ct-1-69oz-up-38-up-8482/-/A-84301666",
-     "id": "t-up-and-up-straws-50ct"
+     "id": "t-up-and-up-straws-50ct",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO 25% off select disposable tabletop"
+     }
     }
    ],
    "name": "Plastic straws",
@@ -3752,14 +3779,22 @@
      "price": 7.99,
      "url": "https://www.target.com/p/charmin-ultra-soft-toilet-paper/-/A-54605734",
      "note": "Pack size was not listed.",
-     "id": "t-charmin-ultra-soft-toilet-paper"
+     "id": "t-charmin-ultra-soft-toilet-paper",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO 25% off select paper goods, tissues & wipes"
+     }
     },
     {
      "name": "Cottonelle Ultra Clean Strong Toilet Paper",
      "store": "target",
      "price": 6.99,
      "url": "https://www.target.com/p/cottonelle-ultra-clean-strong-toilet-paper/-/A-54605787",
-     "id": "t-cottonelle-ultra-clean-strong-toilet-paper"
+     "id": "t-cottonelle-ultra-clean-strong-toilet-paper",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO 25% off select paper goods, tissues & wipes"
+     }
     }
    ],
    "name": "Toilet paper",
@@ -3830,14 +3865,23 @@
      "size": "6 rolls",
      "price": 11.89,
      "url": "https://www.target.com/p/bravo-paper-towels-6-rolls/-/A-90048938",
-     "id": "t-bravo-paper-towels-6-triple-rolls"
+     "id": "t-bravo-paper-towels-6-triple-rolls",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO 25% off select paper goods, tissues & wipes"
+     }
     },
     {
      "name": "Bounty Select-A-Size Paper Towels",
      "store": "target",
      "url": "https://www.target.com/p/bounty-select-a-size-paper-towels/-/A-54406334",
      "note": "A sale was listed but the price could not be matched, and no dates were given, so the deal is left off.",
-     "id": "t-bounty-select-a-size-paper-towels"
+     "id": "t-bounty-select-a-size-paper-towels",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO 25% off select paper goods, tissues & wipes"
+     },
+     "price": 24.99
     }
    ],
    "name": "Paper towels",
@@ -3862,7 +3906,11 @@
      "price": 7.49,
      "url": "https://www.target.com/p/hothands-10pk-hand-warmers-value-pack/-/A-82808920",
      "note": "Priced from target.com listing via product search, Dec 7 2026.",
-     "id": "t-hothands-10pk-hand-warmers-value-pack-10-pair"
+     "id": "t-hothands-10pk-hand-warmers-value-pack-10-pair",
+     "deal": {
+      "kind": "sale",
+      "text": "Circle Bonus: save 15% on select Home Items"
+     }
     }
    ],
    "name": "HotHands hand warmers",
@@ -3918,7 +3966,7 @@
      "deal": {
       "kind": "multi",
       "text": "2 for $5.00",
-      "price": 5.0,
+      "price": 5,
       "from": "2026-12-10",
       "to": "2026-12-16"
      }
@@ -4127,7 +4175,7 @@
      "name": "Romaine hearts (Good & Gather), 3 count",
      "store": "target",
      "size": "3ct",
-     "price": 4.79,
+     "price": 3.99,
      "url": "https://www.target.com/p/romaine-hearts-3ct-22oz-good-38-gather-8482/-/A-54571053",
      "note": "Priced from target.com listing via product search, Dec 7 2026.",
      "id": "t-romaine-hearts-good-gather-3-count-3ct"
@@ -4336,7 +4384,7 @@
      "name": "Good & Gather Semi-Sweet Chocolate Morsels",
      "store": "target",
      "size": "12oz",
-     "price": 2.99,
+     "price": 4.19,
      "url": "https://www.target.com/p/semi-sweet-chocolate-morsels-12oz-good-38-gather-8482/-/A-79472488",
      "note": "Priced from target.com listing via product search, Dec 7 2026.",
      "id": "t-good-gather-semi-sweet-chocolate-morsels-12oz"
@@ -5025,7 +5073,7 @@
      "store": "walmart",
      "kind": "pricecut",
      "text": "Price cut, was $11.99",
-     "price": 9.0,
+     "price": 9,
      "was": 11.99,
      "size": "3-pack",
      "url": "https://www.walmart.com/ip/PREVAIL-Jerky-Original-Beef-Jerky-Allergy-Friendly-3-Pack-Certified-Gluten-Free-Paleo-Certified-100-Grass-Fed-Grass-Finished-Low-Sodium-Soy-Free-12g/210252778"
@@ -5042,7 +5090,7 @@
      "kind": "pricecut",
      "text": "Price cut, was $28.00",
      "price": 23.05,
-     "was": 28.0,
+     "was": 28,
      "size": "750 ml",
      "url": "https://www.walmart.com/ip/Chosen-Foods-Extra-Virgin-Olive-Oil-Avocado-Oil-50-50-Blend-750ml/3272453041"
     }
