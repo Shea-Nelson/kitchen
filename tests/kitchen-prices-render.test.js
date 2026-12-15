@@ -63,8 +63,8 @@ maybe('the price watcher renders on a phone-width window', async () => {
     const home = await dumpDom(`http://127.0.0.1:${port}/prices/`);
     assert.match(home, /<h1[^>]*>Price Watcher<\/h1>/);
     assert.match(home, /Price Watcher/);
-    assert.match(home, /0 of 25 dinners have a full cost/);
-    assert.match(home, /25 have a partial cost/);
+    assert.match(home, /0 of 26 dinners have a full cost/);
+    assert.match(home, /26 have a partial cost/);
     assert.match(home, /One snapshot so far/);
     const meal = await dumpDom(`http://127.0.0.1:${port}/prices/#meal/garlic-butter-salmon`);
     assert.match(meal, /Garlic butter salmon and asparagus/);

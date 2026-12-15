@@ -3100,11 +3100,11 @@
       ]
     },
     "2026-12-13": {
-      "note": "Locked Mon Dec 7 with the review picks: all seven dinners approved as planned, with no grocery edits. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "note": "Locked Mon Dec 7 with the review picks: all seven dinners approved as planned, with no grocery edits. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart. Updated Tue Dec 15: the family is away in Viera for Finn's game Tuesday night, so Tuesday's turkey burger lettuce wraps moved to Sunday Dec 20 as beef burger lettuce wraps. Ground turkey (3 lb) is off this week's list; if it was already bought, freeze it or use it in another meal. The lettuce, tomatoes, red onion, and cheddar slices bought for Tuesday keep for Sunday.",
       "dinnerShort": {
         "2026-12-13": "taco bowls",
         "2026-12-14": "lemon garlic chicken",
-        "2026-12-15": "turkey burgers",
+        "2026-12-15": "away in Viera",
         "2026-12-16": "pizza night",
         "2026-12-17": "salmon",
         "2026-12-18": "bacon ranch chicken",
@@ -3188,7 +3188,7 @@
           "name": "Butter or iceberg lettuce",
           "section": "produce",
           "qty": "2 heads",
-          "note": "Tue turkey burgers.",
+          "note": "Sun Dec 20 beef burgers (bought for Tue).",
           "for": [
             "2026-12-15"
           ]
@@ -3198,7 +3198,7 @@
           "name": "Tomatoes",
           "section": "produce",
           "qty": "2",
-          "note": "Tue turkey burgers.",
+          "note": "Sun Dec 20 beef burgers (bought for Tue).",
           "for": [
             "2026-12-15"
           ]
@@ -3208,7 +3208,7 @@
           "name": "Red onion",
           "section": "produce",
           "qty": "1",
-          "note": "Tue turkey burgers.",
+          "note": "Sun Dec 20 beef burgers (bought for Tue).",
           "for": [
             "2026-12-15"
           ]
@@ -3297,13 +3297,7 @@
         },
         {
           "key": "ground-turkey",
-          "name": "Ground turkey (93% lean)",
-          "section": "meat",
-          "qty": "3 lb",
-          "note": "Tue lettuce wraps.",
-          "for": [
-            "2026-12-15"
-          ]
+          "hide": true
         },
         {
           "key": "ground-beef",
@@ -3411,7 +3405,7 @@
           "name": "Mild cheddar slices",
           "section": "dairy",
           "qty": "12",
-          "note": "Tue turkey burgers. Mild, not sharp.",
+          "note": "Sun Dec 20 beef burgers (bought for Tue). Mild, not sharp.",
           "for": [
             "2026-12-15"
           ]
@@ -3540,7 +3534,7 @@
           "name": "Worcestershire sauce",
           "section": "pantry",
           "qty": "1 tbsp",
-          "note": "Check first. Tue turkey burgers.",
+          "note": "Check first. Sun Dec 20 beef burgers (bought for Tue).",
           "for": [
             "2026-12-15"
           ]
@@ -3549,7 +3543,7 @@
           "key": "mustard",
           "name": "Mustard",
           "section": "pantry",
-          "note": "Check first. Tue turkey burgers.",
+          "note": "Check first. Sun Dec 20 beef burgers (bought for Tue).",
           "for": [
             "2026-12-15"
           ]
@@ -3558,7 +3552,7 @@
           "key": "mayo",
           "name": "Mayonnaise",
           "section": "pantry",
-          "note": "Check first. Tue turkey burgers.",
+          "note": "Check first. Sun Dec 20 beef burgers (bought for Tue).",
           "for": [
             "2026-12-15"
           ]
@@ -3567,7 +3561,7 @@
           "key": "pickles",
           "name": "Dill pickles",
           "section": "pantry",
-          "note": "Check first. Tue burgers and backup lunches.",
+          "note": "Check first. Sun Dec 20 beef burgers and backup lunches.",
           "for": [
             "2026-12-15",
             "backup lunches"
@@ -3791,9 +3785,9 @@
       ]
     },
     "2026-12-20": {
-      "note": "Proposed plan for review, not locked. Christmas week: Thursday is Christmas Eve and Friday is Christmas Day; both dinners are festive and easy to swap if plans change. Sunday dinner is late and quick after gingerbread houses in Palm Beach Shores. Eat pizza early Wednesday for Route 56. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "note": "Proposed plan for review, not locked. Christmas week: Thursday is Christmas Eve and Friday is Christmas Day; both dinners are festive and easy to swap if plans change. Sunday dinner is late and quick after gingerbread houses in Palm Beach Shores. Eat pizza early Wednesday for Route 56. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart. Updated Tue Dec 15: Sunday is beef burger lettuce wraps, moved from Tuesday Dec 15 and switched from turkey to beef, in place of smash burgers. Smash burgers stays in the cookbook, unassigned.",
       "dinnerShort": {
-        "2026-12-20": "smash burgers",
+        "2026-12-20": "beef burger lettuce wraps",
         "2026-12-21": "garlic Parmesan chicken",
         "2026-12-22": "sausage and peppers",
         "2026-12-23": "pizza night",
@@ -3807,7 +3801,7 @@
           "name": "Butter lettuce",
           "section": "produce",
           "qty": "4 heads",
-          "note": "2 Sun smash burgers, 2 Sat crack chicken.",
+          "note": "2 Sun beef burger lettuce wraps, 2 Sat crack chicken.",
           "for": [
             "2026-12-20",
             "2026-12-26"
@@ -3818,7 +3812,7 @@
           "name": "Tomatoes",
           "section": "produce",
           "qty": "2",
-          "note": "Sun smash burgers.",
+          "note": "Sun beef burger lettuce wraps.",
           "for": [
             "2026-12-20"
           ]
@@ -3828,7 +3822,7 @@
           "name": "Red onion",
           "section": "produce",
           "qty": "1",
-          "note": "Sun smash burgers.",
+          "note": "Sun beef burger lettuce wraps.",
           "for": [
             "2026-12-20"
           ]
@@ -3979,7 +3973,7 @@
           "name": "Ground beef 80/20 (grass-fed if available)",
           "section": "meat",
           "qty": "4 1/2 lb",
-          "note": "3 lb Sun smash burgers, 1 1/2 lb Wed pizza bowls.",
+          "note": "3 lb Sun beef burger lettuce wraps, 1 1/2 lb Wed pizza bowls.",
           "for": [
             "2026-12-20",
             "2026-12-23"
@@ -4097,7 +4091,7 @@
           "name": "Mild cheddar slices",
           "section": "dairy",
           "qty": "12",
-          "note": "Sun smash burgers. Mild, not sharp.",
+          "note": "Sun beef burger lettuce wraps. Mild, not sharp.",
           "for": [
             "2026-12-20"
           ]
@@ -4206,7 +4200,7 @@
           "name": "Worcestershire sauce",
           "section": "pantry",
           "qty": "1 tsp",
-          "note": "Check first. Sun smash burgers; use much less than a usual burger mix.",
+          "note": "Check first. Sun beef burger lettuce wraps; use much less than a usual burger mix.",
           "for": [
             "2026-12-20"
           ]
@@ -4215,7 +4209,7 @@
           "key": "mustard",
           "name": "Mustard",
           "section": "pantry",
-          "note": "Check first. Sun burgers.",
+          "note": "Check first. Sun beef burger lettuce wraps.",
           "for": [
             "2026-12-20"
           ]
@@ -4224,7 +4218,7 @@
           "key": "mayo",
           "name": "Mayonnaise",
           "section": "pantry",
-          "note": "Check first. Sun burgers.",
+          "note": "Check first. Sun beef burger lettuce wraps.",
           "for": [
             "2026-12-20"
           ]
@@ -4233,7 +4227,7 @@
           "key": "pickles",
           "name": "Dill pickles",
           "section": "pantry",
-          "note": "Check first. Sun burgers and backup lunches.",
+          "note": "Check first. Sun beef burger lettuce wraps and backup lunches.",
           "for": [
             "2026-12-20",
             "lunches"

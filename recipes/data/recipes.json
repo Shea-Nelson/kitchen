@@ -2519,6 +2519,233 @@
       ]
     },
     {
+      "id": "beef-burger-lettuce-wraps",
+      "version": 1,
+      "title": "Beef burger lettuce wraps",
+      "summary": "Seasoned ground beef burgers with cheddar, wrapped in crisp lettuce with tomato, onion, and pickles. Quick skillet dinner.",
+      "servings": 6,
+      "servingsNote": "About 6 adult portions, 12 patties.",
+      "style": "Skillet. Low-carb as written. Buns are an optional side for kids.",
+      "illustration": "skillet",
+      "authoring": "Household plan: beef version of the turkey burger lettuce wraps, written Dec 15, 2026 when Tuesday Dec 15 dinner moved to Sunday Dec 20 and the family asked for beef instead of turkey.",
+      "safety": "Ground beef is done at 160\u00b0F in the center of the patty. Cool leftovers within 2 hours and reheat them to 165\u00b0F.",
+      "kidSide": "Hamburger buns for kids who want them.",
+      "photo": {
+        "src": "assets/photos/turkey-burger-lettuce-wraps.jpg",
+        "alt": "A burger patty wrapped in romaine lettuce with tomato and red onion.",
+        "caption": "Photograph by Liat Portal (uploaded by HaJunkiyada), CC BY-SA 4.0. It shows a beef burger lettuce wrap from a different recipe, not this exact plate.",
+        "author": "HaJunkiyada (photo by Liat Portal)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Hamburger_lettuce_wrap_with_ptitim.jpg",
+        "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied. Resized to at most 1280 pixels on the longest side and recompressed as a progressive JPEG (quality 74) on Dec 12, 2026."
+      },
+      "ingredients": [
+        {
+          "id": "beef",
+          "name": "ground beef 80/20 (grass-fed if available)",
+          "amount": 3,
+          "unit": "lb",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "ground-beef",
+          "groceryName": "ground beef 80/20 (grass-fed if available)"
+        },
+        {
+          "id": "worcestershire",
+          "name": "Worcestershire sauce",
+          "amount": 1,
+          "unit": "tbsp",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "worcestershire",
+          "groceryName": "Worcestershire sauce"
+        },
+        {
+          "id": "garlic-powder",
+          "name": "garlic powder",
+          "amount": 1,
+          "unit": "tsp",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "garlic-powder",
+          "groceryName": "garlic powder"
+        },
+        {
+          "id": "onion-powder",
+          "name": "onion powder",
+          "amount": 1,
+          "unit": "tsp",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "onion-powder",
+          "groceryName": "onion powder"
+        },
+        {
+          "id": "paprika",
+          "name": "smoked paprika",
+          "amount": 1,
+          "unit": "tsp",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "smoked-paprika",
+          "groceryName": "smoked paprika"
+        },
+        {
+          "id": "salt",
+          "name": "salt",
+          "amount": 1.5,
+          "unit": "tsp",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "salt",
+          "groceryName": "salt"
+        },
+        {
+          "id": "pepper",
+          "name": "black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "black-pepper",
+          "groceryName": "black pepper"
+        },
+        {
+          "id": "oil",
+          "name": "olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "olive-oil",
+          "groceryName": "olive oil"
+        },
+        {
+          "id": "cheese",
+          "name": "mild cheddar cheese slices",
+          "amount": 12,
+          "unit": "slices",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "cheddar-slices",
+          "groceryName": "mild cheddar cheese slices"
+        },
+        {
+          "id": "lettuce",
+          "name": "butter lettuce",
+          "amount": 2,
+          "unit": "heads",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "butter-lettuce",
+          "groceryName": "butter lettuce"
+        },
+        {
+          "id": "tomatoes",
+          "name": "tomatoes, sliced",
+          "amount": 2,
+          "unit": "tomatoes",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "tomatoes",
+          "groceryName": "tomatoes, sliced"
+        },
+        {
+          "id": "onion",
+          "name": "red onion, sliced",
+          "amount": 1,
+          "unit": "onion",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "red-onion",
+          "groceryName": "red onion, sliced"
+        },
+        {
+          "id": "pickles",
+          "name": "pickles",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "pickles",
+          "groceryName": "pickles"
+        },
+        {
+          "id": "mustard",
+          "name": "mustard",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "mustard",
+          "groceryName": "mustard"
+        },
+        {
+          "id": "mayo",
+          "name": "mayonnaise",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "mayo",
+          "groceryName": "mayonnaise"
+        },
+        {
+          "id": "buns",
+          "name": "hamburger buns, only if kids want them",
+          "amount": 8,
+          "unit": "buns",
+          "note": "Optional. Not part of the low-carb plate.",
+          "scalable": false,
+          "group": "kids-starch",
+          "groceryKey": "hamburger-buns",
+          "groceryName": "hamburger buns, only if kids want them"
+        }
+      ],
+      "steps": [
+        {
+          "id": "mix",
+          "text": "Gently mix the ground beef with the Worcestershire, garlic powder, onion powder, smoked paprika, salt, and pepper. Shape 12 patties about 3/4 inch thick, with a small dent in the center."
+        },
+        {
+          "id": "sear",
+          "text": "Heat the oil in a large skillet over medium-high. Cook the patties in batches, 5 to 6 minutes per side, until the center reaches 160\u00b0F.",
+          "timers": [
+            {
+              "id": "turkey-side",
+              "label": "Cook one side",
+              "seconds": 300,
+              "note": "5 to 6 minutes a side. 160\u00b0F in the center decides, not the timer."
+            }
+          ]
+        },
+        {
+          "id": "cheese",
+          "text": "Lay a cheese slice on each patty for the last minute and cover the pan to melt it.",
+          "timers": [
+            {
+              "id": "melt",
+              "label": "Melt cheese",
+              "seconds": 60
+            }
+          ]
+        },
+        {
+          "id": "wrap",
+          "text": "Wrap each patty in lettuce leaves with tomato, red onion, pickles, mustard, and mayo. Buns only for kids who want them."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "tbw-lettuce",
+          "label": "Wash and separate the lettuce leaves"
+        },
+        {
+          "id": "tbw-slice",
+          "label": "Slice the tomatoes and red onion"
+        },
+        {
+          "id": "tbw-patties",
+          "label": "Shape 12 beef patties"
+        }
+      ]
+    },
+    {
       "id": "mississippi-pot-roast",
       "version": 1,
       "title": "Mississippi pot roast",
