@@ -1779,7 +1779,7 @@
       "startsOn": "2026-12-13",
       "endsOn": "2026-12-19",
       "title": "Sun Dec 13 \u2013 Sat Dec 19, 2026",
-      "groceryNote": "Locked Mon Dec 7 with the review picks: all seven dinners approved as planned, with no grocery edits. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "groceryNote": "Locked Mon Dec 7 with the review picks: all seven dinners approved as planned, with no grocery edits. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart. Updated Tue Dec 15: the family is away in Viera for Finn's game Tuesday night, so Tuesday's turkey burger lettuce wraps moved to Sunday Dec 20 as beef burger lettuce wraps. Ground turkey (3 lb) is off this week's list; if it was already bought, freeze it or use it in another meal. The lettuce, tomatoes, red onion, and cheddar slices bought for Tuesday keep for Sunday.",
       "days": [
         {
           "date": "2026-12-13",
@@ -1804,12 +1804,12 @@
         {
           "date": "2026-12-15",
           "weekday": "Tuesday",
-          "title": "Turkey burger lettuce wraps",
-          "recipeId": "turkey-burger-lettuce-wraps",
+          "title": "Away in Viera (no dinner at home)",
+          "recipeId": null,
           "servings": 6,
           "breakfast": "Two Quest donuts or a Quest bar with coffee; scrambled eggs for everyone else",
           "lunch": "Leftover lemon garlic chicken (if any); backup: chef salads with ham",
-          "dinnerNote": "Eat by about 5:30. PACA MS boys basketball is away at 6:30\u20137:30 PM. Turkey burger lettuce wraps, about 25 to 30 minutes: 3 lb ground turkey cooked to 165\u00b0F, mild cheddar slices, lettuce, tomato, red onion, and pickles. Worcestershire, mustard, and mayo are on the shelf. Hamburger buns for the kids, not on this list."
+          "dinnerNote": "The family is driving to Viera for Finn's 6:30 PM away basketball game, so there is no dinner at home. The planned turkey burger lettuce wraps moved to Sunday Dec 20 and became beef burger lettuce wraps."
         },
         {
           "date": "2026-12-16",
@@ -1818,7 +1818,7 @@
           "recipeId": "keto-pizza-bowls",
           "servings": 6,
           "breakfast": "Sausage and cheddar egg bake (makes two mornings): 18 eggs, 1 lb breakfast sausage browned to 160\u00b0F, 2 cups mild cheddar, 1/2 cup heavy cream, 350\u00b0F for 35 to 40 minutes until set (160\u00b0F).",
-          "lunch": "Leftover turkey burger lettuce wraps (if any); backup: ham and cheese roll-ups with pickles and string cheese",
+          "lunch": "Leftover lemon garlic chicken (if any); backup: ham and cheese roll-ups with pickles and string cheese",
           "dinnerNote": "Eat early, before Route 56 at 6 PM (6\u20138:15 PM). Kids' pizza (takeout or frozen), not on this list. Adults: crustless keto pizza bowls, 1 1/2 lb ground beef (grass-fed if available) browned to 160\u00b0F, 1 1/2 cups Rao's, 3 cups mozzarella, about 3 oz pepperoni, 400\u00b0F."
         },
         {
@@ -1887,15 +1887,15 @@
             },
             {
               "id": "lettuce-heads",
-              "label": "Butter or iceberg lettuce, 2 heads \u2014 Tue turkey burgers."
+              "label": "Butter or iceberg lettuce, 2 heads \u2014 Sun Dec 20 beef burgers (bought for Tue)."
             },
             {
               "id": "tomatoes",
-              "label": "Tomatoes, 2 \u2014 Tue turkey burgers."
+              "label": "Tomatoes, 2 \u2014 Sun Dec 20 beef burgers (bought for Tue)."
             },
             {
               "id": "red-onion",
-              "label": "Red onion, 1 \u2014 Tue turkey burgers."
+              "label": "Red onion, 1 \u2014 Sun Dec 20 beef burgers (bought for Tue)."
             },
             {
               "id": "asparagus",
@@ -1934,10 +1934,6 @@
             {
               "id": "chicken-thighs",
               "label": "Bone-in, skin-on chicken thighs, about 3 3/4 lb (9 to 11 thighs) \u2014 Mon, sized for about 6."
-            },
-            {
-              "id": "ground-turkey",
-              "label": "Ground turkey (93% lean), 3 lb \u2014 Tue lettuce wraps."
             },
             {
               "id": "ground-beef",
@@ -1983,7 +1979,7 @@
             },
             {
               "id": "cheddar-slices",
-              "label": "Mild cheddar slices, 12 \u2014 Tue turkey burgers. Mild, not sharp."
+              "label": "Mild cheddar slices, 12 \u2014 Sun Dec 20 beef burgers (bought for Tue). Mild, not sharp."
             },
             {
               "id": "mozzarella",
@@ -2042,19 +2038,19 @@
             },
             {
               "id": "worcestershire",
-              "label": "Worcestershire sauce, 1 tbsp \u2014 Check first. Tue turkey burgers."
+              "label": "Worcestershire sauce, 1 tbsp \u2014 Check first. Sun Dec 20 beef burgers (bought for Tue)."
             },
             {
               "id": "mustard",
-              "label": "Mustard \u2014 Check first. Tue turkey burgers."
+              "label": "Mustard \u2014 Check first. Sun Dec 20 beef burgers (bought for Tue)."
             },
             {
               "id": "mayo",
-              "label": "Mayonnaise \u2014 Check first. Tue turkey burgers."
+              "label": "Mayonnaise \u2014 Check first. Sun Dec 20 beef burgers (bought for Tue)."
             },
             {
               "id": "pickles",
-              "label": "Dill pickles \u2014 Check first. Tue burgers and backup lunches."
+              "label": "Dill pickles \u2014 Check first. Sun Dec 20 beef burgers and backup lunches."
             },
             {
               "id": "ranch-seasoning",
@@ -2111,17 +2107,17 @@
       "startsOn": "2026-12-20",
       "endsOn": "2026-12-26",
       "title": "Sun Dec 20 \u2013 Sat Dec 26, 2026",
-      "groceryNote": "Proposed plan for review, not locked. Christmas week: Thursday is Christmas Eve and Friday is Christmas Day; both dinners are festive and easy to swap if plans change. Sunday dinner is late and quick after gingerbread houses in Palm Beach Shores. Eat pizza early Wednesday for Route 56. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "groceryNote": "Proposed plan for review, not locked. Christmas week: Thursday is Christmas Eve and Friday is Christmas Day; both dinners are festive and easy to swap if plans change. Sunday dinner is late and quick after gingerbread houses in Palm Beach Shores. Eat pizza early Wednesday for Route 56. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart. Updated Tue Dec 15: Sunday is beef burger lettuce wraps, moved from Tuesday Dec 15 and switched from turkey to beef, in place of smash burgers. Smash burgers stays in the cookbook, unassigned.",
       "days": [
         {
           "date": "2026-12-20",
           "weekday": "Sunday",
-          "title": "Smash burgers",
-          "recipeId": "smash-burgers",
+          "title": "Beef burger lettuce wraps",
+          "recipeId": "beef-burger-lettuce-wraps",
           "servings": 6,
           "breakfast": "Early scrambled eggs with sheet-pan bacon, for about 6 (12 eggs, 1 1/2 lb bacon), before leaving for Palm Beach Shores.",
           "lunch": "Lunch is at the gingerbread house gathering in Palm Beach Shores. Backup to pack: ham and cheese roll-ups with string cheese.",
-          "dinnerNote": "Eat when you get home, around 7:30. Gingerbread houses in Palm Beach Shores run 10 AM\u20135 PM and overlap church at 10\u201311:30 AM. Smash burgers, about 6, 20 to 25 minutes: 3 lb ground beef (grass-fed if available) smashed in a hot skillet until 160\u00b0F, mild cheddar, lettuce, tomato, and red onion. Use much less Worcestershire; mustard, mayo, and pickles are on the shelf. Side salad. Hamburger buns for the kids, not on this list."
+          "dinnerNote": "Eat when you get home, around 7:30. Gingerbread houses in Palm Beach Shores run 10 AM\u20135 PM and overlap church at 10\u201311:30 AM. Moved from Tuesday Dec 15 (the family was away in Viera for Finn's game) and switched from turkey to beef. Beef burger lettuce wraps, about 25 to 30 minutes: 3 lb ground beef (grass-fed if available) cooked to 160\u00b0F, mild cheddar slices, butter lettuce, tomato, red onion, and pickles. Worcestershire, mustard, and mayo are on the shelf. Hamburger buns for the kids, not on this list. This replaces the proposed smash burgers."
         },
         {
           "date": "2026-12-21",
@@ -2130,7 +2126,7 @@
           "recipeId": "garlic-parmesan-chicken",
           "servings": 6,
           "breakfast": "Cabot plain Greek yogurt with strawberries and walnuts; Ratio yogurt cups for the kids; eggs for anyone who wants them.",
-          "lunch": "Leftover smash burgers (if any); backup: ham and cheese roll-ups with pickles and string cheese.",
+          "lunch": "Leftover beef burger lettuce wraps (if any); backup: ham and cheese roll-ups with pickles and string cheese.",
           "dinnerNote": "No evening event. Christmas break starts (no school). Garlic Parmesan chicken, about 6: 3 lb chicken breasts at 400\u00b0F for 20 to 30 minutes until 165\u00b0F, coated with butter, garlic, Parmesan, and oregano. Use the garlic you have; Parmesan and spices are on the shelf. Side salad. This dinner has no separate kid starch."
         },
         {
@@ -2191,15 +2187,15 @@
           "items": [
             {
               "id": "butter-lettuce",
-              "label": "Butter lettuce, 4 heads \u2014 2 Sun smash burgers, 2 Sat crack chicken."
+              "label": "Butter lettuce, 4 heads \u2014 2 Sun beef burger lettuce wraps, 2 Sat crack chicken."
             },
             {
               "id": "tomatoes",
-              "label": "Tomatoes, 2 \u2014 Sun smash burgers."
+              "label": "Tomatoes, 2 \u2014 Sun beef burger lettuce wraps."
             },
             {
               "id": "red-onion",
-              "label": "Red onion, 1 \u2014 Sun smash burgers."
+              "label": "Red onion, 1 \u2014 Sun beef burger lettuce wraps."
             },
             {
               "id": "salad-greens",
@@ -2261,7 +2257,7 @@
           "items": [
             {
               "id": "ground-beef",
-              "label": "Ground beef 80/20 (grass-fed if available), 4 1/2 lb \u2014 3 lb Sun smash burgers, 1 1/2 lb Wed pizza bowls."
+              "label": "Ground beef 80/20 (grass-fed if available), 4 1/2 lb \u2014 3 lb Sun beef burger lettuce wraps, 1 1/2 lb Wed pizza bowls."
             },
             {
               "id": "chicken-breasts",
@@ -2311,7 +2307,7 @@
             },
             {
               "id": "cheddar-slices",
-              "label": "Mild cheddar slices, 12 \u2014 Sun smash burgers. Mild, not sharp."
+              "label": "Mild cheddar slices, 12 \u2014 Sun beef burger lettuce wraps. Mild, not sharp."
             },
             {
               "id": "mozzarella",
@@ -2362,19 +2358,19 @@
           "items": [
             {
               "id": "worcestershire",
-              "label": "Worcestershire sauce, 1 tsp \u2014 Check first. Sun smash burgers; use much less than a usual burger mix."
+              "label": "Worcestershire sauce, 1 tsp \u2014 Check first. Sun beef burger lettuce wraps; use much less than a usual burger mix."
             },
             {
               "id": "mustard",
-              "label": "Mustard \u2014 Check first. Sun burgers."
+              "label": "Mustard \u2014 Check first. Sun beef burger lettuce wraps."
             },
             {
               "id": "mayo",
-              "label": "Mayonnaise \u2014 Check first. Sun burgers."
+              "label": "Mayonnaise \u2014 Check first. Sun beef burger lettuce wraps."
             },
             {
               "id": "pickles",
-              "label": "Dill pickles \u2014 Check first. Sun burgers and backup lunches."
+              "label": "Dill pickles \u2014 Check first. Sun beef burger lettuce wraps and backup lunches."
             },
             {
               "id": "ranch",
