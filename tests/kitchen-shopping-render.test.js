@@ -58,6 +58,24 @@ function dumpDom(url, width) {
   });
 }
 
+// How many deals in shopping/data/stores.json are running today (Eastern), using the page's own rules.
+function liveDealsToday() {
+  const ST = require('../shopping/stores.js');
+  const doc = JSON.parse(fs.readFileSync(path.join(root, 'shopping/data/stores.json'), 'utf8'));
+  const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  let n = 0;
+  const count = (deal, store) => {
+    if (!deal) return;
+    const state = ST.dealState(deal, today, ST.storeAsOf(doc, store), store, doc);
+    if (state === 'live' || state === 'undated') n += 1;
+  };
+  Object.values(doc.items || {}).forEach(entry => (entry.options || []).forEach(o => count(o.deal, o.store)));
+  ['occasionally', 'interesting'].forEach(group => (doc[group] || []).forEach(entry => {
+    ST.offersOf(entry).forEach(o => { if (o && o.kind) count(o, o.store); });
+  }));
+  return n;
+}
+
 const maybe = chromeBin ? test : test.skip;
 
 maybe('the shopping page renders at 390px and 1100px with a meal picker', async () => {
@@ -73,11 +91,12 @@ maybe('the shopping page renders at 390px and 1100px with a meal picker', async 
       assert.match(html, /Tue dinner · pizza night/i);
       assert.match(html, /Occasionally/);
       assert.match(html, /You might be interested in/);
-      assert.match(html, /Rollback/);
-      assert.match(html, /was \$7\.47/);
       assert.match(html, /Buy 2 for \$7/);
       assert.match(html, /BOGO 25% off meat sticks/);
-      assert.match(html, /Price cut/);
+      // Deal badges: Walmart rollbacks and price cuts drop off at the next store refresh,
+      // so check that a badge renders whenever the store data has a deal running today,
+      // instead of naming deals that expire.
+      if (liveDealsToday() > 0) assert.match(html, /<span class="deal [a-z]+">/, width + 'px: a running deal should show a deal badge');
       assert.match(html, /s-target/);
       assert.match(html, /s-walmart/);
       assert.match(html, /class="store-chips"/);
