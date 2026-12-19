@@ -1,7 +1,7 @@
 {
   "schema": "kitchen.recipes",
   "schemaVersion": 1,
-  "authoring": "Garlic-butter salmon matches the Thu Nov 5, 2026 household card, including 145\u00b0F in the thickest part. Nov 10 afternoon swap for Nov 8\u201314: store-bought Vital pizza (Sun), Kevin's frozen teriyaki (Mon), pizza night (Tue, one-time swap), garlic Parmesan chicken (Wed, on hand), broccoli ham bake (Thu), garlic butter steak bites (Fri), out of town Sat. Standing rule remains Wednesday pizza night. Egg roll in a bowl and pork carnitas are dropped this week. No seafood. No nutrition figures. Weekday morning recipes stay in this cookbook and are not replaced when a dinner week is added. Week of Nov 15\u201321, 2026: egg roll in a bowl (version 2, sized up), bacon ranch chicken bake, slow-cooker shredded beef taco bowls, pizza night, broccoli ham bake, turkey burger lettuce wraps, and garlic butter steak bites. Safe-temperature notes were added to reused recipes. No nutrition figures. Week of Nov 22\u201328, 2026: Mississippi pot roast, lemon garlic chicken thighs, bacon cheeseburger casserole, pizza night, a Thanksgiving herb-butter turkey breast dinner, garlic butter pork chops, and sheet-pan chicken fajitas. No nutrition figures. Week of Nov 29\u2013Dec 5, 2026: slow-cooker beef chili, chicken cordon bleu bake, sheet-pan Italian sausage with peppers and onions, pizza night, garlic butter steak bites with cauliflower mash, and slow-cooker crack chicken. No nutrition figures.",
+  "authoring": "Garlic-butter salmon matches the Thu Nov 5, 2026 household card, including 145\u00b0F in the thickest part. Nov 10 afternoon swap for Nov 8\u201314: store-bought Vital pizza (Sun), Kevin's frozen teriyaki (Mon), pizza night (Tue, one-time swap), garlic Parmesan chicken (Wed, on hand), broccoli ham bake (Thu), garlic butter steak bites (Fri), out of town Sat. Standing rule remains Wednesday pizza night. Egg roll in a bowl and pork carnitas are dropped this week. No seafood. No nutrition figures. Weekday morning recipes stay in this cookbook and are not replaced when a dinner week is added. Week of Nov 15\u201321, 2026: egg roll in a bowl (version 2, sized up), bacon ranch chicken bake, slow-cooker shredded beef taco bowls, pizza night, broccoli ham bake, turkey burger lettuce wraps, and garlic butter steak bites. Safe-temperature notes were added to reused recipes. No nutrition figures. Week of Nov 22\u201328, 2026: Mississippi pot roast, lemon garlic chicken thighs, bacon cheeseburger casserole, pizza night, a Thanksgiving herb-butter turkey breast dinner, garlic butter pork chops, and sheet-pan chicken fajitas. No nutrition figures. Week of Nov 29\u2013Dec 5, 2026: slow-cooker beef chili, chicken cordon bleu bake, sheet-pan Italian sausage with peppers and onions, pizza night, garlic butter steak bites with cauliflower mash, and slow-cooker crack chicken. No nutrition figures. Week of Dec 20\u201326, 2026: meatballs with Carbe Diem pasta and garlic bread, and Christmas ham with cauliflower mash and roasted green beans. No nutrition figures.",
   "sections": [
     {
       "id": "weekday-mornings",
@@ -6054,6 +6054,461 @@
         },
         {
           "id": "pr-cauli",
+          "label": "Cut the cauliflower for the mash"
+        }
+      ]
+    },
+    {
+      "id": "meatballs-carbe-diem-pasta",
+      "version": 1,
+      "title": "Meatballs, Carbe Diem pasta, and garlic bread",
+      "summary": "Beef meatballs simmered in sauce already on hand, served over Carbe Diem pasta, with family garlic bread. No Route 56 this Wednesday.",
+      "servings": 6,
+      "servingsNote": "About 6 adult portions, with some left for the next day's lunch.",
+      "style": "Skillet and oven, 400°F. Sauce is already on hand.",
+      "illustration": "skillet",
+      "authoring": "Household plan for Wednesday Dec 23, 2026. The recipe and its amounts are newly written for this plan. Sauce is already on hand, so this card does not add marinara to the shop list.",
+      "safety": "Meatballs are done at 160°F in the center, with no pink left. Reheat leftovers to 165°F.",
+      "kidSide": "The garlic bread is for the family. Extra pasta is the kid starch if anyone wants a larger bowl.",
+      "photo": {
+        "src": "assets/photos/meatballs-carbe-diem-pasta.jpg",
+        "alt": "A platter of spaghetti and meatballs with tomato sauce, grated cheese, parsley, and garlic bread.",
+        "caption": "Photograph by jeffreyw, CC BY 2.0. It shows spaghetti and meatballs with garlic bread. It is not this exact plate. This plan uses Carbe Diem pasta and sauce already on hand.",
+        "author": "jeffreyw",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spaghetti_and_meatballs_1.jpg",
+        "changes": "Downloaded the 1600-pixel-wide file and saved as JPEG. Cropping was not applied. Resized to at most 1280 pixels on the longest side and recompressed as a progressive JPEG (quality 74) on Dec 19, 2026."
+      },
+      "ingredients": [
+        {
+          "id": "beef",
+          "name": "ground beef",
+          "amount": 2.5,
+          "unit": "lb",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "ground-beef",
+          "groceryName": "ground beef"
+        },
+        {
+          "id": "eggs",
+          "name": "eggs",
+          "amount": 2,
+          "unit": "eggs",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "eggs",
+          "groceryName": "eggs"
+        },
+        {
+          "id": "parmesan-meatballs",
+          "name": "grated Parmesan",
+          "amount": 0.5,
+          "unit": "cup",
+          "note": "for the meatballs",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "parmesan",
+          "groceryName": "grated Parmesan"
+        },
+        {
+          "id": "binder",
+          "name": "almond flour or pork panko",
+          "amount": 0.5,
+          "unit": "cup",
+          "note": "Check the pantry first.",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "almond-flour",
+          "groceryName": "almond flour or pork panko"
+        },
+        {
+          "id": "garlic-meatballs",
+          "name": "garlic, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "note": "Use the garlic you have.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "garlic",
+          "groceryName": "garlic"
+        },
+        {
+          "id": "italian",
+          "name": "Italian seasoning",
+          "amount": 2,
+          "unit": "tsp",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "italian-seasoning",
+          "groceryName": "Italian seasoning"
+        },
+        {
+          "id": "salt",
+          "name": "salt",
+          "note": "The plan says salt. It does not set a teaspoon amount.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "salt",
+          "groceryName": "salt"
+        },
+        {
+          "id": "pepper",
+          "name": "black pepper",
+          "note": "A light sprinkle.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "black-pepper",
+          "groceryName": "black pepper"
+        },
+        {
+          "id": "sauce",
+          "name": "pasta sauce already on hand",
+          "note": "Enough sauce is already at home. Do not buy marinara for this dinner.",
+          "scalable": false,
+          "group": "on-hand",
+          "groceryKey": "marinara",
+          "groceryName": "pasta sauce already on hand"
+        },
+        {
+          "id": "pasta",
+          "name": "Carbe Diem pasta",
+          "amount": 2,
+          "unit": "boxes",
+          "note": "12 oz each",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "carbe-diem-pasta",
+          "groceryName": "Carbe Diem pasta"
+        },
+        {
+          "id": "bread",
+          "name": "Italian or French bread",
+          "amount": 1,
+          "unit": "loaf",
+          "note": "for family garlic bread",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "garlic-bread-loaf",
+          "groceryName": "Italian or French bread"
+        },
+        {
+          "id": "butter-bread",
+          "name": "butter",
+          "amount": 4,
+          "unit": "tbsp",
+          "note": "softened, for the garlic bread. Check the shelf.",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "butter",
+          "groceryName": "butter"
+        },
+        {
+          "id": "garlic-bread",
+          "name": "garlic, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "note": "for the garlic bread. Use the garlic you have.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "garlic",
+          "groceryName": "garlic"
+        },
+        {
+          "id": "parmesan-bread",
+          "name": "grated Parmesan",
+          "amount": 0.25,
+          "unit": "cup",
+          "note": "for the garlic bread",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "parmesan",
+          "groceryName": "grated Parmesan"
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat",
+          "text": "Heat the oven to 400°F. Line a sheet pan. Bring a large pot of salted water to a boil for the pasta."
+        },
+        {
+          "id": "mix",
+          "text": "Mix the ground beef, eggs, 1/2 cup Parmesan, almond flour or pork panko, 3 cloves garlic, Italian seasoning, salt, and pepper. Roll into meatballs about 1 1/2 inches across."
+        },
+        {
+          "id": "brown",
+          "text": "Brown the meatballs in a large skillet, turning, until they reach 160°F in the center and no pink is left. Pour in the sauce already on hand and simmer 10 minutes.",
+          "timers": [
+            {
+              "id": "brown-meatballs",
+              "label": "Brown meatballs",
+              "seconds": 720,
+              "note": "About 12 minutes. 160°F and no pink decide, not the timer."
+            },
+            {
+              "id": "simmer-10",
+              "label": "Simmer in sauce",
+              "seconds": 600,
+              "note": "10 minutes in the sauce already on hand."
+            }
+          ]
+        },
+        {
+          "id": "bread",
+          "text": "Split the loaf. Mix the softened butter, remaining garlic, and remaining Parmesan and spread it on the cut sides. Bake 8 to 10 minutes, until the edges are golden.",
+          "timers": [
+            {
+              "id": "garlic-bread-8",
+              "label": "Bake garlic bread",
+              "seconds": 480,
+              "note": "Start with 8 minutes. It may need up to 10."
+            }
+          ]
+        },
+        {
+          "id": "pasta",
+          "text": "Cook the Carbe Diem pasta in the boiling water until tender, following the box time. Drain.",
+          "timers": [
+            {
+              "id": "pasta-box",
+              "label": "Cook pasta",
+              "seconds": 480,
+              "note": "Use the time on the box. Start checking at 8 minutes."
+            }
+          ]
+        },
+        {
+          "id": "serve",
+          "text": "Serve the meatballs and sauce over the pasta, with garlic bread on the side."
+        },
+        {
+          "id": "store",
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165°F)."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "mb-mix",
+          "label": "Mix and roll the meatballs"
+        },
+        {
+          "id": "mb-bread",
+          "label": "Spread garlic butter on the loaf"
+        },
+        {
+          "id": "mb-sauce",
+          "label": "Check that the sauce is already on hand"
+        }
+      ]
+    },
+    {
+      "id": "christmas-ham",
+      "version": 1,
+      "title": "Christmas ham",
+      "summary": "Spiral-sliced bone-in ham with a sugar-free butter, Dijon, garlic, and thyme glaze, plus cauliflower mash and roasted green beans. Skip any sugar glaze packet.",
+      "servings": 6,
+      "servingsNote": "About 6 adult portions, with some left for the next day's lunch.",
+      "style": "Oven, 325°F for the ham and 425°F for the green beans. Low-carb as written.",
+      "illustration": "oven",
+      "authoring": "Household plan for Christmas Day, Friday Dec 25, 2026. The recipe and its amounts are newly written for this plan.",
+      "safety": "Fully cooked ham is reheated to 140°F in the center. Reheat leftovers to 165°F.",
+      "kidSide": "Dinner rolls from the shelf for kids who want them.",
+      "photo": {
+        "src": "assets/photos/christmas-ham.jpg",
+        "alt": "A spiral-sliced glazed ham on a white platter.",
+        "caption": "Photograph by @joefoodie, CC BY 2.0. It shows a spiral-sliced glazed ham. It is not this exact plate. This plan uses a sugar-free butter, Dijon, garlic, and thyme glaze, with cauliflower mash and roasted green beans.",
+        "author": "@joefoodie",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spiral_glazed_ham.jpg",
+        "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied. Resized to at most 1280 pixels on the longest side and recompressed as a progressive JPEG (quality 74) on Dec 19, 2026."
+      },
+      "ingredients": [
+        {
+          "id": "ham",
+          "name": "spiral-sliced bone-in ham",
+          "amount": 8,
+          "amountMax": 10,
+          "unit": "lb",
+          "note": "Uncured and no sugar added if available. Skip any sugar glaze packet that comes with the ham.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "christmas-ham",
+          "groceryName": "spiral-sliced bone-in ham"
+        },
+        {
+          "id": "butter-glaze",
+          "name": "butter",
+          "amount": 4,
+          "unit": "tbsp",
+          "note": "for the glaze. Check the shelf. Kerrygold stays off a new purchase if you already have it.",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "butter",
+          "groceryName": "butter"
+        },
+        {
+          "id": "dijon",
+          "name": "Dijon mustard",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": "for the glaze",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "dijon",
+          "groceryName": "Dijon mustard"
+        },
+        {
+          "id": "garlic",
+          "name": "garlic, minced",
+          "amount": 3,
+          "unit": "cloves",
+          "note": "Use the garlic you have.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "garlic",
+          "groceryName": "garlic"
+        },
+        {
+          "id": "thyme",
+          "name": "fresh thyme, chopped",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "Or 1 tsp dried from the shelf.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "thyme",
+          "groceryName": "fresh thyme"
+        },
+        {
+          "id": "cauliflower",
+          "name": "cauliflower",
+          "amount": 2,
+          "unit": "heads",
+          "note": "large, for the mash",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "cauliflower",
+          "groceryName": "cauliflower"
+        },
+        {
+          "id": "cream",
+          "name": "heavy cream",
+          "amount": 0.5,
+          "unit": "cup",
+          "note": "for the cauliflower mash",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "heavy-cream",
+          "groceryName": "heavy cream"
+        },
+        {
+          "id": "butter-mash",
+          "name": "butter",
+          "amount": 3,
+          "unit": "tbsp",
+          "note": "for the mash and the green beans. Check the shelf.",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "butter",
+          "groceryName": "butter"
+        },
+        {
+          "id": "green-beans",
+          "name": "fresh green beans",
+          "amount": 2,
+          "unit": "lb",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "green-beans",
+          "groceryName": "fresh green beans"
+        },
+        {
+          "id": "salt",
+          "name": "salt",
+          "note": "The plan says salt. It does not set a teaspoon amount.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "salt",
+          "groceryName": "salt"
+        },
+        {
+          "id": "pepper",
+          "name": "black pepper",
+          "note": "A light sprinkle.",
+          "scalable": false,
+          "group": "pantry",
+          "groceryKey": "black-pepper",
+          "groceryName": "black pepper"
+        },
+        {
+          "id": "rolls",
+          "name": "dinner rolls, only if kids want them",
+          "note": "Optional. From the shelf. Not on the written list.",
+          "scalable": false,
+          "group": "kids-starch",
+          "groceryKey": "dinner-rolls",
+          "groceryName": "dinner rolls"
+        }
+      ],
+      "steps": [
+        {
+          "id": "heat",
+          "text": "Heat the oven to 325°F. Put the ham cut-side down in a roasting pan. Discard any sugar glaze packet that came with the ham."
+        },
+        {
+          "id": "glaze",
+          "text": "Melt 4 tbsp butter and stir in the Dijon, garlic, and thyme. Brush the glaze over the ham, getting some between the slices."
+        },
+        {
+          "id": "bake",
+          "text": "Cover the ham with foil and bake until the center is 140°F, about 10 to 12 minutes per pound. Uncover for the last 15 minutes and brush with more glaze.",
+          "timers": [
+            {
+              "id": "ham-90",
+              "label": "Reheat ham",
+              "seconds": 5400,
+              "note": "Start checking around 90 minutes. 140°F in the center decides, not the timer."
+            }
+          ]
+        },
+        {
+          "id": "beans",
+          "text": "While the ham heats, turn the oven to 425°F if needed after the ham is done, or use a second oven. Toss the green beans with 1 tbsp butter, salt, and pepper and roast 15 to 20 minutes, until browned at the edges.",
+          "timers": [
+            {
+              "id": "beans-15",
+              "label": "Roast green beans",
+              "seconds": 900,
+              "note": "Start with 15 minutes. They may need up to 20."
+            }
+          ]
+        },
+        {
+          "id": "mash",
+          "text": "Steam or boil the cauliflower until very soft, then mash it with the remaining butter, the heavy cream, and salt."
+        },
+        {
+          "id": "serve",
+          "text": "Serve the ham with the cauliflower mash and roasted green beans. Dinner rolls only for kids who want them."
+        },
+        {
+          "id": "store",
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165°F)."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "ch-packet",
+          "label": "Skip the sugar glaze packet"
+        },
+        {
+          "id": "ch-glaze",
+          "label": "Mix the butter, Dijon, garlic, and thyme glaze"
+        },
+        {
+          "id": "ch-cauli",
           "label": "Cut the cauliflower for the mash"
         }
       ]
