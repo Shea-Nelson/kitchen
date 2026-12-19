@@ -209,6 +209,26 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "credit": "Own work",
       "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied. Resized to at most 1280 pixels on the longest side and recompressed as a progressive JPEG (quality 74) on Dec 12, 2026."
+    },
+    {
+      "file": "recipes/assets/photos/meatballs-carbe-diem-pasta.jpg",
+      "sourceTitle": "File:Spaghetti and meatballs 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spaghetti_and_meatballs_1.jpg",
+      "author": "jeffreyw",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "Mmm... meatballs",
+      "changes": "Downloaded the 1600-pixel-wide file and saved as JPEG. Cropping was not applied. Resized to at most 1280 pixels on the longest side and recompressed as a progressive JPEG (quality 74) on Dec 19, 2026."
+    },
+    {
+      "file": "recipes/assets/photos/christmas-ham.jpg",
+      "sourceTitle": "File:Spiral glazed ham.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spiral_glazed_ham.jpg",
+      "author": "@joefoodie",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "Spiral Glazed Ham",
+      "changes": "Downloaded a 1280-pixel-wide display version and saved as JPEG. Cropping was not applied. Resized to at most 1280 pixels on the longest side and recompressed as a progressive JPEG (quality 74) on Dec 19, 2026."
     }
   ]
 }

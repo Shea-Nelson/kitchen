@@ -151,7 +151,7 @@ test('a later week can be added without code changes', () => {
   assert.equal(K.defaultWeekId(doc, '2026-12-02'), '2026-11-29');
   assert.equal(K.recipeIdForDate('2026-12-13', schedule, weeksDoc), 'slow-cooker-beef-taco-bowls');
   assert.equal(K.defaultWeekId(weeksDoc, '2026-12-16'), '2026-12-13');
-  assert.equal(K.recipeIdForDate('2026-12-20', schedule, weeksDoc), 'beef-burger-lettuce-wraps');
+  assert.equal(K.recipeIdForDate('2026-12-20', schedule, weeksDoc), null);
   assert.equal(K.defaultWeekId(weeksDoc, '2026-12-23'), '2026-12-20');
 });
 
@@ -603,41 +603,76 @@ test('the week of Dec 13 is locked with every dinner approved', () => {
   assert.doesNotMatch(JSON.stringify(dec13), /swiss/i);
 });
 
-test('the week of Dec 20 is a proposed Christmas week', () => {
+test('the week of Dec 20 is locked with the review picks', () => {
   const dec20 = weeksDoc.weeks.find(w => w.id === '2026-12-20');
   assert.equal(dec20.startsOn, '2026-12-20');
   assert.equal(dec20.endsOn, '2026-12-26');
   assert.deepEqual(dec20.days.map(d => d.title), [
-    'Beef burger lettuce wraps', 'Garlic Parmesan chicken', 'Sheet-pan Italian sausage with peppers and onions',
-    'Pizza night', 'Herb-crusted pork loin', 'Prime rib', 'Slow-cooker crack chicken'
+    'Out of town (no dinner at home)', 'Garlic Parmesan chicken', 'Bacon cheeseburger casserole',
+    'Meatballs, Carbe Diem pasta, and garlic bread', 'Christmas Eve (no dinner at home)',
+    'Christmas ham', 'Slow-cooker crack chicken'
   ]);
   assert.deepEqual(dec20.days.map(d => d.recipeId), [
-    'beef-burger-lettuce-wraps', 'garlic-parmesan-chicken', 'sheet-pan-italian-sausage-peppers',
-    'keto-pizza-bowls', 'herb-crusted-pork-loin', 'prime-rib', 'slow-cooker-crack-chicken'
+    null, 'garlic-parmesan-chicken', 'bacon-cheeseburger-casserole',
+    'meatballs-carbe-diem-pasta', null, 'christmas-ham', 'slow-cooker-crack-chicken'
   ]);
   assert.ok(dec20.days.every(d => d.servings >= 6));
   assert.equal(dec20.days[6].servings, 8);
-  assert.match(dec20.groceryNote, /Proposed plan for review, not locked/);
+  assert.match(dec20.groceryNote, /^Locked Sat Dec 19 with the review picks/);
+  assert.doesNotMatch(dec20.groceryNote, /not locked|proposed/i);
   assert.match(dec20.groceryNote, /Christmas Eve/);
-  assert.match(dec20.groceryNote, /Christmas Day/);
-  assert.match(dec20.days[3].dinnerNote, /Route 56/);
+  assert.match(dec20.groceryNote, /Christmas ham/);
+  assert.match(dec20.days[3].dinnerNote, /No Route 56/);
   assert.doesNotMatch(dec20.days[6].dinnerNote, /C418|c418/);
-  assert.match(dec20.days[0].dinnerNote, /Palm Beach Shores/);
-  assert.match(dec20.days[4].dinnerNote, /Christmas Eve, festive dinner/);
-  assert.match(dec20.days[5].dinnerNote, /Christmas Day, festive dinner/);
-  assert.match(dec20.days[4].dinnerNote, /easy to swap if plans change/);
-  assert.match(dec20.days[5].dinnerNote, /easy to swap if plans change/);
+  assert.match(dec20.days[0].dinnerNote, /Out of town/);
+  assert.match(dec20.days[0].lunch, /Palm Beach Shores/);
+  assert.match(dec20.days[1].lunch, /Ham and cheese roll-ups with pickles and string cheese/);
+  assert.match(dec20.days[3].lunch, /Leftover bacon cheeseburger casserole/);
+  assert.match(dec20.days[4].lunch, /Leftover meatballs and Carbe Diem pasta/);
+  assert.match(dec20.days[5].lunch, /Ham and cheese roll-ups with pickles and string cheese, or light snacks before Christmas dinner/);
+  assert.match(dec20.days[6].lunch, /Leftover Christmas ham/);
   const ids = dec20.grocery.flatMap(s => s.items.map(i => i.id));
-  for (const need of ['ground-beef', 'chicken-breasts', 'italian-sausage-links', 'pork-loin', 'prime-rib', 'brussels-sprouts', 'cauliflower']) {
+  for (const need of ['ground-beef', 'chicken-breasts', 'christmas-ham', 'carbe-diem-pasta', 'garlic-bread-loaf', 'tomato-paste', 'almond-flour', 'cauliflower', 'bacon', 'mild-cheddar']) {
     assert.ok(ids.includes(need), need + ' should be on the list');
   }
-  assert.ok(!ids.includes('minced-garlic'));
+  for (const gone of ['tomatoes', 'red-onion', 'bell-peppers', 'brussels-sprouts', 'rosemary', 'italian-sausage-links', 'pork-loin', 'prime-rib', 'pepperoni', 'cheddar-slices', 'mozzarella', 'sour-cream', 'mayo', 'caesar-dressing', 'marinara', 'horseradish', 'minced-garlic']) {
+    assert.ok(!ids.includes(gone), gone + ' should be off the list');
+  }
+  const labels = dec20.grocery.flatMap(s => s.items.map(i => i.label)).join('\n');
+  assert.match(labels, /Butter lettuce, 2 heads/);
+  assert.match(labels, /Romaine hearts, 1 three-pack/);
+  assert.match(labels, /Yellow onions, 1/);
+  assert.match(labels, /Fresh green beans, 2 lb/);
+  assert.match(labels, /5 1\/2 lb/);
+  assert.match(labels, /Bacon, 4 1\/2 lb/);
+  assert.match(labels, /8 cups/);
+  assert.match(labels, /5 1\/2–6 dozen/);
+  assert.match(labels, /Chicken breasts, 7 lb|chicken breasts, 7 lb/);
   assert.doesNotMatch(JSON.stringify(dec20), /swiss/i);
   const listDoc = JSON.parse(require('node:fs').readFileSync(require('node:path').join(root, 'shopping/data/lists.json'), 'utf8'));
-  assert.equal(listDoc.weeks['2026-12-20'].note, dec20.groceryNote);
-  assert.deepEqual(Object.keys(listDoc.weeks['2026-12-20'].dinnerShort), dec20.days.map(d => d.date));
+  const dec20List = listDoc.weeks['2026-12-20'];
+  assert.equal(dec20List.note, dec20.groceryNote);
+  assert.deepEqual(Object.keys(dec20List.dinnerShort), dec20.days.map(d => d.date));
+  assert.deepEqual(dec20List.skipDates, ['2026-12-20', '2026-12-24']);
+  assert.equal(dec20List.items.find(i => i.key === 'ground-beef').qty, '5 1/2 lb');
+  assert.equal(dec20List.items.find(i => i.key === 'christmas-ham').qty, '8–10 lb');
+  assert.equal(dec20List.items.find(i => i.key === 'butter-lettuce').qty, '2 heads');
+  assert.ok(dec20List.items.some(i => i.key === 'marinara' && i.hide));
   assert.equal(catalog['smash-burgers'].safety.includes('160°F'), true);
   assert.match(catalog['herb-crusted-pork-loin'].safety, /145°F/);
   assert.match(catalog['prime-rib'].safety, /145°F/);
+  assert.match(catalog['bacon-cheeseburger-casserole'].safety, /160°F/);
+  assert.match(catalog['meatballs-carbe-diem-pasta'].safety, /160°F/);
+  assert.match(catalog['christmas-ham'].safety, /140°F/);
+  assert.equal(catalog['meatballs-carbe-diem-pasta'].ingredients.find(item => item.id === 'sauce').group, 'on-hand');
   assert.equal(catalog['garlic-parmesan-chicken'].ingredients.find(item => item.id === 'chicken').group, 'on-hand');
+  const S = require('../shopping/list.js');
+  const built = S.buildList(dec20, catalog, listDoc);
+  const builtKeys = built.sections.flatMap(section => section.items.map(item => item.key));
+  for (const gone of ['marinara', 'prime-rib', 'pork-loin', 'italian-sausage-links', 'pepperoni', 'mozzarella']) {
+    assert.equal(builtKeys.includes(gone), false, gone + ' should stay off the shopping list');
+  }
+  assert.ok(builtKeys.includes('christmas-ham'));
+  assert.ok(builtKeys.includes('carbe-diem-pasta'));
+  assert.ok(built.onHand.some(item => /sauce already on hand/i.test(item.name)));
 });
