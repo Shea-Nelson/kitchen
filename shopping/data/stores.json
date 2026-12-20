@@ -33,7 +33,7 @@
   "target": {
    "name": "Target",
    "place": "3055 Columbia Blvd, Titusville, FL",
-   "asOf": "2026-12-07"
+   "asOf": "2026-12-20"
   }
  },
  "walkOrder": {
@@ -1117,7 +1117,8 @@
      "price": 5.99,
      "deal": {
       "kind": "multi",
-      "text": "Buy 2 for $11"
+      "text": "Buy 2 for $11",
+      "to": "2026-12-26"
      },
      "url": "https://www.target.com/p/starbucks-unsweetened-medium-roast-iced-coffee-48-fl-oz/-/A-15605615",
      "id": "t-starbucks-unsweetened-iced-coffee-medium-roast-48oz"
@@ -1129,7 +1130,8 @@
      "price": 5.99,
      "deal": {
       "kind": "multi",
-      "text": "Buy 2 for $11"
+      "text": "Buy 2 for $11",
+      "to": "2026-12-26"
      },
      "url": "https://www.target.com/p/starbucks-unsweetened-blonde-roast-iced-coffee-48-fl-oz/-/A-15605614",
      "id": "t-starbucks-unsweetened-iced-coffee-blonde-roast-48oz"
@@ -1217,10 +1219,15 @@
      "name": "Swanson 100% Natural Gluten-Free Beef Broth",
      "store": "target",
      "size": "32oz",
-     "price": 2.19,
+     "price": 1.99,
      "url": "https://www.target.com/p/swanson-100-natural-gluten-free-beef-broth-32oz/-/A-14836495",
      "note": "Priced from target.com listing via product search, Dec 7 2026.",
-     "id": "t-swanson-100-natural-gluten-free-beef-broth-32oz"
+     "id": "t-swanson-100-natural-gluten-free-beef-broth-32oz",
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $2.19",
+      "was": 2.19
+     }
     },
     {
      "name": "Swanson Beef Broth",
@@ -1598,11 +1605,7 @@
      "name": "Primal Kitchen Dairy-Free Ranch with Avocado Oil",
      "store": "target",
      "size": "8oz",
-     "price": 4.79,
-     "deal": {
-      "kind": "sale",
-      "text": "Sale, was $5.49"
-     },
+     "price": 5.49,
      "url": "https://www.target.com/p/primal-kitchen-dairy-free-ranch-dressing-with-avocado-oil-8-fl-oz/-/A-54409266",
      "flags": [
       "clean"
@@ -1801,11 +1804,7 @@
     {
      "name": "Primal Kitchen Mayo with Avocado Oil",
      "store": "target",
-     "price": 7.49,
-     "deal": {
-      "kind": "sale",
-      "text": "Sale, regular $7.99 to $10.49"
-     },
+     "price": 7.99,
      "url": "https://www.target.com/p/primal-kitchen-mayo-with-avocado-oil/-/A-95093590",
      "flags": [
       "clean"
@@ -1911,13 +1910,18 @@
      "name": "Kerrygold Grass-Fed Pure Irish Butter sticks",
      "store": "target",
      "size": "8oz",
-     "price": 5.29,
+     "price": 4.76,
      "url": "https://www.target.com/p/kerrygold-grass-fed-pure-irish-butter-sticks-8oz-2ct/-/A-94811442",
      "flags": [
       "brand",
       "grass-fed"
      ],
-     "id": "t-kerrygold-grass-fed-pure-irish-butter-sticks-8oz"
+     "id": "t-kerrygold-grass-fed-pure-irish-butter-sticks-8oz",
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $5.29",
+      "was": 5.29
+     }
     }
    ],
    "default": "p-kerrygold-grass-fed-salted-butter-sticks-2-x-4oz",
@@ -2027,7 +2031,7 @@
      "name": "Quest Zesty Ranch Cheese Crackers (4 pk)",
      "store": "target",
      "size": "4.23oz",
-     "price": 7.49,
+     "price": 7.99,
      "url": "https://www.target.com/p/quest-nutrition-zesty-ranch-cheese-crackers-snack-bars-10g-protein-4-23oz-4pk/-/A-94919517",
      "note": "Priced from target.com listing via product search, Dec 7 2026.",
      "id": "t-quest-zesty-ranch-cheese-crackers-4-pk-4-23oz"
@@ -2474,7 +2478,7 @@
      "name": "Good & Gather Almond Flour",
      "store": "target",
      "size": "16oz",
-     "price": 8.69,
+     "price": 9.39,
      "url": "https://www.target.com/p/almond-flour-16oz-good-38-gather-8482/-/A-78016487",
      "id": "t-good-gather-almond-flour-16oz"
     },
@@ -2482,9 +2486,14 @@
      "name": "Bob's Red Mill Super Fine Almond Flour",
      "store": "target",
      "size": "16oz",
-     "price": 15.99,
+     "price": 12.49,
      "url": "https://www.target.com/p/bob-39-s-red-mill-gluten-free-super-fine-almond-flour-16oz/-/A-14777847",
-     "id": "t-bob-s-red-mill-super-fine-almond-flour-16oz"
+     "id": "t-bob-s-red-mill-super-fine-almond-flour-16oz",
+     "deal": {
+      "kind": "sale",
+      "text": "New lower price, was $15.99",
+      "was": 15.99
+     }
     }
    ],
    "name": "Almond flour",
@@ -2509,10 +2518,11 @@
      "name": "Truvia Allulose + Stevia + Monk Fruit",
      "store": "target",
      "size": "14oz",
-     "price": 9.99,
+     "price": 10.99,
      "deal": {
-      "kind": "sale",
-      "text": "Sale, regular $10.99, plus $1.75 coupon"
+      "kind": "deal",
+      "text": "Target Circle coupon: $1.75 off",
+      "to": "2026-12-28"
      },
      "url": "https://www.target.com/s?searchTerm=truvia+allulose",
      "flags": [
@@ -3240,9 +3250,14 @@
      "name": "Halo Top Chocolate Caramel Brownie Frozen Ice Cream",
      "store": "target",
      "size": "16oz",
-     "price": 4.69,
+     "price": 3.99,
      "url": "https://www.target.com/p/halo-top-chocolate-caramel-brownie-frozen-ice-cream-16-fl-oz/-/A-89145046",
-     "id": "t-halo-top-chocolate-caramel-brownie-16oz"
+     "id": "t-halo-top-chocolate-caramel-brownie-16oz",
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $4.69",
+      "was": 4.69
+     }
     }
    ],
    "name": "Halo Top ice cream",
@@ -3381,7 +3396,13 @@
       "brand"
      ],
      "note": "A price of about $12.79 was listed but was unconfirmed, so it is left off.",
-     "id": "t-tillamook-zero-sugar-original-beef-jerky-6-5oz"
+     "id": "t-tillamook-zero-sugar-original-beef-jerky-6-5oz",
+     "price": 12.79,
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $13.79",
+      "was": 13.79
+     }
     }
    ],
    "name": "Beef jerky",
@@ -3504,11 +3525,7 @@
       "brand"
      ],
      "note": "The BOGO 25% off meat sticks deal had no dates, so it is shown only until the next Target refresh.",
-     "id": "t-tillamook-zero-sugar-original-meat-stick-1oz",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO 25% off meat sticks"
-     }
+     "id": "t-tillamook-zero-sugar-original-meat-stick-1oz"
     }
    ],
    "name": "Beef meat sticks",
@@ -3573,10 +3590,7 @@
      ],
      "note": "A unit price of about $4.29 was listed but unconfirmed, so it is left off. The Buy 2 for $7 deal had no dates, so it is shown only until the next Target refresh.",
      "id": "t-vital-pursuit-max-pro-frozen-pepperoni-6oz",
-     "deal": {
-      "kind": "multi",
-      "text": "Buy 2 for $7"
-     }
+     "price": 4.29
     }
    ],
    "name": "Vital pizza",
@@ -3673,7 +3687,13 @@
      "flags": [
       "brand"
      ],
-     "id": "t-freschetta-naturally-rising-crust-four-cheese-26-11oz"
+     "id": "t-freschetta-naturally-rising-crust-four-cheese-26-11oz",
+     "price": 5.89,
+     "deal": {
+      "kind": "sale",
+      "text": "New lower price, was $6.69",
+      "was": 6.69
+     }
     }
    ],
    "name": "Freschetta pizza",
@@ -3748,14 +3768,24 @@
      "store": "target",
      "price": 3.39,
      "url": "https://www.target.com/p/dixie-everyday-dinner-paper-plates-8-5/-/A-86856404",
-     "id": "t-dixie-everyday-dinner-paper-plates-8-5"
+     "id": "t-dixie-everyday-dinner-paper-plates-8-5",
+     "deal": {
+      "kind": "deal",
+      "text": "Circle Bonus: save 15% on Homecare items",
+      "to": "2026-12-28"
+     }
     },
     {
      "name": "Dixie Ultra Paper Plates, 10-1/16 Inch",
      "store": "target",
      "price": 3.29,
      "url": "https://www.target.com/p/dixie-ultra-10-1-16-paper-plates/-/A-79621085",
-     "id": "t-dixie-ultra-10-1-16-paper-plates"
+     "id": "t-dixie-ultra-10-1-16-paper-plates",
+     "deal": {
+      "kind": "deal",
+      "text": "Circle Bonus: save 15% on Homecare items",
+      "to": "2026-12-28"
+     }
     }
    ],
    "name": "Paper plates",
@@ -3787,7 +3817,12 @@
      "size": "100ct",
      "price": 1.79,
      "url": "https://www.target.com/p/plastic-flexible-straws-100ct-dealworthy-8482/-/A-89685930",
-     "id": "t-dealworthy-plastic-flexible-straws-100ct"
+     "id": "t-dealworthy-plastic-flexible-straws-100ct",
+     "deal": {
+      "kind": "deal",
+      "text": "Circle Bonus: save 15% on Homecare items",
+      "to": "2026-12-28"
+     }
     },
     {
      "name": "up&up Straws",
@@ -3795,7 +3830,12 @@
      "size": "50ct",
      "price": 3.19,
      "url": "https://www.target.com/p/straws-50ct-1-69oz-up-38-up-8482/-/A-84301666",
-     "id": "t-up-and-up-straws-50ct"
+     "id": "t-up-and-up-straws-50ct",
+     "deal": {
+      "kind": "deal",
+      "text": "Circle Bonus: save 15% on Homecare items",
+      "to": "2026-12-28"
+     }
     }
    ],
    "name": "Plastic straws",
@@ -3867,14 +3907,24 @@
      "price": 7.99,
      "url": "https://www.target.com/p/charmin-ultra-soft-toilet-paper/-/A-54605734",
      "note": "Pack size was not listed.",
-     "id": "t-charmin-ultra-soft-toilet-paper"
+     "id": "t-charmin-ultra-soft-toilet-paper",
+     "deal": {
+      "kind": "deal",
+      "text": "Buy 1 get 1 25% off (through Dec 26), plus Circle Bonus: save 15% on Homecare items (through Dec 28)",
+      "to": "2026-12-28"
+     }
     },
     {
      "name": "Cottonelle Ultra Clean Strong Toilet Paper",
      "store": "target",
      "price": 6.99,
      "url": "https://www.target.com/p/cottonelle-ultra-clean-strong-toilet-paper/-/A-54605787",
-     "id": "t-cottonelle-ultra-clean-strong-toilet-paper"
+     "id": "t-cottonelle-ultra-clean-strong-toilet-paper",
+     "deal": {
+      "kind": "deal",
+      "text": "Circle Bonus: save 15% on Homecare items",
+      "to": "2026-12-28"
+     }
     }
    ],
    "name": "Toilet paper",
@@ -3956,16 +4006,27 @@
      "name": "Bravo Paper Towels Make-A-Size, 6 Triple Rolls",
      "store": "target",
      "size": "6 rolls",
-     "price": 11.89,
+     "price": 11.99,
      "url": "https://www.target.com/p/bravo-paper-towels-6-rolls/-/A-90048938",
-     "id": "t-bravo-paper-towels-6-triple-rolls"
+     "id": "t-bravo-paper-towels-6-triple-rolls",
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $16.99, plus Circle Bonus: save 15% on Homecare items (through Dec 28)",
+      "was": 16.99,
+      "to": "2026-12-28"
+     }
     },
     {
      "name": "Bounty Select-A-Size Paper Towels",
      "store": "target",
      "url": "https://www.target.com/p/bounty-select-a-size-paper-towels/-/A-54406334",
      "note": "A sale was listed but the price could not be matched, and no dates were given, so the deal is left off.",
-     "id": "t-bounty-select-a-size-paper-towels"
+     "id": "t-bounty-select-a-size-paper-towels",
+     "deal": {
+      "kind": "deal",
+      "text": "Buy 1 get 1 25% off (through Dec 26), plus Circle Bonus: save 15% on Homecare items (through Dec 28)",
+      "to": "2026-12-28"
+     }
     }
    ],
    "name": "Paper towels",
@@ -4029,7 +4090,7 @@
      "name": "Yellow onions (organic), 2lb bag",
      "store": "target",
      "size": "2lb",
-     "price": 3.19,
+     "price": 3.99,
      "url": "https://www.target.com/p/organic-yellow-onions-2lb/-/A-85811155",
      "note": "organic 2 lb is the closest Target listing. Priced from target.com listing via product search, Dec 7 2026.",
      "id": "t-yellow-onions-organic-2lb-bag"
@@ -4266,7 +4327,7 @@
      "name": "Romaine hearts (Good & Gather), 3 count",
      "store": "target",
      "size": "3ct",
-     "price": 4.79,
+     "price": 3.99,
      "url": "https://www.target.com/p/romaine-hearts-3ct-22oz-good-38-gather-8482/-/A-54571053",
      "note": "Priced from target.com listing via product search, Dec 7 2026.",
      "id": "t-romaine-hearts-good-gather-3-count-3ct"
@@ -4488,7 +4549,7 @@
      "name": "Good & Gather Semi-Sweet Chocolate Morsels",
      "store": "target",
      "size": "12oz",
-     "price": 2.99,
+     "price": 4.19,
      "url": "https://www.target.com/p/semi-sweet-chocolate-morsels-12oz-good-38-gather-8482/-/A-79472488",
      "note": "Priced from target.com listing via product search, Dec 7 2026.",
      "id": "t-good-gather-semi-sweet-chocolate-morsels-12oz"
@@ -4925,40 +4986,8 @@
  ],
  "interesting": [
   {
-   "name": "Vital Pursuit Max Pro Frozen Pepperoni",
-   "why": "The family's preferred frozen pizza, Buy 2 for $7 at Target. A unit price of about $4.29 was listed but unconfirmed, so it is left off.",
-   "keys": [
-    "vital-pizza"
-   ],
-   "dept": "frozen",
-   "offers": [
-    {
-     "store": "target",
-     "kind": "multi",
-     "text": "Buy 2 for $7"
-    }
-   ]
-  },
-  {
-   "name": "Tillamook Zero Sugar Original Meat Stick",
-   "why": "Clean meat sticks, the family's brand, BOGO 25% off at Target.",
-   "keys": [
-    "beef-meat-sticks"
-   ],
-   "dept": "snacks",
-   "offers": [
-    {
-     "store": "target",
-     "kind": "bogo",
-     "text": "BOGO 25% off meat sticks",
-     "price": 1.79,
-     "size": "1oz"
-    }
-   ]
-  },
-  {
    "name": "Truvia Allulose + Stevia + Monk Fruit",
-   "why": "Allulose sweetener, the kind we look for, on sale at Target.",
+   "why": "Allulose sweetener, the kind we look for, with a $1.75 Target Circle coupon at Target.",
    "keys": [
     "lakanto"
    ],
@@ -4966,10 +4995,9 @@
    "offers": [
     {
      "store": "target",
-     "kind": "sale",
-     "text": "Sale, regular $10.99, plus $1.75 coupon",
-     "price": 9.99,
-     "was": 10.99,
+     "kind": "deal",
+     "text": "Target Circle coupon: $1.75 off (through Dec 28)",
+     "price": 10.99,
      "size": "14oz"
     }
    ]
@@ -5031,40 +5059,6 @@
      "text": "Rollback",
      "price": 9.24,
      "size": "14oz tub"
-    }
-   ]
-  },
-  {
-   "name": "Primal Kitchen Dairy-Free Ranch with Avocado Oil",
-   "why": "Clean ranch on sale at Target.",
-   "keys": [
-    "ranch"
-   ],
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "target",
-     "kind": "sale",
-     "text": "Sale, was $5.49",
-     "price": 4.79,
-     "was": 5.49,
-     "size": "8oz"
-    }
-   ]
-  },
-  {
-   "name": "Primal Kitchen Mayo with Avocado Oil",
-   "why": "Clean mayo on sale at Target.",
-   "keys": [
-    "mayo"
-   ],
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "target",
-     "kind": "sale",
-     "text": "Sale, regular $7.99 to $10.49",
-     "price": 7.49
     }
    ]
   },
@@ -5521,6 +5515,77 @@
    ],
    "keys": [
     "cucumbers"
+   ]
+  },
+  {
+   "name": "Halo Top Chocolate Caramel Brownie Frozen Ice Cream",
+   "why": "Halo Top, Nicole's pick, on sale at Target.",
+   "keys": [
+    "halo-top"
+   ],
+   "dept": "frozen",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "sale",
+     "text": "Sale, was $4.69",
+     "price": 3.99,
+     "was": 4.69,
+     "size": "16oz"
+    }
+   ]
+  },
+  {
+   "name": "Tillamook Zero Sugar Original Beef Jerky",
+   "why": "Tillamook jerky, a family favorite, on sale at Target.",
+   "keys": [
+    "beef-jerky"
+   ],
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "sale",
+     "text": "Sale, was $13.79",
+     "price": 12.79,
+     "was": 13.79,
+     "size": "6.5oz"
+    }
+   ]
+  },
+  {
+   "name": "Kerrygold Grass-Fed Pure Irish Butter sticks",
+   "why": "Grass-fed butter on sale at Target.",
+   "keys": [
+    "butter"
+   ],
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "sale",
+     "text": "Sale, was $5.29",
+     "price": 4.76,
+     "was": 5.29,
+     "size": "8oz"
+    }
+   ]
+  },
+  {
+   "name": "Starbucks Unsweetened Iced Coffee",
+   "why": "Unsweetened iced coffee, buy 2 for $11 at Target through Dec 26.",
+   "keys": [
+    "starbucks-brewed-coffee"
+   ],
+   "dept": "beverages",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "multi",
+     "text": "Buy 2 for $11 (through Dec 26)",
+     "price": 5.99,
+     "size": "48oz"
+    }
    ]
   }
  ]
