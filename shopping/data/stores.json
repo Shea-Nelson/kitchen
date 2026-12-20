@@ -28,7 +28,7 @@
   "walmart": {
    "name": "Walmart pickup",
    "place": "2170 Keylime Dr, Titusville, FL",
-   "asOf": "2026-12-07"
+   "asOf": "2026-12-20"
   },
   "target": {
    "name": "Target",
@@ -771,7 +771,7 @@
      "name": "Philadelphia Original Cream Cheese block",
      "store": "walmart",
      "size": "8oz",
-     "price": 2.98,
+     "price": 2.95,
      "url": "https://www.walmart.com/ip/Philadelphia-Cream-Cheese-1-Block-for-Recipes-and-Baking-Original-Style-No-Artificial-Preservatives-Flavors-or-Dye-8-oz/10295545",
      "id": "w-philadelphia-original-cream-cheese-block-8oz"
     },
@@ -995,7 +995,8 @@
      "size": "21.2oz",
      "price": 6.97,
      "url": "https://www.walmart.com/ip/Ratio-Yogurt-Protein-Cultured-Dairy-Snack-Vanilla-25g-Protein-1-lb-5-2-oz-4-Cups/5375943460",
-     "id": "w-ratio-protein-vanilla-4-cups-21-2oz"
+     "id": "w-ratio-protein-vanilla-4-cups-21-2oz",
+     "warn": "Out of stock for pickup at Titusville Walmart on Dec 20, 2026 (pickup nearby only)."
     },
     {
      "name": "Ratio Protein Vanilla, single",
@@ -1475,7 +1476,7 @@
      "name": "Imperial Dragon 100% Pure Sesame Seed Oil",
      "store": "walmart",
      "size": "5floz",
-     "price": 3.48,
+     "price": 3.32,
      "url": "https://www.walmart.com/ip/10451695",
      "note": "Ty Ling not found; closest pure sesame oil. Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-imperial-dragon-100-pure-sesame-seed-oil-5floz"
@@ -1637,7 +1638,8 @@
      "size": "8oz",
      "price": 2.52,
      "url": "https://www.walmart.com/ip/Skinnygirl-Fat-Free-Sugar-Free-Buttermilk-Ranch-Salad-Dressing-8-fl-oz/649862961",
-     "id": "w-skinnygirl-sugar-free-buttermilk-ranch-8oz"
+     "id": "w-skinnygirl-sugar-free-buttermilk-ranch-8oz",
+     "warn": "Not available for pickup at Titusville Walmart on Dec 20, 2026: only third-party sellers, shipped only. Last listed price kept."
     },
     {
      "name": "Walden Farms Ranch",
@@ -2696,7 +2698,7 @@
      "store": "walmart",
      "size": "11oz",
      "price": 7.97,
-     "warn": "Walmart pickup has no Folgers.",
+     "warn": "Walmart pickup has no Folgers. Not available for pickup at Titusville Walmart on Dec 20, 2026 (shipped only).",
      "id": "w-eight-o-clock-original-ground-coffee-11oz"
     },
     {
@@ -3360,7 +3362,9 @@
       "brand"
      ],
      "note": "A price was listed but could not be matched to this pack, so it is left off.",
-     "id": "w-tillamook-country-smoker-zero-sugar-original-6-5oz"
+     "id": "w-tillamook-country-smoker-zero-sugar-original-6-5oz",
+     "price": 9.88,
+     "warn": "Not available for pickup at Titusville Walmart on Dec 20, 2026 (Shipped only.)"
     },
     {
      "name": "Tillamook Country Smoker Sea Salt & Pepper Beef Jerky, 2-pack",
@@ -3372,7 +3376,8 @@
       "clean",
       "brand"
      ],
-     "id": "w-tillamook-country-smoker-sea-salt-pepper-2x8oz"
+     "id": "w-tillamook-country-smoker-sea-salt-pepper-2x8oz",
+     "warn": "Not available for pickup at Titusville Walmart on Dec 20, 2026 (Shipped only.)"
     },
     {
      "name": "Tillamook Country Smoker Zero Sugar Sweet N Tender Beef Jerky",
@@ -3384,7 +3389,8 @@
       "clean",
       "brand"
      ],
-     "id": "w-tillamook-country-smoker-zero-sugar-sweet-n-tender-11-3oz"
+     "id": "w-tillamook-country-smoker-zero-sugar-sweet-n-tender-11-3oz",
+     "warn": "Not available for pickup at Titusville Walmart on Dec 20, 2026 (Shipped only, third-party seller.)"
     },
     {
      "name": "Tillamook Zero Sugar Original Beef Jerky",
@@ -3451,13 +3457,18 @@
      "name": "Chomps Grass-Fed & Finished Original Beef Jerky Sticks",
      "store": "walmart",
      "size": "8ct",
-     "price": 18.27,
+     "price": 16.44,
      "url": "https://www.walmart.com/ip/Chomps-Grass-Fed-and-Finished-Original-Beef-Jerky-Meat-Snack/464858662",
      "flags": [
       "clean",
       "grass-fed"
      ],
-     "id": "w-chomps-grass-fed-finished-original-beef-jerky-sticks-8ct"
+     "id": "w-chomps-grass-fed-finished-original-beef-jerky-sticks-8ct",
+     "deal": {
+      "kind": "rollback",
+      "text": "Rollback, was $18.27",
+      "was": 18.27
+     }
     },
     {
      "name": "Chomps Original Beef Chomplings",
@@ -3512,7 +3523,8 @@
       "clean",
       "brand"
      ],
-     "id": "w-tillamook-zero-sugar-original-smoked-sausages-10oz"
+     "id": "w-tillamook-zero-sugar-original-smoked-sausages-10oz",
+     "warn": "Not available for pickup at Titusville Walmart on Dec 20, 2026 (Shipped only.)"
     },
     {
      "name": "Tillamook Zero Sugar Original Meat Stick",
@@ -3761,7 +3773,8 @@
      "size": "100ct",
      "url": "https://www.walmart.com/ip/Great-Value-8-5-Inch-Disposable-Paper-Plates-100-Count-Soak-Proof-and-Microwave-Safe/885116895",
      "note": "A price was listed but could not be matched to this pack, so it is left off.",
-     "id": "w-great-value-8-5-inch-paper-plates-100ct"
+     "id": "w-great-value-8-5-inch-paper-plates-100ct",
+     "price": 5.58
     },
     {
      "name": "Dixie Everyday Dinner Paper Plates, 8.5 Inch",
@@ -4042,7 +4055,8 @@
      "size": "10 pair",
      "price": 7.48,
      "note": "Aisle I22 at the Titusville Walmart, per Giles on Dec 7.",
-     "id": "w-hothands-hand-warmers-10-pair"
+     "id": "w-hothands-hand-warmers-10-pair",
+     "warn": "Not available for pickup at Titusville Walmart on Dec 20, 2026 (Shipped only.)"
     },
     {
      "name": "HotHands 10pk Hand Warmers Value Pack",
@@ -4081,7 +4095,7 @@
      "name": "Yellow onions (Fresh Produce), 3lb bag",
      "store": "walmart",
      "size": "3lb",
-     "price": 2.39,
+     "price": 3.4,
      "url": "https://www.walmart.com/ip/10447842",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-yellow-onions-fresh-produce-3lb-bag"
@@ -4122,10 +4136,11 @@
      "name": "Green beans (Fresh Produce), bagged by weight",
      "store": "walmart",
      "size": "1.66lb",
-     "price": 3.17,
+     "price": 3.56,
      "url": "https://www.walmart.com/ip/44391023",
      "note": "sold by weight; listing shows average bag 1.66 lb. Priced from walmart.com listing via product search, Dec 7 2026.",
-     "id": "w-green-beans-fresh-produce-bagged-by-weight-1-66lb"
+     "id": "w-green-beans-fresh-produce-bagged-by-weight-1-66lb",
+     "warn": "Out of stock for pickup at Titusville Walmart on Dec 20, 2026."
     },
     {
      "name": "Green beans (Good & Gather), 12oz",
@@ -4182,7 +4197,7 @@
      "name": "Green onions (Fresh Produce), bunch",
      "store": "walmart",
      "size": "1 bunch",
-     "price": 1.1,
+     "price": 0.97,
      "url": "https://www.walmart.com/ip/51259361",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-green-onions-fresh-produce-bunch-1-bunch"
@@ -4254,7 +4269,8 @@
      "price": 0.2,
      "url": "https://www.walmart.com/ip/44391008",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
-     "id": "w-limes-fresh-produce-each"
+     "id": "w-limes-fresh-produce-each",
+     "warn": "Out of stock for pickup at Titusville Walmart on Dec 20, 2026. Last listed price kept."
     },
     {
      "name": "Limes (Fresh Produce), each",
@@ -4318,7 +4334,7 @@
      "name": "Romaine hearts (Fresh Produce), 3 count",
      "store": "walmart",
      "size": "3ct",
-     "price": 3.67,
+     "price": 3.6,
      "url": "https://www.walmart.com/ip/10532755",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-romaine-hearts-fresh-produce-3-count-3ct"
@@ -4341,7 +4357,7 @@
     {
      "name": "Cucumbers (Fresh Produce), each",
      "store": "walmart",
-     "price": 0.4,
+     "price": 0.76,
      "url": "https://www.walmart.com/ip/44390954",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
      "id": "w-cucumbers-fresh-produce-each"
@@ -4454,10 +4470,15 @@
     {
      "name": "Green cabbage (Fresh Produce), whole head",
      "store": "walmart",
-     "price": 2.41,
+     "price": 2.38,
      "url": "https://www.walmart.com/ip/44391042",
      "note": "whole head; list asks for 2 cups shredded. Priced from walmart.com listing via product search, Dec 7 2026.",
-     "id": "w-green-cabbage-fresh-produce-whole-head"
+     "id": "w-green-cabbage-fresh-produce-whole-head",
+     "deal": {
+      "kind": "rollback",
+      "text": "Rollback, was $2.68",
+      "was": 2.68
+     }
     },
     {
      "name": "Green cabbage (organic), whole head",
@@ -4517,7 +4538,12 @@
      "price": 14.16,
      "url": "https://www.walmart.com/ip/50637814",
      "note": "weight-average tray price. Priced from walmart.com listing via product search, Dec 7 2026.",
-     "id": "w-smithfield-heritage-duroc-boneless-pork-shoulder-butt-roast-3-8lb"
+     "id": "w-smithfield-heritage-duroc-boneless-pork-shoulder-butt-roast-3-8lb",
+     "deal": {
+      "kind": "rollback",
+      "text": "Rollback, was $19.36",
+      "was": 19.36
+     }
     },
     {
      "name": "Boneless Boston butt (Publix), per lb",
@@ -4543,7 +4569,12 @@
      "price": 3.97,
      "url": "https://www.walmart.com/ip/10291379",
      "note": "Priced from walmart.com listing via product search, Dec 7 2026.",
-     "id": "w-nestle-toll-house-semi-sweet-chocolate-baking-chips-12oz"
+     "id": "w-nestle-toll-house-semi-sweet-chocolate-baking-chips-12oz",
+     "deal": {
+      "kind": "rollback",
+      "text": "Rollback, was $4.96",
+      "was": 4.96
+     }
     },
     {
      "name": "Good & Gather Semi-Sweet Chocolate Morsels",
@@ -4591,10 +4622,15 @@
      "name": "Smithfield All Natural Ground Pork",
      "store": "walmart",
      "size": "1.5lb",
-     "price": 6.92,
+     "price": 5.96,
      "url": "https://www.walmart.com/ip/168039751",
      "note": "Titusville Walmart (3175 Cheney Hwy) browser check, Dec 7 2026. No 3 lb pack; 1.5 lb tray ($4.61/lb).",
-     "id": "w-smithfield-all-natural-ground-pork-1-5lb"
+     "id": "w-smithfield-all-natural-ground-pork-1-5lb",
+     "deal": {
+      "kind": "rollback",
+      "text": "Rollback, was $6.92",
+      "was": 6.92
+     }
     },
     {
      "name": "Good & Gather Ground Pork",
@@ -5074,7 +5110,8 @@
      "price": 9.97,
      "was": 11.23,
      "size": "16 fl oz",
-     "url": "https://www.walmart.com/ip/Spectrum-Naturals-Cold-Pressed-Refined-Avocado-Oil-16-fl-oz/779517116"
+     "url": "https://www.walmart.com/ip/Spectrum-Naturals-Cold-Pressed-Refined-Avocado-Oil-16-fl-oz/779517116",
+     "note": "Not available for pickup at Titusville Walmart on Dec 20, 2026 (shipped only)."
     }
    ]
   },
@@ -5109,7 +5146,8 @@
      "price": 7.57,
      "was": 8.94,
      "size": "16 oz unsalted",
-     "url": "https://www.walmart.com/ip/Horizon-Organic-Unsalted-Butter-16-oz-4-Sticks/10898801"
+     "url": "https://www.walmart.com/ip/Horizon-Organic-Unsalted-Butter-16-oz-4-Sticks/10898801",
+     "note": "Not available for pickup at Titusville Walmart on Dec 20, 2026 (out of stock)."
     },
     {
      "store": "walmart",
@@ -5118,80 +5156,8 @@
      "price": 7.57,
      "was": 8.94,
      "size": "16 oz salted",
-     "url": "https://www.walmart.com/ip/Horizon-Organic-Salted-Butter-16-oz-4-Sticks/10898800"
-    }
-   ]
-  },
-  {
-   "name": "Mission Meats Organic Grass-Fed Beef Sticks",
-   "why": "Organic grass-fed, zero-sugar meat sticks on a Price cut at the Keylime Dr Walmart.",
-   "keys": [
-    "beef-meat-sticks"
-   ],
-   "dept": "snacks",
-   "offers": [
-    {
-     "store": "walmart",
-     "kind": "pricecut",
-     "text": "Price cut, was $26.99",
-     "price": 22.94,
-     "was": 26.99,
-     "size": "12 ct",
-     "url": "https://www.walmart.com/ip/Mission-Meats-USDA-Organic-Grass-Fed-Beef-Sticks-Zero-Sugar-7g-Protein-0-75-oz-12ct/18035503980"
-    }
-   ]
-  },
-  {
-   "name": "Archer Spicy Ancestral Blend Beef Sticks",
-   "why": "Grass-fed, zero-sugar beef sticks on a Price cut at the Keylime Dr Walmart.",
-   "keys": [
-    "beef-meat-sticks"
-   ],
-   "dept": "snacks",
-   "offers": [
-    {
-     "store": "walmart",
-     "kind": "pricecut",
-     "text": "Price cut, was $38.99",
-     "price": 24.99,
-     "was": 38.99,
-     "size": "18 ct",
-     "url": "https://www.walmart.com/ip/Archer-Spicy-Ancestral-Blend-Beef-Sticks-0-85-oz-Each-18-Count-Grass-Fed-Organ-Meats-Gluten-Free-Zero-Sugar/18265550634"
-    }
-   ]
-  },
-  {
-   "name": "PREVAIL Grass-Fed Beef Jerky",
-   "why": "Grass-fed, grass-finished jerky on a Price cut at the Keylime Dr Walmart.",
-   "keys": [
-    "beef-jerky"
-   ],
-   "dept": "snacks",
-   "offers": [
-    {
-     "store": "walmart",
-     "kind": "pricecut",
-     "text": "Price cut, was $11.99",
-     "price": 9.0,
-     "was": 11.99,
-     "size": "3-pack",
-     "url": "https://www.walmart.com/ip/PREVAIL-Jerky-Original-Beef-Jerky-Allergy-Friendly-3-Pack-Certified-Gluten-Free-Paleo-Certified-100-Grass-Fed-Grass-Finished-Low-Sodium-Soy-Free-12g/210252778"
-    }
-   ]
-  },
-  {
-   "name": "Chosen Foods EVOO and Avocado Oil Blend",
-   "why": "Clean olive and avocado oil blend on a Price cut at the Keylime Dr Walmart.",
-   "dept": "spices",
-   "offers": [
-    {
-     "store": "walmart",
-     "kind": "pricecut",
-     "text": "Price cut, was $28.00",
-     "price": 23.05,
-     "was": 28.0,
-     "size": "750 ml",
-     "url": "https://www.walmart.com/ip/Chosen-Foods-Extra-Virgin-Olive-Oil-Avocado-Oil-50-50-Blend-750ml/3272453041"
+     "url": "https://www.walmart.com/ip/Horizon-Organic-Salted-Butter-16-oz-4-Sticks/10898800",
+     "note": "Not available for pickup at Titusville Walmart on Dec 20, 2026 (out of stock)."
     }
    ]
   },
@@ -5210,7 +5176,8 @@
      "price": 18.89,
      "was": 20.99,
      "size": "6 pack",
-     "url": "https://www.walmart.com/ip/Pork-King-Good-Pork-Rinds-Variety-6-Pack-Keto-Snacks/401067318"
+     "url": "https://www.walmart.com/ip/Pork-King-Good-Pork-Rinds-Variety-6-Pack-Keto-Snacks/401067318",
+     "note": "Not available for pickup at Titusville Walmart on Dec 20, 2026 (shipped only, sold by Pork King Good)."
     }
    ]
   },
