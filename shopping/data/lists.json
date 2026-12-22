@@ -4338,6 +4338,743 @@
           "hide": true
         }
       ]
+    },
+    "2026-12-27": {
+      "note": "Proposed plan for review, not locked. Christmas break week: Thursday is New Year's Eve and Friday is New Year's Day. Wednesday is standing pizza night (no Route 56 on Dec 30). Saturday dinner is ready when everyone gets home around 5\u20136 PM. Optional kid sides are listed to check first. Pantry staples, spices, butter, and garlic: check the shelf before buying. Nothing here orders food. Giles owns the Walmart cart.",
+      "dinnerShort": {
+        "2026-12-27": "pot roast",
+        "2026-12-28": "chicken fajitas",
+        "2026-12-29": "pork chops",
+        "2026-12-30": "pizza night",
+        "2026-12-31": "steak bites",
+        "2027-01-01": "cordon bleu bake",
+        "2027-01-02": "carnitas"
+      },
+      "items": [
+        {
+          "key": "green-beans",
+          "name": "Fresh green beans",
+          "section": "produce",
+          "qty": "4 lb",
+          "note": "2 lb Sun pot roast, 2 lb Fri cordon bleu bake.",
+          "for": [
+            "2026-12-27",
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "bell-peppers",
+          "name": "Bell peppers",
+          "section": "produce",
+          "qty": "4",
+          "note": "Mon fajitas.",
+          "for": [
+            "2026-12-28"
+          ]
+        },
+        {
+          "key": "yellow-onions",
+          "name": "Yellow onions",
+          "section": "produce",
+          "qty": "3",
+          "note": "2 Mon fajitas, 1 Sat carnitas.",
+          "for": [
+            "2026-12-28",
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "limes",
+          "name": "Limes",
+          "section": "produce",
+          "qty": "4",
+          "note": "Mon fajitas and Sat carnitas.",
+          "for": [
+            "2026-12-28",
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "butter-lettuce",
+          "name": "Butter lettuce",
+          "section": "produce",
+          "qty": "1 head",
+          "note": "Mon fajita wraps.",
+          "for": [
+            "2026-12-28"
+          ]
+        },
+        {
+          "key": "avocados",
+          "name": "Avocados",
+          "section": "produce",
+          "qty": "2",
+          "note": "Mon fajitas; leftover for Sat if any.",
+          "for": [
+            "2026-12-28",
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "cilantro",
+          "name": "Cilantro",
+          "section": "produce",
+          "qty": "1 bunch",
+          "note": "Mon fajitas (optional) and Sat carnitas.",
+          "for": [
+            "2026-12-28",
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "romaine",
+          "name": "Romaine hearts",
+          "section": "produce",
+          "qty": "2 three-packs (6 hearts)",
+          "note": "Tue Caesar salad.",
+          "for": [
+            "2026-12-29"
+          ]
+        },
+        {
+          "key": "mushrooms",
+          "name": "Baby bella mushrooms",
+          "section": "produce",
+          "qty": "16 oz",
+          "note": "Thu steak bites.",
+          "for": [
+            "2026-12-31"
+          ]
+        },
+        {
+          "key": "cauliflower",
+          "name": "Cauliflower",
+          "section": "produce",
+          "qty": "2 large heads",
+          "note": "Thu mash.",
+          "for": [
+            "2026-12-31"
+          ]
+        },
+        {
+          "key": "salad-greens",
+          "name": "Spring mix salad greens",
+          "section": "produce",
+          "qty": "1 container",
+          "note": "Thu side salad.",
+          "for": [
+            "2026-12-31"
+          ]
+        },
+        {
+          "key": "cabbage",
+          "name": "Shredded green cabbage",
+          "section": "produce",
+          "qty": "1 bag",
+          "note": "Sat carnitas.",
+          "for": [
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "cucumbers",
+          "name": "Cucumbers",
+          "section": "produce",
+          "qty": "2",
+          "note": "Mon chef-salad backup and Thu hot-dog lunch backup.",
+          "for": [
+            "2026-12-28 lunch",
+            "2026-12-31 lunch"
+          ]
+        },
+        {
+          "key": "garlic",
+          "name": "Garlic",
+          "section": "produce",
+          "qty": "2 heads",
+          "note": "Check first. Tue, Thu, Fri, and Sat use cloves.",
+          "for": [
+            "2026-12-29",
+            "2026-12-31",
+            "2027-01-01",
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "berries",
+          "name": "Strawberries",
+          "section": "produce",
+          "qty": "2 lb",
+          "note": "Mon, Fri, and Sat breakfasts.",
+          "for": [
+            "2026-12-28 breakfast",
+            "2027-01-01 breakfast",
+            "2027-01-02 breakfast"
+          ]
+        },
+        {
+          "key": "chuck-roast",
+          "name": "Boneless beef chuck roast (grass-fed if available)",
+          "section": "meat",
+          "qty": "5 lb",
+          "note": "Sun pot roast.",
+          "for": [
+            "2026-12-27"
+          ]
+        },
+        {
+          "key": "chicken-breasts",
+          "name": "Boneless skinless chicken breasts",
+          "section": "meat",
+          "qty": "6 lb",
+          "note": "3 lb Mon fajitas, 3 lb Fri cordon bleu bake.",
+          "for": [
+            "2026-12-28",
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "pork-chops",
+          "name": "Boneless 1-inch pork chops",
+          "section": "meat",
+          "qty": "8 chops / ~3 lb",
+          "note": "Tue.",
+          "for": [
+            "2026-12-29"
+          ]
+        },
+        {
+          "key": "ground-beef",
+          "name": "Ground beef 80/20 (grass-fed if available)",
+          "section": "meat",
+          "qty": "1 1/2 lb",
+          "note": "Wed pizza bowls, instead of Italian sausage.",
+          "for": [
+            "2026-12-30"
+          ]
+        },
+        {
+          "key": "pepperoni",
+          "name": "Uncured pepperoni slices",
+          "section": "meat",
+          "qty": "1 pkg",
+          "note": "Wed pizza bowls.",
+          "for": [
+            "2026-12-30"
+          ]
+        },
+        {
+          "key": "sirloin",
+          "name": "Sirloin steak (grass-fed if available)",
+          "section": "meat",
+          "qty": "4 lb",
+          "note": "Thu steak bites.",
+          "for": [
+            "2026-12-31"
+          ]
+        },
+        {
+          "key": "pork-shoulder",
+          "name": "Boneless pork shoulder",
+          "section": "meat",
+          "qty": "3 1/2 lb",
+          "note": "Sat carnitas.",
+          "for": [
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "deli-ham",
+          "name": "Uncured sliced deli ham",
+          "section": "meat",
+          "qty": "2 lb",
+          "note": "12 oz Fri cordon bleu bake, plus lunches.",
+          "for": [
+            "2027-01-01",
+            "lunches"
+          ]
+        },
+        {
+          "key": "bacon",
+          "name": "Applegate bacon or cleanest on sale",
+          "section": "meat",
+          "qty": "3 lb",
+          "note": "1 1/2 lb Sun breakfast, 1 1/2 lb Fri breakfast.",
+          "for": [
+            "2026-12-27 breakfast",
+            "2027-01-01 breakfast"
+          ]
+        },
+        {
+          "key": "breakfast-sausage",
+          "name": "Clean breakfast sausage",
+          "section": "meat",
+          "qty": "1 lb",
+          "note": "Wed egg bake.",
+          "for": [
+            "2026-12-30 breakfast"
+          ]
+        },
+        {
+          "key": "hot-dogs",
+          "name": "Applegate uncured hot dogs",
+          "section": "meat",
+          "qty": "1 pkg",
+          "note": "Thu and Sat backup lunches.",
+          "for": [
+            "2026-12-31 lunch",
+            "2027-01-02 lunch"
+          ]
+        },
+        {
+          "key": "eggs",
+          "name": "Eggs",
+          "section": "dairy",
+          "qty": "4 dozen",
+          "note": "12 Sun breakfast, 18 Wed egg bake, 12 Fri breakfast, plus weekday eggs. Count what's left first.",
+          "for": [
+            "2026-12-27 breakfast",
+            "2026-12-29 breakfast",
+            "2026-12-30 breakfast",
+            "2027-01-01 breakfast",
+            "weekday eggs"
+          ]
+        },
+        {
+          "key": "butter",
+          "name": "Salted butter",
+          "section": "dairy",
+          "qty": "2 lb / 8 sticks",
+          "note": "Check first. Sun pot roast and green beans, Tue pork chops, Thu steak bites and mash, Fri cordon bleu and green beans.",
+          "for": [
+            "2026-12-27",
+            "2026-12-29",
+            "2026-12-31",
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "mild-cheddar",
+          "name": "Shredded mild cheddar",
+          "section": "dairy",
+          "qty": "4 cups / 16 oz",
+          "note": "2 cups Wed egg bake, plus Mon fajitas and lunches. Mild, not sharp.",
+          "for": [
+            "2026-12-28",
+            "2026-12-30 breakfast",
+            "lunches"
+          ]
+        },
+        {
+          "key": "mozzarella",
+          "name": "Shredded mozzarella",
+          "section": "dairy",
+          "qty": "4 cups / 16 oz",
+          "note": "3 cups Wed pizza bowls, plus extra for kids' pizza or pitas.",
+          "for": [
+            "2026-12-30"
+          ]
+        },
+        {
+          "key": "provolone",
+          "name": "Provolone cheese slices",
+          "section": "dairy",
+          "qty": "8 oz",
+          "note": "Fri cordon bleu bake.",
+          "for": [
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "cream-cheese",
+          "name": "Cream cheese",
+          "section": "dairy",
+          "qty": "8 oz block",
+          "note": "4 oz Thu mash, 4 oz Fri Dijon sauce.",
+          "for": [
+            "2026-12-31",
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "heavy-cream",
+          "name": "Heavy cream",
+          "section": "dairy",
+          "qty": "1 pint",
+          "note": "1/2 cup Wed egg bake, 1/2 cup Fri Dijon sauce.",
+          "for": [
+            "2026-12-30 breakfast",
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "parmesan",
+          "name": "Grated Parmesan",
+          "section": "dairy",
+          "qty": "1 tub",
+          "note": "Check first. Tue Caesar, Thu mash, Fri sauce and topping.",
+          "for": [
+            "2026-12-29",
+            "2026-12-31",
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "sour-cream",
+          "name": "Sour cream",
+          "section": "dairy",
+          "qty": "16 oz",
+          "note": "Mon fajitas; leftover for Sat if any.",
+          "for": [
+            "2026-12-28",
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "greek-yogurt",
+          "name": "Cabot 10% milkfat plain Greek yogurt",
+          "section": "dairy",
+          "note": "Confirm qty on hand. Mon, Thu backup, and Sat breakfasts.",
+          "for": [
+            "2026-12-28 breakfast",
+            "2026-12-31 breakfast",
+            "2027-01-02 breakfast"
+          ]
+        },
+        {
+          "key": "ratio-yogurt",
+          "name": "Ratio protein yogurt cups",
+          "section": "dairy",
+          "qty": "8 cups",
+          "note": "Standing total. Kids' breakfasts.",
+          "for": [
+            "2026-12-28 breakfast",
+            "2027-01-02 breakfast"
+          ]
+        },
+        {
+          "key": "string-cheese",
+          "name": "String cheese",
+          "section": "dairy",
+          "qty": "1 pack",
+          "note": "Backup lunches.",
+          "for": [
+            "lunches"
+          ]
+        },
+        {
+          "key": "starbucks-brewed-coffee",
+          "name": "Starbucks refrigerated unsweetened brewed coffee",
+          "section": "beverages",
+          "qty": "1\u20132 bottles"
+        },
+        {
+          "key": "starbucks-caramel-creamer",
+          "name": "Starbucks zero sugar caramel creamer",
+          "section": "beverages",
+          "qty": "1 bottle"
+        },
+        {
+          "key": "crystal-light",
+          "name": "Crystal Light",
+          "section": "beverages",
+          "note": "Check pantry."
+        },
+        {
+          "key": "ranch-seasoning",
+          "name": "Dry ranch seasoning mix",
+          "section": "pantry",
+          "qty": "1 packet",
+          "note": "Sun pot roast.",
+          "for": [
+            "2026-12-27"
+          ]
+        },
+        {
+          "key": "pepperoncini",
+          "name": "Pepperoncini peppers",
+          "section": "pantry",
+          "qty": "1 jar",
+          "note": "Sun pot roast (10 peppers plus 1/4 cup brine).",
+          "for": [
+            "2026-12-27"
+          ]
+        },
+        {
+          "key": "beef-broth",
+          "name": "Beef broth",
+          "section": "pantry",
+          "qty": "1 carton",
+          "note": "Check first. Sun pot roast uses 1/2 cup.",
+          "for": [
+            "2026-12-27"
+          ]
+        },
+        {
+          "key": "chicken-broth",
+          "name": "Chicken broth",
+          "section": "pantry",
+          "qty": "1 carton",
+          "note": "Check first. Sat carnitas uses 1/2 cup.",
+          "for": [
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "marinara",
+          "name": "No-sugar-added marinara / Rao's",
+          "section": "pantry",
+          "qty": "1 jar",
+          "note": "Wed pizza bowls use 1 1/2 cups.",
+          "for": [
+            "2026-12-30"
+          ]
+        },
+        {
+          "key": "salsa",
+          "name": "No-sugar-added salsa",
+          "section": "pantry",
+          "qty": "1 jar",
+          "note": "Mon fajitas.",
+          "for": [
+            "2026-12-28"
+          ]
+        },
+        {
+          "key": "pork-rinds",
+          "name": "Plain pork rinds",
+          "section": "pantry",
+          "qty": "1 bag",
+          "note": "Fri cordon bleu topping uses 1 cup crushed.",
+          "for": [
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "caesar-dressing",
+          "name": "Caesar dressing",
+          "section": "pantry",
+          "note": "Check fridge. Tue salad.",
+          "for": [
+            "2026-12-29"
+          ]
+        },
+        {
+          "key": "ranch",
+          "name": "Ranch dressing",
+          "section": "pantry",
+          "note": "Check fridge. Thu side salad.",
+          "for": [
+            "2026-12-31"
+          ]
+        },
+        {
+          "key": "dijon",
+          "name": "Dijon mustard",
+          "section": "pantry",
+          "note": "Check fridge. Fri sauce uses 2 tbsp.",
+          "for": [
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "pickles",
+          "name": "Dill pickles",
+          "section": "pantry",
+          "note": "Check fridge. Backup lunches.",
+          "for": [
+            "lunches"
+          ]
+        },
+        {
+          "key": "walnuts",
+          "name": "Chopped walnuts",
+          "section": "pantry",
+          "note": "Check pantry. Mon and Sat yogurt.",
+          "for": [
+            "2026-12-28 breakfast",
+            "2027-01-02 breakfast"
+          ]
+        },
+        {
+          "key": "quest",
+          "name": "Quest donuts or Quest bars",
+          "section": "snacks",
+          "note": "Check pantry first.",
+          "for": [
+            "2026-12-29 breakfast",
+            "2026-12-31 breakfast",
+            "2027-01-02 breakfast"
+          ]
+        },
+        {
+          "key": "olive-oil",
+          "name": "Olive oil",
+          "section": "spices",
+          "note": "Check first. Mon fajitas, Tue pork chops, Thu steak bites.",
+          "for": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-31"
+          ]
+        },
+        {
+          "key": "salt",
+          "name": "Salt",
+          "section": "spices",
+          "note": "Check first."
+        },
+        {
+          "key": "black-pepper",
+          "name": "Black pepper",
+          "section": "spices",
+          "note": "Check first."
+        },
+        {
+          "key": "chili-powder",
+          "name": "Chili powder",
+          "section": "spices",
+          "note": "Check first. Mon fajitas and Sat carnitas.",
+          "for": [
+            "2026-12-28",
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "cumin",
+          "name": "Ground cumin",
+          "section": "spices",
+          "note": "Check first. Mon fajitas and Sat carnitas.",
+          "for": [
+            "2026-12-28",
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "smoked-paprika",
+          "name": "Smoked paprika",
+          "section": "spices",
+          "note": "Check first. Mon fajitas and Tue pork chops.",
+          "for": [
+            "2026-12-28",
+            "2026-12-29"
+          ]
+        },
+        {
+          "key": "garlic-powder",
+          "name": "Garlic powder",
+          "section": "spices",
+          "note": "Check first. Mon, Tue, and Wed.",
+          "for": [
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30"
+          ]
+        },
+        {
+          "key": "italian-seasoning",
+          "name": "Italian seasoning",
+          "section": "spices",
+          "note": "Check first. Wed pizza bowls.",
+          "for": [
+            "2026-12-30"
+          ]
+        },
+        {
+          "key": "oregano",
+          "name": "Dried oregano",
+          "section": "spices",
+          "note": "Check first. Sat carnitas.",
+          "for": [
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "dinner-rolls",
+          "name": "Dinner rolls",
+          "section": "kids",
+          "note": "Check first. Optional for Sun and Fri.",
+          "for": [
+            "2026-12-27",
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "flour-tortillas",
+          "name": "Flour tortillas",
+          "section": "kids",
+          "note": "Check first. Optional for Mon.",
+          "for": [
+            "2026-12-28"
+          ]
+        },
+        {
+          "key": "rice",
+          "name": "Long-grain rice",
+          "section": "kids",
+          "note": "Check first. Optional for Tue and Thu.",
+          "for": [
+            "2026-12-29",
+            "2026-12-31"
+          ]
+        },
+        {
+          "key": "pita",
+          "name": "Pizza crust or small pitas",
+          "section": "kids",
+          "note": "Check first. Optional for Wed kids.",
+          "for": [
+            "2026-12-30"
+          ]
+        },
+        {
+          "key": "corn-tortillas",
+          "name": "Corn tortillas",
+          "section": "kids",
+          "note": "Check first. Optional for Sat.",
+          "for": [
+            "2027-01-02"
+          ]
+        },
+        {
+          "key": "hot-dog-buns",
+          "name": "Hot dog buns",
+          "section": "kids",
+          "note": "Check first. Optional for kids at Thu and Sat backup lunches.",
+          "for": [
+            "2026-12-31 lunch",
+            "2027-01-02 lunch"
+          ]
+        },
+        {
+          "key": "cheddar",
+          "hide": true
+        },
+        {
+          "key": "italian-sausage",
+          "hide": true
+        },
+        {
+          "key": "yellow-onion",
+          "hide": true
+        },
+        {
+          "key": "onion",
+          "hide": true
+        },
+        {
+          "key": "lime-juice",
+          "hide": true
+        },
+        {
+          "key": "mustard",
+          "hide": true
+        },
+        {
+          "key": "mozzarella-kids",
+          "hide": true
+        }
+      ]
     }
   }
 }
