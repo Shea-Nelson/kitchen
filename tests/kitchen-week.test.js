@@ -57,7 +57,16 @@ test('this week matches the final dinner order and drops the removed dinners', (
   const nicoleNote = 'Grocery list edited by Nicole on Nov 27.';
   const nov29note = weeksDoc.weeks.find(w => w.id === '2026-11-29').groceryNote;
   assert.equal(nov29note.split(nicoleNote).length - 1, 1);
-  assert.doesNotMatch(blob.replaceAll(nicoleNote, ''), /Nicole|Shea|Scorpy|discord/i);
+  const dec27 = weeksDoc.weeks.find(w => w.id === '2026-12-27');
+  const nicoleBudgetNote = "Updated Thu Dec 24 with Nicole's budget swaps";
+  const nicoleSwapNote = "Swapped for Nicole's budget request";
+  assert.match(dec27.groceryNote, /Updated Thu Dec 24 with Nicole's budget swaps/);
+  assert.match(dec27.days[0].dinnerNote, /Swapped for Nicole's budget request/);
+  assert.match(dec27.days[5].dinnerNote, /Swapped for Nicole's budget request/);
+  assert.doesNotMatch(
+    blob.replaceAll(nicoleNote, '').replaceAll(nicoleBudgetNote, '').replaceAll(nicoleSwapNote, ''),
+    /Nicole|Shea|Scorpy|discord/i
+  );
   assert.match(week.days[0].dinnerNote, /Vital/);
   assert.match(week.days[0].dinnerNote, /Already eaten/);
   assert.match(week.days[1].lunch, /Turkey and cheese roll-ups/);
@@ -155,7 +164,7 @@ test('a later week can be added without code changes', () => {
   assert.equal(K.defaultWeekId(weeksDoc, '2026-12-16'), '2026-12-13');
   assert.equal(K.recipeIdForDate('2026-12-20', schedule, weeksDoc), null);
   assert.equal(K.defaultWeekId(weeksDoc, '2026-12-23'), '2026-12-20');
-  assert.equal(K.recipeIdForDate('2026-12-27', schedule, weeksDoc), 'mississippi-pot-roast');
+  assert.equal(K.recipeIdForDate('2026-12-27', schedule, weeksDoc), 'broccoli-ham-bake');
   assert.equal(K.defaultWeekId(weeksDoc, '2026-12-30'), '2026-12-27');
 });
 
@@ -688,71 +697,106 @@ test('the week of Dec 27 is a proposed plan for review, not locked', () => {
   assert.equal(dec27.title, 'Sun Dec 27 – Sat Jan 2, 2027');
   assert.equal(dec27.days.length, 7);
   assert.deepEqual(dec27.days.map(d => d.title), [
-    'Mississippi pot roast', 'Sheet-pan chicken fajitas', 'Garlic butter pork chops',
-    'Pizza night', 'Garlic butter steak bites', 'Chicken cordon bleu bake', 'Pork carnitas'
+    'Broccoli ham bake', 'Sheet-pan chicken fajitas', 'Garlic butter pork chops',
+    'Pizza night', 'Garlic butter steak bites', 'Lemon garlic chicken thighs', 'Pork carnitas'
   ]);
   assert.deepEqual(dec27.days.map(d => d.recipeId), [
-    'mississippi-pot-roast', 'sheet-pan-chicken-fajitas', 'garlic-butter-pork-chops',
-    'keto-pizza-bowls', 'garlic-butter-steak-bites', 'chicken-cordon-bleu-bake', 'pork-carnitas'
+    'broccoli-ham-bake', 'sheet-pan-chicken-fajitas', 'garlic-butter-pork-chops',
+    'keto-pizza-bowls', 'garlic-butter-steak-bites', 'lemon-garlic-chicken-thighs', 'pork-carnitas'
   ]);
   dec27.days.forEach(day => {
     assert.equal(K.weekdayName(day.date), day.weekday);
     assert.ok(day.breakfast && day.lunch && day.dinnerNote);
-    assert.match(day.dinnerNote, /Proposed for review/);
     assert.ok(catalog[day.recipeId], day.recipeId);
   });
-  assert.equal(dec27.days[0].servings, 8);
+  ['2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-02'].forEach(date => {
+    assert.match(dec27.days.find(day => day.date === date).dinnerNote, /Proposed for review/);
+  });
+  assert.equal(dec27.days[0].servings, 6);
   assert.equal(dec27.days[2].servings, 8);
+  assert.equal(dec27.days[5].servings, 8);
   assert.match(dec27.groceryNote, /Proposed plan for review, not locked/);
   assert.doesNotMatch(dec27.groceryNote, /^Locked /);
   assert.match(dec27.groceryNote, /New Year's Eve/);
   assert.match(dec27.groceryNote, /New Year's Day/);
+  assert.match(dec27.groceryNote, /broccoli ham bake/);
+  assert.match(dec27.groceryNote, /lemon garlic chicken thighs/);
   assert.match(dec27.days[0].dinnerNote, /Church 10/);
+  assert.match(dec27.days[0].dinnerNote, /broccoli ham bake/i);
   assert.match(dec27.days[1].dinnerNote, /Emery license/);
   assert.match(dec27.days[3].dinnerNote, /No Route 56/);
   assert.match(dec27.days[4].dinnerNote, /New Year's Eve/);
   assert.match(dec27.days[5].dinnerNote, /New Year's Day/);
-  assert.match(dec27.days[5].dinnerNote, /provolone/i);
+  assert.match(dec27.days[5].dinnerNote, /chicken thighs/i);
+  assert.doesNotMatch(dec27.days[5].dinnerNote, /provolone/i);
   assert.doesNotMatch(dec27.days[6].dinnerNote, /C418|c418/);
   assert.match(dec27.days[0].lunch, /crack chicken or Christmas ham/);
-  assert.match(dec27.days[1].lunch, /Leftover Mississippi pot roast/);
+  assert.match(dec27.days[1].lunch, /Leftover broccoli ham bake/);
   assert.match(dec27.days[4].lunch, /Applegate hot dogs/);
+  assert.match(dec27.days[6].lunch, /Leftover lemon garlic chicken thighs/);
   assert.deepEqual(dec27.grocery.map(section => section.id), [
     'produce', 'meat', 'dairy', 'beverages', 'pantry', 'snacks', 'spices', 'kids'
   ]);
   const ids = dec27.grocery.flatMap(s => s.items.map(i => i.id));
   for (const need of [
-    'green-beans', 'bell-peppers', 'chuck-roast', 'chicken-breasts', 'pork-chops', 'ground-beef',
-    'sirloin', 'pork-shoulder', 'hot-dogs', 'mild-cheddar', 'provolone', 'ratio-yogurt',
-    'greek-yogurt', 'starbucks-brewed-coffee', 'starbucks-caramel-creamer', 'pepperoncini',
-    'pork-rinds', 'quest', 'dinner-rolls', 'corn-tortillas'
+    'broccoli', 'lemons', 'bell-peppers', 'chicken-breasts', 'chicken-thighs', 'pork-chops', 'ground-beef',
+    'sirloin', 'pork-shoulder', 'hot-dogs', 'mild-cheddar', 'ratio-yogurt',
+    'greek-yogurt', 'starbucks-brewed-coffee', 'starbucks-caramel-creamer',
+    'onion-powder', 'dry-mustard', 'quest', 'dinner-rolls', 'corn-tortillas'
   ]) {
     assert.ok(ids.includes(need), need + ' should be on the list');
   }
+  for (const gone of [
+    'green-beans', 'chuck-roast', 'provolone', 'ranch-seasoning', 'pepperoncini',
+    'beef-broth', 'pork-rinds', 'dijon'
+  ]) {
+    assert.ok(!ids.includes(gone), gone + ' should be off the list');
+  }
   const labels = dec27.grocery.flatMap(s => s.items.map(i => i.label)).join('\n');
-  assert.match(labels, /Fresh green beans, 4 lb/);
-  assert.match(labels, /chicken breasts, 6 lb/);
+  assert.match(labels, /Broccoli, 4 1\/2 lb/);
+  assert.match(labels, /chicken breasts, 3 lb/);
+  assert.match(labels, /chicken thighs, 5 lb/);
+  assert.match(labels, /deli ham, 1 1\/4 lb/);
+  assert.match(labels, /Salted butter, 1 lb \/ 4 sticks/);
+  assert.match(labels, /5 1\/2 cups \/ 22–24 oz/);
   assert.match(labels, /Ratio protein yogurt cups, 8 cups/);
   assert.match(labels, /Cabot 10% milkfat plain Greek yogurt/);
   assert.match(labels, /Starbucks refrigerated unsweetened brewed coffee/);
   assert.match(labels, /Starbucks zero sugar caramel creamer/);
   assert.match(labels, /Mild, not sharp/);
   assert.doesNotMatch(JSON.stringify(dec27), /swiss/i);
-  assert.doesNotMatch(JSON.stringify(dec27), /Nicole|Shea|Scorpy|discord/i);
+  assert.doesNotMatch(
+    JSON.stringify(dec27)
+      .replaceAll("Updated Thu Dec 24 with Nicole's budget swaps", '')
+      .replaceAll("Swapped for Nicole's budget request", ''),
+    /Nicole|Shea|Scorpy|discord/i
+  );
   const listDoc = JSON.parse(require('node:fs').readFileSync(require('node:path').join(root, 'shopping/data/lists.json'), 'utf8'));
   const dec27List = listDoc.weeks['2026-12-27'];
   assert.equal(dec27List.note, dec27.groceryNote);
   assert.deepEqual(Object.keys(dec27List.dinnerShort), dec27.days.map(d => d.date));
+  assert.equal(dec27List.dinnerShort['2026-12-27'], 'broccoli ham bake');
+  assert.equal(dec27List.dinnerShort['2027-01-01'], 'lemon garlic chicken thighs');
   const S = require('../shopping/list.js');
   const built = S.buildList(dec27, catalog, listDoc);
   const builtKeys = built.sections.flatMap(section => section.items.map(item => item.key));
-  for (const gone of ['italian-sausage', 'cheddar', 'lime-juice', 'yellow-onion']) {
+  for (const gone of [
+    'italian-sausage', 'cheddar', 'lime-juice', 'yellow-onion', 'ham',
+    'green-beans', 'chuck-roast', 'provolone', 'ranch-seasoning', 'pepperoncini',
+    'beef-broth', 'pork-rinds', 'dijon'
+  ]) {
     assert.equal(builtKeys.includes(gone), false, gone + ' should stay off the shopping list');
   }
-  assert.ok(builtKeys.includes('chuck-roast'));
+  assert.ok(builtKeys.includes('broccoli'));
+  assert.ok(builtKeys.includes('lemons'));
+  assert.ok(builtKeys.includes('chicken-thighs'));
   assert.ok(builtKeys.includes('ground-beef'));
-  assert.ok(builtKeys.includes('provolone'));
+  assert.ok(builtKeys.includes('onion-powder'));
+  assert.ok(builtKeys.includes('dry-mustard'));
   assert.ok(builtKeys.includes('ratio-yogurt'));
-  assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'chicken-breasts').qty, '6 lb');
+  assert.ok(dec27List.items.some(i => i.key === 'ham' && i.hide));
+  assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'chicken-breasts').qty, '3 lb');
+  assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'broccoli').qty, '4 1/2 lb');
+  assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'chicken-thighs').qty, '5 lb');
   assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'ratio-yogurt').qty, '8 cups');
 });
