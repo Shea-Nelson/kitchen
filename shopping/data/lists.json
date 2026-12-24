@@ -4340,23 +4340,23 @@
       ]
     },
     "2026-12-27": {
-      "note": "Proposed plan for review, not locked. Christmas break week: Thursday is New Year's Eve and Friday is New Year's Day. Wednesday is standing pizza night (no Route 56 on Dec 30). Saturday dinner is ready when everyone gets home around 5\u20136 PM. Optional kid sides are listed to check first. Pantry staples, spices, butter, and garlic: check the shelf before buying. Nothing here orders food. Giles owns the Walmart cart.",
+      "note": "Proposed plan for review, not locked. Updated Thu Dec 24 with Nicole's budget swaps: Sunday is broccoli ham bake instead of Mississippi pot roast, and Friday is lemon garlic chicken thighs instead of chicken cordon bleu bake. Christmas break week: Thursday is New Year's Eve and Friday is New Year's Day. Wednesday is standing pizza night (no Route 56 on Dec 30). Saturday dinner is ready when everyone gets home around 5\u20136 PM. Optional kid sides are listed to check first. Pantry staples, spices, butter, and garlic: check the shelf before buying. Nothing here orders food. Giles owns the Walmart cart.",
       "dinnerShort": {
-        "2026-12-27": "pot roast",
+        "2026-12-27": "broccoli ham bake",
         "2026-12-28": "chicken fajitas",
         "2026-12-29": "pork chops",
         "2026-12-30": "pizza night",
         "2026-12-31": "steak bites",
-        "2027-01-01": "cordon bleu bake",
+        "2027-01-01": "lemon garlic chicken thighs",
         "2027-01-02": "carnitas"
       },
       "items": [
         {
-          "key": "green-beans",
-          "name": "Fresh green beans",
+          "key": "broccoli",
+          "name": "Broccoli",
           "section": "produce",
-          "qty": "4 lb",
-          "note": "2 lb Sun pot roast, 2 lb Fri cordon bleu bake.",
+          "qty": "4 1/2 lb",
+          "note": "6 cups (~1 1/2 lb) florets Sun broccoli ham bake, 3 lb (3 crowns) Fri roasted broccoli.",
           "for": [
             "2026-12-27",
             "2027-01-01"
@@ -4392,6 +4392,16 @@
           "for": [
             "2026-12-28",
             "2027-01-02"
+          ]
+        },
+        {
+          "key": "lemons",
+          "name": "Lemons",
+          "section": "produce",
+          "qty": "2",
+          "note": "Fri lemon garlic chicken thighs.",
+          "for": [
+            "2027-01-01"
           ]
         },
         {
@@ -4492,8 +4502,9 @@
           "name": "Garlic",
           "section": "produce",
           "qty": "2 heads",
-          "note": "Check first. Tue, Thu, Fri, and Sat use cloves.",
+          "note": "Check first. Sun, Tue, Thu, Fri, and Sat use cloves.",
           "for": [
+            "2026-12-27",
             "2026-12-29",
             "2026-12-31",
             "2027-01-01",
@@ -4513,23 +4524,22 @@
           ]
         },
         {
-          "key": "chuck-roast",
-          "name": "Boneless beef chuck roast (grass-fed if available)",
-          "section": "meat",
-          "qty": "5 lb",
-          "note": "Sun pot roast.",
-          "for": [
-            "2026-12-27"
-          ]
-        },
-        {
           "key": "chicken-breasts",
           "name": "Boneless skinless chicken breasts",
           "section": "meat",
-          "qty": "6 lb",
-          "note": "3 lb Mon fajitas, 3 lb Fri cordon bleu bake.",
+          "qty": "3 lb",
+          "note": "3 lb Mon fajitas.",
           "for": [
-            "2026-12-28",
+            "2026-12-28"
+          ]
+        },
+        {
+          "key": "chicken-thighs",
+          "name": "Bone-in, skin-on chicken thighs",
+          "section": "meat",
+          "qty": "5 lb",
+          "note": "12\u201314 bone-in, skin-on thighs for Fri lemon garlic chicken thighs.",
+          "for": [
             "2027-01-01"
           ]
         },
@@ -4587,10 +4597,10 @@
           "key": "deli-ham",
           "name": "Uncured sliced deli ham",
           "section": "meat",
-          "qty": "2 lb",
-          "note": "12 oz Fri cordon bleu bake, plus lunches.",
+          "qty": "1 1/4 lb",
+          "note": "Lunches; use leftover Christmas ham for Sun broccoli ham bake, or add 12 oz diced cooked ham if none is left.",
           "for": [
-            "2027-01-01",
+            "2026-12-27",
             "lunches"
           ]
         },
@@ -4644,22 +4654,21 @@
           "key": "butter",
           "name": "Salted butter",
           "section": "dairy",
-          "qty": "2 lb / 8 sticks",
-          "note": "Check first. Sun pot roast and green beans, Tue pork chops, Thu steak bites and mash, Fri cordon bleu and green beans.",
+          "qty": "1 lb / 4 sticks",
+          "note": "Check first. Tue pork chops and Thu steak bites and mash.",
           "for": [
-            "2026-12-27",
             "2026-12-29",
-            "2026-12-31",
-            "2027-01-01"
+            "2026-12-31"
           ]
         },
         {
           "key": "mild-cheddar",
           "name": "Shredded mild cheddar",
           "section": "dairy",
-          "qty": "4 cups / 16 oz",
-          "note": "2 cups Wed egg bake, plus Mon fajitas and lunches. Mild, not sharp.",
+          "qty": "5 1/2 cups / 22\u201324 oz",
+          "note": "6 oz Sun broccoli ham bake, 2 cups Wed egg bake, plus Mon fajitas and lunches. Mild, not sharp.",
           "for": [
+            "2026-12-27",
             "2026-12-28",
             "2026-12-30 breakfast",
             "lunches"
@@ -4676,24 +4685,14 @@
           ]
         },
         {
-          "key": "provolone",
-          "name": "Provolone cheese slices",
-          "section": "dairy",
-          "qty": "8 oz",
-          "note": "Fri cordon bleu bake.",
-          "for": [
-            "2027-01-01"
-          ]
-        },
-        {
           "key": "cream-cheese",
           "name": "Cream cheese",
           "section": "dairy",
           "qty": "8 oz block",
-          "note": "4 oz Thu mash, 4 oz Fri Dijon sauce.",
+          "note": "4 oz Sun broccoli ham bake, 4 oz Thu mash.",
           "for": [
-            "2026-12-31",
-            "2027-01-01"
+            "2026-12-27",
+            "2026-12-31"
           ]
         },
         {
@@ -4701,10 +4700,10 @@
           "name": "Heavy cream",
           "section": "dairy",
           "qty": "1 pint",
-          "note": "1/2 cup Wed egg bake, 1/2 cup Fri Dijon sauce.",
+          "note": "1 cup Sun broccoli ham bake, 1/2 cup Wed egg bake.",
           "for": [
-            "2026-12-30 breakfast",
-            "2027-01-01"
+            "2026-12-27",
+            "2026-12-30 breakfast"
           ]
         },
         {
@@ -4712,7 +4711,7 @@
           "name": "Grated Parmesan",
           "section": "dairy",
           "qty": "1 tub",
-          "note": "Check first. Tue Caesar, Thu mash, Fri sauce and topping.",
+          "note": "Check first. Tue Caesar, Thu mash, Fri roasted broccoli.",
           "for": [
             "2026-12-29",
             "2026-12-31",
@@ -4781,36 +4780,6 @@
           "note": "Check pantry."
         },
         {
-          "key": "ranch-seasoning",
-          "name": "Dry ranch seasoning mix",
-          "section": "pantry",
-          "qty": "1 packet",
-          "note": "Sun pot roast.",
-          "for": [
-            "2026-12-27"
-          ]
-        },
-        {
-          "key": "pepperoncini",
-          "name": "Pepperoncini peppers",
-          "section": "pantry",
-          "qty": "1 jar",
-          "note": "Sun pot roast (10 peppers plus 1/4 cup brine).",
-          "for": [
-            "2026-12-27"
-          ]
-        },
-        {
-          "key": "beef-broth",
-          "name": "Beef broth",
-          "section": "pantry",
-          "qty": "1 carton",
-          "note": "Check first. Sun pot roast uses 1/2 cup.",
-          "for": [
-            "2026-12-27"
-          ]
-        },
-        {
           "key": "chicken-broth",
           "name": "Chicken broth",
           "section": "pantry",
@@ -4841,16 +4810,6 @@
           ]
         },
         {
-          "key": "pork-rinds",
-          "name": "Plain pork rinds",
-          "section": "pantry",
-          "qty": "1 bag",
-          "note": "Fri cordon bleu topping uses 1 cup crushed.",
-          "for": [
-            "2027-01-01"
-          ]
-        },
-        {
           "key": "caesar-dressing",
           "name": "Caesar dressing",
           "section": "pantry",
@@ -4866,15 +4825,6 @@
           "note": "Check fridge. Thu side salad.",
           "for": [
             "2026-12-31"
-          ]
-        },
-        {
-          "key": "dijon",
-          "name": "Dijon mustard",
-          "section": "pantry",
-          "note": "Check fridge. Fri sauce uses 2 tbsp.",
-          "for": [
-            "2027-01-01"
           ]
         },
         {
@@ -4911,11 +4861,12 @@
           "key": "olive-oil",
           "name": "Olive oil",
           "section": "spices",
-          "note": "Check first. Mon fajitas, Tue pork chops, Thu steak bites.",
+          "note": "Check first. Mon fajitas, Tue pork chops, Thu steak bites, Fri chicken thighs and roasted broccoli.",
           "for": [
             "2026-12-28",
             "2026-12-29",
-            "2026-12-31"
+            "2026-12-31",
+            "2027-01-01"
           ]
         },
         {
@@ -4954,10 +4905,11 @@
           "key": "smoked-paprika",
           "name": "Smoked paprika",
           "section": "spices",
-          "note": "Check first. Mon fajitas and Tue pork chops.",
+          "note": "Check first. Mon fajitas, Tue pork chops, and Fri chicken thighs.",
           "for": [
             "2026-12-28",
-            "2026-12-29"
+            "2026-12-29",
+            "2027-01-01"
           ]
         },
         {
@@ -4969,6 +4921,24 @@
             "2026-12-28",
             "2026-12-29",
             "2026-12-30"
+          ]
+        },
+        {
+          "key": "onion-powder",
+          "name": "Onion powder",
+          "section": "spices",
+          "note": "Check first. Sun broccoli ham bake.",
+          "for": [
+            "2026-12-27"
+          ]
+        },
+        {
+          "key": "dry-mustard",
+          "name": "Dry mustard",
+          "section": "spices",
+          "note": "Check first. Sun broccoli ham bake.",
+          "for": [
+            "2026-12-27"
           ]
         },
         {
@@ -4984,8 +4954,9 @@
           "key": "oregano",
           "name": "Dried oregano",
           "section": "spices",
-          "note": "Check first. Sat carnitas.",
+          "note": "Check first. Fri chicken thighs and Sat carnitas.",
           "for": [
+            "2027-01-01",
             "2027-01-02"
           ]
         },
@@ -4993,10 +4964,9 @@
           "key": "dinner-rolls",
           "name": "Dinner rolls",
           "section": "kids",
-          "note": "Check first. Optional for Sun and Fri.",
+          "note": "Check first. Optional for Sun.",
           "for": [
-            "2026-12-27",
-            "2027-01-01"
+            "2026-12-27"
           ]
         },
         {
@@ -5012,10 +4982,11 @@
           "key": "rice",
           "name": "Long-grain rice",
           "section": "kids",
-          "note": "Check first. Optional for Tue and Thu.",
+          "note": "Check first. Optional for Tue, Thu, and Fri.",
           "for": [
             "2026-12-29",
-            "2026-12-31"
+            "2026-12-31",
+            "2027-01-01"
           ]
         },
         {
@@ -5045,6 +5016,10 @@
             "2026-12-31 lunch",
             "2027-01-02 lunch"
           ]
+        },
+        {
+          "key": "ham",
+          "hide": true
         },
         {
           "key": "cheddar",
