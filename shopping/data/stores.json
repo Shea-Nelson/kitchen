@@ -23,7 +23,7 @@
    "name": "Publix",
    "place": "St. John's Plaza, 3275 Garden St, Titusville, FL 32796",
    "storeNumber": "1358",
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-24"
   },
   "walmart": {
    "name": "Walmart pickup",
@@ -565,7 +565,14 @@
      "url": "https://www.publix.com/pd/publix-mild-cheddar-shredded-cheese/RIO-PCI-130363",
      "aisle": "Aisle 16 - Cheese",
      "note": "Sale price; the lookup did not capture dates.",
-     "id": "p-publix-mild-cheddar-shredded-cheese-8oz"
+     "id": "p-publix-mild-cheddar-shredded-cheese-8oz",
+     "deal": {
+      "kind": "multi",
+      "text": "2 for $4.00 (chunk or shredded)",
+      "price": 4.0,
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     },
     {
      "name": "Publix Mild Cheddar Chunk Cheese",
@@ -573,7 +580,14 @@
      "url": "https://www.publix.com/pd/publix-mild-cheddar-chunk-cheese/RIO-PCI-113601",
      "aisle": "Aisle 16 - Cheese",
      "note": "Cheapest sale mild cheddar. Shred it at home.",
-     "id": "p-publix-mild-cheddar-chunk-cheese"
+     "id": "p-publix-mild-cheddar-chunk-cheese",
+     "deal": {
+      "kind": "multi",
+      "text": "2 for $4.00 (chunk or shredded)",
+      "price": 4.0,
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     },
     {
      "name": "Sargento Off the Block Mild Cheddar Fine Cut Shredded",
@@ -1733,7 +1747,12 @@
      "size": "8oz",
      "url": "https://www.publix.com/pd/frenchs-classic-yellow-mustard/RIO-PCI-102469",
      "aisle": "Aisle 4 - Condiments & Sauces",
-     "id": "p-french-s-classic-yellow-mustard-8oz"
+     "id": "p-french-s-classic-yellow-mustard-8oz",
+     "price": 1.95,
+     "deal": {
+      "kind": "sale",
+      "text": "Surprisingly Low Price $1.95"
+     }
     }
    ],
    "default": "p-french-s-classic-yellow-mustard-8oz",
@@ -1835,7 +1854,7 @@
       "text": "2 for $8.00",
       "price": 8.0,
       "from": "2026-12-17",
-      "to": "2026-12-25"
+      "to": "2027-01-01"
      }
     },
     {
@@ -2616,7 +2635,12 @@
      "store": "publix",
      "url": "https://www.publix.com/pd/lindsay-olives-black-ripe-sliced/RIO-PCI-102148",
      "aisle": "Aisle 4 - Pickles & Olives",
-     "id": "p-lindsay-ripe-sliced-black-olives"
+     "id": "p-lindsay-ripe-sliced-black-olives",
+     "price": 1.79,
+     "deal": {
+      "kind": "sale",
+      "text": "Surprisingly Low Price $1.79"
+     }
     }
    ],
    "name": "Olives",
@@ -3186,7 +3210,13 @@
      "size": "1pt",
      "url": "https://www.publix.com/pd/halo-top-ice-cream-light-cookies-and-cream/RIO-PCI-536327",
      "aisle": "Aisle 11 - Ice Cream",
-     "id": "p-halo-top-light-ice-cream-cookies-cream-1pt"
+     "id": "p-halo-top-light-ice-cream-cookies-cream-1pt",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     },
     {
      "name": "Halo Top Light Ice Cream, Chocolate Caramel Brownie",
@@ -3194,7 +3224,13 @@
      "size": "1pt",
      "url": "https://www.publix.com/pd/halo-top-ice-cream-light-chocolate-caramel-brownie/RIO-PCI-598249",
      "note": "The Dec 7 lookup assumed Aisle 11 from other Halo Top pints; that aisle was not confirmed for this flavor.",
-     "id": "p-halo-top-light-ice-cream-chocolate-caramel-brownie-1pt"
+     "id": "p-halo-top-light-ice-cream-chocolate-caramel-brownie-1pt",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     },
     {
      "name": "Halo Top Light Ice Cream, Vanilla Bean",
@@ -3202,7 +3238,13 @@
      "size": "1pt",
      "url": "https://www.publix.com/search?searchTerm=halo+top+ice+cream&srt=products",
      "note": "Listed on Publix.com. This flavor was not in the Dec 7 aisle lookup.",
-     "id": "p-halo-top-light-ice-cream-vanilla-bean-1pt"
+     "id": "p-halo-top-light-ice-cream-vanilla-bean-1pt",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     },
     {
      "name": "Halo Top Light Ice Cream, Sea Salt Caramel",
@@ -3210,7 +3252,13 @@
      "size": "1pt",
      "url": "https://www.publix.com/search?searchTerm=halo+top+ice+cream&srt=products",
      "note": "Listed on Publix.com. This flavor was not in the Dec 7 aisle lookup.",
-     "id": "p-halo-top-light-ice-cream-sea-salt-caramel-1pt"
+     "id": "p-halo-top-light-ice-cream-sea-salt-caramel-1pt",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     },
     {
      "name": "Halo Top Light Ice Cream, Peanut Butter Cup",
@@ -3218,7 +3266,13 @@
      "size": "1pt",
      "url": "https://www.publix.com/search?searchTerm=halo+top+ice+cream&srt=products",
      "note": "Listed on Publix.com. This flavor was not in the Dec 7 aisle lookup.",
-     "id": "p-halo-top-light-ice-cream-peanut-butter-cup-1pt"
+     "id": "p-halo-top-light-ice-cream-peanut-butter-cup-1pt",
+     "deal": {
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     },
     {
      "name": "Halo Top Chocolate Caramel Brownie Light Ice Cream",
@@ -4013,7 +4067,7 @@
       "kind": "sale",
       "text": "$3.99, save $1.00",
       "from": "2026-12-17",
-      "to": "2026-12-25"
+      "to": "2027-01-01"
      }
     },
     {
@@ -4109,7 +4163,14 @@
      "warn": "Check it is plain slaw mix, not dressed.",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store.",
      "id": "p-publix-coleslaw-16oz",
-     "aisle": "Produce"
+     "aisle": "Produce",
+     "deal": {
+      "kind": "multi",
+      "text": "2 for $4.00",
+      "price": 4.0,
+      "from": "2026-12-17",
+      "to": "2026-12-25"
+     }
     }
    ],
    "dept": "produce",
@@ -4339,7 +4400,7 @@
       "text": "2 for $6.00",
       "price": 6.0,
       "from": "2026-12-17",
-      "to": "2026-12-25"
+      "to": "2027-01-01"
      },
      "aisle": "Produce"
     }
@@ -4441,7 +4502,13 @@
      "warn": "Not labeled grass-fed.",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store. About 2.75 lb for $36.55.",
      "id": "p-chuck-roast-publix-boneless-per-lb",
-     "aisle": "Meat"
+     "aisle": "Meat",
+     "deal": {
+      "kind": "sale",
+      "text": "$8.99 lb",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     }
    ],
    "dept": "meat",
@@ -4497,11 +4564,16 @@
      "name": "Lily's Dark Chocolate Baking Chips",
      "store": "publix",
      "size": "9oz",
-     "price": 5.99,
+     "price": 7.24,
      "source": "instacart",
      "warn": "Substitute: sugar-free dark chips; Toll House not found on Instacart.",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store.",
-     "id": "p-lily-s-dark-chocolate-baking-chips-9oz"
+     "id": "p-lily-s-dark-chocolate-baking-chips-9oz",
+     "deal": {
+      "kind": "sale",
+      "text": "Surprisingly Low Price $7.24"
+     },
+     "aisle": "Aisle 4 - Spices & Extract"
     }
    ],
    "dept": "pantry",
@@ -5271,7 +5343,7 @@
    "why": "Grass-fed butter, 2 for $8.00.",
    "kind": "multi",
    "from": "2026-12-17",
-   "to": "2026-12-25",
+   "to": "2027-01-01",
    "store": "publix",
    "dept": "dairy",
    "offers": [
@@ -5279,7 +5351,7 @@
      "store": "publix",
      "kind": "multi",
      "from": "2026-12-17",
-     "to": "2026-12-25",
+     "to": "2027-01-01",
      "text": "2 for $8.00"
     }
    ]
@@ -5521,6 +5593,324 @@
    ],
    "keys": [
     "cucumbers"
+   ]
+  },
+  {
+   "name": "Halo Top Ice Cream",
+   "why": "Nicole's ice cream, buy one get one free starting Dec 26.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "frozen",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 6.39
+    }
+   ],
+   "save": 6.39,
+   "keys": [
+    "halo-top"
+   ]
+  },
+  {
+   "name": "Publix Chunk or Shredded Cheese",
+   "why": "Publix cheese, including mild cheddar chunk or shredded, 2 for $4.00 starting Dec 26.",
+   "kind": "multi",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "multi",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "2 for $4.00"
+    }
+   ],
+   "keys": [
+    "mild-cheddar"
+   ]
+  },
+  {
+   "name": "Publix Lean Boneless Pork Loin",
+   "why": "Lean pork loin, buy one get one free starting Dec 26. Good for pork chops.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 5.35
+    }
+   ],
+   "save": 5.35
+  },
+  {
+   "name": "Springer Mountain Farms Boneless Chicken Breasts",
+   "why": "Chicken breasts, $3.99 lb starting Dec 26.",
+   "kind": "sale",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "sale",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "$3.99 lb"
+    }
+   ],
+   "keys": [
+    "chicken-breasts"
+   ]
+  },
+  {
+   "name": "Boneless Chuck Roast",
+   "why": "Publix USDA Choice boneless chuck roast, $8.99 lb starting Dec 26. Good for pot roast.",
+   "kind": "sale",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "sale",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "$8.99 lb"
+    }
+   ],
+   "keys": [
+    "chuck-roast"
+   ]
+  },
+  {
+   "name": "Smithfield Anytime Favorites Ham Steak",
+   "why": "Ham steak, buy one get one free starting Dec 26.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-13",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-13",
+     "text": "BOGO",
+     "save": 4.15
+    }
+   ],
+   "save": 4.15
+  },
+  {
+   "name": "Greenfield Egg Bites",
+   "why": "Egg bites for a quick breakfast, buy one get one free starting Dec 26.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "frozen",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 7.19
+    }
+   ],
+   "save": 7.19
+  },
+  {
+   "name": "Pete & Gerry's Organic Eggs",
+   "why": "Pasture-raised eggs, $6.99 starting Dec 26.",
+   "kind": "sale",
+   "from": "2026-12-26",
+   "to": "2027-01-13",
+   "store": "publix",
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "sale",
+     "from": "2026-12-26",
+     "to": "2027-01-13",
+     "text": "$6.99"
+    }
+   ],
+   "keys": [
+    "eggs"
+   ]
+  },
+  {
+   "name": "Fage Sour Cream",
+   "why": "Simple-ingredient sour cream, buy one get one free starting Dec 26.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 3.09
+    }
+   ],
+   "save": 3.09,
+   "keys": [
+    "sour-cream"
+   ]
+  },
+  {
+   "name": "Zoup! Bone Broth",
+   "why": "Bone broth, buy one get one free starting Dec 26.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 7.19
+    }
+   ],
+   "save": 7.19
+  },
+  {
+   "name": "College Inn Broth",
+   "why": "Broth, buy one get one free starting Dec 26.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 3.39
+    }
+   ],
+   "save": 3.39,
+   "keys": [
+    "chicken-broth",
+    "beef-broth"
+   ]
+  },
+  {
+   "name": "Filippo Berio Olive Oil",
+   "why": "Olive oil, buy one get one free starting Dec 26.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 18.79
+    }
+   ],
+   "save": 18.79,
+   "keys": [
+    "olive-oil"
+   ]
+  },
+  {
+   "name": "Emerald Nuts",
+   "why": "Low-carb nuts, buy one get one free starting Dec 26.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "snacks",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 5.45
+    }
+   ],
+   "save": 5.45
+  },
+  {
+   "name": "Hass Avocados",
+   "why": "Avocados, $0.99 each starting Dec 26.",
+   "kind": "sale",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "produce",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "sale",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "$0.99 each"
+    }
+   ]
+  },
+  {
+   "name": "Fresh Express Salad Blends",
+   "why": "Salad greens, buy one get one free starting Dec 26.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "produce",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 5.65
+    }
+   ],
+   "save": 5.65,
+   "keys": [
+    "salad-greens"
    ]
   }
  ]
