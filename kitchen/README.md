@@ -14,11 +14,8 @@ The field-by-field details (recipe and week objects, the Shopping page, the Pric
 | --- | --- |
 | `recipes/data/recipes.json` | Cookbook. One object per recipe. |
 | `planner/data/weeks.json` | Weeks, daily breakfast / lunch / dinner, and the shopping list. |
-| `recipes/data/schedule.json` | Optional one-off date that is not part of a week. The Nov 5 salmon card lives here. Prefer `weeks.json` for a normal week. |
 | `recipes/assets/photos/` | Local images only. No remote `src`. |
 | `recipes/assets/photos/credits.json` | Attribution for every image file. |
-
-`schedule.json` is checked before the week file. Leave a date out of `schedule.json` when that date is already on a week, or the schedule entry hides the week entry.
 
 ## Add a week (Friday update)
 
@@ -34,7 +31,7 @@ Where the details are:
 
 - Recipe fields, ingredients, steps and timers: [Recipe object](REFERENCE.md#recipe-object).
 - Week fields, the seven days, and the grocery list: [Week object](REFERENCE.md#week-object).
-- Shopping list data (`shopping/data/lists.json`, `stores.json`): [Shopping page](REFERENCE.md#shopping-page).
+- Shopping list data (`shopping/data/lists.json`, `stores.json`): [Shopping page](REFERENCE.md#shopping-page). After a store deal refresh, run `node shopping/sync-store-dates.js`.
 - Weekly price snapshot (`node shopping/append-prices.js`): [Add a weekly snapshot](REFERENCE.md#add-a-weekly-snapshot).
 - Photos must be small web images: at most 1280 px on the long side, recompressed, under about 350 KB each. A test fails on a bigger file. Credit rules: [Photos](REFERENCE.md#photos).
 
@@ -42,7 +39,7 @@ Where the details are:
 
 - `node --test tests/*.test.js` runs every test file. Run it before you commit.
 - The site publishes from `main` through `.github/workflows/pages.yml`. The workflow runs the same tests first and stops without publishing if any fail.
-- Only the site folders are published. `node scripts/build-site.js` copies them into `_site/` (ignored by git). Tests, READMEs, scripts and `shopping/append-prices.js` are left out. A new top-level site folder must be added to the `SITE` list in `scripts/build-site.js`, or it will not be published.
+- Only the site folders are published. `node scripts/build-site.js` copies them into `_site/` (ignored by git). Tests, READMEs, scripts, `shopping/append-prices.js` and `shopping/sync-store-dates.js` are left out. A new top-level site folder must be added to the `SITE` list in `scripts/build-site.js`, or it will not be published.
 
 ## Privacy
 

@@ -21,6 +21,20 @@ test('stores.json declares its schema and the stores it uses', () => {
   assert.ok(doc.walkOrder.publix.length > 5);
 });
 
+test('top-level asOf and about stay in sync with the latest store refresh', () => {
+  const latest = ST.latestStoreAsOf(doc);
+  assert.ok(iso.test(latest));
+  assert.equal(doc.asOf, latest);
+  assert.equal(doc.about, ST.storesAbout(doc));
+  assert.match(doc.about, /File last checked /);
+  Object.keys(doc.stores).forEach(id => {
+    assert.ok(iso.test(doc.stores[id].asOf), id + ' asOf');
+    assert.ok(doc.asOf >= doc.stores[id].asOf, 'top-level asOf is at least ' + id);
+  });
+  assert.ok(doc.stores.publix.asOf >= '2026-12-24');
+  assert.ok(doc.asOf >= '2026-12-24');
+});
+
 test('every item has at most ten options with unique ids, a real default, and no invented numbers', () => {
   const seen = new Set();
   Object.entries(doc.items).forEach(([key, e]) => {

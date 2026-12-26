@@ -6,7 +6,7 @@ const K = require('../kitchen/state.js');
 
 const root = path.join(__dirname, '..');
 const recipesDoc = JSON.parse(fs.readFileSync(path.join(root, 'recipes/data/recipes.json'), 'utf8'));
-const schedule = JSON.parse(fs.readFileSync(path.join(root, 'recipes/data/schedule.json'), 'utf8'));
+const schedule = { days: {} };
 const weeksDoc = JSON.parse(fs.readFileSync(path.join(root, 'planner/data/weeks.json'), 'utf8'));
 const catalog = Object.fromEntries(recipesDoc.recipes.map(recipe => [recipe.id, recipe]));
 
@@ -23,8 +23,9 @@ test('seed dates and confirmed dinner names', () => {
   assert.equal(K.sundayOf('2026-11-05'), '2026-11-01');
   assert.equal(K.sundayOf('2026-11-08'), '2026-11-08');
   assert.equal(K.weekdayName('2026-11-14'), 'Saturday');
-  assert.equal(schedule.days['2026-11-05'].recipeId, 'garlic-butter-salmon');
-  assert.equal(K.recipeIdForDate('2026-11-05', schedule, weeksDoc), 'garlic-butter-salmon');
+  assert.equal(fs.existsSync(path.join(root, 'recipes/data/schedule.json')), false);
+  assert.equal(K.recipeIdForDate('2026-11-05', schedule, weeksDoc), null);
+  assert.ok(catalog['garlic-butter-salmon']);
   assert.equal(K.recipeIdForDate('2026-11-08', schedule, weeksDoc), null);
   assert.equal(K.recipeIdForDate('2026-11-09', schedule, weeksDoc), null);
   assert.equal(K.recipeIdForDate('2026-11-10', schedule, weeksDoc), 'keto-pizza-bowls');

@@ -14,7 +14,7 @@ function listFiles(dir, base) {
   });
 }
 
-test('the published site holds the app and leaves out tests, READMEs, scripts and the price-folding script', () => {
+test('the published site holds the app and leaves out tests, READMEs, scripts and the store scripts', () => {
   const out = fs.mkdtempSync(path.join(os.tmpdir(), 'kitchen-site-'));
   try {
     execFileSync(process.execPath, [path.join(root, 'scripts/build-site.js'), out], { stdio: 'pipe' });
@@ -28,6 +28,8 @@ test('the published site holds the app and leaves out tests, READMEs, scripts an
       assert.doesNotMatch(file, /^(tests|scripts|\.github|\.git)\//, file + ' stays out of the site');
       assert.doesNotMatch(file, /(^|\/)(README|REFERENCE)\.md$/i, file + ' stays out of the site');
       assert.notEqual(file, 'shopping/append-prices.js');
+      assert.notEqual(file, 'shopping/sync-store-dates.js');
+      assert.notEqual(file, 'recipes/data/schedule.json');
     });
     // Every local photo a recipe names ships with the site.
     const recipes = JSON.parse(fs.readFileSync(path.join(root, 'recipes/data/recipes.json'), 'utf8')).recipes;

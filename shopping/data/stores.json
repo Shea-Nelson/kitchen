@@ -1,8 +1,8 @@
 {
  "schema": "kitchen.stores",
  "schemaVersion": 1,
- "asOf": "2026-12-07",
- "about": "Per-item store options for the Shopping list: the Publix aisle (or department), deals, and Walmart and Target alternatives. Looked up by hand on Dec 7, 2026. Nothing here is a live price. A null price or aisle means it has not been looked up yet.",
+ "asOf": "2026-12-24",
+ "about": "Per-item store options for the Shopping list: the Publix aisle (or department), deals, and Walmart and Target alternatives. File last checked Dec 24, 2026 (Publix Dec 24, 2026; Walmart Dec 7, 2026; Target Dec 7, 2026). Nothing here is a live price. A null price or aisle means it has not been looked up yet.",
  "defaultStore": "publix",
  "refresh": {
   "publix": {

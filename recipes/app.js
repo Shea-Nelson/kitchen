@@ -720,13 +720,11 @@
   async function boot() {
     const responses = await Promise.all([
       fetch('data/recipes.json', { cache: 'no-cache' }),
-      fetch('data/schedule.json', { cache: 'no-cache' }),
       fetch('../planner/data/weeks.json', { cache: 'no-cache' })
     ]);
     if (responses.some(response => !response.ok)) throw new Error('cookbook');
     const recipesDoc = await responses[0].json();
-    schedule = await responses[1].json();
-    weeksDoc = await responses[2].json();
+    weeksDoc = await responses[1].json();
     order = recipesDoc.recipes.map(function (item) { return item.id; });
     catalog = {};
     recipesDoc.recipes.forEach(function (item) { catalog[item.id] = item; });
@@ -762,11 +760,6 @@
           }
         });
       });
-      if (!foundDate) {
-        Object.keys(schedule.days || {}).forEach(function (date) {
-          if (!foundDate && schedule.days[date].recipeId === requested) foundDate = date;
-        });
-      }
       if (foundWeek) viewWeekId = foundWeek.id;
       else viewWeekId = K.defaultWeekId(weeksDoc, today);
       activeDate = foundDate && viewDates().indexOf(foundDate) !== -1 ? foundDate : '';

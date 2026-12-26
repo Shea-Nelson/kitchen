@@ -14,7 +14,9 @@ const prices = read('shopping/data/prices.json');
 function recipe(id) { return recipes.recipes.find(r => r.id === id); }
 
 test('the seeded history is the Dec 7 store file and nothing else', () => {
-  const fresh = P.appendSnapshot(P.emptyPrices(lists), P.snapshotFromStores(stores));
+  // Deal refreshes move stores.json asOf forward. The price seed is still the Dec 7 snapshot.
+  const seedStores = Object.assign({}, stores, { asOf: '2026-12-07' });
+  const fresh = P.appendSnapshot(P.emptyPrices(lists), P.snapshotFromStores(seedStores));
   assert.equal(prices.schema, 'kitchen.prices');
   // Publix prices and deals are refreshed on Thursdays, ahead of the weekly snapshot, so compare the other stores.
   const notPublix = items => Object.fromEntries(Object.entries(items).map(([key, item]) => [key, Object.assign({}, item, { quotes: item.quotes.filter(q => q.store !== 'publix') })]).filter(([, item]) => item.quotes.length));
