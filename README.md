@@ -18,7 +18,7 @@ Adding next week's dinners does not require a code change. Append a week to `pla
 
 Tests: `node --test tests/*.test.js`
 
-Publishing: the GitHub Pages workflow runs those tests first and stops if any fail, then publishes only the site folders (`node scripts/build-site.js` builds them into `_site/`). Tests, READMEs, scripts and the price-folding script are not published.
+Publishing: the GitHub Pages workflow runs those tests first and stops if any fail, then publishes only the site folders (`node scripts/build-site.js` builds them into `_site/`). Tests, READMEs, scripts and the store scripts are not published.
 
 ## Weekly review page
 

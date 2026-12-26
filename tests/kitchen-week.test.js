@@ -6,7 +6,7 @@ const K = require('../kitchen/state.js');
 
 const root = path.join(__dirname, '..');
 const recipesDoc = JSON.parse(fs.readFileSync(path.join(root, 'recipes/data/recipes.json'), 'utf8'));
-const schedule = JSON.parse(fs.readFileSync(path.join(root, 'recipes/data/schedule.json'), 'utf8'));
+const schedule = { days: {} };
 const weeksDoc = JSON.parse(fs.readFileSync(path.join(root, 'planner/data/weeks.json'), 'utf8'));
 const credits = JSON.parse(fs.readFileSync(path.join(root, 'recipes/assets/photos/credits.json'), 'utf8'));
 const catalog = Object.fromEntries(recipesDoc.recipes.map(recipe => [recipe.id, recipe]));
@@ -185,7 +185,9 @@ test('pages share a kitchen nav and images are credited', () => {
   assert.match(recipeApp, /easternISODate/);
   assert.match(plannerApp, /easternISODate/);
   assert.equal(recipeApp.includes('keto-pizza-bowls'), false);
+  assert.equal(recipeApp.includes('schedule.json'), false);
   assert.equal(plannerApp.includes('steak-bites'), false);
+  assert.equal(fs.existsSync(path.join(root, 'recipes/data/schedule.json')), false);
   assert.match(css, /prefers-reduced-motion/);
   const credited = new Set(credits.photos.map(photo => photo.file));
   recipesDoc.recipes.forEach(recipe => {
@@ -388,7 +390,6 @@ test('the week of Nov 29 has seven days, real recipes, and leftover lunches', ()
   assert.equal(catalog['keto-pizza-bowls'].ingredients.find(item => item.id === 'sauce').amount, 1.5);
   assert.equal(catalog['keto-pizza-bowls'].ingredients.find(item => item.id === 'cheese').amount, 3);
   assert.equal(catalog['steak-bites'].ingredients.find(item => item.id === 'sirloin').amount, 2.5);
-  assert.equal(schedule.days['2026-11-29'], undefined);
   assert.equal(K.recipeIdForDate('2026-11-29', schedule, weeksDoc), 'slow-cooker-beef-chili');
   assert.equal(K.recipeIdForDate('2026-12-05', schedule, weeksDoc), null);
   assert.deepEqual(nov29.grocery.map(section => section.id), ['produce', 'meat', 'dairy', 'pantry', 'snacks', 'kids']);

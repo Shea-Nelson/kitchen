@@ -30,6 +30,31 @@
     const store = doc && doc.stores && doc.stores[storeId];
     return (store && store.asOf) || (doc && doc.asOf) || null;
   }
+  function longCheckDate(iso) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    return m ? MONTHS[+m[2] - 1] + ' ' + (+m[3]) + ', ' + m[1] : '';
+  }
+  // Top-level asOf is the latest per-store check, so a Thursday Publix refresh updates the Shopping page date.
+  function latestStoreAsOf(doc) {
+    let latest = '';
+    Object.keys((doc && doc.stores) || {}).forEach(function (id) {
+      const asOf = doc.stores[id] && doc.stores[id].asOf;
+      if (asOf && /^\d{4}-\d{2}-\d{2}$/.test(asOf) && asOf > latest) latest = asOf;
+    });
+    return latest || null;
+  }
+  function storesAbout(doc) {
+    const latest = latestStoreAsOf(doc);
+    const aboutName = { publix: 'Publix', walmart: 'Walmart', target: 'Target' };
+    const parts = Object.keys((doc && doc.stores) || {}).map(function (id) {
+      const store = doc.stores[id] || {};
+      const name = aboutName[id] || store.name || id;
+      const when = longCheckDate(store.asOf);
+      return when ? name + ' ' + when : name;
+    });
+    const checked = latest ? longCheckDate(latest) : '';
+    return 'Per-item store options for the Shopping list: the Publix aisle (or department), deals, and Walmart and Target alternatives. File last checked ' + checked + (parts.length ? ' (' + parts.join('; ') + ')' : '') + '. Nothing here is a live price. A null price or aisle means it has not been looked up yet.';
+  }
   function refreshSpec(doc, storeId) {
     if (doc && doc.refresh && doc.refresh[storeId]) return doc.refresh[storeId];
     return DEFAULT_REFRESH[storeId] || null;
@@ -766,7 +791,7 @@
     emptyPicks: emptyPicks, readPicks: readPicks, adoptLegacyPicks: adoptLegacyPicks, shoppingDate: shoppingDate,
     entryOf: entryOf, defaultOption: defaultOption, chosenOption: chosenOption, sameBrand: sameBrand, priceChoice: priceChoice,
     dealState: dealState, dealLabel: dealLabel, liveDeal: liveDeal, dealsFor: dealsFor, shortDate: shortDate, money: money,
-    storeAsOf: storeAsOf, nextRefreshDate: nextRefreshDate, offersOf: offersOf, liveOffers: liveOffers,
+    storeAsOf: storeAsOf, latestStoreAsOf: latestStoreAsOf, storesAbout: storesAbout, nextRefreshDate: nextRefreshDate, offersOf: offersOf, liveOffers: liveOffers,
     locate: locate, whereText: whereText, describe: describe, groupByLocation: groupByLocation, storesCarrying: storesCarrying,
     assignedStore: assignedStore, storeTallies: storeTallies, chosenStoreFilter: chosenStoreFilter, rowsForStore: rowsForStore, lineEstimate: lineEstimate, rowsCost: rowsCost,
     placeAtStore: placeAtStore,
