@@ -3788,7 +3788,7 @@
       ]
     },
     "2026-12-20": {
-      "note": "Locked Sat Dec 19 with the review picks: Sunday is out of town (no dinner at home); Monday garlic Parmesan chicken is approved; Tuesday is bacon cheeseburger casserole instead of sheet-pan Italian sausage with peppers and onions; Wednesday is meatballs, Carbe Diem pasta, and garlic bread instead of pizza night (no Route 56; sauce is already on hand, so marinara stays off this list); Thursday is Christmas Eve away from home (no dinner at home); Friday is Christmas ham instead of prime rib; Saturday slow-cooker crack chicken is approved. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
+      "note": "Locked Sat Dec 19 with the review picks: Sunday is out of town (no dinner at home); Monday garlic Parmesan chicken is approved; Tuesday is bacon cheeseburger casserole instead of sheet-pan Italian sausage with peppers and onions; Wednesday is meatballs, Carbe Diem pasta, and garlic bread instead of pizza night (no Route 56; sauce is already on hand, so marinara stays off this list); Thursday is Christmas Eve away from home (no dinner at home); Friday is Christmas ham instead of prime rib; Saturday is meatballs and pasta already on hand, and slow-cooker crack chicken moved to Sun Dec 27. This week's grocery list is unchanged. Leave-off pantry staples and kid starches from the last list stay off; check the shelf. Nothing here orders food. Giles owns the Walmart cart.",
       "dinnerShort": {
         "2026-12-20": "out of town",
         "2026-12-21": "garlic Parmesan chicken",
@@ -3796,7 +3796,7 @@
         "2026-12-23": "meatballs and pasta",
         "2026-12-24": "Christmas Eve away",
         "2026-12-25": "Christmas ham",
-        "2026-12-26": "crack chicken"
+        "2026-12-26": "meatballs and pasta"
       },
       "skipDates": [
         "2026-12-20",
@@ -4340,13 +4340,13 @@
       ]
     },
     "2026-12-27": {
-      "note": "Proposed plan for review, not locked. Updated Thu Dec 24 with Nicole's budget swaps: Sunday is broccoli ham bake instead of Mississippi pot roast, and Friday is lemon garlic chicken thighs instead of chicken cordon bleu bake. Christmas break week: Thursday is New Year's Eve and Friday is New Year's Day. Wednesday is standing pizza night (no Route 56 on Dec 30). Saturday dinner is ready when everyone gets home around 5\u20136 PM. Optional kid sides are listed to check first. Pantry staples, spices, butter, and garlic: check the shelf before buying. Nothing here orders food. Giles owns the Walmart cart.",
+      "note": "Locked Sat Dec 26 with Nicole's final picks: Sunday is slow-cooker crack chicken moved from Sat Dec 26 (chicken tenderloins already on hand; cook on low 3 to 4 hours until 165\u00b0F); Monday is broccoli ham bake; Tuesday is slow-cooker beef chili (ground beef already in the freezer); Wednesday stays pizza night (no Route 56 on Dec 30); Thursday is sheet-pan chicken fajitas on New Year's Eve; Friday is lemon garlic chicken thighs on New Year's Day; Saturday is pork carnitas, ready when everyone gets home around 5\u20136 PM. Garlic butter pork chops and garlic butter steak bites are off this week. Chicken breasts on this list are 3 lb for Thursday fajitas only. Optional kid sides are listed to check first. Pantry staples, spices, and garlic: check the shelf before buying. Nothing here orders food. Giles owns the Walmart cart.",
       "dinnerShort": {
-        "2026-12-27": "broccoli ham bake",
-        "2026-12-28": "chicken fajitas",
-        "2026-12-29": "pork chops",
+        "2026-12-27": "crack chicken",
+        "2026-12-28": "broccoli ham bake",
+        "2026-12-29": "beef chili",
         "2026-12-30": "pizza night",
-        "2026-12-31": "steak bites",
+        "2026-12-31": "chicken fajitas",
         "2027-01-01": "lemon garlic chicken thighs",
         "2027-01-02": "carnitas"
       },
@@ -4356,9 +4356,9 @@
           "name": "Broccoli",
           "section": "produce",
           "qty": "4 1/2 lb",
-          "note": "6 cups (~1 1/2 lb) florets Sun broccoli ham bake, 3 lb (3 crowns) Fri roasted broccoli.",
+          "note": "6 cups (~1 1/2 lb) florets Mon broccoli ham bake, 3 lb (3 crowns) Fri roasted broccoli.",
           "for": [
-            "2026-12-27",
+            "2026-12-28",
             "2027-01-01"
           ]
         },
@@ -4366,21 +4366,34 @@
           "key": "bell-peppers",
           "name": "Bell peppers",
           "section": "produce",
-          "qty": "4",
-          "note": "Mon fajitas.",
+          "qty": "5",
+          "note": "1 green Tue chili, 4 Thu fajitas.",
           "for": [
-            "2026-12-28"
+            "2026-12-29",
+            "2026-12-31"
           ]
         },
         {
           "key": "yellow-onions",
           "name": "Yellow onions",
           "section": "produce",
-          "qty": "3",
-          "note": "2 Mon fajitas, 1 Sat carnitas.",
+          "qty": "4",
+          "note": "1 Tue chili, 2 Thu fajitas, 1 Sat carnitas.",
           "for": [
-            "2026-12-28",
+            "2026-12-29",
+            "2026-12-31",
             "2027-01-02"
+          ]
+        },
+        {
+          "key": "green-onions",
+          "name": "Green onions",
+          "section": "produce",
+          "qty": "1\u20132 bunches",
+          "note": "Sun crack chicken and Tue chili.",
+          "for": [
+            "2026-12-27",
+            "2026-12-29"
           ]
         },
         {
@@ -4388,9 +4401,9 @@
           "name": "Limes",
           "section": "produce",
           "qty": "4",
-          "note": "Mon fajitas and Sat carnitas.",
+          "note": "Thu fajitas and Sat carnitas.",
           "for": [
-            "2026-12-28",
+            "2026-12-31",
             "2027-01-02"
           ]
         },
@@ -4408,10 +4421,11 @@
           "key": "butter-lettuce",
           "name": "Butter lettuce",
           "section": "produce",
-          "qty": "1 head",
-          "note": "Mon fajita wraps.",
+          "qty": "3 heads",
+          "note": "2 Sun crack chicken, 1 Thu fajitas.",
           "for": [
-            "2026-12-28"
+            "2026-12-27",
+            "2026-12-31"
           ]
         },
         {
@@ -4419,9 +4433,9 @@
           "name": "Avocados",
           "section": "produce",
           "qty": "2",
-          "note": "Mon fajitas; leftover for Sat if any.",
+          "note": "Thu fajitas; leftover for Sat if any.",
           "for": [
-            "2026-12-28",
+            "2026-12-31",
             "2027-01-02"
           ]
         },
@@ -4430,50 +4444,10 @@
           "name": "Cilantro",
           "section": "produce",
           "qty": "1 bunch",
-          "note": "Mon fajitas (optional) and Sat carnitas.",
+          "note": "Thu fajitas (optional) and Sat carnitas.",
           "for": [
-            "2026-12-28",
+            "2026-12-31",
             "2027-01-02"
-          ]
-        },
-        {
-          "key": "romaine",
-          "name": "Romaine hearts",
-          "section": "produce",
-          "qty": "2 three-packs (6 hearts)",
-          "note": "Tue Caesar salad.",
-          "for": [
-            "2026-12-29"
-          ]
-        },
-        {
-          "key": "mushrooms",
-          "name": "Baby bella mushrooms",
-          "section": "produce",
-          "qty": "16 oz",
-          "note": "Thu steak bites.",
-          "for": [
-            "2026-12-31"
-          ]
-        },
-        {
-          "key": "cauliflower",
-          "name": "Cauliflower",
-          "section": "produce",
-          "qty": "2 large heads",
-          "note": "Thu mash.",
-          "for": [
-            "2026-12-31"
-          ]
-        },
-        {
-          "key": "salad-greens",
-          "name": "Spring mix salad greens",
-          "section": "produce",
-          "qty": "1 container",
-          "note": "Thu side salad.",
-          "for": [
-            "2026-12-31"
           ]
         },
         {
@@ -4490,9 +4464,10 @@
           "key": "cucumbers",
           "name": "Cucumbers",
           "section": "produce",
-          "qty": "2",
-          "note": "Mon chef-salad backup and Thu hot-dog lunch backup.",
+          "qty": "3",
+          "note": "Sun crack chicken, plus backup lunches.",
           "for": [
+            "2026-12-27",
             "2026-12-28 lunch",
             "2026-12-31 lunch"
           ]
@@ -4501,12 +4476,11 @@
           "key": "garlic",
           "name": "Garlic",
           "section": "produce",
-          "qty": "2 heads",
-          "note": "Check first. Sun, Tue, Thu, Fri, and Sat use cloves.",
+          "qty": "1\u20132 heads",
+          "note": "Check first. Mon, Tue, Fri, and Sat use cloves.",
           "for": [
-            "2026-12-27",
+            "2026-12-28",
             "2026-12-29",
-            "2026-12-31",
             "2027-01-01",
             "2027-01-02"
           ]
@@ -4528,9 +4502,10 @@
           "name": "Boneless skinless chicken breasts",
           "section": "meat",
           "qty": "3 lb",
-          "note": "3 lb Mon fajitas.",
+          "note": "3 lb Thu fajitas only. Sun crack chicken uses chicken tenderloins already on hand.",
           "for": [
-            "2026-12-28"
+            "2026-12-27",
+            "2026-12-31"
           ]
         },
         {
@@ -4544,22 +4519,13 @@
           ]
         },
         {
-          "key": "pork-chops",
-          "name": "Boneless 1-inch pork chops",
-          "section": "meat",
-          "qty": "8 chops / ~3 lb",
-          "note": "Tue.",
-          "for": [
-            "2026-12-29"
-          ]
-        },
-        {
           "key": "ground-beef",
           "name": "Ground beef 80/20 (grass-fed if available)",
           "section": "meat",
-          "qty": "1 1/2 lb",
-          "note": "Wed pizza bowls, instead of Italian sausage.",
+          "qty": "5 1/2 lb",
+          "note": "Check freezer first. Nicole has ground beef in the freezer for Tue chili (4 lb) and possibly Wed pizza bowls (1 1/2 lb).",
           "for": [
+            "2026-12-29",
             "2026-12-30"
           ]
         },
@@ -4571,16 +4537,6 @@
           "note": "Wed pizza bowls.",
           "for": [
             "2026-12-30"
-          ]
-        },
-        {
-          "key": "sirloin",
-          "name": "Sirloin steak (grass-fed if available)",
-          "section": "meat",
-          "qty": "4 lb",
-          "note": "Thu steak bites.",
-          "for": [
-            "2026-12-31"
           ]
         },
         {
@@ -4598,9 +4554,9 @@
           "name": "Uncured sliced deli ham",
           "section": "meat",
           "qty": "1 1/4 lb",
-          "note": "Lunches; use leftover Christmas ham for Sun broccoli ham bake, or add 12 oz diced cooked ham if none is left.",
+          "note": "Lunches; use leftover Christmas ham for Mon broccoli ham bake, or add 12 oz diced cooked ham if none is left.",
           "for": [
-            "2026-12-27",
+            "2026-12-28",
             "lunches"
           ]
         },
@@ -4608,10 +4564,11 @@
           "key": "bacon",
           "name": "Applegate bacon or cleanest on sale",
           "section": "meat",
-          "qty": "3 lb",
-          "note": "1 1/2 lb Sun breakfast, 1 1/2 lb Fri breakfast.",
+          "qty": "3 3/4\u20134 lb",
+          "note": "1 1/2 lb Sun breakfast, 12 oz Sun crack chicken (check fridge first), 1 1/2 lb Fri breakfast.",
           "for": [
             "2026-12-27 breakfast",
+            "2026-12-27",
             "2027-01-01 breakfast"
           ]
         },
@@ -4651,26 +4608,17 @@
           ]
         },
         {
-          "key": "butter",
-          "name": "Salted butter",
-          "section": "dairy",
-          "qty": "1 lb / 4 sticks",
-          "note": "Check first. Tue pork chops and Thu steak bites and mash.",
-          "for": [
-            "2026-12-29",
-            "2026-12-31"
-          ]
-        },
-        {
           "key": "mild-cheddar",
           "name": "Shredded mild cheddar",
           "section": "dairy",
-          "qty": "5 1/2 cups / 22\u201324 oz",
-          "note": "6 oz Sun broccoli ham bake, 2 cups Wed egg bake, plus Mon fajitas and lunches. Mild, not sharp.",
+          "qty": "9 1/2 cups / ~38\u201340 oz",
+          "note": "2 cups Sun crack chicken, 6 oz Mon broccoli ham bake, 2 cups Tue chili, 2 cups Wed/Thu egg bake, plus Thu fajitas and lunches. Mild, not sharp.",
           "for": [
             "2026-12-27",
             "2026-12-28",
+            "2026-12-29",
             "2026-12-30 breakfast",
+            "2026-12-31",
             "lunches"
           ]
         },
@@ -4688,11 +4636,11 @@
           "key": "cream-cheese",
           "name": "Cream cheese",
           "section": "dairy",
-          "qty": "8 oz block",
-          "note": "4 oz Sun broccoli ham bake, 4 oz Thu mash.",
+          "qty": "three 8 oz blocks / 20 oz needed",
+          "note": "16 oz Sun crack chicken (check fridge first), 4 oz Mon broccoli ham bake.",
           "for": [
             "2026-12-27",
-            "2026-12-31"
+            "2026-12-28"
           ]
         },
         {
@@ -4700,9 +4648,9 @@
           "name": "Heavy cream",
           "section": "dairy",
           "qty": "1 pint",
-          "note": "1 cup Sun broccoli ham bake, 1/2 cup Wed egg bake.",
+          "note": "1 cup Mon broccoli ham bake, 1/2 cup Wed egg bake.",
           "for": [
-            "2026-12-27",
+            "2026-12-28",
             "2026-12-30 breakfast"
           ]
         },
@@ -4710,11 +4658,9 @@
           "key": "parmesan",
           "name": "Grated Parmesan",
           "section": "dairy",
-          "qty": "1 tub",
-          "note": "Check first. Tue Caesar, Thu mash, Fri roasted broccoli.",
+          "qty": "1/2 cup / 1 small tub",
+          "note": "Check first. Fri roasted broccoli only.",
           "for": [
-            "2026-12-29",
-            "2026-12-31",
             "2027-01-01"
           ]
         },
@@ -4722,10 +4668,11 @@
           "key": "sour-cream",
           "name": "Sour cream",
           "section": "dairy",
-          "qty": "16 oz",
-          "note": "Mon fajitas; leftover for Sat if any.",
+          "qty": "24 oz",
+          "note": "1 cup Tue chili, plus Thu fajitas and Sat carnitas.",
           "for": [
-            "2026-12-28",
+            "2026-12-29",
+            "2026-12-31",
             "2027-01-02"
           ]
         },
@@ -4804,27 +4751,49 @@
           "name": "No-sugar-added salsa",
           "section": "pantry",
           "qty": "1 jar",
-          "note": "Mon fajitas.",
+          "note": "Thu fajitas.",
           "for": [
-            "2026-12-28"
+            "2026-12-31"
           ]
         },
         {
-          "key": "caesar-dressing",
-          "name": "Caesar dressing",
+          "key": "diced-tomatoes",
+          "name": "Diced tomatoes",
           "section": "pantry",
-          "note": "Check fridge. Tue salad.",
+          "qty": "2 cans (14.5 oz each)",
+          "note": "Tue chili.",
           "for": [
             "2026-12-29"
           ]
         },
         {
-          "key": "ranch",
-          "name": "Ranch dressing",
+          "key": "tomato-sauce",
+          "name": "Tomato sauce",
           "section": "pantry",
-          "note": "Check fridge. Thu side salad.",
+          "qty": "1 can (15 oz)",
+          "note": "Tue chili.",
           "for": [
-            "2026-12-31"
+            "2026-12-29"
+          ]
+        },
+        {
+          "key": "tomato-paste",
+          "name": "Tomato paste",
+          "section": "pantry",
+          "qty": "1 small can / 2 tbsp",
+          "note": "Check first. Tue chili.",
+          "for": [
+            "2026-12-29"
+          ]
+        },
+        {
+          "key": "ranch-seasoning",
+          "name": "Dry ranch seasoning",
+          "section": "pantry",
+          "qty": "2 packets (1 oz each)",
+          "note": "Check first. Sun crack chicken.",
+          "for": [
+            "2026-12-27"
           ]
         },
         {
@@ -4861,10 +4830,8 @@
           "key": "olive-oil",
           "name": "Olive oil",
           "section": "spices",
-          "note": "Check first. Mon fajitas, Tue pork chops, Thu steak bites, Fri chicken thighs and roasted broccoli.",
+          "note": "Check first. Thu fajitas, Fri chicken thighs and roasted broccoli.",
           "for": [
-            "2026-12-28",
-            "2026-12-29",
             "2026-12-31",
             "2027-01-01"
           ]
@@ -4885,9 +4852,10 @@
           "key": "chili-powder",
           "name": "Chili powder",
           "section": "spices",
-          "note": "Check first. Mon fajitas and Sat carnitas.",
+          "note": "Check first. Tue chili, Thu fajitas, and Sat carnitas.",
           "for": [
-            "2026-12-28",
+            "2026-12-29",
+            "2026-12-31",
             "2027-01-02"
           ]
         },
@@ -4895,9 +4863,10 @@
           "key": "cumin",
           "name": "Ground cumin",
           "section": "spices",
-          "note": "Check first. Mon fajitas and Sat carnitas.",
+          "note": "Check first. Tue chili, Thu fajitas, and Sat carnitas.",
           "for": [
-            "2026-12-28",
+            "2026-12-29",
+            "2026-12-31",
             "2027-01-02"
           ]
         },
@@ -4905,10 +4874,10 @@
           "key": "smoked-paprika",
           "name": "Smoked paprika",
           "section": "spices",
-          "note": "Check first. Mon fajitas, Tue pork chops, and Fri chicken thighs.",
+          "note": "Check first. Tue chili, Thu fajitas, and Fri chicken thighs.",
           "for": [
-            "2026-12-28",
             "2026-12-29",
+            "2026-12-31",
             "2027-01-01"
           ]
         },
@@ -4916,10 +4885,9 @@
           "key": "garlic-powder",
           "name": "Garlic powder",
           "section": "spices",
-          "note": "Check first. Mon, Tue, and Wed.",
+          "note": "Check first. Thu fajitas and Wed pizza bowls.",
           "for": [
-            "2026-12-28",
-            "2026-12-29",
+            "2026-12-31",
             "2026-12-30"
           ]
         },
@@ -4927,18 +4895,18 @@
           "key": "onion-powder",
           "name": "Onion powder",
           "section": "spices",
-          "note": "Check first. Sun broccoli ham bake.",
+          "note": "Check first. Mon broccoli ham bake.",
           "for": [
-            "2026-12-27"
+            "2026-12-28"
           ]
         },
         {
           "key": "dry-mustard",
           "name": "Dry mustard",
           "section": "spices",
-          "note": "Check first. Sun broccoli ham bake.",
+          "note": "Check first. Mon broccoli ham bake.",
           "for": [
-            "2026-12-27"
+            "2026-12-28"
           ]
         },
         {
@@ -4954,24 +4922,25 @@
           "key": "oregano",
           "name": "Dried oregano",
           "section": "spices",
-          "note": "Check first. Fri chicken thighs and Sat carnitas.",
+          "note": "Check first. Tue chili, Fri chicken thighs, and Sat carnitas.",
           "for": [
+            "2026-12-29",
             "2027-01-01",
             "2027-01-02"
           ]
         },
         {
-          "key": "dinner-rolls",
-          "name": "Dinner rolls",
+          "key": "slider-buns",
+          "name": "Slider buns",
           "section": "kids",
-          "note": "Check first. Optional for Sun.",
+          "note": "Check first. Optional for Sun crack chicken.",
           "for": [
             "2026-12-27"
           ]
         },
         {
-          "key": "flour-tortillas",
-          "name": "Flour tortillas",
+          "key": "dinner-rolls",
+          "name": "Dinner rolls",
           "section": "kids",
           "note": "Check first. Optional for Mon.",
           "for": [
@@ -4979,13 +4948,29 @@
           ]
         },
         {
+          "key": "tortilla-chips",
+          "name": "Tortilla chips",
+          "section": "kids",
+          "note": "Check first. Optional for Tue chili.",
+          "for": [
+            "2026-12-29"
+          ]
+        },
+        {
+          "key": "flour-tortillas",
+          "name": "Flour tortillas",
+          "section": "kids",
+          "note": "Check first. Optional for Thu.",
+          "for": [
+            "2026-12-31"
+          ]
+        },
+        {
           "key": "rice",
           "name": "Long-grain rice",
           "section": "kids",
-          "note": "Check first. Optional for Tue, Thu, and Fri.",
+          "note": "Check first. Optional for Fri.",
           "for": [
-            "2026-12-29",
-            "2026-12-31",
             "2027-01-01"
           ]
         },
