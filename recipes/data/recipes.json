@@ -5335,7 +5335,13 @@
           "id": "scc-lettuce",
           "label": "Separate the butter lettuce leaves"
         }
-      ]
+      ],
+      "tips": {
+        "title": "Tips",
+        "items": [
+          "Chicken tenderloins can stand in for whole breasts. Cook them on low 3 to 4 hours until 165°F, a little shorter than whole breasts so they stay tender."
+        ]
+      }
     },
     {
       "id": "smash-burgers",
