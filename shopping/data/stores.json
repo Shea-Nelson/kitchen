@@ -1,8 +1,8 @@
 {
  "schema": "kitchen.stores",
  "schemaVersion": 1,
- "asOf": "2026-12-24",
- "about": "Per-item store options for the Shopping list: the Publix aisle (or department), deals, and Walmart and Target alternatives. File last checked Dec 24, 2026 (Publix Dec 24, 2026; Walmart Dec 7, 2026; Target Dec 7, 2026). Nothing here is a live price. A null price or aisle means it has not been looked up yet.",
+ "asOf": "2026-12-27",
+ "about": "Per-item store options for the Shopping list: the Publix aisle (or department), deals, and Walmart and Target alternatives. File last checked Dec 27, 2026 (Publix Dec 24, 2026; Walmart Dec 7, 2026; Target Dec 27, 2026). Nothing here is a live price. A null price or aisle means it has not been looked up yet.",
  "defaultStore": "publix",
  "refresh": {
   "publix": {
@@ -33,7 +33,7 @@
   "target": {
    "name": "Target",
    "place": "3055 Columbia Blvd, Titusville, FL",
-   "asOf": "2026-12-07"
+   "asOf": "2026-12-27"
   }
  },
  "walkOrder": {
@@ -1129,10 +1129,6 @@
      "store": "target",
      "size": "48oz",
      "price": 5.99,
-     "deal": {
-      "kind": "multi",
-      "text": "Buy 2 for $11"
-     },
      "url": "https://www.target.com/p/starbucks-unsweetened-medium-roast-iced-coffee-48-fl-oz/-/A-15605615",
      "id": "t-starbucks-unsweetened-iced-coffee-medium-roast-48oz"
     },
@@ -1141,10 +1137,6 @@
      "store": "target",
      "size": "48oz",
      "price": 5.99,
-     "deal": {
-      "kind": "multi",
-      "text": "Buy 2 for $11"
-     },
      "url": "https://www.target.com/p/starbucks-unsweetened-blonde-roast-iced-coffee-48-fl-oz/-/A-15605614",
      "id": "t-starbucks-unsweetened-iced-coffee-blonde-roast-48oz"
     }
@@ -1612,11 +1604,7 @@
      "name": "Primal Kitchen Dairy-Free Ranch with Avocado Oil",
      "store": "target",
      "size": "8oz",
-     "price": 4.79,
-     "deal": {
-      "kind": "sale",
-      "text": "Sale, was $5.49"
-     },
+     "price": 5.49,
      "url": "https://www.target.com/p/primal-kitchen-dairy-free-ranch-dressing-with-avocado-oil-8-fl-oz/-/A-54409266",
      "flags": [
       "clean"
@@ -1820,11 +1808,7 @@
     {
      "name": "Primal Kitchen Mayo with Avocado Oil",
      "store": "target",
-     "price": 7.49,
-     "deal": {
-      "kind": "sale",
-      "text": "Sale, regular $7.99 to $10.49"
-     },
+     "price": 7.99,
      "url": "https://www.target.com/p/primal-kitchen-mayo-with-avocado-oil/-/A-95093590",
      "flags": [
       "clean"
@@ -2046,7 +2030,7 @@
      "name": "Quest Zesty Ranch Cheese Crackers (4 pk)",
      "store": "target",
      "size": "4.23oz",
-     "price": 7.49,
+     "price": 7.99,
      "url": "https://www.target.com/p/quest-nutrition-zesty-ranch-cheese-crackers-snack-bars-10g-protein-4-23oz-4pk/-/A-94919517",
      "note": "Priced from target.com listing via product search, Dec 7 2026.",
      "id": "t-quest-zesty-ranch-cheese-crackers-4-pk-4-23oz"
@@ -2493,7 +2477,7 @@
      "name": "Good & Gather Almond Flour",
      "store": "target",
      "size": "16oz",
-     "price": 8.69,
+     "price": 9.39,
      "url": "https://www.target.com/p/almond-flour-16oz-good-38-gather-8482/-/A-78016487",
      "id": "t-good-gather-almond-flour-16oz"
     },
@@ -2501,9 +2485,14 @@
      "name": "Bob's Red Mill Super Fine Almond Flour",
      "store": "target",
      "size": "16oz",
-     "price": 15.99,
+     "price": 12.49,
      "url": "https://www.target.com/p/bob-39-s-red-mill-gluten-free-super-fine-almond-flour-16oz/-/A-14777847",
-     "id": "t-bob-s-red-mill-super-fine-almond-flour-16oz"
+     "id": "t-bob-s-red-mill-super-fine-almond-flour-16oz",
+     "deal": {
+      "kind": "sale",
+      "text": "New lower price, was $15.99",
+      "was": 15.99
+     }
     }
    ],
    "name": "Almond flour",
@@ -2528,10 +2517,10 @@
      "name": "Truvia Allulose + Stevia + Monk Fruit",
      "store": "target",
      "size": "14oz",
-     "price": 9.99,
+     "price": 10.99,
      "deal": {
-      "kind": "sale",
-      "text": "Sale, regular $10.99, plus $1.75 coupon"
+      "kind": "deal",
+      "text": "Target Circle coupon: $1.75 off"
      },
      "url": "https://www.target.com/s?searchTerm=truvia+allulose",
      "flags": [
@@ -3158,7 +3147,13 @@
      "flags": [
       "brand"
      ],
-     "id": "t-magic-spoon-keto-and-grain-free-cereal-fruity-7oz"
+     "id": "t-magic-spoon-keto-and-grain-free-cereal-fruity-7oz",
+     "deal": {
+      "kind": "bogo",
+      "text": "Buy 1 get 1 30% off Magic Spoon breakfast cereals",
+      "from": "2026-12-27",
+      "to": "2027-01-02"
+     }
     },
     {
      "name": "Magic Spoon Cereal, Cocoa",
@@ -3170,7 +3165,13 @@
       "brand"
      ],
      "note": "Page link is a Target search.",
-     "id": "t-magic-spoon-cereal-cocoa-7oz"
+     "id": "t-magic-spoon-cereal-cocoa-7oz",
+     "deal": {
+      "kind": "bogo",
+      "text": "Buy 1 get 1 30% off Magic Spoon breakfast cereals",
+      "from": "2026-12-27",
+      "to": "2027-01-02"
+     }
     },
     {
      "name": "Magic Spoon Cereal, Peanut Butter",
@@ -3182,7 +3183,13 @@
       "brand"
      ],
      "note": "Page link is a Target search.",
-     "id": "t-magic-spoon-cereal-peanut-butter-7oz"
+     "id": "t-magic-spoon-cereal-peanut-butter-7oz",
+     "deal": {
+      "kind": "bogo",
+      "text": "Buy 1 get 1 30% off Magic Spoon breakfast cereals",
+      "from": "2026-12-27",
+      "to": "2027-01-02"
+     }
     },
     {
      "name": "Magic Spoon Classic Marshmallows",
@@ -3194,7 +3201,13 @@
       "brand"
      ],
      "note": "Ships only, no store pickup.",
-     "id": "t-magic-spoon-classic-marshmallows-7oz"
+     "id": "t-magic-spoon-classic-marshmallows-7oz",
+     "deal": {
+      "kind": "bogo",
+      "text": "Buy 1 get 1 30% off Magic Spoon breakfast cereals",
+      "from": "2026-12-27",
+      "to": "2027-01-02"
+     }
     }
    ],
    "name": "Magic Spoon cereal",
@@ -3294,9 +3307,14 @@
      "name": "Halo Top Chocolate Caramel Brownie Frozen Ice Cream",
      "store": "target",
      "size": "16oz",
-     "price": 4.69,
+     "price": 4.49,
      "url": "https://www.target.com/p/halo-top-chocolate-caramel-brownie-frozen-ice-cream-16-fl-oz/-/A-89145046",
-     "id": "t-halo-top-chocolate-caramel-brownie-16oz"
+     "id": "t-halo-top-chocolate-caramel-brownie-16oz",
+     "deal": {
+      "kind": "sale",
+      "text": "Sale, was $4.69",
+      "was": 4.69
+     }
     }
    ],
    "name": "Halo Top ice cream",
@@ -3435,7 +3453,8 @@
       "brand"
      ],
      "note": "A price of about $12.79 was listed but was unconfirmed, so it is left off.",
-     "id": "t-tillamook-zero-sugar-original-beef-jerky-6-5oz"
+     "id": "t-tillamook-zero-sugar-original-beef-jerky-6-5oz",
+     "price": 13.79
     }
    ],
    "name": "Beef jerky",
@@ -3558,11 +3577,7 @@
       "brand"
      ],
      "note": "The BOGO 25% off meat sticks deal had no dates, so it is shown only until the next Target refresh.",
-     "id": "t-tillamook-zero-sugar-original-meat-stick-1oz",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO 25% off meat sticks"
-     }
+     "id": "t-tillamook-zero-sugar-original-meat-stick-1oz"
     }
    ],
    "name": "Beef meat sticks",
@@ -3626,11 +3641,7 @@
       "brand"
      ],
      "note": "A unit price of about $4.29 was listed but unconfirmed, so it is left off. The Buy 2 for $7 deal had no dates, so it is shown only until the next Target refresh.",
-     "id": "t-vital-pursuit-max-pro-frozen-pepperoni-6oz",
-     "deal": {
-      "kind": "multi",
-      "text": "Buy 2 for $7"
-     }
+     "id": "t-vital-pursuit-max-pro-frozen-pepperoni-6oz"
     }
    ],
    "name": "Vital pizza",
@@ -4997,40 +5008,63 @@
  ],
  "interesting": [
   {
-   "name": "Vital Pursuit Max Pro Frozen Pepperoni",
-   "why": "The family's preferred frozen pizza, Buy 2 for $7 at Target. A unit price of about $4.29 was listed but unconfirmed, so it is left off.",
+   "name": "Magic Spoon protein cereal",
+   "why": "Magic Spoon, a family favorite, Buy 1 get 1 30% off at Target through Jan 2.",
    "keys": [
-    "vital-pizza"
-   ],
-   "dept": "frozen",
-   "offers": [
-    {
-     "store": "target",
-     "kind": "multi",
-     "text": "Buy 2 for $7"
-    }
-   ]
-  },
-  {
-   "name": "Tillamook Zero Sugar Original Meat Stick",
-   "why": "Clean meat sticks, the family's brand, BOGO 25% off at Target.",
-   "keys": [
-    "beef-meat-sticks"
+    "magic-spoon"
    ],
    "dept": "snacks",
    "offers": [
     {
      "store": "target",
      "kind": "bogo",
-     "text": "BOGO 25% off meat sticks",
-     "price": 1.79,
-     "size": "1oz"
+     "text": "Buy 1 get 1 30% off (through Jan 2)",
+     "price": 8.29,
+     "size": "7oz",
+     "from": "2026-12-27",
+     "to": "2027-01-02"
+    }
+   ]
+  },
+  {
+   "name": "Halo Top Chocolate Caramel Brownie Frozen Ice Cream",
+   "why": "Halo Top, Nicole's pick, on sale at Target.",
+   "keys": [
+    "halo-top"
+   ],
+   "dept": "frozen",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "sale",
+     "text": "Sale, was $4.69",
+     "price": 4.49,
+     "was": 4.69,
+     "size": "16oz"
+    }
+   ]
+  },
+  {
+   "name": "Bob's Red Mill Super Fine Almond Flour",
+   "why": "Almond flour at a new lower price at Target.",
+   "keys": [
+    "almond-flour"
+   ],
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "target",
+     "kind": "sale",
+     "text": "New lower price, was $15.99",
+     "price": 12.49,
+     "was": 15.99,
+     "size": "16oz"
     }
    ]
   },
   {
    "name": "Truvia Allulose + Stevia + Monk Fruit",
-   "why": "Allulose sweetener, the kind we look for, on sale at Target.",
+   "why": "Allulose sweetener, the kind we look for, with a $1.75 Target Circle coupon at Target.",
    "keys": [
     "lakanto"
    ],
@@ -5038,10 +5072,9 @@
    "offers": [
     {
      "store": "target",
-     "kind": "sale",
-     "text": "Sale, regular $10.99, plus $1.75 coupon",
-     "price": 9.99,
-     "was": 10.99,
+     "kind": "deal",
+     "text": "Target Circle coupon: $1.75 off",
+     "price": 10.99,
      "size": "14oz"
     }
    ]
@@ -5103,40 +5136,6 @@
      "text": "Rollback",
      "price": 9.24,
      "size": "14oz tub"
-    }
-   ]
-  },
-  {
-   "name": "Primal Kitchen Dairy-Free Ranch with Avocado Oil",
-   "why": "Clean ranch on sale at Target.",
-   "keys": [
-    "ranch"
-   ],
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "target",
-     "kind": "sale",
-     "text": "Sale, was $5.49",
-     "price": 4.79,
-     "was": 5.49,
-     "size": "8oz"
-    }
-   ]
-  },
-  {
-   "name": "Primal Kitchen Mayo with Avocado Oil",
-   "why": "Clean mayo on sale at Target.",
-   "keys": [
-    "mayo"
-   ],
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "target",
-     "kind": "sale",
-     "text": "Sale, regular $7.99 to $10.49",
-     "price": 7.49
     }
    ]
   },
