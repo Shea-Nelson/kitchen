@@ -769,7 +769,7 @@
     },
     {
       "id": "keto-pizza-bowls",
-      "version": 1,
+      "version": 2,
       "title": "Keto pizza bowls",
       "summary": "Crustless pepperoni pizza bowls for the adults on pizza night, with kids' pizza. Newly written for this app.",
       "servings": 6,
@@ -890,13 +890,13 @@
         },
         {
           "id": "meat",
-          "text": "Brown the sausage or beef, breaking it up, until it is no longer pink. Drain the fat. Stir in the Italian seasoning, garlic powder, and salt if you are using it.",
+          "text": "Brown the sausage or beef, breaking it up, until it is no longer pink and the center is 160\u00b0F. Drain the fat. Stir in the Italian seasoning, garlic powder, and salt if you are using it.",
           "timers": [
             {
               "id": "brown-meat",
               "label": "Brown meat",
               "seconds": 480,
-              "note": "Cook ground meat until it is no longer pink."
+              "note": "Cook ground meat until it is no longer pink and 160\u00b0F."
             }
           ]
         },
@@ -942,7 +942,8 @@
           "label": "Set pitas aside only if kids want a crust"
         }
       ],
-      "safety": "Italian sausage or ground beef is done at 160\u00b0F, with no pink left."
+      "safety": "Italian sausage or ground beef is done at 160\u00b0F, with no pink left.",
+      "kidSide": "Kids' pizza, or small pitas with sauce, extra mozzarella, and pepperoni."
     },
     {
       "id": "pork-carnitas",
@@ -1157,7 +1158,7 @@
     },
     {
       "id": "tuscan-chicken",
-      "version": 1,
+      "version": 2,
       "title": "Tuscan chicken",
       "summary": "Seared chicken in a creamy spinach and sun-dried tomato sauce for Saturday, Nov 14. Newly written for this app. Chicken is done at 165\u00b0F.",
       "servings": 6,
@@ -1165,6 +1166,8 @@
       "style": "Skillet. Low-carb as written. Potatoes are an optional side for kids.",
       "illustration": "skillet",
       "authoring": "Confirmed dinner name. Amounts are newly written for this app, not a copy of an older plan.",
+      "safety": "Chicken is done at 165\u00b0F in the thickest part. Reheat leftovers to 165\u00b0F.",
+      "kidSide": "Potatoes for mashing on the side for kids who want them.",
       "photo": {
         "src": "assets/photos/tuscan-chicken.jpg",
         "alt": "Seared chicken in a creamy sauce with spinach, sun-dried tomatoes, and basil.",
@@ -1370,6 +1373,10 @@
               "note": "Check 165\u00b0F before serving."
             }
           ]
+        },
+        {
+          "id": "store",
+          "text": "Cool leftovers and refrigerate within 2 hours. Eat them within 3 to 4 days, reheated until steaming hot (165\u00b0F)."
         }
       ],
       "tasks": [
