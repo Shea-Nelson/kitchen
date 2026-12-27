@@ -5037,14 +5037,14 @@
       ]
     },
     "2027-01-03": {
-      "note": "Proposed, not locked. Week of Sun Jan 3 \u2013 Sat Jan 9, 2027: Sunday Mississippi pot roast (slow cooker, ready early before the Magic game), Monday Tuscan chicken, Tuesday egg roll bowl, Wednesday pizza night, Thursday slow-cooker shredded beef taco bowls, Friday sheet-pan Italian sausage and peppers, Saturday bacon ranch chicken bake (assemble ahead, bake after band events). Quantities are scaled once across dinners, breakfasts, and lunches. Pantry staples, spices, garlic, butter, and optional kid sides are marked to check first. Standing extras: Starbucks refrigerated unsweetened coffee, Starbucks zero sugar caramel creamer, 8 Ratio yogurt cups for the kids, Cabot 10% plain Greek yogurt (confirm with Nicole). Mild cheddar only; no Swiss. Nothing here orders food. Giles owns the Walmart cart.",
+      "note": "Proposed, not locked. Week of Sun Jan 3 \u2013 Sat Jan 9, 2027: Sunday Mississippi pot roast (slow cooker, ready early before the Magic game), Monday Tuscan chicken, Tuesday egg roll bowl, Wednesday pizza night, Thursday slow-cooker shredded beef taco bowls, Friday garlic butter pork chops, Saturday bacon ranch chicken bake (assemble ahead, bake after band events). Quantities are scaled once across dinners, breakfasts, and lunches. Pantry staples, spices, garlic, butter, and optional kid sides are marked to check first. Standing extras: Starbucks refrigerated unsweetened coffee, Starbucks zero sugar caramel creamer, 8 Ratio yogurt cups for the kids, Cabot 10% plain Greek yogurt (confirm with Nicole). Mild cheddar only; no Swiss. Nothing here orders food. Giles owns the Walmart cart.",
       "dinnerShort": {
         "2027-01-03": "pot roast",
         "2027-01-04": "Tuscan chicken",
         "2027-01-05": "egg roll bowl",
         "2027-01-06": "pizza night",
         "2027-01-07": "beef taco bowls",
-        "2027-01-08": "sausage and peppers",
+        "2027-01-08": "pork chops",
         "2027-01-09": "bacon ranch chicken bake"
       },
       "items": [
@@ -5100,31 +5100,11 @@
           ]
         },
         {
-          "key": "bell-peppers",
-          "name": "Bell peppers",
-          "section": "produce",
-          "qty": "4",
-          "note": "Fri sausage and peppers.",
-          "for": [
-            "2027-01-08"
-          ]
-        },
-        {
-          "key": "yellow-onions",
-          "name": "Yellow onions",
-          "section": "produce",
-          "qty": "2",
-          "note": "Fri sausage and peppers.",
-          "for": [
-            "2027-01-08"
-          ]
-        },
-        {
           "key": "romaine",
           "name": "Romaine hearts",
           "section": "produce",
-          "qty": "2 three-packs",
-          "note": "1 (about 2 heads) Thu taco bowls, 1 Fri Caesar salad.",
+          "qty": "3 three-packs",
+          "note": "1 (about 2 heads) Thu taco bowls, 2 Fri Caesar salad.",
           "for": [
             "2027-01-07",
             "2027-01-08"
@@ -5186,7 +5166,7 @@
           "name": "Garlic",
           "section": "produce",
           "qty": "2 heads",
-          "note": "Check first. Mon Tuscan (5 cloves), Tue egg roll (6), Fri sausage and peppers (3).",
+          "note": "Check first. Mon Tuscan (5 cloves), Tue egg roll (6), Fri pork chops (3).",
           "for": [
             "2027-01-04",
             "2027-01-05",
@@ -5248,11 +5228,11 @@
           ]
         },
         {
-          "key": "italian-sausage-links",
-          "name": "Italian sausage links, no added sugar",
+          "key": "pork-chops",
+          "name": "Boneless pork chops, about 1 inch thick",
           "section": "meat",
-          "qty": "3 1/2 lb",
-          "note": "Fri sausage and peppers.",
+          "qty": "6 (about 3 lb)",
+          "note": "Fri garlic butter pork chops.",
           "for": [
             "2027-01-08"
           ]
@@ -5374,10 +5354,11 @@
           "key": "butter",
           "name": "Salted butter",
           "section": "dairy",
-          "qty": "1 1/2 sticks",
-          "note": "Check the shelf. Sun pot roast (1 stick) and green beans (2 tbsp).",
+          "qty": "2 sticks",
+          "note": "Check the shelf. Sun pot roast (1 stick), green beans (2 tbsp), and Fri pork chops (3 tbsp).",
           "for": [
-            "2027-01-03"
+            "2027-01-03",
+            "2027-01-08"
           ]
         },
         {
@@ -5385,7 +5366,7 @@
           "name": "Grated Parmesan",
           "section": "dairy",
           "qty": "about 1 cup / 1 small tub",
-          "note": "Check first. 1/2 cup Mon Tuscan chicken, 1/2 cup Fri sausage and peppers and Caesar salad.",
+          "note": "Check first. 1/2 cup Mon Tuscan chicken, 6 tbsp Fri pork chops Caesar salad.",
           "for": [
             "2027-01-04",
             "2027-01-08"
@@ -5558,7 +5539,7 @@
           "key": "caesar-dressing",
           "name": "Caesar dressing",
           "section": "pantry",
-          "qty": "1/2 cup",
+          "qty": "about 1/2 cup",
           "note": "Check first. Fri Caesar salad.",
           "for": [
             "2027-01-08"
@@ -5607,7 +5588,7 @@
           "key": "olive-oil",
           "name": "Olive oil",
           "section": "spices",
-          "note": "Check first. Mon Tuscan chicken, Tue egg roll bowl, and Fri sausage and peppers.",
+          "note": "Check first. Mon Tuscan chicken, Tue egg roll bowl, and Fri pork chops.",
           "for": [
             "2027-01-04",
             "2027-01-05",
@@ -5633,7 +5614,7 @@
           "key": "black-pepper",
           "name": "Black pepper",
           "section": "spices",
-          "note": "Check first. Sun pot roast, Mon Tuscan chicken, Tue egg roll bowl, Fri sausage and peppers, and Sat bacon ranch chicken bake.",
+          "note": "Check first. Sun pot roast, Mon Tuscan chicken, Tue egg roll bowl, Fri pork chops, and Sat bacon ranch chicken bake.",
           "for": [
             "2027-01-03",
             "2027-01-04",
@@ -5673,11 +5654,12 @@
           "key": "garlic-powder",
           "name": "Garlic powder",
           "section": "spices",
-          "note": "Check first. Mon Tuscan chicken, Wed pizza bowls, and Thu taco bowls.",
+          "note": "Check first. Mon Tuscan chicken, Wed pizza bowls, Thu taco bowls, and Fri pork chops.",
           "for": [
             "2027-01-04",
             "2027-01-06",
-            "2027-01-07"
+            "2027-01-07",
+            "2027-01-08"
           ]
         },
         {
@@ -5693,10 +5675,18 @@
           "key": "italian-seasoning",
           "name": "Italian seasoning",
           "section": "spices",
-          "note": "Check first. Mon Tuscan chicken, Wed pizza bowls, and Fri sausage and peppers.",
+          "note": "Check first. Mon Tuscan chicken and Wed pizza bowls.",
           "for": [
             "2027-01-04",
-            "2027-01-06",
+            "2027-01-06"
+          ]
+        },
+        {
+          "key": "smoked-paprika",
+          "name": "Smoked paprika",
+          "section": "spices",
+          "note": "Check first. Fri garlic butter pork chops.",
+          "for": [
             "2027-01-08"
           ]
         },
@@ -5704,10 +5694,11 @@
           "key": "dinner-rolls",
           "name": "Dinner rolls",
           "section": "kids",
-          "note": "Check first. Optional for Sun and Sat.",
+          "note": "Check first. Optional for Sun and Sat; or Fri.",
           "for": [
             "2027-01-03",
-            "2027-01-09"
+            "2027-01-09",
+            "2027-01-08"
           ]
         },
         {
@@ -5745,15 +5736,6 @@
           "note": "Check first. Optional for Thu.",
           "for": [
             "2027-01-07"
-          ]
-        },
-        {
-          "key": "hoagie-rolls",
-          "name": "Hoagie rolls",
-          "section": "kids",
-          "note": "Check first. Optional for Fri.",
-          "for": [
-            "2027-01-08"
           ]
         },
         {
