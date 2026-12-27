@@ -5035,6 +5035,754 @@
           "hide": true
         }
       ]
+    },
+    "2027-01-03": {
+      "note": "Proposed, not locked. Week of Sun Jan 3 \u2013 Sat Jan 9, 2027: Sunday Mississippi pot roast (slow cooker, ready early before the Magic game), Monday Tuscan chicken, Tuesday egg roll bowl, Wednesday pizza night, Thursday slow-cooker shredded beef taco bowls, Friday sheet-pan Italian sausage and peppers, Saturday bacon ranch chicken bake (assemble ahead, bake after band events). Quantities are scaled once across dinners, breakfasts, and lunches. Pantry staples, spices, garlic, butter, and optional kid sides are marked to check first. Standing extras: Starbucks refrigerated unsweetened coffee, Starbucks zero sugar caramel creamer, 8 Ratio yogurt cups for the kids, Cabot 10% plain Greek yogurt (confirm with Nicole). Mild cheddar only; no Swiss. Nothing here orders food. Giles owns the Walmart cart.",
+      "dinnerShort": {
+        "2027-01-03": "pot roast",
+        "2027-01-04": "Tuscan chicken",
+        "2027-01-05": "egg roll bowl",
+        "2027-01-06": "pizza night",
+        "2027-01-07": "beef taco bowls",
+        "2027-01-08": "sausage and peppers",
+        "2027-01-09": "bacon ranch chicken bake"
+      },
+      "items": [
+        {
+          "key": "green-beans",
+          "name": "Fresh green beans",
+          "section": "produce",
+          "qty": "2 lb",
+          "note": "Sun pot roast.",
+          "for": [
+            "2027-01-03"
+          ]
+        },
+        {
+          "key": "spinach",
+          "name": "Baby spinach",
+          "section": "produce",
+          "qty": "5 oz",
+          "note": "Mon Tuscan chicken.",
+          "for": [
+            "2027-01-04"
+          ]
+        },
+        {
+          "key": "coleslaw-mix",
+          "name": "Coleslaw mix",
+          "section": "produce",
+          "qty": "2 bags (about 14 oz each)",
+          "note": "Tue egg roll bowl.",
+          "for": [
+            "2027-01-05"
+          ]
+        },
+        {
+          "key": "ginger",
+          "name": "Fresh ginger",
+          "section": "produce",
+          "qty": "1 small knob",
+          "note": "Tue egg roll bowl (1 1/2 tbsp).",
+          "for": [
+            "2027-01-05"
+          ]
+        },
+        {
+          "key": "green-onions",
+          "name": "Green onions",
+          "section": "produce",
+          "qty": "1\u20132 bunches",
+          "note": "Tue egg roll bowl (6) and Sat bacon ranch chicken bake (2).",
+          "for": [
+            "2027-01-05",
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "bell-peppers",
+          "name": "Bell peppers",
+          "section": "produce",
+          "qty": "4",
+          "note": "Fri sausage and peppers.",
+          "for": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "yellow-onions",
+          "name": "Yellow onions",
+          "section": "produce",
+          "qty": "2",
+          "note": "Fri sausage and peppers.",
+          "for": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "romaine",
+          "name": "Romaine hearts",
+          "section": "produce",
+          "qty": "2 three-packs",
+          "note": "1 (about 2 heads) Thu taco bowls, 1 Fri Caesar salad.",
+          "for": [
+            "2027-01-07",
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "avocados",
+          "name": "Avocados",
+          "section": "produce",
+          "qty": "2",
+          "note": "Thu taco bowls.",
+          "for": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "cilantro",
+          "name": "Cilantro",
+          "section": "produce",
+          "qty": "1 bunch",
+          "note": "Thu taco bowls.",
+          "for": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "limes",
+          "name": "Limes",
+          "section": "produce",
+          "qty": "2",
+          "note": "Thu taco bowls, plus wedges.",
+          "for": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "salad-greens",
+          "name": "Salad greens",
+          "section": "produce",
+          "qty": "1 bag",
+          "note": "Sat side salad.",
+          "for": [
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "cucumbers",
+          "name": "Cucumbers",
+          "section": "produce",
+          "qty": "2\u20133",
+          "note": "Backup lunches and chef salads.",
+          "for": [
+            "2027-01-03 lunch",
+            "lunches"
+          ]
+        },
+        {
+          "key": "garlic",
+          "name": "Garlic",
+          "section": "produce",
+          "qty": "2 heads",
+          "note": "Check first. Mon Tuscan (5 cloves), Tue egg roll (6), Fri sausage and peppers (3).",
+          "for": [
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "berries",
+          "name": "Strawberries",
+          "section": "produce",
+          "qty": "2 lb",
+          "note": "Sun, Mon, and Sat breakfasts.",
+          "for": [
+            "2027-01-03 breakfast",
+            "2027-01-04 breakfast",
+            "2027-01-09 breakfast"
+          ]
+        },
+        {
+          "key": "chuck-roast",
+          "name": "Boneless beef chuck roast (grass-fed if available)",
+          "section": "meat",
+          "qty": "8 1/2 lb",
+          "note": "5 lb Sun pot roast, 3 1/2 lb Thu taco bowls.",
+          "for": [
+            "2027-01-03",
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "chicken-breasts",
+          "name": "Boneless skinless chicken breasts",
+          "section": "meat",
+          "qty": "6 1/2 lb",
+          "note": "3 lb Mon Tuscan chicken, 3 1/2 lb Sat bacon ranch chicken bake.",
+          "for": [
+            "2027-01-04",
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "ground-pork",
+          "name": "Ground pork",
+          "section": "meat",
+          "qty": "3 lb",
+          "note": "Tue egg roll bowl.",
+          "for": [
+            "2027-01-05"
+          ]
+        },
+        {
+          "key": "ground-beef",
+          "name": "Ground beef 80/20 (grass-fed if available)",
+          "section": "meat",
+          "qty": "1 1/2 lb",
+          "note": "Wed pizza bowls. Check the freezer first.",
+          "for": [
+            "2027-01-06"
+          ]
+        },
+        {
+          "key": "italian-sausage-links",
+          "name": "Italian sausage links, no added sugar",
+          "section": "meat",
+          "qty": "3 1/2 lb",
+          "note": "Fri sausage and peppers.",
+          "for": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "pepperoni",
+          "name": "Uncured pepperoni slices",
+          "section": "meat",
+          "qty": "1 pkg",
+          "note": "Wed pizza bowls.",
+          "for": [
+            "2027-01-06"
+          ]
+        },
+        {
+          "key": "bacon",
+          "name": "Applegate bacon or cleanest on sale",
+          "section": "meat",
+          "qty": "3 1/2 lb",
+          "note": "1 1/2 lb Sun breakfast, 1 1/2 lb Sat breakfast, 8 oz Sat bacon ranch chicken bake.",
+          "for": [
+            "2027-01-03 breakfast",
+            "2027-01-09 breakfast",
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "breakfast-sausage",
+          "name": "Clean breakfast sausage",
+          "section": "meat",
+          "qty": "1 lb",
+          "note": "Wed/Thu egg bake.",
+          "for": [
+            "2027-01-06 breakfast"
+          ]
+        },
+        {
+          "key": "deli-ham",
+          "name": "Uncured sliced deli ham",
+          "section": "meat",
+          "qty": "1 1/4 lb",
+          "note": "Sun chef salads and backup lunches.",
+          "for": [
+            "2027-01-03 lunch",
+            "lunches"
+          ]
+        },
+        {
+          "key": "hot-dogs",
+          "name": "Applegate uncured hot dogs",
+          "section": "meat",
+          "qty": "1 pkg",
+          "note": "Thu and Sat backup lunches.",
+          "for": [
+            "2027-01-07 lunch",
+            "2027-01-09 lunch"
+          ]
+        },
+        {
+          "key": "eggs",
+          "name": "Eggs",
+          "section": "dairy",
+          "qty": "5 dozen",
+          "note": "12 Sun breakfast, 6 hard-boiled Sun lunch backup, 18 Wed egg bake, 12 Sat breakfast, plus weekday eggs. Count what's left first.",
+          "for": [
+            "2027-01-03 breakfast",
+            "2027-01-03 lunch",
+            "2027-01-06 breakfast",
+            "2027-01-09 breakfast",
+            "weekday eggs"
+          ]
+        },
+        {
+          "key": "mild-cheddar",
+          "name": "Shredded mild cheddar",
+          "section": "dairy",
+          "qty": "about 7 cups / ~28 oz",
+          "note": "1 1/2 cups Thu taco bowls, 2 cups Wed/Thu egg bake, 1 1/2 cups Sat bacon ranch chicken bake, plus chef salads and lunches. Mild, not sharp.",
+          "for": [
+            "2027-01-03 lunch",
+            "2027-01-06 breakfast",
+            "2027-01-07",
+            "2027-01-09",
+            "lunches"
+          ]
+        },
+        {
+          "key": "mozzarella",
+          "name": "Shredded mozzarella",
+          "section": "dairy",
+          "qty": "4 cups / 16 oz",
+          "note": "3 cups Wed pizza bowls, plus extra for kids' pizza or pitas.",
+          "for": [
+            "2027-01-06"
+          ]
+        },
+        {
+          "key": "cream-cheese",
+          "name": "Cream cheese",
+          "section": "dairy",
+          "qty": "4 oz",
+          "note": "Sat bacon ranch chicken bake.",
+          "for": [
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "heavy-cream",
+          "name": "Heavy cream",
+          "section": "dairy",
+          "qty": "1 pint",
+          "note": "3/4 cup Mon Tuscan chicken, 1/2 cup Wed egg bake.",
+          "for": [
+            "2027-01-04",
+            "2027-01-06 breakfast"
+          ]
+        },
+        {
+          "key": "butter",
+          "name": "Salted butter",
+          "section": "dairy",
+          "qty": "1 1/2 sticks",
+          "note": "Check the shelf. Sun pot roast (1 stick) and green beans (2 tbsp).",
+          "for": [
+            "2027-01-03"
+          ]
+        },
+        {
+          "key": "parmesan",
+          "name": "Grated Parmesan",
+          "section": "dairy",
+          "qty": "about 1 cup / 1 small tub",
+          "note": "Check first. 1/2 cup Mon Tuscan chicken, 1/2 cup Fri sausage and peppers and Caesar salad.",
+          "for": [
+            "2027-01-04",
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "sour-cream",
+          "name": "Sour cream",
+          "section": "dairy",
+          "qty": "16 oz",
+          "note": "1 cup Thu taco bowls, 1/2 cup Sat bacon ranch chicken bake.",
+          "for": [
+            "2027-01-07",
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "greek-yogurt",
+          "name": "Cabot 10% milkfat plain Greek yogurt",
+          "section": "dairy",
+          "note": "Confirm with Nicole. Mon, Thu backup, and Fri breakfasts.",
+          "for": [
+            "2027-01-04 breakfast",
+            "2027-01-07 breakfast",
+            "2027-01-08 breakfast"
+          ]
+        },
+        {
+          "key": "ratio-yogurt",
+          "name": "Ratio protein yogurt cups",
+          "section": "dairy",
+          "qty": "8 cups",
+          "note": "Standing total. Kids' breakfasts.",
+          "for": [
+            "2027-01-04 breakfast",
+            "2027-01-08 breakfast"
+          ]
+        },
+        {
+          "key": "string-cheese",
+          "name": "String cheese",
+          "section": "dairy",
+          "qty": "1 pack",
+          "note": "Backup lunches.",
+          "for": [
+            "lunches"
+          ]
+        },
+        {
+          "key": "starbucks-brewed-coffee",
+          "name": "Starbucks refrigerated unsweetened brewed coffee",
+          "section": "beverages",
+          "qty": "1\u20132 bottles"
+        },
+        {
+          "key": "starbucks-caramel-creamer",
+          "name": "Starbucks zero sugar caramel creamer",
+          "section": "beverages",
+          "qty": "1 bottle"
+        },
+        {
+          "key": "crystal-light",
+          "name": "Crystal Light",
+          "section": "beverages",
+          "note": "Check pantry."
+        },
+        {
+          "key": "beef-broth",
+          "name": "Beef broth",
+          "section": "pantry",
+          "qty": "1 carton",
+          "note": "Check first. Sun pot roast (1/2 cup) and Thu taco bowls (1/2 cup).",
+          "for": [
+            "2027-01-03",
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "chicken-broth",
+          "name": "Chicken broth",
+          "section": "pantry",
+          "qty": "1/2 cup",
+          "note": "Check first. Mon Tuscan chicken.",
+          "for": [
+            "2027-01-04"
+          ]
+        },
+        {
+          "key": "ranch-seasoning",
+          "name": "Dry ranch seasoning",
+          "section": "pantry",
+          "qty": "1\u20132 packets (1 oz each)",
+          "note": "Check first. Sun pot roast (1 packet) and Sat bacon ranch chicken bake (2 tbsp).",
+          "for": [
+            "2027-01-03",
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "pepperoncini",
+          "name": "Pepperoncini peppers",
+          "section": "pantry",
+          "qty": "1 jar",
+          "note": "Check first. Sun pot roast (10 peppers plus 1/4 cup brine).",
+          "for": [
+            "2027-01-03"
+          ]
+        },
+        {
+          "key": "sun-dried-tomatoes",
+          "name": "Oil-packed sun-dried tomatoes",
+          "section": "pantry",
+          "qty": "1 jar",
+          "note": "Mon Tuscan chicken (1/2 cup drained).",
+          "for": [
+            "2027-01-04"
+          ]
+        },
+        {
+          "key": "coconut-aminos",
+          "name": "Coconut aminos or tamari",
+          "section": "pantry",
+          "qty": "1/2 cup",
+          "note": "Check first. Tue egg roll bowl.",
+          "for": [
+            "2027-01-05"
+          ]
+        },
+        {
+          "key": "rice-vinegar",
+          "name": "Rice vinegar",
+          "section": "pantry",
+          "qty": "1 1/2 tbsp",
+          "note": "Check first. Tue egg roll bowl.",
+          "for": [
+            "2027-01-05"
+          ]
+        },
+        {
+          "key": "sesame-oil",
+          "name": "Sesame oil",
+          "section": "pantry",
+          "qty": "1 tbsp",
+          "note": "Check first. Tue egg roll bowl.",
+          "for": [
+            "2027-01-05"
+          ]
+        },
+        {
+          "key": "marinara",
+          "name": "No-sugar-added marinara / Rao's",
+          "section": "pantry",
+          "qty": "1 jar",
+          "note": "Wed pizza bowls use 1 1/2 cups.",
+          "for": [
+            "2027-01-06"
+          ]
+        },
+        {
+          "key": "salsa",
+          "name": "No-sugar-added salsa",
+          "section": "pantry",
+          "qty": "1 jar",
+          "note": "Thu taco bowls use 1 cup.",
+          "for": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "caesar-dressing",
+          "name": "Caesar dressing",
+          "section": "pantry",
+          "qty": "1/2 cup",
+          "note": "Check first. Fri Caesar salad.",
+          "for": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "ranch",
+          "name": "Ranch dressing",
+          "section": "pantry",
+          "note": "Check first. Sun lunch backup and Sat salad.",
+          "for": [
+            "2027-01-03 lunch",
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "pickles",
+          "name": "Dill pickles",
+          "section": "pantry",
+          "note": "Check fridge. Backup lunches.",
+          "for": [
+            "lunches"
+          ]
+        },
+        {
+          "key": "walnuts",
+          "name": "Chopped walnuts",
+          "section": "pantry",
+          "note": "Check pantry. Mon yogurt.",
+          "for": [
+            "2027-01-04 breakfast"
+          ]
+        },
+        {
+          "key": "quest",
+          "name": "Quest donuts or Quest bars",
+          "section": "snacks",
+          "note": "Check pantry first.",
+          "for": [
+            "2027-01-05 breakfast",
+            "2027-01-07 breakfast",
+            "2027-01-08 breakfast"
+          ]
+        },
+        {
+          "key": "olive-oil",
+          "name": "Olive oil",
+          "section": "spices",
+          "note": "Check first. Mon Tuscan chicken, Tue egg roll bowl, and Fri sausage and peppers.",
+          "for": [
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "salt",
+          "name": "Salt",
+          "section": "spices",
+          "note": "Check first. Sun, Mon, Tue, Wed, Thu, Fri, and Sat dinners.",
+          "for": [
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-06",
+            "2027-01-07",
+            "2027-01-08",
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "black-pepper",
+          "name": "Black pepper",
+          "section": "spices",
+          "note": "Check first. Sun pot roast, Mon Tuscan chicken, Tue egg roll bowl, Fri sausage and peppers, and Sat bacon ranch chicken bake.",
+          "for": [
+            "2027-01-03",
+            "2027-01-04",
+            "2027-01-05",
+            "2027-01-08",
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "chili-powder",
+          "name": "Chili powder",
+          "section": "spices",
+          "note": "Check first. Thu taco bowls.",
+          "for": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "cumin",
+          "name": "Ground cumin",
+          "section": "spices",
+          "note": "Check first. Thu taco bowls.",
+          "for": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "oregano",
+          "name": "Dried oregano",
+          "section": "spices",
+          "note": "Check first. Thu taco bowls.",
+          "for": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "garlic-powder",
+          "name": "Garlic powder",
+          "section": "spices",
+          "note": "Check first. Mon Tuscan chicken, Wed pizza bowls, and Thu taco bowls.",
+          "for": [
+            "2027-01-04",
+            "2027-01-06",
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "onion-powder",
+          "name": "Onion powder",
+          "section": "spices",
+          "note": "Check first. Thu taco bowls.",
+          "for": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "italian-seasoning",
+          "name": "Italian seasoning",
+          "section": "spices",
+          "note": "Check first. Mon Tuscan chicken, Wed pizza bowls, and Fri sausage and peppers.",
+          "for": [
+            "2027-01-04",
+            "2027-01-06",
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "dinner-rolls",
+          "name": "Dinner rolls",
+          "section": "kids",
+          "note": "Check first. Optional for Sun and Sat.",
+          "for": [
+            "2027-01-03",
+            "2027-01-09"
+          ]
+        },
+        {
+          "key": "potatoes-mash",
+          "name": "Potatoes for mashing",
+          "section": "kids",
+          "note": "Check first. Optional for Mon.",
+          "for": [
+            "2027-01-04"
+          ]
+        },
+        {
+          "key": "rice",
+          "name": "Long-grain rice",
+          "section": "kids",
+          "note": "Check first. Optional for Tue; or Fri.",
+          "for": [
+            "2027-01-05",
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "pita",
+          "name": "Pizza crust or small pitas / kids' pizza",
+          "section": "kids",
+          "note": "Check first. Optional for Wed kids.",
+          "for": [
+            "2027-01-06"
+          ]
+        },
+        {
+          "key": "flour-tortillas",
+          "name": "Flour tortillas",
+          "section": "kids",
+          "note": "Check first. Optional for Thu.",
+          "for": [
+            "2027-01-07"
+          ]
+        },
+        {
+          "key": "hoagie-rolls",
+          "name": "Hoagie rolls",
+          "section": "kids",
+          "note": "Check first. Optional for Fri.",
+          "for": [
+            "2027-01-08"
+          ]
+        },
+        {
+          "key": "hot-dog-buns",
+          "name": "Hot dog buns",
+          "section": "kids",
+          "note": "Check first. Optional for kids at Thu and Sat backup lunches.",
+          "for": [
+            "2027-01-07 lunch",
+            "2027-01-09 lunch"
+          ]
+        },
+        {
+          "key": "cheddar",
+          "hide": true
+        },
+        {
+          "key": "italian-sausage",
+          "hide": true
+        },
+        {
+          "key": "yellow-onion",
+          "hide": true
+        },
+        {
+          "key": "mozzarella-kids",
+          "hide": true
+        }
+      ]
     }
   }
 }

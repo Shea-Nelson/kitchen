@@ -28,7 +28,9 @@ test('Eastern time decides today, including the evening before midnight', () => 
   assert.equal(K.weekContaining('2026-12-26', weeksDoc).id, '2026-12-20');
   assert.equal(K.weekContaining('2026-12-27', weeksDoc).id, '2026-12-27');
   assert.equal(K.weekContaining('2027-01-02', weeksDoc).id, '2026-12-27');
-  assert.equal(K.weekContaining('2027-01-03', weeksDoc), null);
+  assert.equal(K.weekContaining('2027-01-03', weeksDoc).id, '2027-01-03');
+  assert.equal(K.weekContaining('2027-01-09', weeksDoc).id, '2027-01-03');
+  assert.equal(K.weekContaining('2027-01-10', weeksDoc), null);
 });
 
 test('this week matches the final dinner order and drops the removed dinners', () => {
@@ -63,12 +65,15 @@ test('this week matches the final dinner order and drops the removed dinners', (
   const nicoleTenderloinsNote = "Nicole has chicken tenderloins on hand";
   const nicoleBeefNote = "Nicole has plenty of ground beef in the freezer.";
   const nicoleFreezerNote = "Nicole has ground beef in the freezer";
+  const nicoleYogurtNote = "confirm with Nicole";
+  const nicoleYogurtConfirm = "Confirm with Nicole";
+  const nicoleDentistNote = "Nicole dentist 4 PM";
   assert.match(dec27.groceryNote, /Locked Sat Dec 26 with Nicole's final picks/);
   assert.match(weeksDoc.weeks.find(w => w.id === '2026-12-20').days[6].dinnerNote, /Nicole already has meatballs and pasta on hand for tonight/);
   assert.match(dec27.days[0].dinnerNote, /Nicole has chicken tenderloins on hand/);
   assert.match(dec27.days[2].dinnerNote, /Nicole has plenty of ground beef in the freezer/);
   assert.doesNotMatch(
-    blob.replaceAll(nicoleNote, '').replaceAll(nicoleLockNote, '').replaceAll(nicoleTonightNote, '').replaceAll(nicoleTenderloinsNote, '').replaceAll(nicoleBeefNote, '').replaceAll(nicoleFreezerNote, ''),
+    blob.replaceAll(nicoleNote, '').replaceAll(nicoleLockNote, '').replaceAll(nicoleTonightNote, '').replaceAll(nicoleTenderloinsNote, '').replaceAll(nicoleBeefNote, '').replaceAll(nicoleFreezerNote, '').replaceAll(nicoleYogurtNote, '').replaceAll(nicoleYogurtConfirm, '').replaceAll(nicoleDentistNote, ''),
     /Nicole|Shea|Scorpy|discord/i
   );
   assert.match(week.days[0].dinnerNote, /Vital/);
@@ -143,22 +148,22 @@ test('the written grocery list is grouped and checkable', () => {
 
 test('a later week can be added without code changes', () => {
   const next = {
-    id: '2027-01-03',
-    startsOn: '2027-01-03',
-    endsOn: '2027-01-09',
-    title: 'Sun Jan 3 – Sat Jan 9, 2027',
+    id: '2027-01-10',
+    startsOn: '2027-01-10',
+    endsOn: '2027-01-16',
+    title: 'Sun Jan 10 – Sat Jan 16, 2027',
     days: [
-      { date: '2027-01-03', weekday: 'Sunday', title: 'No dinner', recipeId: null, servings: 6 },
-      { date: '2027-01-04', weekday: 'Monday', title: 'Garlic Parmesan chicken', recipeId: 'garlic-parmesan-chicken', servings: 6 }
+      { date: '2027-01-10', weekday: 'Sunday', title: 'No dinner', recipeId: null, servings: 6 },
+      { date: '2027-01-11', weekday: 'Monday', title: 'Garlic Parmesan chicken', recipeId: 'garlic-parmesan-chicken', servings: 6 }
     ]
   };
   const doc = { weeks: weeksDoc.weeks.concat([next]) };
-  assert.equal(K.recipeIdForDate('2027-01-04', schedule, doc), 'garlic-parmesan-chicken');
+  assert.equal(K.recipeIdForDate('2027-01-11', schedule, doc), 'garlic-parmesan-chicken');
   assert.equal(K.recipeIdForDate('2026-11-09', schedule, doc), null);
   assert.equal(K.recipeIdForDate('2026-11-11', schedule, doc), 'garlic-parmesan-chicken');
   assert.equal(K.recipeIdForDate('2026-11-10', schedule, doc), 'keto-pizza-bowls');
-  assert.equal(K.recipeIdForDate('2027-01-03', schedule, doc), null);
-  assert.equal(K.defaultWeekId(doc, '2027-01-06'), '2027-01-03');
+  assert.equal(K.recipeIdForDate('2027-01-10', schedule, doc), null);
+  assert.equal(K.defaultWeekId(doc, '2027-01-13'), '2027-01-10');
   assert.equal(K.weekContaining('2026-11-08', doc).days[0].title, 'Vital frozen pizza');
   assert.equal(K.recipeIdForDate('2026-11-18', schedule, doc), 'keto-pizza-bowls');
   assert.equal(K.defaultWeekId(doc, '2026-11-18'), '2026-11-15');
@@ -170,6 +175,8 @@ test('a later week can be added without code changes', () => {
   assert.equal(K.defaultWeekId(weeksDoc, '2026-12-23'), '2026-12-20');
   assert.equal(K.recipeIdForDate('2026-12-27', schedule, weeksDoc), 'slow-cooker-crack-chicken');
   assert.equal(K.defaultWeekId(weeksDoc, '2026-12-30'), '2026-12-27');
+  assert.equal(K.recipeIdForDate('2027-01-03', schedule, weeksDoc), 'mississippi-pot-roast');
+  assert.equal(K.defaultWeekId(weeksDoc, '2027-01-06'), '2027-01-03');
 });
 
 test('pages share a kitchen nav and images are credited', () => {
@@ -329,7 +336,7 @@ test('the week of Nov 29 has seven days, real recipes, and leftover lunches', ()
   assert.equal(nov29.endsOn, '2026-12-05');
   assert.equal(nov29.title, 'Sun Nov 29 – Sat Dec 5, 2026');
   assert.equal(nov29.days.length, 7);
-  assert.deepEqual(weeksDoc.weeks.map(w => w.id), ['2026-11-08', '2026-11-15', '2026-11-22', '2026-11-29', '2026-12-06', '2026-12-13', '2026-12-20', '2026-12-27']);
+  assert.deepEqual(weeksDoc.weeks.map(w => w.id), ['2026-11-08', '2026-11-15', '2026-11-22', '2026-11-29', '2026-12-06', '2026-12-13', '2026-12-20', '2026-12-27', '2027-01-03']);
   const dinners = {
     '2026-11-29': { title: 'Slow-cooker beef chili', recipeId: 'slow-cooker-beef-chili', servings: 8 },
     '2026-11-30': { title: 'Bacon cheeseburger casserole', recipeId: 'bacon-cheeseburger-casserole', servings: 6 },
@@ -861,4 +868,114 @@ test('the week of Dec 27 is locked with the final dinner picks', () => {
   assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'butter-lettuce').qty, '3 heads');
   assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'ratio-yogurt').qty, '8 cups');
   assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'rice').note, 'Check first. Optional for Fri.');
+});
+
+test('the week of Jan 3 is a proposed plan, not locked', () => {
+  const jan3 = weeksDoc.weeks.find(w => w.id === '2027-01-03');
+  assert.ok(jan3);
+  assert.equal(jan3.startsOn, '2027-01-03');
+  assert.equal(jan3.endsOn, '2027-01-09');
+  assert.equal(jan3.title, 'Sun Jan 3 – Sat Jan 9, 2027');
+  assert.equal(jan3.days.length, 7);
+  assert.equal(Object.prototype.hasOwnProperty.call(jan3, 'status'), false);
+  assert.match(weeksDoc.authoring, /Week of Jan 3–9, 2027 added as a proposed plan for review, not locked/);
+  assert.match(jan3.groceryNote, /^Proposed, not locked\./);
+  assert.deepEqual(jan3.days.map(d => d.title), [
+    'Mississippi pot roast', 'Tuscan chicken', 'Egg roll bowl',
+    'Pizza night', 'Slow-cooker shredded beef taco bowls',
+    'Sheet-pan Italian sausage and peppers', 'Bacon ranch chicken bake'
+  ]);
+  assert.deepEqual(jan3.days.map(d => d.recipeId), [
+    'mississippi-pot-roast', 'tuscan-chicken', 'egg-roll-bowl',
+    'keto-pizza-bowls', 'slow-cooker-beef-taco-bowls',
+    'sheet-pan-italian-sausage-peppers', 'bacon-ranch-chicken-bake'
+  ]);
+  jan3.days.forEach(day => {
+    assert.equal(K.weekdayName(day.date), day.weekday);
+    assert.ok(day.breakfast && day.lunch && day.dinnerNote);
+    assert.ok(catalog[day.recipeId], day.recipeId);
+    assert.match(day.dinnerNote, /^Proposed, not locked\./);
+  });
+  assert.equal(jan3.days[0].servings, 8);
+  assert.ok(jan3.days.slice(1).every(d => d.servings === 6));
+  assert.match(jan3.days[0].dinnerNote, /Church 10/);
+  assert.match(jan3.days[0].dinnerNote, /Orlando Magic game/);
+  assert.match(jan3.days[0].dinnerNote, /4:30 PM/);
+  assert.match(jan3.days[1].dinnerNote, /Christmas break/);
+  assert.match(jan3.days[2].dinnerNote, /teacher in-service/);
+  assert.match(jan3.days[3].dinnerNote, /Mamma Mia/);
+  assert.match(jan3.days[4].dinnerNote, /Nicole dentist 4 PM/);
+  assert.match(jan3.days[4].dinnerNote, /West Melbourne/);
+  assert.match(jan3.days[5].dinnerNote, /Royal Palm/);
+  assert.match(jan3.days[6].dinnerNote, /Band Olympics/);
+  assert.match(jan3.days[6].dinnerNote, /C418/);
+  assert.match(jan3.days[1].lunch, /Leftover Mississippi pot roast/);
+  assert.match(jan3.days[2].lunch, /Leftover Tuscan chicken/);
+  assert.match(jan3.days[3].lunch, /Leftover egg roll bowl/);
+  assert.match(jan3.days[4].lunch, /Leftover pizza bowls/);
+  assert.match(jan3.days[5].lunch, /Leftover beef taco bowls/);
+  assert.match(jan3.days[6].lunch, /Leftover Italian sausage and peppers/);
+  assert.deepEqual(jan3.grocery.map(section => section.id), [
+    'produce', 'meat', 'dairy', 'beverages', 'pantry', 'snacks', 'spices', 'kids'
+  ]);
+  const ids = jan3.grocery.flatMap(s => s.items.map(i => i.id));
+  for (const need of [
+    'green-beans', 'spinach', 'coleslaw-mix', 'ginger', 'chuck-roast', 'chicken-breasts',
+    'ground-pork', 'ground-beef', 'italian-sausage-links', 'mild-cheddar', 'ratio-yogurt',
+    'greek-yogurt', 'starbucks-brewed-coffee', 'starbucks-caramel-creamer',
+    'pepperoncini', 'beef-broth', 'dinner-rolls', 'potatoes-mash', 'rice', 'pita',
+    'flour-tortillas', 'hoagie-rolls', 'hot-dog-buns'
+  ]) {
+    assert.ok(ids.includes(need), need + ' should be on the list');
+  }
+  const labels = jan3.grocery.flatMap(s => s.items.map(i => i.label)).join('\n');
+  assert.match(labels, /Mild, not sharp/);
+  assert.match(labels, /Ratio protein yogurt cups, 8 cups/);
+  assert.match(labels, /Cabot 10% milkfat plain Greek yogurt/);
+  assert.match(labels, /Starbucks refrigerated unsweetened brewed coffee/);
+  assert.match(labels, /Starbucks zero sugar caramel creamer/);
+  assert.match(jan3.groceryNote, /Mild cheddar only; no Swiss/);
+  assert.doesNotMatch(JSON.stringify(jan3).replaceAll('no Swiss', ''), /swiss/i);
+  assert.doesNotMatch(
+    JSON.stringify(jan3)
+      .replaceAll('confirm with Nicole', '')
+      .replaceAll('Confirm with Nicole', '')
+      .replaceAll('Nicole dentist 4 PM', ''),
+    /Nicole|Shea|Scorpy|discord/i
+  );
+  assert.match(catalog['tuscan-chicken'].safety, /165°F/);
+  assert.match(catalog['tuscan-chicken'].kidSide, /Potatoes for mashing/);
+  assert.match(catalog['keto-pizza-bowls'].kidSide, /Kids' pizza/);
+  assert.match(JSON.stringify(catalog['keto-pizza-bowls']), /160°F/);
+  const listDoc = JSON.parse(require('node:fs').readFileSync(require('node:path').join(root, 'shopping/data/lists.json'), 'utf8'));
+  const jan3List = listDoc.weeks['2027-01-03'];
+  assert.ok(jan3List);
+  assert.equal(jan3List.note, jan3.groceryNote);
+  assert.deepEqual(Object.keys(jan3List.dinnerShort), jan3.days.map(d => d.date));
+  assert.equal(jan3List.dinnerShort['2027-01-03'], 'pot roast');
+  assert.equal(jan3List.dinnerShort['2027-01-04'], 'Tuscan chicken');
+  assert.equal(jan3List.dinnerShort['2027-01-05'], 'egg roll bowl');
+  assert.equal(jan3List.dinnerShort['2027-01-06'], 'pizza night');
+  assert.equal(jan3List.dinnerShort['2027-01-07'], 'beef taco bowls');
+  assert.equal(jan3List.dinnerShort['2027-01-08'], 'sausage and peppers');
+  assert.equal(jan3List.dinnerShort['2027-01-09'], 'bacon ranch chicken bake');
+  const S = require('../shopping/list.js');
+  const built = S.buildList(jan3, catalog, listDoc);
+  const builtKeys = built.sections.flatMap(section => section.items.map(item => item.key));
+  for (const gone of ['italian-sausage', 'cheddar', 'yellow-onion', 'mozzarella-kids']) {
+    assert.equal(builtKeys.includes(gone), false, gone + ' should stay off the shopping list');
+  }
+  assert.ok(builtKeys.includes('chuck-roast'));
+  assert.ok(builtKeys.includes('chicken-breasts'));
+  assert.ok(builtKeys.includes('ground-pork'));
+  assert.ok(builtKeys.includes('ground-beef'));
+  assert.ok(builtKeys.includes('italian-sausage-links'));
+  assert.ok(builtKeys.includes('mild-cheddar'));
+  assert.ok(builtKeys.includes('ratio-yogurt'));
+  assert.ok(builtKeys.includes('dinner-rolls'));
+  assert.ok(builtKeys.includes('potatoes-mash'));
+  assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'chuck-roast').qty, '8 1/2 lb');
+  assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'chicken-breasts').qty, '6 1/2 lb');
+  assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'ratio-yogurt').qty, '8 cups');
+  assert.equal(built.sections.flatMap(s => s.items).find(i => i.key === 'rice').note, 'Check first. Optional for Tue; or Fri.');
 });
