@@ -5111,13 +5111,13 @@
       ]
     },
     "2027-01-03": {
-      "note": "Proposed, not locked. Week of Sun Jan 3 \u2013 Sat Jan 9, 2027: Sunday Mississippi pot roast (slow cooker, ready early before the Magic game), Monday Tuscan chicken, Tuesday egg roll bowl, Wednesday pizza night, Thursday slow-cooker shredded beef taco bowls, Friday garlic butter pork chops, Saturday bacon ranch chicken bake (assemble ahead, bake after band events). Quantities are scaled once across dinners, breakfasts, and lunches. Pantry staples, spices, garlic, butter, and optional kid sides are marked to check first. Standing extras: Starbucks refrigerated unsweetened coffee, Starbucks zero sugar caramel creamer, 8 Ratio yogurt cups for the kids, Cabot 10% plain Greek yogurt (confirm with Nicole). Mild cheddar only; no Swiss. Nothing here orders food. Giles owns the Walmart cart.",
+      "note": "Locked Thu Dec 31 with the review picks, except Tuesday Jan 5, which is pending a pick. Week of Sun Jan 3 \u2013 Sat Jan 9, 2027: Sunday Mississippi pot roast (slow cooker, ready early before the Magic game), Monday Tuscan chicken, Tuesday pick pending (egg roll bowl declined), Wednesday pizza night, Thursday away game (no dinner at home; shredded beef taco bowls removed), Friday garlic butter pork chops, Saturday bacon ranch chicken bake (assemble ahead, bake after band events). Tuesday's groceries will be added after a pick. Quantities are scaled once across dinners, breakfasts, and lunches. Pantry staples, spices, garlic, butter, and optional kid sides are marked to check first. Standing extras: Starbucks refrigerated unsweetened coffee, Starbucks zero sugar caramel creamer, 8 Ratio yogurt cups for the kids, Cabot 10% plain Greek yogurt (confirm with Nicole). Mild cheddar only; no Swiss. Nothing here orders food. Giles owns the Walmart cart.",
       "dinnerShort": {
         "2027-01-03": "pot roast",
         "2027-01-04": "Tuscan chicken",
-        "2027-01-05": "egg roll bowl",
+        "2027-01-05": "pick pending",
         "2027-01-06": "pizza night",
-        "2027-01-07": "beef taco bowls",
+        "2027-01-07": "away game",
         "2027-01-08": "pork chops",
         "2027-01-09": "bacon ranch chicken bake"
       },
@@ -5143,33 +5143,12 @@
           ]
         },
         {
-          "key": "coleslaw-mix",
-          "name": "Coleslaw mix",
-          "section": "produce",
-          "qty": "2 bags (about 14 oz each)",
-          "note": "Tue egg roll bowl.",
-          "for": [
-            "2027-01-05"
-          ]
-        },
-        {
-          "key": "ginger",
-          "name": "Fresh ginger",
-          "section": "produce",
-          "qty": "1 small knob",
-          "note": "Tue egg roll bowl (1 1/2 tbsp).",
-          "for": [
-            "2027-01-05"
-          ]
-        },
-        {
           "key": "green-onions",
           "name": "Green onions",
           "section": "produce",
-          "qty": "1\u20132 bunches",
-          "note": "Tue egg roll bowl (6) and Sat bacon ranch chicken bake (2).",
+          "qty": "1 bunch",
+          "note": "Sat bacon ranch chicken bake (2).",
           "for": [
-            "2027-01-05",
             "2027-01-09"
           ]
         },
@@ -5177,41 +5156,10 @@
           "key": "romaine",
           "name": "Romaine hearts",
           "section": "produce",
-          "qty": "3 three-packs",
-          "note": "1 (about 2 heads) Thu taco bowls, 2 Fri Caesar salad.",
+          "qty": "2 three-packs",
+          "note": "Fri Caesar salad.",
           "for": [
-            "2027-01-07",
             "2027-01-08"
-          ]
-        },
-        {
-          "key": "avocados",
-          "name": "Avocados",
-          "section": "produce",
-          "qty": "2",
-          "note": "Thu taco bowls.",
-          "for": [
-            "2027-01-07"
-          ]
-        },
-        {
-          "key": "cilantro",
-          "name": "Cilantro",
-          "section": "produce",
-          "qty": "1 bunch",
-          "note": "Thu taco bowls.",
-          "for": [
-            "2027-01-07"
-          ]
-        },
-        {
-          "key": "limes",
-          "name": "Limes",
-          "section": "produce",
-          "qty": "2",
-          "note": "Thu taco bowls, plus wedges.",
-          "for": [
-            "2027-01-07"
           ]
         },
         {
@@ -5239,11 +5187,10 @@
           "key": "garlic",
           "name": "Garlic",
           "section": "produce",
-          "qty": "2 heads",
-          "note": "Check first. Mon Tuscan (5 cloves), Tue egg roll (6), Fri pork chops (3).",
+          "qty": "1 head",
+          "note": "Check first. Mon Tuscan (5 cloves) and Fri pork chops (3).",
           "for": [
             "2027-01-04",
-            "2027-01-05",
             "2027-01-08"
           ]
         },
@@ -5263,11 +5210,10 @@
           "key": "chuck-roast",
           "name": "Boneless beef chuck roast (grass-fed if available)",
           "section": "meat",
-          "qty": "8 1/2 lb",
-          "note": "5 lb Sun pot roast, 3 1/2 lb Thu taco bowls.",
+          "qty": "5 lb",
+          "note": "Sun pot roast.",
           "for": [
-            "2027-01-03",
-            "2027-01-07"
+            "2027-01-03"
           ]
         },
         {
@@ -5279,16 +5225,6 @@
           "for": [
             "2027-01-04",
             "2027-01-09"
-          ]
-        },
-        {
-          "key": "ground-pork",
-          "name": "Ground pork",
-          "section": "meat",
-          "qty": "3 lb",
-          "note": "Tue egg roll bowl.",
-          "for": [
-            "2027-01-05"
           ]
         },
         {
@@ -5383,12 +5319,11 @@
           "key": "mild-cheddar",
           "name": "Shredded mild cheddar",
           "section": "dairy",
-          "qty": "about 7 cups / ~28 oz",
-          "note": "1 1/2 cups Thu taco bowls, 2 cups Wed/Thu egg bake, 1 1/2 cups Sat bacon ranch chicken bake, plus chef salads and lunches. Mild, not sharp.",
+          "qty": "about 5 1/2 cups / ~22 oz",
+          "note": "2 cups Wed/Thu egg bake, 1 1/2 cups Sat bacon ranch chicken bake, plus chef salads and lunches. Mild, not sharp.",
           "for": [
             "2027-01-03 lunch",
             "2027-01-06 breakfast",
-            "2027-01-07",
             "2027-01-09",
             "lunches"
           ]
@@ -5450,10 +5385,9 @@
           "key": "sour-cream",
           "name": "Sour cream",
           "section": "dairy",
-          "qty": "16 oz",
-          "note": "1 cup Thu taco bowls, 1/2 cup Sat bacon ranch chicken bake.",
+          "qty": "8 oz",
+          "note": "1/2 cup Sat bacon ranch chicken bake.",
           "for": [
-            "2027-01-07",
             "2027-01-09"
           ]
         },
@@ -5512,10 +5446,9 @@
           "name": "Beef broth",
           "section": "pantry",
           "qty": "1 carton",
-          "note": "Check first. Sun pot roast (1/2 cup) and Thu taco bowls (1/2 cup).",
+          "note": "Check first. Sun pot roast (1/2 cup).",
           "for": [
-            "2027-01-03",
-            "2027-01-07"
+            "2027-01-03"
           ]
         },
         {
@@ -5560,36 +5493,6 @@
           ]
         },
         {
-          "key": "coconut-aminos",
-          "name": "Coconut aminos or tamari",
-          "section": "pantry",
-          "qty": "1/2 cup",
-          "note": "Check first. Tue egg roll bowl.",
-          "for": [
-            "2027-01-05"
-          ]
-        },
-        {
-          "key": "rice-vinegar",
-          "name": "Rice vinegar",
-          "section": "pantry",
-          "qty": "1 1/2 tbsp",
-          "note": "Check first. Tue egg roll bowl.",
-          "for": [
-            "2027-01-05"
-          ]
-        },
-        {
-          "key": "sesame-oil",
-          "name": "Sesame oil",
-          "section": "pantry",
-          "qty": "1 tbsp",
-          "note": "Check first. Tue egg roll bowl.",
-          "for": [
-            "2027-01-05"
-          ]
-        },
-        {
           "key": "marinara",
           "name": "No-sugar-added marinara / Rao's",
           "section": "pantry",
@@ -5597,16 +5500,6 @@
           "note": "Wed pizza bowls use 1 1/2 cups.",
           "for": [
             "2027-01-06"
-          ]
-        },
-        {
-          "key": "salsa",
-          "name": "No-sugar-added salsa",
-          "section": "pantry",
-          "qty": "1 jar",
-          "note": "Thu taco bowls use 1 cup.",
-          "for": [
-            "2027-01-07"
           ]
         },
         {
@@ -5662,10 +5555,9 @@
           "key": "olive-oil",
           "name": "Olive oil",
           "section": "spices",
-          "note": "Check first. Mon Tuscan chicken, Tue egg roll bowl, and Fri pork chops.",
+          "note": "Check first. Mon Tuscan chicken and Fri pork chops.",
           "for": [
             "2027-01-04",
-            "2027-01-05",
             "2027-01-08"
           ]
         },
@@ -5673,13 +5565,11 @@
           "key": "salt",
           "name": "Salt",
           "section": "spices",
-          "note": "Check first. Sun, Mon, Tue, Wed, Thu, Fri, and Sat dinners.",
+          "note": "Check first. Sun, Mon, Wed, Fri, and Sat dinners.",
           "for": [
             "2027-01-03",
             "2027-01-04",
-            "2027-01-05",
             "2027-01-06",
-            "2027-01-07",
             "2027-01-08",
             "2027-01-09"
           ]
@@ -5688,61 +5578,23 @@
           "key": "black-pepper",
           "name": "Black pepper",
           "section": "spices",
-          "note": "Check first. Sun pot roast, Mon Tuscan chicken, Tue egg roll bowl, Fri pork chops, and Sat bacon ranch chicken bake.",
+          "note": "Check first. Sun pot roast, Mon Tuscan chicken, Fri pork chops, and Sat bacon ranch chicken bake.",
           "for": [
             "2027-01-03",
             "2027-01-04",
-            "2027-01-05",
             "2027-01-08",
             "2027-01-09"
-          ]
-        },
-        {
-          "key": "chili-powder",
-          "name": "Chili powder",
-          "section": "spices",
-          "note": "Check first. Thu taco bowls.",
-          "for": [
-            "2027-01-07"
-          ]
-        },
-        {
-          "key": "cumin",
-          "name": "Ground cumin",
-          "section": "spices",
-          "note": "Check first. Thu taco bowls.",
-          "for": [
-            "2027-01-07"
-          ]
-        },
-        {
-          "key": "oregano",
-          "name": "Dried oregano",
-          "section": "spices",
-          "note": "Check first. Thu taco bowls.",
-          "for": [
-            "2027-01-07"
           ]
         },
         {
           "key": "garlic-powder",
           "name": "Garlic powder",
           "section": "spices",
-          "note": "Check first. Mon Tuscan chicken, Wed pizza bowls, Thu taco bowls, and Fri pork chops.",
+          "note": "Check first. Mon Tuscan chicken, Wed pizza bowls, and Fri pork chops.",
           "for": [
             "2027-01-04",
             "2027-01-06",
-            "2027-01-07",
             "2027-01-08"
-          ]
-        },
-        {
-          "key": "onion-powder",
-          "name": "Onion powder",
-          "section": "spices",
-          "note": "Check first. Thu taco bowls.",
-          "for": [
-            "2027-01-07"
           ]
         },
         {
@@ -5788,9 +5640,8 @@
           "key": "rice",
           "name": "Long-grain rice",
           "section": "kids",
-          "note": "Check first. Optional for Tue; or Fri.",
+          "note": "Check first. Optional for Fri.",
           "for": [
-            "2027-01-05",
             "2027-01-08"
           ]
         },
@@ -5801,15 +5652,6 @@
           "note": "Check first. Optional for Wed kids.",
           "for": [
             "2027-01-06"
-          ]
-        },
-        {
-          "key": "flour-tortillas",
-          "name": "Flour tortillas",
-          "section": "kids",
-          "note": "Check first. Optional for Thu.",
-          "for": [
-            "2027-01-07"
           ]
         },
         {
@@ -5838,6 +5680,10 @@
           "key": "mozzarella-kids",
           "hide": true
         }
+      ],
+      "skipDates": [
+        "2027-01-05",
+        "2027-01-07"
       ]
     }
   }
