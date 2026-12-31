@@ -216,7 +216,13 @@
     "paper-towels": "paper",
     "plastic-straws": "paper",
     "toilet-paper": "paper",
-    "dog-food": "pets"
+    "dog-food": "pets",
+    "pork-butt": "meat",
+    "apple-cider-vinegar": "pantry",
+    "monk-fruit": "pantry",
+    "kosher-salt": "spices",
+    "cayenne": "spices",
+    "bbq-sauce": "kids"
   },
   "regulars": [
     {
@@ -4340,14 +4346,14 @@
       ]
     },
     "2026-12-27": {
-      "note": "Locked Sat Dec 26 with Nicole's final picks: Sunday is slow-cooker crack chicken moved from Sat Dec 26 (chicken tenderloins already on hand; cook on low 3 to 4 hours until 165\u00b0F); Monday is broccoli ham bake; Tuesday is slow-cooker beef chili (ground beef already in the freezer); Wednesday stays pizza night (no Route 56 on Dec 30); Thursday is sheet-pan chicken fajitas on New Year's Eve; Friday is lemon garlic chicken thighs on New Year's Day; Saturday is pork carnitas, ready when everyone gets home around 5\u20136 PM. Garlic butter pork chops and garlic butter steak bites are off this week. Chicken breasts on this list are 3 lb for Thursday fajitas only. Optional kid sides are listed to check first. Pantry staples, spices, and garlic: check the shelf before buying. Nothing here orders food. Giles owns the Walmart cart.",
+      "note": "Locked Sat Dec 26 with Nicole's final picks: Sunday is slow-cooker crack chicken moved from Sat Dec 26 (chicken tenderloins already on hand; cook on low 3 to 4 hours until 165\u00b0F); Monday is broccoli ham bake; Tuesday is slow-cooker beef chili (ground beef already in the freezer); Wednesday stays pizza night (no Route 56 on Dec 30); Thursday is sheet-pan chicken fajitas on New Year's Eve; Friday is smoked pulled pork on New Year's Day (swapped Thu Dec 31); Saturday is pork carnitas, ready when everyone gets home around 5\u20136 PM. Garlic butter pork chops and garlic butter steak bites are off this week. Chicken breasts on this list are 3 lb for Thursday fajitas only. Optional kid sides are listed to check first. Pantry staples, spices, and garlic: check the shelf before buying. Nothing here orders food. Giles owns the Walmart cart.",
       "dinnerShort": {
         "2026-12-27": "crack chicken",
         "2026-12-28": "broccoli ham bake",
         "2026-12-29": "beef chili",
         "2026-12-30": "pizza night",
         "2026-12-31": "chicken fajitas",
-        "2027-01-01": "lemon garlic chicken thighs",
+        "2027-01-01": "pulled pork",
         "2027-01-02": "carnitas"
       },
       "items": [
@@ -4356,7 +4362,7 @@
           "name": "Broccoli",
           "section": "produce",
           "qty": "4 1/2 lb",
-          "note": "6 cups (~1 1/2 lb) florets Mon broccoli ham bake, 3 lb (3 crowns) Fri roasted broccoli.",
+          "note": "6 cups (~1 1/2 lb) florets Mon broccoli ham bake, 3 lb (3 crowns) Fri Parmesan roasted broccoli; already bought for this dinner, do not buy more.",
           "for": [
             "2026-12-28",
             "2027-01-01"
@@ -4408,16 +4414,6 @@
           ]
         },
         {
-          "key": "lemons",
-          "name": "Lemons",
-          "section": "produce",
-          "qty": "2",
-          "note": "Fri lemon garlic chicken thighs.",
-          "for": [
-            "2027-01-01"
-          ]
-        },
-        {
           "key": "butter-lettuce",
           "name": "Butter lettuce",
           "section": "produce",
@@ -4454,9 +4450,10 @@
           "key": "cabbage",
           "name": "Shredded green cabbage",
           "section": "produce",
-          "qty": "1 bag",
-          "note": "Sat carnitas.",
+          "qty": "2 bags (one at least 16 oz)",
+          "note": "1 lb Fri vinegar coleslaw, 1 bag Sat carnitas.",
           "for": [
+            "2027-01-01",
             "2027-01-02"
           ]
         },
@@ -4477,11 +4474,10 @@
           "name": "Garlic",
           "section": "produce",
           "qty": "1\u20132 heads",
-          "note": "Check first. Mon, Tue, Fri, and Sat use cloves.",
+          "note": "Check first. Mon, Tue, and Sat use cloves.",
           "for": [
             "2026-12-28",
             "2026-12-29",
-            "2027-01-01",
             "2027-01-02"
           ]
         },
@@ -4498,6 +4494,16 @@
           ]
         },
         {
+          "key": "green-beans",
+          "name": "Fresh green beans",
+          "section": "produce",
+          "qty": "1 1/2 lb",
+          "note": "Fri buttered green beans.",
+          "for": [
+            "2027-01-01"
+          ]
+        },
+        {
           "key": "chicken-breasts",
           "name": "Boneless skinless chicken breasts",
           "section": "meat",
@@ -4506,16 +4512,6 @@
           "for": [
             "2026-12-27",
             "2026-12-31"
-          ]
-        },
-        {
-          "key": "chicken-thighs",
-          "name": "Bone-in, skin-on chicken thighs",
-          "section": "meat",
-          "qty": "5 lb",
-          "note": "12\u201314 bone-in, skin-on thighs for Fri lemon garlic chicken thighs.",
-          "for": [
-            "2027-01-01"
           ]
         },
         {
@@ -4594,6 +4590,16 @@
           ]
         },
         {
+          "key": "pork-butt",
+          "name": "Bone-in pork butt",
+          "section": "meat",
+          "qty": "1 (8\u201310 lb)",
+          "note": "Fri smoked pulled pork for the whole family, with leftovers through Tue Jan 5; separate from Sat carnitas pork.",
+          "for": [
+            "2027-01-01"
+          ]
+        },
+        {
           "key": "eggs",
           "name": "Eggs",
           "section": "dairy",
@@ -4659,7 +4665,7 @@
           "name": "Grated Parmesan",
           "section": "dairy",
           "qty": "1/2 cup / 1 small tub",
-          "note": "Check first. Fri roasted broccoli only.",
+          "note": "Check first. Fri Parmesan roasted broccoli only.",
           "for": [
             "2027-01-01"
           ]
@@ -4706,6 +4712,16 @@
           "note": "Backup lunches.",
           "for": [
             "lunches"
+          ]
+        },
+        {
+          "key": "butter",
+          "name": "Salted butter",
+          "section": "dairy",
+          "qty": "3 tbsp",
+          "note": "Check the shelf. Fri buttered green beans.",
+          "for": [
+            "2027-01-01"
           ]
         },
         {
@@ -4830,7 +4846,7 @@
           "key": "olive-oil",
           "name": "Olive oil",
           "section": "spices",
-          "note": "Check first. Thu fajitas, Fri chicken thighs and roasted broccoli.",
+          "note": "Check first. Thu fajitas, Fri vinegar coleslaw and roasted broccoli.",
           "for": [
             "2026-12-31",
             "2027-01-01"
@@ -4846,7 +4862,7 @@
           "key": "black-pepper",
           "name": "Black pepper",
           "section": "spices",
-          "note": "Check first."
+          "note": "Check first. Fri pulled pork uses 1 tbsp for the rub, plus sauces and sides."
         },
         {
           "key": "chili-powder",
@@ -4863,18 +4879,19 @@
           "key": "cumin",
           "name": "Ground cumin",
           "section": "spices",
-          "note": "Check first. Tue chili, Thu fajitas, and Sat carnitas.",
+          "note": "Check first. Tue chili, Thu fajitas, and Sat carnitas. Fri pulled pork uses 1 tsp.",
           "for": [
             "2026-12-29",
             "2026-12-31",
-            "2027-01-02"
+            "2027-01-02",
+            "2027-01-01"
           ]
         },
         {
           "key": "smoked-paprika",
           "name": "Smoked paprika",
           "section": "spices",
-          "note": "Check first. Tue chili, Thu fajitas, and Fri chicken thighs.",
+          "note": "Check first. Tue chili and Thu fajitas. Fri pulled pork uses 2 tbsp.",
           "for": [
             "2026-12-29",
             "2026-12-31",
@@ -4885,28 +4902,31 @@
           "key": "garlic-powder",
           "name": "Garlic powder",
           "section": "spices",
-          "note": "Check first. Thu fajitas and Wed pizza bowls.",
+          "note": "Check first. Thu fajitas and Wed pizza bowls. Fri pulled pork uses 1 tbsp plus 1/2 tsp.",
           "for": [
             "2026-12-31",
-            "2026-12-30"
+            "2026-12-30",
+            "2027-01-01"
           ]
         },
         {
           "key": "onion-powder",
           "name": "Onion powder",
           "section": "spices",
-          "note": "Check first. Mon broccoli ham bake.",
+          "note": "Check first. Mon broccoli ham bake. Fri pulled pork uses 2 tsp.",
           "for": [
-            "2026-12-28"
+            "2026-12-28",
+            "2027-01-01"
           ]
         },
         {
           "key": "dry-mustard",
           "name": "Dry mustard",
           "section": "spices",
-          "note": "Check first. Mon broccoli ham bake.",
+          "note": "Check first. Mon broccoli ham bake. Fri pulled pork uses 1 tsp.",
           "for": [
-            "2026-12-28"
+            "2026-12-28",
+            "2027-01-01"
           ]
         },
         {
@@ -4922,12 +4942,30 @@
           "key": "oregano",
           "name": "Dried oregano",
           "section": "spices",
-          "note": "Check first. Tue chili, Fri chicken thighs, and Sat carnitas.",
+          "note": "Check first. Tue chili and Sat carnitas.",
           "for": [
             "2026-12-29",
-            "2027-01-01",
             "2027-01-02"
           ]
+        },
+        {
+          "key": "kosher-salt",
+          "name": "Kosher salt",
+          "section": "spices",
+          "note": "Check first. Fri pulled pork rub uses 1 1/2 tbsp.",
+          "for": [
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "cayenne",
+          "name": "Cayenne pepper",
+          "section": "spices",
+          "note": "Check first. Fri pulled pork rub (1/2 tsp) and vinegar sauce (1/8 tsp).",
+          "for": [
+            "2027-01-01"
+          ],
+          "qty": "5/8 tsp"
         },
         {
           "key": "slider-buns",
@@ -5003,6 +5041,16 @@
           ]
         },
         {
+          "key": "bbq-sauce",
+          "name": "Regular store-bought BBQ sauce",
+          "section": "kids",
+          "qty": "1 bottle",
+          "note": "Check first. Optional for kids at Fri pulled pork.",
+          "for": [
+            "2027-01-01"
+          ]
+        },
+        {
           "key": "ham",
           "hide": true
         },
@@ -5028,7 +5076,33 @@
         },
         {
           "key": "mustard",
-          "hide": true
+          "name": "Yellow mustard (no added sugar)",
+          "section": "pantry",
+          "qty": "1 bottle",
+          "note": "Check first. Fri pulled pork uses about 3/4 cup plus 1 tsp for slather, mustard sauce, and coleslaw.",
+          "for": [
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "apple-cider-vinegar",
+          "name": "Apple cider vinegar",
+          "section": "pantry",
+          "qty": "1 bottle",
+          "note": "Check first. Fri pulled pork uses 3/4 cup plus 1 tbsp for both sauces and coleslaw.",
+          "for": [
+            "2027-01-01"
+          ]
+        },
+        {
+          "key": "monk-fruit",
+          "name": "Monk fruit sweetener",
+          "section": "pantry",
+          "qty": "1 pkg",
+          "note": "Optional. Check first. Fri pulled pork rub (1 tbsp) and mustard sauce (1 tbsp).",
+          "for": [
+            "2027-01-01"
+          ]
         },
         {
           "key": "mozzarella-kids",

@@ -6525,6 +6525,438 @@
           "label": "Cut the cauliflower for the mash"
         }
       ]
+    },
+    {
+      "id": "smoked-pulled-pork",
+      "version": 1,
+      "title": "Smoked pulled pork",
+      "summary": "Sugar-free, low-carb smoked pork butt for the whole family, with Carolina vinegar sauce, sugar-free mustard sauce, vinegar coleslaw, Parmesan roasted broccoli, and buttered green beans.",
+      "servings": 6,
+      "servingsNote": "Sides make about 6 portions for the family of five. The pork makes the family dinner plus leftovers through Tue Jan 5.",
+      "style": "Smoker, 225\u2013250\u00b0F. Low-carb as written; sauces and sides served separately.",
+      "illustration": "pot",
+      "authoring": "Household plan for Friday, Jan 1, 2027.",
+      "safety": "Cook the pork butt to 200\u2013205\u00b0F internal, not touching the bone, for pulling. Refrigerate leftovers within 2 hours and reheat to 165\u00b0F.",
+      "kidSide": "Kids can have regular store-bought BBQ sauce on their own portions, with optional long-grain rice.",
+      "photo": {
+        "src": "assets/photos/carnitas-pork.jpg",
+        "alt": "A plate piled with shredded cooked pork.",
+        "caption": "Photograph is shredded pork by Michael J. Bennett (CC BY-SA 3.0), used to illustrate pulled pork. It is not a photo of this exact meal.",
+        "author": "Michael J. Bennett",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pile_of_Pulled_Pork.jpg",
+        "changes": "Saved a JPEG whose longest side is 1600 pixels or less. Resized to at most 1280 pixels on the longest side and recompressed as a progressive JPEG (quality 74) on Dec 12, 2026."
+      },
+      "ingredients": [
+        {
+          "id": "pork-butt",
+          "name": "bone-in pork butt",
+          "amount": 8,
+          "amountMax": 10,
+          "unit": "lb",
+          "note": "One roast; enough for the whole family and leftovers through Tue Jan 5.",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "pork-butt",
+          "groceryName": "bone-in pork butt"
+        },
+        {
+          "id": "smoked-paprika",
+          "name": "smoked paprika",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": "for the rub",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "smoked-paprika",
+          "groceryName": "smoked paprika"
+        },
+        {
+          "id": "kosher-salt",
+          "name": "kosher salt",
+          "amount": 1.5,
+          "unit": "tbsp",
+          "note": "for the rub",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "kosher-salt",
+          "groceryName": "kosher salt"
+        },
+        {
+          "id": "black-pepper",
+          "name": "black pepper",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "for the rub",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "black-pepper",
+          "groceryName": "black pepper"
+        },
+        {
+          "id": "garlic-powder",
+          "name": "garlic powder",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "for the rub",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "garlic-powder",
+          "groceryName": "garlic powder"
+        },
+        {
+          "id": "onion-powder",
+          "name": "onion powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": "for the rub",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "onion-powder",
+          "groceryName": "onion powder"
+        },
+        {
+          "id": "cumin",
+          "name": "ground cumin",
+          "amount": 1,
+          "unit": "tsp",
+          "note": "for the rub",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "cumin",
+          "groceryName": "ground cumin"
+        },
+        {
+          "id": "dry-mustard",
+          "name": "dry mustard",
+          "amount": 1,
+          "unit": "tsp",
+          "note": "for the rub",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "dry-mustard",
+          "groceryName": "dry mustard"
+        },
+        {
+          "id": "cayenne",
+          "name": "cayenne pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "note": "for the rub",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "cayenne",
+          "groceryName": "cayenne pepper"
+        },
+        {
+          "id": "monk-fruit-rub",
+          "name": "optional monk fruit sweetener",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "optional, for the rub",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "monk-fruit",
+          "groceryName": "monk fruit sweetener"
+        },
+        {
+          "id": "mustard-slather",
+          "name": "yellow mustard",
+          "amount": 0.25,
+          "unit": "cup",
+          "note": "no added sugar; for the slather",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "mustard",
+          "groceryName": "yellow mustard (no added sugar)"
+        },
+        {
+          "id": "vinegar-sauce-vinegar",
+          "name": "apple cider vinegar",
+          "amount": 0.5,
+          "unit": "cup",
+          "note": "for Carolina vinegar sauce",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "apple-cider-vinegar",
+          "groceryName": "apple cider vinegar"
+        },
+        {
+          "id": "vinegar-sauce-water",
+          "name": "water",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": "for Carolina vinegar sauce",
+          "scalable": true,
+          "group": "on-hand"
+        },
+        {
+          "id": "salt",
+          "name": "salt",
+          "amount": 0.5,
+          "unit": "tsp",
+          "note": "for Carolina vinegar sauce; add a pinch for coleslaw and green beans",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "salt",
+          "groceryName": "salt"
+        },
+        {
+          "id": "vinegar-sauce-pepper",
+          "name": "black pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "note": "for Carolina vinegar sauce",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "black-pepper",
+          "groceryName": "black pepper"
+        },
+        {
+          "id": "vinegar-sauce-cayenne",
+          "name": "cayenne pepper",
+          "amount": 0.125,
+          "unit": "tsp",
+          "note": "for Carolina vinegar sauce",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "cayenne",
+          "groceryName": "cayenne pepper"
+        },
+        {
+          "id": "mustard-sauce",
+          "name": "yellow mustard",
+          "amount": 0.5,
+          "unit": "cup",
+          "note": "no added sugar; for mustard sauce",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "mustard",
+          "groceryName": "yellow mustard (no added sugar)"
+        },
+        {
+          "id": "mustard-sauce-vinegar",
+          "name": "apple cider vinegar",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": "for mustard sauce",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "apple-cider-vinegar",
+          "groceryName": "apple cider vinegar"
+        },
+        {
+          "id": "mustard-sauce-water",
+          "name": "water",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "for mustard sauce",
+          "scalable": true,
+          "group": "on-hand"
+        },
+        {
+          "id": "mustard-sauce-garlic",
+          "name": "garlic powder",
+          "amount": 0.5,
+          "unit": "tsp",
+          "note": "for mustard sauce",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "garlic-powder",
+          "groceryName": "garlic powder"
+        },
+        {
+          "id": "mustard-sauce-pepper",
+          "name": "black pepper",
+          "amount": 0.25,
+          "unit": "tsp",
+          "note": "for mustard sauce",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "black-pepper",
+          "groceryName": "black pepper"
+        },
+        {
+          "id": "monk-fruit-sauce",
+          "name": "optional monk fruit sweetener",
+          "amount": 1,
+          "unit": "tbsp",
+          "note": "optional, for mustard sauce",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "monk-fruit",
+          "groceryName": "monk fruit sweetener"
+        },
+        {
+          "id": "coleslaw-cabbage",
+          "name": "shredded green cabbage",
+          "amount": 1,
+          "unit": "lb",
+          "note": "for vinegar coleslaw",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "cabbage",
+          "groceryName": "shredded green cabbage"
+        },
+        {
+          "id": "coleslaw-vinegar",
+          "name": "apple cider vinegar",
+          "amount": 3,
+          "unit": "tbsp",
+          "note": "for coleslaw",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "apple-cider-vinegar",
+          "groceryName": "apple cider vinegar"
+        },
+        {
+          "id": "coleslaw-oil",
+          "name": "olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": "for coleslaw",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "olive-oil",
+          "groceryName": "olive oil"
+        },
+        {
+          "id": "coleslaw-mustard",
+          "name": "yellow mustard",
+          "amount": 1,
+          "unit": "tsp",
+          "note": "for coleslaw",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "mustard",
+          "groceryName": "yellow mustard (no added sugar)"
+        },
+        {
+          "id": "broccoli",
+          "name": "broccoli florets",
+          "amount": 3,
+          "unit": "lb",
+          "note": "3 crowns, already bought for this dinner",
+          "scalable": true,
+          "group": "on-hand"
+        },
+        {
+          "id": "broccoli-oil",
+          "name": "olive oil",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": "for roasted broccoli",
+          "scalable": true,
+          "group": "pantry",
+          "groceryKey": "olive-oil",
+          "groceryName": "olive oil"
+        },
+        {
+          "id": "parmesan",
+          "name": "grated Parmesan",
+          "amount": 0.5,
+          "unit": "cup",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "parmesan",
+          "groceryName": "grated Parmesan"
+        },
+        {
+          "id": "green-beans",
+          "name": "fresh green beans",
+          "amount": 1.5,
+          "unit": "lb",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "green-beans",
+          "groceryName": "fresh green beans"
+        },
+        {
+          "id": "butter",
+          "name": "salted butter",
+          "amount": 3,
+          "unit": "tbsp",
+          "scalable": true,
+          "group": "shop",
+          "groceryKey": "butter",
+          "groceryName": "salted butter"
+        },
+        {
+          "id": "kids-bbq",
+          "name": "regular store-bought BBQ sauce",
+          "note": "optional, for the kids' own portions",
+          "scalable": false,
+          "group": "kids",
+          "groceryKey": "bbq-sauce",
+          "groceryName": "regular store-bought BBQ sauce"
+        },
+        {
+          "id": "rice",
+          "name": "long-grain rice",
+          "note": "optional, for the kids",
+          "scalable": false,
+          "group": "kids-starch",
+          "groceryKey": "rice",
+          "groceryName": "long-grain rice"
+        }
+      ],
+      "steps": [
+        {
+          "id": "rub",
+          "text": "Start early in the morning; a large pork butt can take most of the day. Heat the smoker to 225\u2013250\u00b0F. Mix the rub: smoked paprika, kosher salt, black pepper, garlic powder, onion powder, cumin, dry mustard, cayenne, and the optional monk fruit. Pat the pork dry, coat it with a thin layer of yellow mustard, and cover with the rub."
+        },
+        {
+          "id": "smoke",
+          "text": "Smoke the pork at 225\u2013250\u00b0F until the thickest part, away from the bone, reaches 200\u2013205\u00b0F and a probe slides in easily. After resting, pull the pork and discard the bone. Set aside 2 lb without sauce for meals Sat Jan 2 through Tue Jan 5 (four 8 oz portions)."
+        },
+        {
+          "id": "sauces",
+          "text": "For Carolina vinegar sauce, whisk 1/2 cup apple cider vinegar, 2 tbsp water, 1/2 tsp salt, 1/4 tsp black pepper, and 1/8 tsp cayenne. For sugar-free mustard sauce, whisk 1/2 cup yellow mustard, 2 tbsp apple cider vinegar, 1 tbsp water, 1/2 tsp garlic powder, 1/4 tsp black pepper, and optional 1 tbsp monk fruit. Serve both sauces on the side."
+        },
+        {
+          "id": "coleslaw",
+          "text": "For vinegar coleslaw, whisk 3 tbsp apple cider vinegar, 2 tbsp olive oil, 1 tsp yellow mustard, and a pinch of salt and pepper. Toss with 1 lb shredded green cabbage and refrigerate until serving."
+        },
+        {
+          "id": "broccoli",
+          "text": "Toss the 3 lb (3 crowns) of broccoli already bought for this dinner with 2 tbsp olive oil and a pinch of salt. Spread on two sheet pans and roast at 400\u00b0F for 20 to 25 minutes, until tender and browned at the edges. Sprinkle with 1/2 cup grated Parmesan during the last few minutes.",
+          "timers": [
+            {
+              "id": "broccoli-20",
+              "label": "Roast broccoli",
+              "seconds": 1200,
+              "note": "Start with 20 minutes. It may need up to 25 minutes."
+            }
+          ]
+        },
+        {
+          "id": "green-beans",
+          "text": "Trim 1 1/2 lb green beans. Steam until tender-crisp, then toss with 3 tbsp salted butter and a little salt and pepper. Serve the pork with the three sides and sauces."
+        },
+        {
+          "id": "store",
+          "text": "Refrigerate leftover pork and sides within 2 hours in covered containers. Keep the reserved pork through Tue Jan 5 at 40\u00b0F or below; freeze anything that will not be eaten by then. Reheat to 165\u00b0F."
+        }
+      ],
+      "tasks": [
+        {
+          "id": "pork-rub",
+          "label": "Mix the sugar-free rub and season the pork butt"
+        },
+        {
+          "id": "pork-sauces",
+          "label": "Make the Carolina vinegar sauce and sugar-free mustard sauce"
+        },
+        {
+          "id": "pork-sides",
+          "label": "Prepare the coleslaw, broccoli, and green beans"
+        },
+        {
+          "id": "pork-reserve",
+          "label": "Set aside 2 lb pulled pork for meals through Tue Jan 5"
+        }
+      ]
     }
   ]
 }
