@@ -1,8 +1,8 @@
 {
  "schema": "kitchen.stores",
  "schemaVersion": 1,
- "asOf": "2026-12-24",
- "about": "Per-item store options for the Shopping list: the Publix aisle (or department), deals, and Walmart and Target alternatives. File last checked Dec 24, 2026 (Publix Dec 24, 2026; Walmart Dec 7, 2026; Target Dec 7, 2026). Nothing here is a live price. A null price or aisle means it has not been looked up yet.",
+ "asOf": "2026-12-31",
+ "about": "Per-item store options for the Shopping list: the Publix aisle (or department), deals, and Walmart and Target alternatives. File last checked Dec 31, 2026 (Publix Dec 31, 2026; Walmart Dec 7, 2026; Target Dec 7, 2026). Nothing here is a live price. A null price or aisle means it has not been looked up yet.",
  "defaultStore": "publix",
  "refresh": {
   "publix": {
@@ -23,7 +23,7 @@
    "name": "Publix",
    "place": "St. John's Plaza, 3275 Garden St, Titusville, FL 32796",
    "storeNumber": "1358",
-   "asOf": "2026-12-24"
+   "asOf": "2026-12-31"
   },
   "walmart": {
    "name": "Walmart pickup",
@@ -77,7 +77,13 @@
      "size": "per lb",
      "source": "publix.com",
      "note": "Per the Dec 7 publix.com lookup passed along by Scorpy: $14.49/lb. Not in the Instacart notes; recheck.",
-     "id": "p-boar-s-head-sweet-slice-smoked-uncured-ham"
+     "id": "p-boar-s-head-sweet-slice-smoked-uncured-ham",
+     "deal": {
+      "kind": "sale",
+      "text": "$9.99 lb",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     },
     {
      "name": "Prima Della Deli Ham",
@@ -112,12 +118,7 @@
      "size": "8oz",
      "url": "https://www.publix.com/pd/smithfield-anytime-favorites-diced-ham/RIO-PCI-519092",
      "aisle": "Meat",
-     "id": "p-smithfield-anytime-favorites-diced-ham-8oz",
-     "deal": {
-      "kind": "sale",
-      "text": "Save $1 on any one Smithfield ham item (coupon)",
-      "to": "2026-12-25"
-     }
+     "id": "p-smithfield-anytime-favorites-diced-ham-8oz"
     }
    ],
    "name": "Diced cooked ham",
@@ -247,9 +248,9 @@
      "deal": {
       "kind": "multi",
       "text": "2 for $8.00",
-      "price": 8.0,
-      "from": "2026-12-17",
-      "to": "2026-12-25"
+      "price": 8,
+      "from": "2026-12-26",
+      "to": "2027-01-01"
      }
     }
    ],
@@ -505,13 +506,7 @@
      "instacartUrl": "https://www.instacart.com/store/publix/products/324877-publix-eggs-large-12-ct",
      "source": "instacart",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store.",
-     "id": "p-publix-large-eggs-12ct",
-     "deal": {
-      "kind": "sale",
-      "text": "$1.89, save $0.30",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-publix-large-eggs-12ct"
     },
     {
      "name": "Vital Farms Pasture Raised Large Brown Eggs",
@@ -569,7 +564,7 @@
      "deal": {
       "kind": "multi",
       "text": "2 for $4.00 (chunk or shredded)",
-      "price": 4.0,
+      "price": 4,
       "from": "2026-12-26",
       "to": "2027-01-01"
      }
@@ -584,7 +579,7 @@
      "deal": {
       "kind": "multi",
       "text": "2 for $4.00 (chunk or shredded)",
-      "price": 4.0,
+      "price": 4,
       "from": "2026-12-26",
       "to": "2027-01-01"
      }
@@ -596,13 +591,7 @@
      "url": "https://www.publix.com/pd/sargento-off-the-block-sargento-mild-cheddar-shredded-cheese-fine-cut-8-oz/RIO-PCI-113800",
      "aisle": "Aisle 16 - Cheese",
      "id": "p-sargento-off-the-block-mild-cheddar-fine-cut-shredded-8oz",
-     "price": 4.99,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "price": 4.99
     },
     {
      "name": "Kraft Mild Cheddar Shredded Cheese",
@@ -775,10 +764,11 @@
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store. Philadelphia 8 oz.",
      "id": "p-philadelphia-original-cream-cheese-8oz",
      "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
+      "kind": "multi",
+      "text": "2 for $5.00",
+      "price": 5,
+      "from": "2026-12-26",
+      "to": "2027-01-01"
      }
     },
     {
@@ -996,12 +986,7 @@
      "size": "5.3oz",
      "url": "https://www.publix.com/pd/ratio-protein-vanilla-dairy-snack/RIO-PCI-586698",
      "aisle": "Aisle 16 - Yogurt",
-     "id": "p-ratio-protein-vanilla-dairy-snack-5-3oz",
-     "deal": {
-      "kind": "sale",
-      "text": "Save $1 on 2 Ratio single-serve cups",
-      "to": "2026-12-31"
-     }
+     "id": "p-ratio-protein-vanilla-dairy-snack-5-3oz"
     },
     {
      "name": "Ratio Protein Vanilla, 4 cups",
@@ -1031,11 +1016,6 @@
      "name": "Chobani Non-Fat Greek Yogurt, Vanilla",
      "store": "publix",
      "size": "32oz",
-     "deal": {
-      "kind": "sale",
-      "text": "Save $1 on 2 Chobani multi-serve",
-      "to": "2026-12-26"
-     },
      "url": "https://www.publix.com/pd/chobani-non-fat-greek-yogurt-vanilla-nonfat-greek-yogurt/RIO-PCI-158597",
      "aisle": "Aisle 16 - Yogurt",
      "warn": "Not Ratio. Closest tub found.",
@@ -1054,12 +1034,7 @@
      "size": "5.3oz",
      "url": "https://www.publix.com/pd/ratio-protein-strawberry-dairy-snack/RIO-PCI-586699",
      "aisle": "Aisle 16 - Yogurt",
-     "id": "p-ratio-protein-strawberry-dairy-snack-5-3oz",
-     "deal": {
-      "kind": "sale",
-      "text": "Save $1 on 2 Ratio single-serve cups",
-      "to": "2026-12-31"
-     }
+     "id": "p-ratio-protein-strawberry-dairy-snack-5-3oz"
     },
     {
      "name": "Ratio Protein Strawberry, 4 cups",
@@ -1091,14 +1066,7 @@
      "size": "48oz",
      "url": "https://www.publix.com/pd/starbucks-iced-coffee-starbucks-iced-coffee-unsweetened-premium-coffee-beverage-48-fluid-ounce-plastic-bottle/RIO-PCI-527090",
      "aisle": "Rear Left - Milk",
-     "id": "p-starbucks-iced-coffee-unsweetened-premium-coffee-bever-48oz",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $12.00",
-      "price": 12.0,
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-starbucks-iced-coffee-unsweetened-premium-coffee-bever-48oz"
     },
     {
      "name": "Starbucks Unsweetened Iced Coffee, Medium Roast",
@@ -1219,13 +1187,7 @@
      "instacartUrl": "https://www.instacart.com/store/publix/products/69764-swanson-beef-broth-32-oz",
      "source": "instacart",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store.",
-     "id": "p-swanson-beef-broth-32oz",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-swanson-beef-broth-32oz"
     },
     {
      "name": "Swanson 100% Natural Gluten-Free Beef Broth",
@@ -1265,13 +1227,7 @@
      "price": 3.06,
      "source": "instacart",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store. Swanson 32 oz.",
-     "id": "p-swanson-chicken-broth-32oz",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-swanson-chicken-broth-32oz"
     },
     {
      "name": "Great Value Organic Chicken Broth",
@@ -1336,13 +1292,7 @@
      "price": 1.99,
      "source": "instacart",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store.",
-     "id": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz",
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-hidden-valley-original-ranch-seasoning-dressing-mix-1oz"
     },
     {
      "name": "Hidden Valley Original Ranch Seasoning & Salad Dressing Mix",
@@ -1438,10 +1388,6 @@
      "store": "publix",
      "size": "12oz",
      "price": 2.99,
-     "deal": {
-      "kind": "sale",
-      "text": "Surprisingly Low Price $2.99"
-     },
      "url": "https://www.publix.com/pd/marukan-rice-vinegar/RIO-PCI-158892",
      "aisle": "Aisle 3 - International Foods - Asian",
      "id": "p-marukan-rice-vinegar-12oz"
@@ -1525,13 +1471,7 @@
      "price": 5.99,
      "source": "instacart",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store.",
-     "id": "p-rao-s-homemade-marinara-sauce-24oz",
-     "deal": {
-      "kind": "sale",
-      "text": "$5.99, save $3.40",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-rao-s-homemade-marinara-sauce-24oz"
     },
     {
      "name": "Rao's Homemade Marinara Sauce",
@@ -1676,13 +1616,7 @@
      "url": "https://www.publix.com/pd/mt-olive-kosher-baby-dills/RIO-PCI-102242",
      "aisle": "Aisle 4 - Pickles & Olives",
      "id": "p-mt-olive-kosher-baby-dills-24oz",
-     "price": 4.59,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "price": 4.59
     }
    ],
    "default": "p-mt-olive-kosher-baby-dills-24oz",
@@ -1697,13 +1631,7 @@
      "url": "https://www.publix.com/pd/fisher-chefs-naturals-chopped-walnuts/RIO-PCI-527858",
      "aisle": "Aisle 4 - Spices & Extract",
      "id": "p-fisher-chef-s-naturals-chopped-walnuts-10oz",
-     "price": 8.29,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "price": 8.29
     }
    ],
    "default": "p-fisher-chef-s-naturals-chopped-walnuts-10oz",
@@ -1766,7 +1694,13 @@
      "size": "8oz",
      "url": "https://www.publix.com/pd/california-sun-dry-julienne-cut-mediterranean-blend-sun-dried-tomatoes-with-herbs/RIO-PCI-107044",
      "aisle": "Produce",
-     "id": "p-california-sun-dry-julienne-sun-dried-tomatoes-with-he-8oz"
+     "id": "p-california-sun-dry-julienne-sun-dried-tomatoes-with-he-8oz",
+     "deal": {
+      "kind": "sale",
+      "text": "$4.49",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     }
    ],
    "default": "p-california-sun-dry-julienne-sun-dried-tomatoes-with-he-8oz",
@@ -1801,10 +1735,10 @@
      "id": "p-hellmann-s-real-mayonnaise-30oz",
      "price": 8.63,
      "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
+      "kind": "sale",
+      "text": "Save $2.00 on Hellmann's mayo 20 oz or larger (digital coupon)",
+      "from": "2026-12-14",
+      "to": "2027-01-06"
      }
     },
     {
@@ -1852,8 +1786,8 @@
      "deal": {
       "kind": "multi",
       "text": "2 for $8.00",
-      "price": 8.0,
-      "from": "2026-12-17",
+      "price": 8,
+      "from": "2026-12-26",
       "to": "2027-01-01"
      }
     },
@@ -2110,13 +2044,7 @@
      "url": "https://www.publix.com/pd/publix-parmesan-grated-cheese/RIO-PCI-111419",
      "aisle": "Aisle 16 - Cheese",
      "id": "p-publix-grated-parmesan-cheese-6oz",
-     "price": 3.49,
-     "deal": {
-      "kind": "sale",
-      "text": "Surprisingly Low Price $3.49",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "price": 3.49
     }
    ],
    "name": "Grated Parmesan",
@@ -2131,7 +2059,13 @@
      "size": "12oz",
      "url": "https://www.publix.com/pd/galbani-whole-milk-low-moisture-mozzarella-string-cheese/RIO-PCI-548461",
      "aisle": "Aisle 16 - Cheese",
-     "id": "p-galbani-mozzarella-string-cheese-12oz"
+     "id": "p-galbani-mozzarella-string-cheese-12oz",
+     "deal": {
+      "kind": "sale",
+      "text": "Save $1.00 on any Galbani string cheese (digital coupon)",
+      "from": "2026-12-31",
+      "to": "2027-01-31"
+     }
     }
    ],
    "name": "String cheese",
@@ -2204,7 +2138,13 @@
      "flags": [
       "grass-fed"
      ],
-     "id": "p-teton-waters-ranch-classic-uncured-100-grass-fed-beef--12oz"
+     "id": "p-teton-waters-ranch-classic-uncured-100-grass-fed-beef--12oz",
+     "deal": {
+      "kind": "sale",
+      "text": "$7.99",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     },
     {
      "name": "Applegate Naturals Uncured Beef Hot Dog",
@@ -2259,9 +2199,9 @@
      "price": 4.69,
      "deal": {
       "kind": "sale",
-      "text": "$4.69, save $1.00",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
+      "text": "$4.69, save up to $1.20",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
      }
     }
    ],
@@ -2294,13 +2234,7 @@
      "aisle": "Aisle 4 - Cooking & Olive Oil",
      "note": "Terra Delyssa Organic was the alternate.",
      "id": "p-bertolli-extra-virgin-olive-oil-16-9oz",
-     "price": 13.99,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "price": 13.99
     }
    ],
    "name": "Olive oil",
@@ -2574,8 +2508,10 @@
      "store": "publix",
      "price": 9.29,
      "deal": {
-      "kind": "sale",
-      "text": "Surprisingly Low Price $9.29"
+      "kind": "bogo",
+      "text": "BOGO",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
      },
      "url": "https://www.publix.com/pd/bubbies-sauerkraut/RIO-PCI-155279",
      "aisle": "Meat",
@@ -2748,14 +2684,7 @@
      "size": "10oz",
      "url": "https://www.publix.com/pd/tostitos-scoops-tostitos-scoops-tortilla-chips-original-10-oz/RIO-SNK-165152",
      "aisle": "Aisle 6 - Potato Chips",
-     "id": "p-tostitos-scoops-tortilla-chips-10oz",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $7.00",
-      "price": 7.0,
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-tostitos-scoops-tortilla-chips-10oz"
     }
    ],
    "name": "Tortilla chips",
@@ -2771,13 +2700,7 @@
      "url": "https://www.publix.com/pd/ore-ida-crispy-tater-tots/RIO-PCI-110449",
      "aisle": "Aisle 10 - Potatoes",
      "id": "p-ore-ida-crispy-tater-tots-32oz",
-     "price": 6.99,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "price": 6.99
     }
    ],
    "name": "Frozen tater tots",
@@ -2827,9 +2750,9 @@
      "price": 2.99,
      "deal": {
       "kind": "sale",
-      "text": "$2.99, save $1.00",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
+      "text": "$2.99, save up to $1.16",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
      }
     }
    ],
@@ -3093,13 +3016,7 @@
      "url": "https://www.publix.com/pd/bai-beverage-zambia-bing-cherry/RIO-PCI-583005",
      "aisle": "Aisle 7 - Water",
      "id": "p-bai-zambia-bing-cherry-18oz",
-     "price": 2.49,
-     "deal": {
-      "kind": "bogo",
-      "text": "BOGO",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "price": 2.49
     },
     {
      "name": "Bai Zambia Bing Cherry, 6 pack",
@@ -3751,28 +3668,14 @@
      "store": "publix",
      "size": "44ct",
      "url": "https://www.publix.com/pd/dixie-ultra-plates/RIO-PPR-159398",
-     "id": "p-dixie-ultra-plates",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $12.00",
-      "price": 12.0,
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-dixie-ultra-plates"
     },
     {
      "name": "Dixie Plates, 8-1/2 Inch",
      "store": "publix",
      "size": "90ct",
      "url": "https://www.publix.com/pd/dixie-plates-8-12-inch/RIO-PPR-548152",
-     "id": "p-dixie-plates-8-1-2-inch-90ct",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $12.00",
-      "price": 12.0,
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-dixie-plates-8-1-2-inch-90ct"
     },
     {
      "name": "Dixie Ultra Disposable Paper Plates, 10 Inch",
@@ -3869,7 +3772,9 @@
      "id": "p-angel-soft-toilet-paper-12-mega-rolls-12-rolls",
      "deal": {
       "kind": "sale",
-      "text": "Surprisingly Low Price $9.79"
+      "text": "Save $0.50 on any Angel Soft bath tissue (digital coupon)",
+      "from": "2026-12-27",
+      "to": "2027-02-07"
      }
     },
     {
@@ -3877,13 +3782,7 @@
      "store": "publix",
      "size": "12ct",
      "price": 14.99,
-     "id": "p-charmin-ultra-strong-toilet-paper-12-mega-rolls-12ct",
-     "deal": {
-      "kind": "sale",
-      "text": "$14.99, save $5.50",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-charmin-ultra-strong-toilet-paper-12-mega-rolls-12ct"
     },
     {
      "name": "Charmin Ultra Soft Toilet Paper, 9 Mega Rolls",
@@ -3952,13 +3851,7 @@
      "size": "12ct",
      "price": 22.19,
      "url": "https://www.publix.com/pd/bounty-paper-towels-select-a-size-12-count/RIO-PCI-578208",
-     "id": "p-bounty-paper-towels-select-a-size-12ct",
-     "deal": {
-      "kind": "sale",
-      "text": "$22.19, save $7.80",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-bounty-paper-towels-select-a-size-12ct"
     },
     {
      "name": "Bounty Paper Towels Select-A-Size",
@@ -3967,13 +3860,7 @@
      "url": "https://www.publix.com/pd/bounty-paper-towels-select-a-size-6-count/RIO-PCI-535674",
      "aisle": "Aisle 9",
      "id": "p-bounty-paper-towels-select-a-size-6ct",
-     "price": 11.99,
-     "deal": {
-      "kind": "sale",
-      "text": "$11.99, save $5.28",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "price": 11.99
     },
     {
      "name": "Scott Paper Towels, Choose-A-Sheet, Double Rolls",
@@ -4065,8 +3952,8 @@
      "id": "p-yellow-onions-publix-3lb-bag",
      "deal": {
       "kind": "sale",
-      "text": "$3.99, save $1.00",
-      "from": "2026-12-17",
+      "text": "$3.99",
+      "from": "2026-12-26",
       "to": "2027-01-01"
      }
     },
@@ -4102,14 +3989,7 @@
      "url": "https://www.southernsavers.com/publix-weekly-ad-12-9-12-15-or-12-10-12-16/",
      "aisle": "Produce",
      "note": "Publix weekly ad Dec 9-15 (Southern Savers recap); ad price. Priced from Publix weekly ad recap, Dec 7 2026.",
-     "id": "p-green-beans-publix-1lb-bag",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $5.00",
-      "price": 5.0,
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "id": "p-green-beans-publix-1lb-bag"
     },
     {
      "name": "Green beans (Fresh Produce), bagged by weight",
@@ -4163,14 +4043,7 @@
      "warn": "Check it is plain slaw mix, not dressed.",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store.",
      "id": "p-publix-coleslaw-16oz",
-     "aisle": "Produce",
-     "deal": {
-      "kind": "multi",
-      "text": "2 for $4.00",
-      "price": 4.0,
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     }
+     "aisle": "Produce"
     }
    ],
    "dept": "produce",
@@ -4306,7 +4179,13 @@
      "source": "instacart",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store.",
      "id": "p-cilantro-publix-bunch",
-     "aisle": "Produce"
+     "aisle": "Produce",
+     "deal": {
+      "kind": "sale",
+      "text": "$0.99",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     }
    ],
    "dept": "produce",
@@ -4398,8 +4277,8 @@
      "deal": {
       "kind": "multi",
       "text": "2 for $6.00",
-      "price": 6.0,
-      "from": "2026-12-17",
+      "price": 6,
+      "from": "2026-12-26",
       "to": "2027-01-01"
      },
      "aisle": "Produce"
@@ -4438,10 +4317,11 @@
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store. 2 lb not found; priced as 2 x 1 lb.",
      "id": "p-strawberries-publix-1lb-package",
      "deal": {
-      "kind": "sale",
-      "text": "$3.99, save $1.00",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
+      "kind": "multi",
+      "text": "3 for $10.00 (16-oz pkg)",
+      "price": 10,
+      "from": "2026-12-26",
+      "to": "2027-01-01"
      },
      "aisle": "Produce"
     }
@@ -4475,7 +4355,13 @@
      "source": "instacart",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store. $1.09/lb, about $2.71 per head.",
      "id": "p-green-cabbage-publix-whole-head",
-     "aisle": "Produce"
+     "aisle": "Produce",
+     "deal": {
+      "kind": "sale",
+      "text": "$0.79 lb",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     }
    ],
    "dept": "produce",
@@ -4534,7 +4420,13 @@
      "source": "instacart",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store. Bone-in is $4.41/lb.",
      "id": "p-boneless-boston-butt-publix-per-lb",
-     "aisle": "Meat"
+     "aisle": "Meat",
+     "deal": {
+      "kind": "sale",
+      "text": "$3.29 lb",
+      "from": "2026-12-26",
+      "to": "2027-01-01"
+     }
     }
    ],
    "dept": "meat",
@@ -4590,12 +4482,6 @@
      "source": "instacart",
      "note": "Instacart Publix storefront (ZIP 32780), Dec 7 2026. Online price, may be higher than in-store. 1.56 lb pack.",
      "id": "p-ground-pork-publix-per-lb",
-     "deal": {
-      "kind": "sale",
-      "text": "$3.49 lb, save $0.50 lb",
-      "from": "2026-12-17",
-      "to": "2026-12-25"
-     },
      "aisle": "Meat"
     },
     {
@@ -5293,52 +5179,6 @@
    ]
   },
   {
-   "name": "Perdue Boneless Skinless Chicken Breasts",
-   "why": "BOGO chicken breast, good for the chicken dinners.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
-   "store": "publix",
-   "dept": "meat",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-24",
-     "text": "BOGO",
-     "save": 6.99
-    }
-   ],
-   "save": 6.99,
-   "keys": [
-    "chicken-breasts"
-   ]
-  },
-  {
-   "name": "Vital Farms Eggs",
-   "why": "Pasture-raised eggs, buy one get one free.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-25",
-   "store": "publix",
-   "dept": "dairy",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-25",
-     "text": "BOGO",
-     "save": 9.29
-    }
-   ],
-   "save": 9.29,
-   "keys": [
-    "eggs"
-   ]
-  },
-  {
    "name": "Kerrygold Pure Irish Butter, 8-oz",
    "why": "Grass-fed butter, 2 for $8.00.",
    "kind": "multi",
@@ -5354,245 +5194,6 @@
      "to": "2027-01-01",
      "text": "2 for $8.00"
     }
-   ]
-  },
-  {
-   "name": "Cabot Cheese Bar",
-   "why": "Cabot cheese, buy one get one free.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
-   "store": "publix",
-   "dept": "dairy",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-24",
-     "text": "BOGO",
-     "save": 5.24
-    }
-   ],
-   "save": 5.24
-  },
-  {
-   "name": "Sargento Shredded Cheese",
-   "why": "Shredded cheese, buy one get one free. The Sargento mild cheddar shredded is BOGO this week.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
-   "store": "publix",
-   "dept": "dairy",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-24",
-     "text": "BOGO",
-     "save": 5.15
-    }
-   ],
-   "save": 5.15,
-   "keys": [
-    "mild-cheddar"
-   ]
-  },
-  {
-   "name": "Belgioioso Grated Parmesan Cheese",
-   "why": "Grated Parmesan for chicken dishes, buy one get one free.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-25",
-   "store": "publix",
-   "dept": "dairy",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-25",
-     "text": "BOGO",
-     "save": 4.15
-    }
-   ],
-   "save": 4.15,
-   "keys": [
-    "parmesan"
-   ]
-  },
-  {
-   "name": "Siggi's Skyr Yogurt",
-   "why": "High-protein skyr. Pick plain.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
-   "store": "publix",
-   "dept": "dairy",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-24",
-     "text": "BOGO",
-     "save": 6.99
-    }
-   ],
-   "save": 6.99
-  },
-  {
-   "name": "Philadelphia Cream Cheese",
-   "why": "Cream cheese, buy one get one free.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-25",
-   "store": "publix",
-   "dept": "dairy",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-25",
-     "text": "BOGO",
-     "save": 4.4
-    }
-   ],
-   "save": 4.4,
-   "keys": [
-    "cream-cheese"
-   ]
-  },
-  {
-   "name": "Bertolli Olive Oil",
-   "why": "Olive oil, buy one get one free.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
-   "store": "publix",
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-24",
-     "text": "BOGO",
-     "save": 15.49
-    }
-   ],
-   "save": 15.49,
-   "keys": [
-    "olive-oil"
-   ]
-  },
-  {
-   "name": "Fisher Chef's Naturals Baking Nuts",
-   "why": "Walnuts and other baking nuts, buy one get one free.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
-   "store": "publix",
-   "dept": "pantry",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-24",
-     "text": "BOGO",
-     "save": 12.86
-    }
-   ],
-   "save": 12.86,
-   "keys": [
-    "walnuts"
-   ]
-  },
-  {
-   "name": "Planters Deluxe Salted Mixed Nuts",
-   "why": "Low-carb nuts, buy one get one free.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
-   "store": "publix",
-   "dept": "snacks",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-24",
-     "text": "BOGO",
-     "save": 25.99
-    }
-   ],
-   "save": 25.99
-  },
-  {
-   "name": "Fatty Smoked Meat Sticks",
-   "why": "Meat sticks for a quick protein snack, buy one get one free.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-25",
-   "store": "publix",
-   "dept": "snacks",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-25",
-     "text": "BOGO",
-     "save": 9.29
-    }
-   ],
-   "save": 9.29,
-   "keys": [
-    "beef-meat-sticks"
-   ]
-  },
-  {
-   "name": "Tropical Avocado",
-   "why": "Avocados, buy one get one free.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
-   "store": "publix",
-   "dept": "produce",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-24",
-     "text": "BOGO",
-     "save": 3.79
-    }
-   ],
-   "save": 3.79
-  },
-  {
-   "name": "Hot House Cucumbers",
-   "why": "Cucumbers, buy one get one free.",
-   "kind": "bogo",
-   "from": "2026-12-17",
-   "to": "2026-12-24",
-   "store": "publix",
-   "dept": "produce",
-   "offers": [
-    {
-     "store": "publix",
-     "kind": "bogo",
-     "from": "2026-12-17",
-     "to": "2026-12-24",
-     "text": "BOGO"
-    }
-   ],
-   "keys": [
-    "cucumbers"
    ]
   },
   {
@@ -5911,6 +5512,218 @@
    "save": 5.65,
    "keys": [
     "salad-greens"
+   ]
+  },
+  {
+   "name": "Boar's Head Sweet Slice Ham",
+   "why": "Boar's Head deli ham the family buys, $9.99 lb through Jan 1.",
+   "kind": "sale",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "sale",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "$9.99 lb",
+     "save": 5
+    }
+   ],
+   "save": 5,
+   "keys": [
+    "deli-ham"
+   ]
+  },
+  {
+   "name": "GreenWise Chicken Breast Tenderloins",
+   "why": "Chicken breast tenderloins, buy one get one free through Jan 1.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 8.25
+    }
+   ],
+   "save": 8.25
+  },
+  {
+   "name": "Springer Mountain Farms Boneless Chicken Thighs",
+   "why": "Chicken thighs, $3.49 lb through Jan 1. Friday is lemon garlic chicken thighs.",
+   "kind": "sale",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "sale",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "$3.49 lb",
+     "price": 3.49
+    }
+   ]
+  },
+  {
+   "name": "Publix Boneless Pork Boston Butt Roast",
+   "why": "Boneless pork shoulder for Saturday carnitas, $3.29 lb through Jan 1.",
+   "kind": "sale",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "sale",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "$3.29 lb",
+     "price": 3.29
+    }
+   ],
+   "keys": [
+    "pork-shoulder"
+   ]
+  },
+  {
+   "name": "Bubbies Sauerkraut",
+   "why": "Sauerkraut, buy one get one free through Jan 1.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO",
+     "save": 10.99
+    }
+   ],
+   "save": 10.99,
+   "keys": [
+    "sauerkraut"
+   ]
+  },
+  {
+   "name": "Pompeian Imported Olive Oil",
+   "why": "Olive oil, buy one get one free through Jan 1.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "BOGO"
+    }
+   ],
+   "keys": [
+    "olive-oil"
+   ]
+  },
+  {
+   "name": "Philadelphia Cream Cheese",
+   "why": "Cream cheese, 2 for $5.00 through Jan 1.",
+   "kind": "multi",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "dairy",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "multi",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "2 for $5.00",
+     "price": 5
+    }
+   ],
+   "keys": [
+    "cream-cheese"
+   ]
+  },
+  {
+   "name": "Boar's Head Pepperoni",
+   "why": "Boar's Head pepperoni, 2 for $8.00 through Jan 1.",
+   "kind": "multi",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "meat",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "multi",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "2 for $8.00",
+     "price": 8
+    }
+   ],
+   "keys": [
+    "pepperoni"
+   ]
+  },
+  {
+   "name": "Chosen Foods Dressing",
+   "why": "Avocado-oil dressing, buy one get one free through Jan 13.",
+   "kind": "bogo",
+   "from": "2026-12-26",
+   "to": "2027-01-13",
+   "store": "publix",
+   "dept": "pantry",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "bogo",
+     "from": "2026-12-26",
+     "to": "2027-01-13",
+     "text": "BOGO"
+    }
+   ]
+  },
+  {
+   "name": "Strawberries",
+   "why": "Strawberries for breakfast, 3 for $10.00 for 16-oz packages, through Jan 1.",
+   "kind": "multi",
+   "from": "2026-12-26",
+   "to": "2027-01-01",
+   "store": "publix",
+   "dept": "produce",
+   "offers": [
+    {
+     "store": "publix",
+     "kind": "multi",
+     "from": "2026-12-26",
+     "to": "2027-01-01",
+     "text": "3 for $10.00",
+     "price": 10
+    }
+   ],
+   "keys": [
+    "berries"
    ]
   }
  ]
