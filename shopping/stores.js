@@ -2,11 +2,15 @@
    Data lives in shopping/data/stores.json. Classic script in the browser (window.KitchenStores) and CommonJS in tests.
    Everything here is a pure function of (data, today, picks) so the page and the tests share one answer. */
 (function (root, factory) {
-  const api = factory();
+  const deals = (typeof module === 'object' && module.exports)
+    ? require('../kitchen/deals.js')
+    : root.KitchenDeals;
+  const api = factory(deals);
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.KitchenStores = api;
-})(typeof self !== 'undefined' ? self : this, function () {
+})(typeof self !== 'undefined' ? self : this, function (deals) {
   'use strict';
+  if (!deals) throw new Error('KitchenDeals is required');
   const PICKS_KEY = 'kitchen.shopping.picks.v1';
   const PICKS_SCHEMA = 'kitchen.shopping-picks';
   const NOT_LOOKED_UP = 'Not looked up yet';
@@ -136,25 +140,8 @@
   // ---- comparable price --------------------------------------------------------------------
   // Shelf price is the current price. A live rollback, sale, or price cut is already in that
   // number. A live BOGO or "N for $X" changes what one item costs. Missing numbers stay missing.
-  function bogoFactor(text) {
-    const t = String(text || '').trim();
-    const pct = /^bogo\s+(\d+(?:\.\d+)?)\s*%\s*off\b/i.exec(t);
-    if (pct) {
-      const off = Number(pct[1]) / 100;
-      if (!(off > 0 && off <= 1)) return null;
-      return (2 - off) / 2;
-    }
-    if (/^bogo$/i.test(t) || /^bogo free$/i.test(t) || /^buy one get one(?: free)?$/i.test(t)) return 0.5;
-    return null;
-  }
-  function multiEach(text) {
-    const m = /(\d+)\s+for\s+\$(\d+(?:\.\d+)?)/i.exec(String(text || ''));
-    if (!m) return null;
-    const count = Number(m[1]);
-    const total = Number(m[2]);
-    if (!(count > 0) || !(total > 0)) return null;
-    return total / count;
-  }
+  const bogoFactor = deals.bogoFactor;
+  const multiEach = deals.multiEach;
   function currentPay(option, asOf, doc) {
     if (!option) return null;
     const shelf = typeof option.price === 'number' && option.price > 0 ? option.price : null;

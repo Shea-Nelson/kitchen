@@ -60,11 +60,13 @@ maybe('the price watcher renders on a phone-width window', async () => {
   const server = await startServer();
   const port = server.address().port;
   try {
+    const recipes = JSON.parse(fs.readFileSync(path.join(root, 'recipes/data/recipes.json'), 'utf8'));
+    const dinnerCount = recipes.recipes.filter(recipe => recipe.section !== 'weekday-mornings').length;
     const home = await dumpDom(`http://127.0.0.1:${port}/prices/`);
     assert.match(home, /<h1[^>]*>Price Watcher<\/h1>/);
     assert.match(home, /Price Watcher/);
-    assert.match(home, /0 of 29 dinners have a full cost/);
-    assert.match(home, /29 have a partial cost/);
+    assert.match(home, new RegExp('0 of ' + dinnerCount + ' dinners have a full cost'));
+    assert.match(home, new RegExp(dinnerCount + ' have a partial cost'));
     assert.match(home, /One snapshot so far/);
     const meal = await dumpDom(`http://127.0.0.1:${port}/prices/#meal/garlic-butter-salmon`);
     assert.match(meal, /Garlic butter salmon and asparagus/);

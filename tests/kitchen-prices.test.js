@@ -210,6 +210,6 @@ test('weekday mornings are not dinners, and Dec 7 dinner costs are partial', () 
     assert.equal(meal.partial, meal.missing.length > 0);
   });
   assert.equal(full, 0);
-  assert.equal(partial, 29);
+  assert.equal(partial, dinners.length);
   assert.equal(none, 0);
 });
