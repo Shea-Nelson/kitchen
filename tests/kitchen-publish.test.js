@@ -19,7 +19,7 @@ test('the published site holds the app and leaves out tests, READMEs, scripts an
   try {
     execFileSync(process.execPath, [path.join(root, 'scripts/build-site.js'), out], { stdio: 'pipe' });
     const files = listFiles(out);
-    ['index.html', 'manifest.webmanifest', '.nojekyll', 'kitchen/state.js', 'kitchen/hearth.css', 'planner/data/weeks.json',
+    ['index.html', 'manifest.webmanifest', '.nojekyll', 'kitchen/state.js', 'kitchen/deals.js', 'kitchen/hearth.css', 'planner/data/weeks.json',
       'recipes/data/recipes.json', 'shopping/data/stores.json', 'shopping/app.js', 'prices/index.html', 'review/index.html',
       'tracker/shea/index.html', 'tracker/nicole/index.html'].forEach(function (file) {
       assert.ok(files.includes(file), file + ' is published');

@@ -2,7 +2,7 @@
 
 Field-by-field reference for the kitchen app's data files. For the short "how to add a week" path (the files table and the Friday update checklist), start with [`README.md`](README.md).
 
-Do not put nutrition numbers, names, health notes, credentials, or private messages in these files. The food and exercise screen reads a private log that is not one of these files. The rules for that log are at the bottom of this document. Do not add that log here.
+Do not put nutrition numbers, names, health notes, medical appointments, identifying school sports details, credentials, or private messages in these files. The food and exercise screen reads a private log that is not one of these files. The rules for that log are at the bottom of this document. Do not add that log here.
 
 ## Recipe object
 

@@ -1,11 +1,15 @@
 /* Price history and dinner costs. Classic script (window.KitchenPrices) and CommonJS.
    A snapshot is one pricing date. Estimated points were copied from another store and stay out of trends and meal totals. */
 (function (root, factory) {
-  const api = factory();
+  const deals = (typeof module === 'object' && module.exports)
+    ? require('../kitchen/deals.js')
+    : root.KitchenDeals;
+  const api = factory(deals);
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.KitchenPrices = api;
-})(typeof self !== 'undefined' ? self : this, function () {
+})(typeof self !== 'undefined' ? self : this, function (deals) {
   'use strict';
+  if (!deals) throw new Error('KitchenDeals is required');
   const SCHEMA = 'kitchen.prices';
   const STORES = ['publix', 'walmart', 'target'];
   const STORE_NAMES = { publix: 'Publix', walmart: 'Walmart', target: 'Target' };
@@ -27,25 +31,8 @@
     };
   }
 
-  function bogoFactor(text) {
-    const t = String(text || '').trim();
-    const pct = /^bogo\s+(\d+(?:\.\d+)?)\s*%\s*off\b/i.exec(t);
-    if (pct) {
-      const off = Number(pct[1]) / 100;
-      if (!(off > 0 && off <= 1)) return null;
-      return (2 - off) / 2;
-    }
-    if (/^bogo$/i.test(t) || /^bogo free$/i.test(t) || /^buy one get one(?: free)?$/i.test(t)) return 0.5;
-    return null;
-  }
-  function multiEach(text) {
-    const m = /(\d+)\s+for\s+\$(\d+(?:\.\d+)?)/i.exec(String(text || ''));
-    if (!m) return null;
-    const count = Number(m[1]);
-    const total = Number(m[2]);
-    if (!(count > 0) || !(total > 0)) return null;
-    return total / count;
-  }
+  const bogoFactor = deals.bogoFactor;
+  const multiEach = deals.multiEach;
   // What one package costs on the snapshot day. Rollback and sale are already in the shelf price.
   function dealPay(option, date) {
     const shelf = option.price;

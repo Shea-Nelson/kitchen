@@ -4,7 +4,7 @@ The recipe page (`/recipes/`) and the week planner (`/planner/`) read JSON. Addi
 
 Both pages treat "today" as the calendar date in `America/New_York`.
 
-Do not put nutrition numbers, names, health notes, credentials, or private messages in these files. The food and exercise screen reads a private log that is not one of these files. Do not add that log here (see [Privacy](#privacy)).
+Do not put nutrition numbers, names, health notes, medical appointments, identifying school sports details, credentials, or private messages in these files. The food and exercise screen reads a private log that is not one of these files. Do not add that log here (see [Privacy](#privacy)).
 
 The field-by-field details (recipe and week objects, the Shopping page, the Price Watcher, the tracker) are in [`REFERENCE.md`](REFERENCE.md). This page is the short path.
 
